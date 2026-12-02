@@ -1,0 +1,416 @@
+{
+  "subject": "生物",
+  "batch": 6,
+  "request_ids": [
+    "kfch:生物:4fce02f8cf157be7",
+    "kfch:生物:524e654487c91952",
+    "kfch:生物:53219d7471beeebe",
+    "kfch:生物:5ce9a37ef1c6fe0b",
+    "kfch:生物:60e834d492e99899",
+    "kfch:生物:67dc2a6f9c82ce23",
+    "kfch:生物:6cbb4bddef36817d",
+    "kfch:生物:70325f4a60bd290e",
+    "kfch:生物:7239baa465871fb8",
+    "kfch:生物:780241566b97b3e5",
+    "kfch:生物:7f05fc71c2cc22c2",
+    "kfch:生物:7ff0f33d29ff0ee7",
+    "kfch:生物:865cfba82bbd3413",
+    "kfch:生物:903888a63f091708",
+    "kfch:生物:98403af72d055d0b",
+    "kfch:生物:a13bc91791058260",
+    "kfch:生物:a14f3125c0f4ebb0",
+    "kfch:生物:a37b64daf0eba0c8",
+    "kfch:生物:b619f8a2fe12a226",
+    "kfch:生物:b742f28dc77870f4",
+    "kfch:生物:b9aa97836ebd7421",
+    "kfch:生物:ba7d0bd1d59a8955",
+    "kfch:生物:bad516e3dfe7c8c4",
+    "kfch:生物:c1c3779e83e20cf5",
+    "kfch:生物:c4629ee72b6d6f13",
+    "kfch:生物:c470387834a60284",
+    "kfch:生物:c64bab42f453ce72",
+    "kfch:生物:e4caf928d3b459b8",
+    "kfch:生物:e5c5db5a0bb55024",
+    "kfch:生物:f5611711e8ba79b6"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:4fce02f8cf157be7",
+      "canonical_name": "孟德尔一对相对性状的杂交实验",
+      "node_type": "experiment",
+      "definition": "孟德尔以豌豆高茎和矮茎品种为材料，观察F1全为高茎、F2出现矮茎且高茎与矮茎接近3∶1，并通过测交验证其假说的杂交实验。",
+      "scope": "研究对象是一对相对性状的遗传；适用于说明分离现象及假说—演绎法的实验过程，不等同于分离定律本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:524e654487c91952",
+      "canonical_name": "致死问题",
+      "node_type": "concept",
+      "definition": "遗传致死问题指某些基因型或配子不能存活，导致后代实际表现型比例偏离常规分离比的一类遗传计算情境。",
+      "scope": "包括显性纯合致死、隐性纯合致死和配子致死等；分析时需先识别致死对象，再去除致死个体或配子并调整比例。",
+      "aliases": [
+        "致死现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:53219d7471beeebe",
+      "canonical_name": "交配方式",
+      "node_type": "concept",
+      "definition": "交配方式是根据亲本基因型、亲缘关系和杂交目的划分的遗传实验操作类型，包括杂交、自交、测交及正交与反交等。",
+      "scope": "用于遗传实验设计与结果分析；它是对多种具体交配类型的统称，不替代各具体交配方式的概念。",
+      "aliases": [
+        "交配类型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:5ce9a37ef1c6fe0b",
+      "canonical_name": "豌豆作为遗传实验材料的优点",
+      "node_type": "method",
+      "definition": "豌豆因自花传粉、闭花受粉、相对性状易于区分且稳定遗传、花较大便于人工授粉、生长周期短和后代多，而适合作为遗传实验材料。",
+      "scope": "说明孟德尔选择豌豆的理由；适用于解释豌豆杂交实验的可行性，不表示其他材料不能用于遗传研究。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:60e834d492e99899",
+      "canonical_name": "遗传规律的再发现",
+      "node_type": "concept",
+      "definition": "遗传规律的再发现指1909年约翰逊将孟德尔的遗传因子更名为基因，并提出表型和基因型概念的历史过程。",
+      "scope": "属于遗传学概念发展史；说明孟德尔规律被重新认识后的术语变化，不涉及新的遗传定律内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:67dc2a6f9c82ce23",
+      "canonical_name": "隐性性状",
+      "node_type": "concept",
+      "definition": "具有一对相对性状的纯合亲本杂交后，F1中未显现出来的那个亲本性状称为隐性性状。",
+      "scope": "用于描述一对相对性状杂交中F1的表现；判断时需要以纯合亲本杂交和F1表现为依据，不能仅凭个体是否表现该性状判定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:6cbb4bddef36817d",
+      "canonical_name": "纯合子",
+      "node_type": "concept",
+      "definition": "纯合子是由基因型相同的配子结合形成、相关基因座上的等位基因相同的个体，能稳定遗传且自交后代不发生性状分离。",
+      "scope": "适用于一对或多对等位基因的遗传分析；与杂合子的区别在于相关基因座上等位基因是否相同，而非表现型是否显性。",
+      "aliases": [
+        "纯合体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:70325f4a60bd290e",
+      "canonical_name": "等位基因",
+      "node_type": "concept",
+      "definition": "等位基因是位于同源染色体相同位置上、控制相对性状的基因。",
+      "scope": "存在于同源染色体的相同基因座；用于说明分离定律和一对相对性状的遗传，不等同于非等位基因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:7239baa465871fb8",
+      "canonical_name": "纯合子与杂合子的判断",
+      "node_type": "method",
+      "definition": "纯合子与杂合子的判断是依据自交、测交、花粉鉴定或单倍体育种等实验结果，区分待测个体相关基因座是否纯合的方法。",
+      "scope": "适用于植物和动物等不同材料；植物常用自交法，动物测交时需考虑后代数量，判断结论应结合具体基因座和实验可行性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:780241566b97b3e5",
+      "canonical_name": "显隐性的判断",
+      "node_type": "method",
+      "definition": "显隐性的判断是通过杂交、自交或遗传系谱分析等结果，确定一对相对性状中哪个性状为显性、哪个为隐性的方法。",
+      "scope": "适用于具有一对相对性状且亲本基因型或后代分离情况可供分析的遗传情境；判断结论需有杂交组合或系谱证据支持。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7f05fc71c2cc22c2",
+      "canonical_name": "非等位基因",
+      "node_type": "concept",
+      "definition": "非等位基因是位于同源染色体不同位置或非同源染色体上的基因，可分为同源染色体上的非等位基因和非同源染色体上的非等位基因。",
+      "scope": "用于讨论基因自由组合和连锁等情况；与等位基因的边界在于是否位于同源染色体的同一基因座。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:7ff0f33d29ff0ee7",
+      "canonical_name": "显性性状",
+      "node_type": "concept",
+      "definition": "具有一对相对性状的纯合亲本杂交后，F1中显现出来的那个亲本性状称为显性性状。",
+      "scope": "用于描述一对相对性状杂交中F1的表现；判断时需以纯合亲本杂交和F1表现为依据，不能把杂合子表现的性状简单等同于显性性状的全部情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:865cfba82bbd3413",
+      "canonical_name": "正交与反交",
+      "node_type": "concept",
+      "definition": "正交与反交是相对而言的一组杂交方式，若甲作父本、乙作母本为正交，则乙作父本、甲作母本为反交。",
+      "scope": "用于比较父本和母本对后代表现的影响；正反交结果是否相同可辅助判断常染色体遗传、细胞质遗传、伴性遗传等，但需结合具体性状分析。",
+      "aliases": [
+        "正反交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:903888a63f091708",
+      "canonical_name": "隐性基因",
+      "node_type": "concept",
+      "definition": "隐性基因是决定隐性性状的基因，通常用小写英文字母表示。",
+      "scope": "在完全显性条件下，隐性基因只有在纯合时才表现隐性性状；其与显性基因的区分取决于所控制的性状表现和等位关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:98403af72d055d0b",
+      "canonical_name": "表型",
+      "node_type": "concept",
+      "definition": "表型是生物个体实际表现出来的性状，如豌豆的高茎和矮茎。",
+      "scope": "由基因型与环境共同影响；在遗传题中用于描述可观察性状，和基因型是不同层面的概念。",
+      "aliases": [
+        "表现型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:a13bc91791058260",
+      "canonical_name": "显性基因",
+      "node_type": "concept",
+      "definition": "显性基因是决定显性性状的基因，通常用大写英文字母表示。",
+      "scope": "在完全显性条件下，显性基因存在时相应显性性状得以表现；其与隐性基因的区分取决于等位关系和性状表现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:a14f3125c0f4ebb0",
+      "canonical_name": "孟德尔成功的原因",
+      "node_type": "concept",
+      "definition": "孟德尔成功的原因包括科学选择豌豆、由单因素到多因素研究、应用统计学方法分析结果以及科学设计实验程序并运用假说—演绎法。",
+      "scope": "用于总结孟德尔遗传研究的科学方法；属于对研究过程和方法的归纳，不替代具体遗传定律的内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:a37b64daf0eba0c8",
+      "canonical_name": "杂交",
+      "node_type": "concept",
+      "definition": "杂交是基因型不同的个体之间进行交配的生殖方式。",
+      "scope": "可用于判断性状显隐性、集中优良性状基因和育种；与自交的边界在于交配双方基因型是否相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:b619f8a2fe12a226",
+      "canonical_name": "9:3:3:1变式",
+      "node_type": "concept",
+      "definition": "9:3:3:1变式是双杂合子自交后代表型比例总和为16时，由9:3:3:1经合并同类项形成的9:6:1、9:7、9:3:4等表现型比例。",
+      "scope": "适用于两对等位基因独立遗传且存在基因互作等情形；判断时先确认比例总和为16并仍遵循自由组合定律，再按合并关系分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:b742f28dc77870f4",
+      "canonical_name": "基因型与表型的推断",
+      "node_type": "method",
+      "definition": "基因型与表型的推断是根据亲代或子代的表现型及分离比，正推或逆推个体基因型和表型的方法。",
+      "scope": "正推型由亲代推子代，逆推型由子代推亲代；常用隐性纯合突破法和后代分离比推断法，需结合遗传定律和假设检验。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:b9aa97836ebd7421",
+      "canonical_name": "自由组合定律的解题方法",
+      "node_type": "method",
+      "definition": "自由组合定律的解题方法是把多对等位基因问题拆分为若干对分离问题，再用乘法定理或加法定理组合概率的解题策略。",
+      "scope": "适用于n对等位基因完全显性且独立遗传的情形；可计算配子、子代基因型和表型种类及比例，不适用于连锁等非独立遗传情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:ba7d0bd1d59a8955",
+      "canonical_name": "分离定律",
+      "node_type": "law",
+      "definition": "分离定律指出生物体细胞中控制同一性状的遗传因子成对存在，形成配子时成对遗传因子分离并分别进入不同配子。",
+      "scope": "适用于进行有性生殖的真核生物、细胞核内染色体上基因所控制的一对相对性状的遗传；不等同于自由组合定律。",
+      "aliases": [
+        "孟德尔第一定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:bad516e3dfe7c8c4",
+      "canonical_name": "测交",
+      "node_type": "concept",
+      "definition": "测交是待测个体与隐性纯合子杂交的交配方式。",
+      "scope": "用于鉴定待测个体是纯合子还是杂合子、测定其基因型及产生配子的类型和比例、验证遗传定律；需隐性纯合亲本可产生足够后代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:c1c3779e83e20cf5",
+      "canonical_name": "核质互作雄性不育与三系法育种",
+      "node_type": "application",
+      "definition": "核质互作雄性不育与三系法育种是利用细胞核基因和细胞质基因互作形成的雄性不育，并通过不育系、保持系和恢复系配制杂交种的育种应用。",
+      "scope": "适用于水稻等作物的杂交育种；不育系作母本，保持系维持不育系不育性，恢复系作父本使后代恢复育性。",
+      "aliases": [
+        "三系法育种"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称同时涉及核质互作雄性不育机制和三系法育种应用，二者可分别理解。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c4629ee72b6d6f13",
+      "canonical_name": "自交与自由交配的概率计算",
+      "node_type": "method",
+      "definition": "自交与自由交配的概率计算是分别按照自交和随机交配的配子结合规律，计算后代基因型、表型及纯合子或杂合子比例的方法。",
+      "scope": "包括Aa连续自交、连续自由交配和逐代淘汰隐性个体等情形；自交强调相同基因型个体交配，自由交配强调群体内随机交配，二者不能混用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含连续自交和连续自由交配两类概率计算，可按情境分别处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c470387834a60284",
+      "canonical_name": "遗传定律的验证实验",
+      "node_type": "experiment",
+      "definition": "遗传定律的验证实验是通过自交、测交、花粉鉴定或单倍体育种等实验，检验分离定律或自由组合定律是否成立的一类实验。",
+      "scope": "适用于有性生殖中细胞核基因控制的性状；验证分离定律通常针对一对相对性状，验证自由组合定律通常针对两对或以上独立遗传的相对性状。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:c64bab42f453ce72",
+      "canonical_name": "性状分离",
+      "node_type": "concept",
+      "definition": "性状分离是杂种后代中同时出现显性性状和隐性性状的现象。",
+      "scope": "发生在杂合子自交或杂交后的后代群体中；若亲本本身已有两种性状，则不能据此称为性状分离。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:e4caf928d3b459b8",
+      "canonical_name": "性状分离比的模拟实验",
+      "node_type": "experiment",
+      "definition": "性状分离比的模拟实验是用甲、乙小桶代表雌雄生殖器官，用彩球代表雌雄配子，通过随机抓取和组合模拟雌雄配子随机结合的实验。",
+      "scope": "用于直观理解F1产生配子比例、雌雄配子随机结合及F2性状分离比接近3:1；模拟结果具有随机性，需重复足够次数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:e5c5db5a0bb55024",
+      "canonical_name": "自交",
+      "node_type": "concept",
+      "definition": "自交是植物的自花传粉或雌雄同株异花传粉，以及基因型相同的动物个体间交配。",
+      "scope": "可用于鉴定纯合子与杂合子、提高纯合子比例和验证遗传定律；与杂交的边界在于交配双方基因型是否相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:f5611711e8ba79b6",
+      "canonical_name": "假说—演绎法",
+      "node_type": "method",
+      "definition": "假说—演绎法是在观察和分析基础上提出问题，通过推理和想象提出假说，推出预期结果，再通过实验检验的研究方法。",
+      "scope": "用于遗传规律等科学探究；其关键环节包括提出问题、作出假说、演绎推理和实验验证，不等同于单纯归纳或类比。",
+      "aliases": [
+        "假说演绎法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

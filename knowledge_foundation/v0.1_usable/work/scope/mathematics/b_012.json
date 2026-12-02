@@ -1,0 +1,430 @@
+{
+  "subject": "数学",
+  "batch": 12,
+  "request_ids": [
+    "kfch2:数学:65a914d16dccf5eb",
+    "kfch2:数学:6f357f2acab69c8d",
+    "kfch2:数学:723e79990487fa4b",
+    "kfch2:数学:74121f8982c6540f",
+    "kfch2:数学:76a1a297f2452b61",
+    "kfch2:数学:796023d6102d9789",
+    "kfch2:数学:86b2b15889d9d2b7",
+    "kfch2:数学:8ce6750f47d65b76",
+    "kfch2:数学:932bb95c2c061a91",
+    "kfch2:数学:96b222bc7fcfb571",
+    "kfch2:数学:9c1062965a379f10",
+    "kfch2:数学:9d4f745550ca9e41",
+    "kfch2:数学:a34cde73eb85d87d",
+    "kfch2:数学:a4bb50b88ef3d642",
+    "kfch2:数学:a96d1be9add182b8",
+    "kfch2:数学:af99fbc109fb2bc4",
+    "kfch2:数学:b6abdc2f284ec5aa",
+    "kfch2:数学:be5e1649cdce493c",
+    "kfch2:数学:c0866aafa15bfbdb",
+    "kfch2:数学:c9461f56682fa2d1",
+    "kfch2:数学:d52914b38ba277b2",
+    "kfch2:数学:d838bf5d1258a5f6",
+    "kfch2:数学:e03314d9f3f73a95",
+    "kfch2:数学:e8a62dc53073ee98",
+    "kfch2:数学:eb844a6ac445886c",
+    "kfch2:数学:f2099c11568cc5c9",
+    "kfch2:数学:f2eabb0c8bc030cb",
+    "kfch2:数学:f3c81258b23b8715",
+    "kfch2:数学:f608a84fbaf0ba9a",
+    "kfch2:数学:fb42319065e5ec26"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:65a914d16dccf5eb",
+      "canonical_name": "总体",
+      "node_type": "concept",
+      "definition": "调查对象或研究对象的全体构成的集合。",
+      "scope": "在统计调查中用于界定研究对象的范围，与样本、个体和样本量等概念相对。",
+      "aliases": [
+        "研究对象的全体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:6f357f2acab69c8d",
+      "canonical_name": "折线图",
+      "node_type": "concept",
+      "definition": "用折线的升降起伏表示数据随时间或类别变化趋势的统计图。",
+      "scope": "适用于展示数据的增减变化和变化趋势，与条形图、直方图等图形相区分。",
+      "aliases": [
+        "折线统计图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:723e79990487fa4b",
+      "canonical_name": "两种抽样方法的比较",
+      "node_type": "property",
+      "definition": "对简单随机抽样与分层随机抽样在特点、适用范围、共同点和联系等方面进行比较的知识。",
+      "scope": "用于区分两种基本抽样方法及其适用条件，不替代各自的操作步骤或定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:74121f8982c6540f",
+      "canonical_name": "分层随机抽样的步骤",
+      "node_type": "method",
+      "definition": "分层随机抽样按分层、计算抽样比、确定各层样本量、在各层随机抽取并合成样本的流程。",
+      "scope": "适用于总体由差异明显的几个部分组成且需要按比例抽取样本的情形，与分层随机抽样概念及平均数计算相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:76a1a297f2452b61",
+      "canonical_name": "方差的计算方法",
+      "node_type": "method",
+      "definition": "计算一组数据方差时可采用定义法、简化法、频数法和新数据法的操作途径。",
+      "scope": "用于样本或总体方差的具体计算与变形，不定义方差本身的统计意义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:796023d6102d9789",
+      "canonical_name": "抽样比",
+      "node_type": "concept",
+      "definition": "样本量与总体中个体数之比，也等于各层抽取个体数与该层个体数之比。",
+      "scope": "在分层随机抽样中用于按比例分配各层样本量，要求总体及各层个体数已知且按比例抽取。",
+      "aliases": [
+        "抽样比例"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:86b2b15889d9d2b7",
+      "canonical_name": "频率",
+      "node_type": "concept",
+      "definition": "在相同条件下重复试验时，事件出现次数与试验总次数之比；在分组数据中，某组频数除以样本量所得的商。",
+      "scope": "描述事件发生或数据落入某组的相对频繁程度，与频数不同，分组数据的各组频率之和为1。",
+      "aliases": [
+        "相对频数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:8ce6750f47d65b76",
+      "canonical_name": "全面调查",
+      "node_type": "concept",
+      "definition": "对调查对象中的每一个个体都进行调查的统计调查方法。",
+      "scope": "适用于需要全面、系统掌握总体情况且总体规模不大或不能抽样的情形，与抽样调查相对。",
+      "aliases": [
+        "普查"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:932bb95c2c061a91",
+      "canonical_name": "极差",
+      "node_type": "concept",
+      "definition": "一组数据中最大值与最小值之差。",
+      "scope": "用于刻画数据整体变动范围，对极端值敏感，不反映中间数据的离散结构。",
+      "aliases": [
+        "全距"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:96b222bc7fcfb571",
+      "canonical_name": "总体均值",
+      "node_type": "concept",
+      "definition": "总体中所有个体变量值的算术平均数，是一个确定的常数。",
+      "scope": "用于描述总体中心位置；当总体未知时常用样本均值估计，与样本均值的随机性不同。",
+      "aliases": [
+        "总体平均数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:9c1062965a379f10",
+      "canonical_name": "百分位数的性质",
+      "node_type": "property",
+      "definition": "第0百分位数为数据中的最小数，第100百分位数为数据中的最大数；百分位数可能等于原数据中的数，也可能不是。",
+      "scope": "描述百分位数在端点、取值和数据重复情形下的性质，不涉及百分位数的具体计算步骤。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:9d4f745550ca9e41",
+      "canonical_name": "全面调查与抽样调查的比较",
+      "node_type": "property",
+      "definition": "对全面调查和抽样调查在优点、缺点和适用范围等方面进行比较的知识。",
+      "scope": "用于根据调查目的、总体规模和精度要求选择调查方式，不定义某一种调查方法本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:a34cde73eb85d87d",
+      "canonical_name": "频率分布直方图中中位数和平均数的大小规律",
+      "node_type": "law",
+      "definition": "对单峰频率分布直方图，平均数相对中位数总偏向长尾或拖尾一侧；分布对称时二者大体相近。",
+      "scope": "适用于由单峰频率分布直方图判断数据中心位置关系，不是对任意多峰分布都成立的绝对规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:a4bb50b88ef3d642",
+      "canonical_name": "频率分布表",
+      "node_type": "concept",
+      "definition": "将数据分组后列出各组区间、频数和频率的表格。",
+      "scope": "用于整理样本数据并展示分组频率分布，通常频数合计为样本量，频率合计为1。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:a96d1be9add182b8",
+      "canonical_name": "总体方差",
+      "node_type": "concept",
+      "definition": "总体中所有个体变量值与其总体平均数离差平方的平均数。",
+      "scope": "描述总体数据的离散程度；当总体未知时用样本方差估计，与样本方差相区分。",
+      "aliases": [
+        "S^2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:af99fbc109fb2bc4",
+      "canonical_name": "样本均值",
+      "node_type": "concept",
+      "definition": "样本中所有个体变量值的算术平均数，随抽取样本不同而变化。",
+      "scope": "作为总体均值的估计量，具有随机性，与总体均值是确定常数不同。",
+      "aliases": [
+        "样本平均数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:b6abdc2f284ec5aa",
+      "canonical_name": "平均数的计算方法",
+      "node_type": "method",
+      "definition": "计算一组数据平均数时可采用定义法、新数据法、频数加权法和频率加权法的操作途径。",
+      "scope": "用于样本或总体均值的具体计算，不讨论平均数的统计意义和估计性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:be5e1649cdce493c",
+      "canonical_name": "频率分布直方图的意义",
+      "node_type": "property",
+      "definition": "频率分布直方图以小长方形面积表示相应组的频率，所有小长方形面积之和为1。",
+      "scope": "说明直方图用面积而非高度反映频率，用于由直方图读取频率和估计总体分布。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:c0866aafa15bfbdb",
+      "canonical_name": "样本标准差",
+      "node_type": "concept",
+      "definition": "样本方差的算术平方根，记作s。",
+      "scope": "与样本方差同向描述样本数据的离散程度，量纲与原数据一致，常作为总体标准差的估计。",
+      "aliases": [
+        "s"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:c9461f56682fa2d1",
+      "canonical_name": "总体标准差",
+      "node_type": "concept",
+      "definition": "总体方差的算术平方根，记作S。",
+      "scope": "描述总体数据的离散程度且量纲与原变量一致；总体未知时常用样本标准差估计。",
+      "aliases": [
+        "S"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:d52914b38ba277b2",
+      "canonical_name": "抽签法",
+      "node_type": "method",
+      "definition": "将总体中每个个体编号并制作号签，充分搅拌后随机抽取号签以确定样本的简单随机抽样方法。",
+      "scope": "适用于总体中个体数较少、样本量也较小的简单随机抽样，与随机数法同属逐个不放回抽样。",
+      "aliases": [
+        "抓阄法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:d838bf5d1258a5f6",
+      "canonical_name": "分层随机抽样的平均数计算",
+      "node_type": "formula",
+      "definition": "分层随机抽样中样本总平均数等于各层样本平均数按各层样本量加权的平均数。",
+      "scope": "用于由各层样本平均数计算总样本平均数并估计总体平均数，与分层随机抽样的步骤相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:e03314d9f3f73a95",
+      "canonical_name": "四分位数",
+      "node_type": "concept",
+      "definition": "一组数据按从小到大排列后，第25百分位数、第50百分位数和第75百分位数把数据分成四等份，这三个分位数称为四分位数。",
+      "scope": "用于描述数据分布的位置和离散情况；第50百分位数即中位数，与一般百分位数是特殊与一般关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:e8a62dc53073ee98",
+      "canonical_name": "抽签法与随机数法的异同",
+      "node_type": "property",
+      "definition": "抽签法和随机数法都是逐个、不放回抽取样本的简单随机抽样方法，但适用样本规模不同。",
+      "scope": "用于比较两种简单随机抽样操作方法的共同点与适用条件，不替代各自的操作步骤定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:eb844a6ac445886c",
+      "canonical_name": "频数",
+      "node_type": "concept",
+      "definition": "将一批数据分组后，各组内数据的个数。",
+      "scope": "用于频率分布表和直方图中计算频率；与频率不同，频数是绝对次数，各组合计为样本量。",
+      "aliases": [
+        "次数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:f2099c11568cc5c9",
+      "canonical_name": "标准差与方差的统计意义",
+      "node_type": "property",
+      "definition": "标准差和方差用于刻画数据的离散程度或波动幅度，值越大表示数据越分散，值越小表示数据越集中。",
+      "scope": "适用于比较同类数据或分布的稳定性；方差单位为原数据单位的平方，标准差与原数据单位一致。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:f2eabb0c8bc030cb",
+      "canonical_name": "层",
+      "node_type": "concept",
+      "definition": "分层随机抽样中把总体划分成的每一个互不交叉的子总体。",
+      "scope": "层内个体差异通常较小，层间差异较明显，与总体、样本及分层随机抽样步骤相区分。",
+      "aliases": [
+        "子总体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:f3c81258b23b8715",
+      "canonical_name": "百分位数",
+      "node_type": "concept",
+      "definition": "一组数据的第p百分位数是这样一个值：至少有p%的数据小于或等于它，且至少有(100-p)%的数据大于或等于它。",
+      "scope": "用于描述数据在有序排列中的位置；第25、50、75百分位数为四分位数，第50百分位数即中位数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:f608a84fbaf0ba9a",
+      "canonical_name": "频率分布直方图中p%分位数的求法",
+      "node_type": "method",
+      "definition": "在频率分布直方图中先确定p%分位数所在区间，再按该区间内频率比例线性插值计算分位数。",
+      "scope": "适用于由分组频率数据近似估计百分位数，要求已知各区间频率或累计频率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:fb42319065e5ec26",
+      "canonical_name": "放回简单随机抽样",
+      "node_type": "concept",
+      "definition": "抽取是放回的，且每次抽取时总体内各个个体被抽到的概率都相等的抽样方法。",
+      "scope": "与不放回简单随机抽样相对，适用于各次抽取相互独立、总体构成不变的抽样情形。",
+      "aliases": [
+        "有放回简单随机抽样"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

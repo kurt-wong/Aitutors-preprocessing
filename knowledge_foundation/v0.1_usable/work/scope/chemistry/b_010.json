@@ -1,0 +1,444 @@
+{
+  "subject": "化学",
+  "batch": 10,
+  "request_ids": [
+    "kfch:化学:7751bca34ebe1345",
+    "kfch:化学:840a006cd010f9c7",
+    "kfch:化学:8777888723635ce6",
+    "kfch:化学:a78de9de8a1a09ee",
+    "kfch:化学:a9a75f5b3c373417",
+    "kfch:化学:aad89a36535d278a",
+    "kfch:化学:bec0e98183ef0834",
+    "kfch:化学:df74c815b1f10d36",
+    "kfch:化学:17b63306af57e86f",
+    "kfch:化学:1c2a7edfc5c5b06d",
+    "kfch:化学:267507414ad173d4",
+    "kfch:化学:279b5030cff0a0ef",
+    "kfch:化学:2834d07c109f3db3",
+    "kfch:化学:2f700eae94fce889",
+    "kfch:化学:338661697c3a19f9",
+    "kfch:化学:34dc1551df5e8ea1",
+    "kfch:化学:3d4e06c16260bc8d",
+    "kfch:化学:5369352f19f21c63",
+    "kfch:化学:55f2daf973a9f7e0",
+    "kfch:化学:5c62ea2e075579a6",
+    "kfch:化学:5fd80b6aece71f73",
+    "kfch:化学:6807e09220db87b7",
+    "kfch:化学:6ced76c48678e217",
+    "kfch:化学:76d5196063374340",
+    "kfch:化学:82559eb2547b91e5",
+    "kfch:化学:8703335f55ad7bc2",
+    "kfch:化学:8b06d8856c2c1b81",
+    "kfch:化学:9510f5133ca99ad8",
+    "kfch:化学:96b5ef271b11063c",
+    "kfch:化学:ae63ade06344732e"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:7751bca34ebe1345",
+      "canonical_name": "化学键与反应热",
+      "node_type": "principle",
+      "definition": "从化学键键能角度说明化学反应中能量变化的规律：断键吸收能量，成键释放能量，反应热由二者能量差决定。",
+      "scope": "适用于由键能估算反应热或解释微观能量变化；需有反应物、生成物的化学键键能数据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:840a006cd010f9c7",
+      "canonical_name": "反应热的计算",
+      "node_type": "method",
+      "definition": "依据热化学方程式、盖斯定律、燃烧热、化学键键能、反应物与生成物总能量或图像等求算反应热的方法。",
+      "scope": "适用于已知相应热化学数据或能量关系的反应热计算；计算时须保证物质状态、计量数和ΔH单位一致。",
+      "aliases": [
+        "反应热求算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:8777888723635ce6",
+      "canonical_name": "反应热大小的比较",
+      "node_type": "method",
+      "definition": "对两个或多个反应的反应热ΔH进行大小比较的方法，需同时考虑放热与吸热的符号、数值及绝对值。",
+      "scope": "用于比较不同反应或同一反应不同条件下的反应热；比较时须统一物质状态、计量数和温度压强等条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:a78de9de8a1a09ee",
+      "canonical_name": "热化学方程式",
+      "node_type": "concept",
+      "definition": "表明反应所释放或吸收热量的化学方程式，同时表示物质变化和能量变化，并注明物质状态、ΔH及单位。",
+      "scope": "用于定量表示反应热；化学计量数只表示物质的量，ΔH与方程式的计量数相对应，状态不同则热效应不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:a9a75f5b3c373417",
+      "canonical_name": "体系与环境",
+      "node_type": "concept",
+      "definition": "被研究的物质系统称为体系（系统），体系以外与体系相互影响的其他部分称为环境。",
+      "scope": "用于界定热力学讨论的研究对象与外界；讨论能量交换和物质交换时需先明确体系范围。",
+      "aliases": [
+        "系统与环境"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:aad89a36535d278a",
+      "canonical_name": "含硫物质热化学循环",
+      "node_type": "concept",
+      "definition": "利用含硫物质的一系列热化学转化实现太阳能的转化与存储的循环过程，物质转化主要起传递能量作用。",
+      "scope": "用于分析太阳能转化为热能、化学能并最终转化为电能的路径，常用盖斯定律求循环中某反应的反应热。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:bec0e98183ef0834",
+      "canonical_name": "焓变",
+      "node_type": "concept",
+      "definition": "生成物总焓与反应物总焓之差，ΔH=H(生成物)−H(反应物)，放热时为负、吸热时为正。",
+      "scope": "用于表示恒压条件下反应的热效应；常用单位kJ·mol⁻¹，其数值与方程式的计量数和物质状态有关。",
+      "aliases": [
+        "ΔH",
+        "反应焓变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:df74c815b1f10d36",
+      "canonical_name": "盖斯定律",
+      "node_type": "principle",
+      "definition": "一个化学反应无论一步完成还是分几步完成，其反应热相同；反应热只与始态和终态有关，与途径无关。",
+      "scope": "用于通过已知热化学方程式的代数组合求未知反应热；适用前提是始态、终态相同且热化学数据条件一致。",
+      "aliases": [
+        "赫斯定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:17b63306af57e86f",
+      "canonical_name": "浓度对化学平衡的影响",
+      "node_type": "principle",
+      "definition": "在其他条件不变时，改变反应物或生成物浓度使平衡发生移动的规律：增大反应物浓度或减小生成物浓度平衡正向移动，反之逆向移动。",
+      "scope": "适用于溶液中或气体体系中可逆反应的平衡移动判断；改变固体或纯液体的用量通常不改变平衡状态。",
+      "aliases": [
+        "浓度对平衡的影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:1c2a7edfc5c5b06d",
+      "canonical_name": "变量控制实验探究",
+      "node_type": "concept",
+      "definition": "在探究影响化学反应速率等因素时，通过控制变量、设置对照、观察或测定结果并归纳结论的实验方法。",
+      "scope": "用于多因素影响实验的设计与解释；每次只改变一个变量，保持其他条件相同，才能判断该变量的作用。",
+      "aliases": [
+        "控制变量法",
+        "变量控制法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:267507414ad173d4",
+      "canonical_name": "平衡转化率",
+      "node_type": "concept",
+      "definition": "平衡时已被转化的某反应物的量与起始量之比，常用α表示，用于衡量该反应物的转化程度。",
+      "scope": "适用于可逆反应达到平衡时的定量描述；可用浓度变化或物质的量变化计算，但须与对应起始量一致。",
+      "aliases": [
+        "转化率",
+        "α"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:279b5030cff0a0ef",
+      "canonical_name": "化学平衡图像",
+      "node_type": "method",
+      "definition": "用图像表示可逆反应中浓度、含量、转化率等随时间或温度、压强等条件变化的关系，并据此判断速率与平衡移动的方法。",
+      "scope": "用于分析可逆反应的速率和平衡问题；解题需结合反应特点，识别坐标、曲线拐点、平台和条件变量。",
+      "aliases": [
+        "平衡图像"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2834d07c109f3db3",
+      "canonical_name": "基元反应",
+      "node_type": "concept",
+      "definition": "从微观上看，反应物分子转化为产物分子所经历的每一个简单反应步骤。",
+      "scope": "用于描述反应机理中的基本步骤；一个复杂反应可由若干基元反应组成，与总反应和反应历程相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2f700eae94fce889",
+      "canonical_name": "活化分子",
+      "node_type": "concept",
+      "definition": "具有足够能量、能发生有效碰撞的分子，其能量等于或超过发生有效碰撞所需的临界能量。",
+      "scope": "用于从分子能量角度解释反应速率；活化分子与普通分子的区别在于能量是否达到临界值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:338661697c3a19f9",
+      "canonical_name": "活化能",
+      "node_type": "concept",
+      "definition": "活化分子具有的平均能量与反应物分子具有的平均能量之差。",
+      "scope": "用于衡量反应进行的难易和速率大小；活化能越大，反应通常越难进行，速率越小。",
+      "aliases": [
+        "Ea"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:34dc1551df5e8ea1",
+      "canonical_name": "催化剂中毒",
+      "node_type": "concept",
+      "definition": "因吸附或沉积毒物使催化剂活性降低或丧失的现象。",
+      "scope": "用于说明工业催化反应中原料气需净化的原因；如合成氨原料气中的CO等可使铁触媒中毒。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:3d4e06c16260bc8d",
+      "canonical_name": "化学平衡常数",
+      "node_type": "concept",
+      "definition": "一定温度下可逆反应达到平衡时，生成物浓度幂之积与反应物浓度幂之积的比值，用K表示，反映反应限度。",
+      "scope": "适用于达到平衡的可逆反应；表达式需与方程式计量数对应，固体和纯液体不写入表达式。",
+      "aliases": [
+        "平衡常数",
+        "K"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:5369352f19f21c63",
+      "canonical_name": "等效平衡",
+      "node_type": "concept",
+      "definition": "一定条件下不同投料方式进行同一可逆反应，达到平衡时相同组分的百分含量相同，这些平衡互称等效平衡。",
+      "scope": "用于判断不同投料是否达到同一平衡组成；需区分恒温恒容、恒温恒压以及反应前后气体分子数是否改变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:55f2daf973a9f7e0",
+      "canonical_name": "浓度商Q",
+      "node_type": "concept",
+      "definition": "任意时刻生成物浓度幂之积与反应物浓度幂之积的比值，表达式形式与平衡常数相同但代入任意时刻浓度。",
+      "scope": "用于判断可逆反应是否达到平衡及平衡移动方向：Q<K正向进行，Q=K平衡，Q>K逆向进行。",
+      "aliases": [
+        "浓度商",
+        "Q"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:5c62ea2e075579a6",
+      "canonical_name": "化工生产条件优化",
+      "node_type": "method",
+      "definition": "在化工生产中综合反应速率、化学平衡、催化剂活性、设备与技术经济条件，选择浓度、温度、压强、催化剂及分离循环等措施的方法。",
+      "scope": "用于分析合成氨等工业流程的条件选择；需兼顾速率与平衡、原料利用、产物分离和尾气处理等，不能只追求单一指标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:5fd80b6aece71f73",
+      "canonical_name": "催化剂与化学平衡",
+      "node_type": "principle",
+      "definition": "催化剂同等程度改变正、逆反应速率，不改变平衡常数和浓度商，因此不使化学平衡发生移动。",
+      "scope": "用于判断催化剂对平衡状态和平衡转化率的影响；催化剂可缩短达到平衡的时间，但不改变平衡组成。",
+      "aliases": [
+        "催化剂对平衡的影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6807e09220db87b7",
+      "canonical_name": "焓判据",
+      "node_type": "concept",
+      "definition": "以反应焓变ΔH判断反应自发倾向的依据：多数自发反应放热（ΔH<0），但有些吸热反应也能自发。",
+      "scope": "用于讨论反应自发性时的一个因素；焓变不是唯一判据，不能单独解释所有自发或非自发过程。",
+      "aliases": [
+        "焓变判据"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:6ced76c48678e217",
+      "canonical_name": "自发过程与自发反应",
+      "node_type": "concept",
+      "definition": "不需外力而能自动进行的过程为自发过程；在一定条件下可自发进行到显著程度的化学反应为自发反应。",
+      "scope": "用于判断过程方向和反应自发性；自发性不等于常温下一定发生，也不决定反应速率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:76d5196063374340",
+      "canonical_name": "反应历程",
+      "node_type": "concept",
+      "definition": "描述某一化学变化所经由的全部基元反应，又称反应机理。",
+      "scope": "用于表示从反应物到产物的具体步骤序列；同一反应在不同条件下可能有不同反应历程。",
+      "aliases": [
+        "反应机理",
+        "反应机制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:82559eb2547b91e5",
+      "canonical_name": "化学平衡移动",
+      "node_type": "principle",
+      "definition": "可逆反应达到平衡后，改变条件使原平衡被破坏，体系组成随之改变直到建立新平衡的过程。",
+      "scope": "用于分析条件改变对平衡状态的影响；移动方向由v正与v逆的相对大小或Q与K的比较决定。",
+      "aliases": [
+        "平衡移动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:8703335f55ad7bc2",
+      "canonical_name": "速率方程",
+      "node_type": "concept",
+      "definition": "表示反应速率与反应物浓度（或分压）及速率常数关系的方程，如v=k c^a(A)c^b(B)。",
+      "scope": "用于定量描述反应速率随浓度的变化；方程中的幂指数由实验确定，不一定等于化学方程式中的计量数。",
+      "aliases": [
+        "速率定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:8b06d8856c2c1b81",
+      "canonical_name": "化学反应速率的测定",
+      "node_type": "concept",
+      "definition": "通过测定与反应物或生成物浓度相关的可观测物理量及其对应时间，再依据v=Δc/Δt计算化学反应速率的方法。",
+      "scope": "适用于有气体体积、质量、颜色、透光率、沉淀浑浊或酸碱浓度等可测信号的反应；测定时需保证信号变化与浓度变化有确定对应关系。",
+      "aliases": [
+        "反应速率测定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:9510f5133ca99ad8",
+      "canonical_name": "化学反应速率图像分析",
+      "node_type": "method",
+      "definition": "利用直角坐标系图像反映反应速率或相关量随条件或时间的变化，并据此进行定性和定量分析的方法。",
+      "scope": "用于分析速率随时间、浓度、温度、压强等的变化；定量型图像可确定反应物、生成物、方程式、平均速率和平衡时刻等。",
+      "aliases": [
+        "速率图像分析",
+        "反应速率图像"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:96b5ef271b11063c",
+      "canonical_name": "合成氨工业流程",
+      "node_type": "process",
+      "definition": "以氮气和氢气为原料，经原料气净化干燥、压缩、热交换、催化合成、冷却分离液氨和未反应气循环等步骤生产氨的工业过程。",
+      "scope": "用于说明合成氨生产中原料处理、反应条件、产物分离和循环利用的整体流程；净化原料气可防止催化剂中毒。",
+      "aliases": [
+        "合成氨流程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:ae63ade06344732e",
+      "canonical_name": "反应级数",
+      "node_type": "concept",
+      "definition": "速率方程中各反应物浓度项的幂指数之和，如v正=k正c^a(A)c^b(B)时反应级数为a+b。",
+      "scope": "用于描述反应速率对浓度的依赖程度；反应级数由实验速率方程确定，可为整数、分数或零，不必然等于计量数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null
+}

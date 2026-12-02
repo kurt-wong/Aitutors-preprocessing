@@ -1,0 +1,421 @@
+{
+  "subject": "化学",
+  "batch": 2,
+  "request_ids": [
+    "kfch:化学:52a7b989307b6c0f",
+    "kfch:化学:5760a21b10176969",
+    "kfch:化学:58efb6f220d4626e",
+    "kfch:化学:5ce67c594a6fe8ae",
+    "kfch:化学:5e7040b64934c9ea",
+    "kfch:化学:60ca02bf0b70160f",
+    "kfch:化学:61fff938ff9a0b24",
+    "kfch:化学:817bed3f03a249e7",
+    "kfch:化学:81e8e497261c5e20",
+    "kfch:化学:822c0afbd918a374",
+    "kfch:化学:9a3919237c5c576d",
+    "kfch:化学:9d6b22652e23459e",
+    "kfch:化学:a20dec34c001a92f",
+    "kfch:化学:a29c7789c15cc799",
+    "kfch:化学:af8497fe92ccdbe5",
+    "kfch:化学:b25449e5122fcc62",
+    "kfch:化学:b7d097f6de75a9d2",
+    "kfch:化学:c284701f9ec4ef31",
+    "kfch:化学:c46f5979c1d06ee2",
+    "kfch:化学:cec7024191069d13",
+    "kfch:化学:d8b11f5af551d147",
+    "kfch:化学:dc2040712e7fc3b2",
+    "kfch:化学:dc366e3366b50070",
+    "kfch:化学:dd79fb2231f6a74e",
+    "kfch:化学:f30e638b58e01859",
+    "kfch:化学:f9d4c076a6f9a0df",
+    "kfch:化学:0392a091e4a3e5e6",
+    "kfch:化学:085e9f0fd6358dda",
+    "kfch:化学:1540e9190e57b517",
+    "kfch:化学:21d65e450fc17bda"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:52a7b989307b6c0f",
+      "canonical_name": "摩尔质量",
+      "node_type": "concept",
+      "definition": "摩尔质量是单位物质的量的物质所具有的质量，符号M，常用单位g·mol^-1。以g·mol^-1为单位时，其数值等于该物质的相对分子质量或相对原子质量。",
+      "scope": "适用于任何微观粒子或其特定组合的计量，使用时需明确粒子种类；与相对分子质量数值可相同，但物理意义不同。",
+      "aliases": [
+        "M"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:5760a21b10176969",
+      "canonical_name": "碳酸钠",
+      "node_type": "concept",
+      "definition": "碳酸钠是化学式为Na2CO3的钠盐，俗名纯碱或苏打，通常为白色粉末，易溶于水，水溶液呈碱性。",
+      "scope": "研究对象是Na2CO3及其固体、溶液性质，不含NaHCO3；热稳定性强，可与酸、某些碱和可溶性钙盐或钡盐反应。",
+      "aliases": [
+        "Na2CO3",
+        "纯碱",
+        "苏打"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:58efb6f220d4626e",
+      "canonical_name": "配制一定物质的量浓度的溶液",
+      "node_type": "experiment",
+      "definition": "配制一定物质的量浓度的溶液是按计算、称量或量取、溶解或稀释、转移、洗涤、定容、摇匀等步骤，在容量瓶中制得指定浓度溶液的操作。",
+      "scope": "适用于用容量瓶配制指定体积和浓度的溶液，核心仪器为容量瓶，并需控制溶质总量和溶液体积。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:5ce67c594a6fe8ae",
+      "canonical_name": "研究物质性质的基本程序",
+      "node_type": "method",
+      "definition": "研究物质性质的基本程序是系统认识物质性质的通用方法，通常包括观察、预测、实验验证、归纳结论等环节。",
+      "scope": "以氯气等具体物质性质研究为载体，用于指导实验设计与性质归纳，不等同于某一具体物质的性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:5e7040b64934c9ea",
+      "canonical_name": "钠的制取、保存与用途",
+      "node_type": "concept",
+      "definition": "钠的制取、保存与用途涉及工业电解熔融NaCl制钠、钠的密封或油封保存，以及钠和钠钾合金在导热、照明、冶炼等方面的应用。",
+      "scope": "讨论钠单质的工业来源、贮存条件和实际用途，不展开钠的化学反应性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:60ca02bf0b70160f",
+      "canonical_name": "次氯酸",
+      "node_type": "concept",
+      "definition": "次氯酸是化学式为HClO的弱酸，不稳定，见光易分解，具有强氧化性。",
+      "scope": "主要讨论其酸性、不稳定性、氧化性和漂白消毒作用；其漂白作用不可逆，区别于某些可逆漂白。",
+      "aliases": [
+        "HClO"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:61fff938ff9a0b24",
+      "canonical_name": "阿伏加德罗常数的应用",
+      "node_type": "method",
+      "definition": "阿伏加德罗常数的应用是利用NA与物质的量、粒子数之间的关系，判断一定量物质中粒子数目及相关说法的解题方法。",
+      "scope": "常用于判断粒子数、电子转移数、化学键数等；需注意物质状态、组成结构、变价元素和隐含反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:817bed3f03a249e7",
+      "canonical_name": "氯气",
+      "node_type": "concept",
+      "definition": "氯气是化学式为Cl2的黄绿色、有强烈刺激性气味的有毒气体，密度比空气大，易液化。",
+      "scope": "描述氯气单质的物理性质和强氧化性等基本特征；其与金属、氢气、水、碱的反应归入氯气的化学性质。",
+      "aliases": [
+        "Cl2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:81e8e497261c5e20",
+      "canonical_name": "物质的量浓度",
+      "node_type": "concept",
+      "definition": "物质的量浓度是表示单位体积溶液里所含溶质B的物质的量的物理量，符号cB，常用单位mol·L^-1，表达式为cB等于nB除以V。",
+      "scope": "适用于溶液组成的定量表示，研究对象是溶液体积而非溶剂体积；可与质量分数换算，稀释或混合时溶质总量守恒。",
+      "aliases": [
+        "cB"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:822c0afbd918a374",
+      "canonical_name": "过氧化钠与水的反应探究",
+      "node_type": "experiment",
+      "definition": "过氧化钠与水的反应探究是通过加水、滴加酚酞、检验氧气和过氧化氢等实验，认识Na2O2与水反应实质的实验活动。",
+      "scope": "聚焦Na2O2与水反应的现象、两步过程和产物验证，不涵盖Na2O2与其他物质的全部反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:9a3919237c5c576d",
+      "canonical_name": "碳酸钠与碳酸氢钠的鉴别与除杂",
+      "node_type": "method",
+      "definition": "碳酸钠与碳酸氢钠的鉴别与除杂是利用二者热稳定性、与酸反应速率、溶液碱性等差异进行区分，并选择加热或通CO2等方法除去混合体系中杂质的方法。",
+      "scope": "适用于Na2CO3和NaHCO3混合物的鉴别与提纯，需根据固体或溶液状态选择试剂和操作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:9d6b22652e23459e",
+      "canonical_name": "含氯消毒剂",
+      "node_type": "application",
+      "definition": "含氯消毒剂是溶于水能产生次氯酸、具有杀菌消毒作用的一类消毒剂，常见有次氯酸钠、次氯酸钙、二氧化氯等。",
+      "scope": "讨论含氯消毒剂的种类、有效成分和消毒能力，注意二氧化氯等并非都按传统氯气消毒机理使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a20dec34c001a92f",
+      "canonical_name": "容量瓶",
+      "node_type": "concept",
+      "definition": "容量瓶是细颈、梨形、平底的玻璃量器，标有温度、容积和刻度线，用于配制一定体积和一定物质的量浓度的溶液。",
+      "scope": "使用前需查漏，不能用于溶解、稀释、反应或长期贮存；其规格决定所配溶液的体积。",
+      "aliases": [
+        "量瓶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:a29c7789c15cc799",
+      "canonical_name": "配制溶液误差分析",
+      "node_type": "method",
+      "definition": "配制溶液误差分析是依据cB等于nB除以V，判断称量、转移、洗涤、定容等操作使溶质物质的量或溶液体积偏大偏小，从而确定所配浓度误差的方法。",
+      "scope": "适用于一定物质的量浓度溶液配制的操作误差判断；容量瓶内有少量水等不影响溶质总量和最终体积的情况不产生误差。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:af8497fe92ccdbe5",
+      "canonical_name": "常见供氧剂",
+      "node_type": "application",
+      "definition": "常见供氧剂是在一定条件下能释放氧气的物质，如Na2O2、KClO3、KMnO4、H2O2、CaO2、KO2等。",
+      "scope": "讨论供氧剂的供氧反应和应用场景；Na2O2是其中典型代表，KO2可用于潜艇等需高效供氧的场合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:b25449e5122fcc62",
+      "canonical_name": "钠露置在空气中的变化",
+      "node_type": "process",
+      "definition": "钠露置在空气中的变化是钠长期接触空气后，经氧化、吸水、与二氧化碳反应及风化等过程，最终转变为Na2CO3粉末的变化过程。",
+      "scope": "描述钠在空气中的长期转化历程，不等同于钠与氧气或水反应的单一性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b7d097f6de75a9d2",
+      "canonical_name": "物质的量",
+      "node_type": "concept",
+      "definition": "物质的量是表示含有一定数目粒子的集合体的物理量，符号n，单位mol。",
+      "scope": "只能用于描述微观粒子或这些粒子的特定组合，不能描述宏观物质；它是连接粒子数与质量、气体体积、溶液浓度等的桥梁。",
+      "aliases": [
+        "n"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:c284701f9ec4ef31",
+      "canonical_name": "纯碱工业制法",
+      "node_type": "process",
+      "definition": "纯碱工业制法是以食盐等为原料制取碳酸钠的工业方法，包括索尔维制碱法（氨碱法）和侯氏制碱法（联合制碱法）等。",
+      "scope": "讨论工业制碱的原料、流程和联产特点，不等同于碳酸钠本身的性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:c46f5979c1d06ee2",
+      "canonical_name": "氯气的化学性质",
+      "node_type": "property",
+      "definition": "氯气的化学性质是氯气作为活泼非金属单质表现出的强氧化性，能与大多数金属、氢气、水和碱等反应。",
+      "scope": "聚焦氯气参与反应的产物和现象，如与铁生成棕褐色烟、与氢气苍白色火焰、与水生成HCl和HClO；不重复氯气物理性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:cec7024191069d13",
+      "canonical_name": "质量差法",
+      "node_type": "method",
+      "definition": "质量差法是利用反应前后理论质量差与相关反应物质量成正比的关系建立等式的化学计算方法。",
+      "scope": "适用于有明确质量变化的反应计算，如加热Na2CO3和NaHCO3混合物时用Δm求NaHCO3质量；需保证差量与待求量对应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:d8b11f5af551d147",
+      "canonical_name": "钠的化学性质",
+      "node_type": "property",
+      "definition": "钠的化学性质是钠作为活泼金属表现出的强还原性，能与氧气、水、酸和盐溶液等反应。",
+      "scope": "聚焦钠参与反应的条件、现象和产物；与氧气反应产物随条件不同，与盐溶液反应时需先考虑钠与水的反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:dc2040712e7fc3b2",
+      "canonical_name": "电荷守恒法",
+      "node_type": "method",
+      "definition": "电荷守恒法是依据电解质溶液保持电中性、阴离子所带负电荷总数等于阳离子所带正电荷总数建立等式的计算方法。",
+      "scope": "适用于含多种离子的电解质溶液计算，需找出所有离子并用离子浓度乘电荷数列等式；不适用于非电解质溶液体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:dc366e3366b50070",
+      "canonical_name": "阿伏加德罗定律及其推论",
+      "node_type": "law",
+      "definition": "阿伏加德罗定律指出，在相同温度和压强下，相同体积的任何气体都含有相同数目的粒子；其推论包括同温同压下体积比等于物质的量比等。",
+      "scope": "适用于气体体系，成立条件是相同温度和压强等；用于气体体积、物质的量、密度和摩尔质量之间关系的判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:dd79fb2231f6a74e",
+      "canonical_name": "焰色试验",
+      "node_type": "experiment",
+      "definition": "焰色试验是利用某些金属或其化合物灼烧时使火焰呈现特征颜色来判断试样中金属元素的实验方法。",
+      "scope": "操作上常用铂丝蘸取试样，用盐酸洗涤后灼烧；观察钾的焰色需透过蓝色钴玻璃滤去黄光。",
+      "aliases": [
+        "焰色反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:f30e638b58e01859",
+      "canonical_name": "碳酸氢钠",
+      "node_type": "concept",
+      "definition": "碳酸氢钠是化学式为NaHCO3的钠盐，俗名小苏打，通常为细小白色晶体，溶解度比Na2CO3小，水溶液呈碱性，受热易分解。",
+      "scope": "研究对象是NaHCO3及其性质和应用，包括与酸反应、热分解和作发酵粉、灭火剂、治疗胃酸过多等；不等同于碳酸钠。",
+      "aliases": [
+        "NaHCO3",
+        "小苏打"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:f9d4c076a6f9a0df",
+      "canonical_name": "镁及其化合物",
+      "node_type": "concept",
+      "definition": "镁及其化合物是围绕镁单质及MgO、Mg3N2、Mg(OH)2等化合物性质与反应的一组知识。",
+      "scope": "包括镁的物理性质、与O2、N2、CO2、酸和热水等反应，以及氧化镁等高熔点化合物的用途；不涵盖钠、氯等元素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0392a091e4a3e5e6",
+      "canonical_name": "化学工艺流程题解题方法",
+      "node_type": "method",
+      "definition": "化学工艺流程题解题方法是面对以物质制备或分离提纯为背景的工艺流程题时，通过审题干、审流程、审设问并规范作答的解题策略。",
+      "scope": "适用于产物判断、方程式书写、条件控制、分离提纯、环境影响和计算等工艺流程题设问；需结合具体流程信息，不能脱离原料和目的。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:085e9f0fd6358dda",
+      "canonical_name": "新型合金",
+      "node_type": "concept",
+      "definition": "新型合金是具有特殊性能或功能的一类合金，如储氢合金、钛合金、耐热合金和形状记忆合金等。",
+      "scope": "讨论新型合金的性能要求和应用领域，如航空航天、生物工程、电子工业等；不等同于一般合金概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:1540e9190e57b517",
+      "canonical_name": "铍和锌及其化合物",
+      "node_type": "concept",
+      "definition": "铍和锌及其化合物是围绕Be、Zn单质及BeO、ZnO、Be(OH)2、Zn(OH)2等化合物的两性性质与反应的一组知识。",
+      "scope": "包括Be、Zn与酸和强碱反应，其氧化物、氢氧化物与强酸和强碱反应，以及Be2+、Zn2+与不同量NaOH反应产物的差异；属于拓展性元素化合物知识。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:21d65e450fc17bda",
+      "canonical_name": "物质的量在化学方程式计算中的应用",
+      "node_type": "concept",
+      "definition": "物质的量在化学方程式计算中的应用是利用化学方程式中化学计量数之比等于物质的量之比进行定量计算的方法。",
+      "scope": "适用于根据化学方程式求反应物或生成物的物质的量，有气体参加时同温同压下体积比等于化学计量数比；计算步骤可概括为转、写、标、列、解、答。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

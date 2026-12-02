@@ -1,0 +1,444 @@
+{
+  "subject": "历史",
+  "batch": 23,
+  "request_ids": [
+    "kfch:历史:e51ed8f047610679",
+    "kfch:历史:f247d13b3e5102f5",
+    "kfch:历史:ffaa85aa0bbceb87",
+    "kfch:历史:01c608c3f8a93135",
+    "kfch:历史:077953529198e2cb",
+    "kfch:历史:0ab671a85f2fc8e5",
+    "kfch:历史:0ff17b6f3da1fa01",
+    "kfch:历史:11e59fe1145ab5d5",
+    "kfch:历史:2110780ae3ea6c7d",
+    "kfch:历史:30f143c228e2ab38",
+    "kfch:历史:333cea01a52f5d15",
+    "kfch:历史:48d591b24b6fcea1",
+    "kfch:历史:4b1c888b52a2842f",
+    "kfch:历史:4c4808d1ad2f3d3b",
+    "kfch:历史:4d7e14ad3398ec07",
+    "kfch:历史:56782a3bc264bbab",
+    "kfch:历史:5ea7e0034b1f77dc",
+    "kfch:历史:67fec327b7684a77",
+    "kfch:历史:6ed06618d21eb0a8",
+    "kfch:历史:71e6d47f679a8eeb",
+    "kfch:历史:7633e530fed98e90",
+    "kfch:历史:79c0b73c5cfa9a80",
+    "kfch:历史:844b56f7a31a7d6c",
+    "kfch:历史:86ce1127396b883c",
+    "kfch:历史:8868d6bf84ad145d",
+    "kfch:历史:8946848ca2b1a682",
+    "kfch:历史:8feef50f5e2f950f",
+    "kfch:历史:99fc2cc91e2f6d3b",
+    "kfch:历史:9ce4cc4f7e6b0c35",
+    "kfch:历史:9e93f9e4a076cc2e"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:e51ed8f047610679",
+      "canonical_name": "伊朗立宪革命",
+      "node_type": "concept",
+      "definition": "1905—1911年伊朗反对帝国主义和封建专制、争取立宪的民族民主革命。革命期间制定伊朗历史上第一部资产阶级性质宪法，规定伊朗为君主立宪国家。",
+      "scope": "属于20世纪初亚洲觉醒中的伊朗民族民主运动；与俄国十月革命后亚非拉民族民主运动相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:f247d13b3e5102f5",
+      "canonical_name": "亚非拉民族独立运动",
+      "node_type": "concept",
+      "definition": "19世纪末20世纪初亚非拉地区反对殖民主义、帝国主义和本国封建势力，争取民族独立与民主的运动。其内容包括拉丁美洲民族独立运动、亚洲的觉醒和非洲的抗争。",
+      "scope": "适用于19世纪末20世纪初亚非拉民族独立运动整体；与两次世界大战之间的民族民主运动、二战后民族解放运动相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:ffaa85aa0bbceb87",
+      "canonical_name": "拉丁美洲民族民主革命",
+      "node_type": "concept",
+      "definition": "拉丁美洲独立后反对军事独裁、反帝反封建、推进民主化的斗争。主要包括巴西建立共和国和墨西哥资产阶级革命等。",
+      "scope": "主要指19世纪末20世纪初拉美国家的民族民主革命；与拉美独立战争和20世纪二三十年代拉美民族民主革命与改革相区别。",
+      "aliases": [
+        "拉美民族民主革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:01c608c3f8a93135",
+      "canonical_name": "中国新民主主义革命",
+      "node_type": "concept",
+      "definition": "中国共产党成立后领导的反对帝国主义、封建主义的革命。1924年第一次国共合作，北伐战争中收回汉口、九江英租界，蒋介石背叛革命后中国共产党继续领导反帝反封建斗争。",
+      "scope": "属于世界现代史中殖民地半殖民地民族民主革命范畴；与旧民主主义革命和社会主义革命相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:077953529198e2cb",
+      "canonical_name": "斯大林格勒战役",
+      "node_type": "event",
+      "definition": "1942年7月至1943年2月苏德战场上的斯大林格勒战役，是第二次世界大战的转折点。",
+      "scope": "属于苏德战争和第二次世界大战欧洲战场；与莫斯科保卫战、库尔斯克会战等战役相区别。",
+      "aliases": [
+        "斯大林格勒保卫战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0ab671a85f2fc8e5",
+      "canonical_name": "扎格鲁尔",
+      "node_type": "concept",
+      "definition": "埃及民族主义政党华夫脱党领袖，领导埃及独立运动。",
+      "scope": "属于20世纪初埃及民族独立运动代表人物；与纳赛尔等后来埃及民族主义领导人相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:0ff17b6f3da1fa01",
+      "canonical_name": "国际联盟",
+      "node_type": "concept",
+      "definition": "一战后建立的国际组织，是帝国主义重新瓜分殖民地和一战的产物，排除了苏俄等国，为英法帝国主义所操纵。",
+      "scope": "存在于两次世界大战之间，是凡尔赛—华盛顿体系的维护机构；与联合国相区别。",
+      "aliases": [
+        "国联"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:11e59fe1145ab5d5",
+      "canonical_name": "战时共产主义政策",
+      "node_type": "concept",
+      "definition": "1918—1921年苏俄在国内外敌对势力威胁下实行的非常政策，最重要内容是余粮收集制。该政策排斥市场和货币关系，用军事和行政手段直接过渡到社会主义。",
+      "scope": "适用于苏俄国内战争时期；与新经济政策相区别。",
+      "aliases": [
+        "战时共产主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:2110780ae3ea6c7d",
+      "canonical_name": "苏联模式",
+      "node_type": "concept",
+      "definition": "苏联形成的高度集中的政治经济体制。政治上权力高度集中，经济上实行单一公有制和自上而下的指令性计划经济，主要以行政手段管理经济。",
+      "scope": "随社会主义工业化和农业集体化推进、新经济政策被抛弃而形成；与战时共产主义政策、新经济政策相区别。",
+      "aliases": [
+        "斯大林模式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:30f143c228e2ab38",
+      "canonical_name": "摩洛哥里夫起义",
+      "node_type": "event",
+      "definition": "酋长克里姆领导的摩洛哥里夫地区人民反对西班牙和法国侵略军的起义。1923年建立里夫共和国，1926年被西班牙和法国殖民军扼杀。",
+      "scope": "属于20世纪二三十年代非洲民族解放斗争；与埃及华夫脱运动、埃塞俄比亚抗意战争相区别。",
+      "aliases": [
+        "里夫起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:333cea01a52f5d15",
+      "canonical_name": "印度尼西亚民族大起义",
+      "node_type": "event",
+      "definition": "1926—1927年印尼共产党领导的反对荷兰殖民统治的武装起义。起义遭荷兰殖民当局镇压，革命力量被严重削弱，印尼共产党被迫转入地下。",
+      "scope": "属于20世纪二三十年代东南亚民族解放运动；与印尼民族党领导的不合作运动相区别。",
+      "aliases": [
+        "印尼民族大起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:48d591b24b6fcea1",
+      "canonical_name": "经济大危机",
+      "node_type": "event",
+      "definition": "1929—1933年资本主义世界经济危机。它重创日本经济，使德国经济落入低谷，并推动法西斯势力发展。",
+      "scope": "属于两次世界大战之间资本主义世界的经济和政治危机；与局部性、周期性经济波动相区别。",
+      "aliases": [
+        "1929—1933年资本主义世界经济危机",
+        "大萧条"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:4b1c888b52a2842f",
+      "canonical_name": "拉丁美洲民族民主革命与改革",
+      "node_type": "concept",
+      "definition": "20世纪二三十年代拉丁美洲进入民族民主革命和改革时期，阿根廷、智利、尼加拉瓜、墨西哥等国出现不同形式的斗争和改革。",
+      "scope": "涵盖尼加拉瓜桑地诺抗美斗争、墨西哥卡德纳斯改革等；与19世纪末20世纪初拉美民族民主革命相区别。",
+      "aliases": [
+        "拉美民族民主革命与改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:4c4808d1ad2f3d3b",
+      "canonical_name": "法西斯主义",
+      "node_type": "concept",
+      "definition": "以极端民族主义为基本特征，反对自由主义和共产主义，主张对内实行恐怖独裁统治、对外侵略扩张的意识形态。它是资本主义政治、经济、社会及意识形态全面危机的产物，是帝国主义的极端形式。",
+      "scope": "20世纪二三十年代在德日意等国发展并导致法西斯专政建立；与一般民族主义、保守主义相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:4d7e14ad3398ec07",
+      "canonical_name": "慕尼黑协定",
+      "node_type": "concept",
+      "definition": "1938年英国、法国与德国、意大利签订的协定，把苏台德等地区割让给德国，是绥靖政策的表现和顶峰。",
+      "scope": "属于第二次世界大战爆发前欧洲绥靖政策；与凡尔赛—华盛顿体系、雅尔塔体系相区别。",
+      "aliases": [
+        "慕尼黑阴谋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:56782a3bc264bbab",
+      "canonical_name": "十月革命",
+      "node_type": "concept",
+      "definition": "1917年11月布尔什维克党领导武装起义推翻资产阶级临时政府、建立苏维埃政权的革命，宣告世界上第一个社会主义国家诞生。",
+      "scope": "属于俄国革命和世界现代史；与二月革命相区别。",
+      "aliases": [
+        "俄国十月革命",
+        "十月社会主义革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:历史:5ea7e0034b1f77dc",
+      "canonical_name": "凡尔赛—华盛顿体系",
+      "node_type": "concept",
+      "definition": "一战后通过巴黎和会和华盛顿会议缔结国际条约建立的国际体系，由英法美主导，以国际联盟为维护机构，为新的国际冲突埋下祸根。",
+      "scope": "存在于两次世界大战之间；与雅尔塔体系相区别。",
+      "aliases": [
+        "凡华体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:67fec327b7684a77",
+      "canonical_name": "尼加拉瓜桑地诺抗美斗争",
+      "node_type": "concept",
+      "definition": "桑地诺领导尼加拉瓜人民反对美国侵略的斗争，目标是把美国侵略者赶出国土。斗争迫使美军1933年撤出尼加拉瓜，次年桑地诺遭当局刺杀。",
+      "scope": "属于20世纪二三十年代拉美民族民主革命；与墨西哥卡德纳斯改革相区别。",
+      "aliases": [
+        "桑地诺抗美斗争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6ed06618d21eb0a8",
+      "canonical_name": "甘地",
+      "node_type": "concept",
+      "definition": "印度民族解放运动领袖，提出以爱、真理和非暴力争取印度自治和独立的思想，领导非暴力不合作运动。",
+      "scope": "属于20世纪上半叶印度民族独立运动；与主张武装斗争的印度民族主义领导人相区别。",
+      "aliases": [
+        "圣雄甘地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:71e6d47f679a8eeb",
+      "canonical_name": "墨西哥卡德纳斯改革",
+      "node_type": "concept",
+      "definition": "墨西哥总统卡德纳斯推行的反帝反封建资产阶级性质改革。对内推行土地改革、改组国民革命党、发展教育、限制教会、遏制军人势力、确立总统一任制度；对外捍卫国家主权和本国资源，将石油行业收归国有。",
+      "scope": "属于20世纪30年代拉美民族民主改革；与1910—1917年墨西哥资产阶级革命相区别。",
+      "aliases": [
+        "卡德纳斯改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:7633e530fed98e90",
+      "canonical_name": "印尼民族党",
+      "node_type": "concept",
+      "definition": "1927年苏加诺等人成立的印度尼西亚民族主义政党。该党采取与殖民当局不合作政策，使民族资产阶级开始掌握独立运动领导权。",
+      "scope": "属于20世纪二三十年代印尼民族独立运动；与印尼共产党领导的1926—1927年民族大起义相区别。",
+      "aliases": [
+        "印度尼西亚民族党"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:79c0b73c5cfa9a80",
+      "canonical_name": "二月革命",
+      "node_type": "concept",
+      "definition": "1917年俄国推翻沙皇统治的革命。胜利后彼得格勒工兵代表苏维埃领导人将政权交给临时政府，自己处于次要地位，形成两个政权并存局面。",
+      "scope": "属于俄国革命；与十月革命相区别。",
+      "aliases": [
+        "俄国二月革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:844b56f7a31a7d6c",
+      "canonical_name": "雅尔塔体系",
+      "node_type": "concept",
+      "definition": "第二次世界大战中后期反法西斯同盟国首脑通过开罗、德黑兰、雅尔塔和波茨坦等会议缔结条约和协定建立的战后国际秩序。其主要内容包括重划欧亚国家版图、分区占领德国、审判战犯、实行托管、划分势力范围和成立联合国等。",
+      "scope": "属于二战后国际秩序安排；与凡尔赛—华盛顿体系相区别。",
+      "aliases": [
+        "雅尔塔体制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:86ce1127396b883c",
+      "canonical_name": "《四月提纲》",
+      "node_type": "concept",
+      "definition": "1917年4月列宁提出的将俄国革命从资产阶级民主革命向社会主义革命推进的战略和策略。",
+      "scope": "属于十月革命准备阶段的重要文献和策略主张；与二月革命后临时政府的政策相区别。",
+      "aliases": [
+        "四月提纲"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:8868d6bf84ad145d",
+      "canonical_name": "联合国",
+      "node_type": "concept",
+      "definition": "1945年10月24日成立的由主权国家组成的国际组织，体现第二次世界大战后的国际政治秩序，以维护国际和平与安全、加强国际合作、促进全球经济社会发展为宗旨。",
+      "scope": "属于雅尔塔体系的重要组成部分；与国际联盟相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:历史:8946848ca2b1a682",
+      "canonical_name": "苏维埃政权",
+      "node_type": "concept",
+      "definition": "苏维埃政权指以苏维埃为权力机关的革命政权。在俄国，十月革命后成立布尔什维克党领导的苏维埃政权，列宁当选人民委员会主席；在中国，1931年中华苏维埃共和国临时中央政府成立。",
+      "scope": "适用于俄国十月革命和中国土地革命时期等不同语境；与资产阶级临时政府、国民党政权相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该条同时包含俄国苏维埃政权和中华苏维埃共和国临时中央政府两个独立对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch:历史:8feef50f5e2f950f",
+      "canonical_name": "苏加诺",
+      "node_type": "concept",
+      "definition": "印度尼西亚民族主义运动领导人，1927年与其他人成立印尼民族党。",
+      "scope": "属于20世纪印尼民族独立运动；与印尼共产党领导人相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:99fc2cc91e2f6d3b",
+      "canonical_name": "列宁主义",
+      "node_type": "concept",
+      "definition": "布尔什维主义即列宁主义，是1903年俄国社会民主工党二大确立的布尔什维克党指导思想，是把马克思主义基本原理与俄国革命具体实际结合起来形成的思想体系。",
+      "scope": "形成于19世纪末20世纪初的俄国；与马克思主义一般原理、斯大林模式相区别。",
+      "aliases": [
+        "布尔什维主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9ce4cc4f7e6b0c35",
+      "canonical_name": "俄国社会民主工党",
+      "node_type": "concept",
+      "definition": "1898年宣告成立并展开有组织工人运动的俄国工人阶级政党。1903年第二次代表大会标志着布尔什维克党的建立，党的指导思想是列宁主义。",
+      "scope": "属于俄国革命组织；与布尔什维克党、苏联共产党相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:9e93f9e4a076cc2e",
+      "canonical_name": "苏维埃社会主义共和国联盟",
+      "node_type": "concept",
+      "definition": "1922年12月成立的苏维埃社会主义共和国联盟，简称苏联。",
+      "scope": "存在于1922年至1991年；与俄罗斯苏维埃联邦社会主义共和国等加盟共和国相区别。",
+      "aliases": [
+        "苏联"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

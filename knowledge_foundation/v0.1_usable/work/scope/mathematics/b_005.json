@@ -1,0 +1,426 @@
+{
+  "subject": "数学",
+  "batch": 5,
+  "request_ids": [
+    "kfch2:数学:093eee100332a249",
+    "kfch2:数学:0d2321927fe944a7",
+    "kfch2:数学:108954ea67086c3b",
+    "kfch2:数学:11258352003205ee",
+    "kfch2:数学:12f459cf683b3658",
+    "kfch2:数学:13db084e415d3614",
+    "kfch2:数学:1655e5c3775ee6e3",
+    "kfch2:数学:1a4c2a1f4ead89e0",
+    "kfch2:数学:21df681c2741d199",
+    "kfch2:数学:22d2add0c656e2f7",
+    "kfch2:数学:283a9b64089a0019",
+    "kfch2:数学:2d5d197ff985cc08",
+    "kfch2:数学:2d7ed7b68a32c31d",
+    "kfch2:数学:2f5508cb614e8fc2",
+    "kfch2:数学:34e968aeadd7407c",
+    "kfch2:数学:3801a62c4f0f7690",
+    "kfch2:数学:3e3acda87c50a6f8",
+    "kfch2:数学:3fbaabc5711e851b",
+    "kfch2:数学:4093d8e24666a268",
+    "kfch2:数学:43c394b79c2289b9",
+    "kfch2:数学:4514101fb0709cb3",
+    "kfch2:数学:46edf23e3f926a46",
+    "kfch2:数学:4919d875fb92de24",
+    "kfch2:数学:51186998c416e9d8",
+    "kfch2:数学:524ea944b81bdc60",
+    "kfch2:数学:547ad0a094088058",
+    "kfch2:数学:5cdf49f0056afd44",
+    "kfch2:数学:63cb73905f784c19",
+    "kfch2:数学:642bd4625754f325",
+    "kfch2:数学:64fd27a425347c07"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:093eee100332a249",
+      "canonical_name": "已知一个三角函数值求其余三角函数值的方法",
+      "node_type": "method",
+      "definition": "已知一个角的某个三角函数值，先由该值的符号确定角可能所在象限，再分类讨论，用同角三角函数平方关系和商数关系求其余三角函数值。",
+      "scope": "适用于已知正弦、余弦或正切之一且需在同角范围内求其余三角函数值的问题，使用时需注意角的象限及取值范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:0d2321927fe944a7",
+      "canonical_name": "正弦曲线与余弦曲线",
+      "node_type": "concept",
+      "definition": "正弦函数 y=sin x，x∈R 的图象称为正弦曲线；余弦函数 y=cos x，x∈R 的图象称为余弦曲线。余弦曲线可由正弦曲线向左平移 π/2 个单位得到。",
+      "scope": "描述正弦、余弦函数在实数集上的整体图象形态及二者平移关系，不等同于单个周期内的五点作图。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:108954ea67086c3b",
+      "canonical_name": "正余弦函数奇偶性与对称性",
+      "node_type": "property",
+      "definition": "关于正弦、余弦型函数，判断奇偶性需先看定义域是否关于原点对称；y=A sin(ωx+φ) 的对称轴由 ωx+φ=kπ+π/2 求，对称中心由 ωx+φ=kπ 求，余弦型类似。",
+      "scope": "用于研究正弦、余弦及其复合型函数的奇偶性、对称轴和对称中心，前提是函数表达式可化为单一正弦或余弦型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:11258352003205ee",
+      "canonical_name": "sinα±cosα与sinαcosα的关系",
+      "node_type": "formula",
+      "definition": "利用 sin²α+cos²α=1 可得 (sinα±cosα)²=1±2sinαcosα，以及 (sinα+cosα)²+(sinα-cosα)²=2 等恒等式。",
+      "scope": "用于已知 sinα±cosα 与 sinαcosα 中一个值求另一个值，或处理三者相互转化的问题，需注意符号和角的范围。",
+      "aliases": [
+        "sinα±cosα与sinαcosα的转化关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:12f459cf683b3658",
+      "canonical_name": "特殊角的度数与弧度数对应",
+      "node_type": "property",
+      "definition": "列出常用特殊角的角度数与弧度数的对应关系，例如 30°对应π/6，45°对应π/4，60°对应π/3，90°对应π/2，180°对应π等。",
+      "scope": "适用于角度制与弧度制互化中的常用角快速换算，不替代一般换算公式 α弧度=α度×π/180。",
+      "aliases": [
+        "特殊角角度弧度对照"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:13db084e415d3614",
+      "canonical_name": "正余弦函数的周期性",
+      "node_type": "property",
+      "definition": "正弦函数和余弦函数都是周期函数，周期为 2kπ（k∈Z 且 k≠0），最小正周期为 2π。",
+      "scope": "描述基本正弦、余弦函数的周期性质，不含 y=A sin(ωx+φ) 等一般形式中由ω决定的周期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:1655e5c3775ee6e3",
+      "canonical_name": "区域角的表示方法",
+      "node_type": "method",
+      "definition": "先在逆时针方向上确定区域的起始边界和终止边界，写出 -360°到360°范围内的区域角，再加上 360°的整数倍表示所有区域角。",
+      "scope": "用于用不等式或集合表示终边落在某区域内的角，需注意边界实线含边界、虚线不含边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:1a4c2a1f4ead89e0",
+      "canonical_name": "积化和差公式",
+      "node_type": "formula",
+      "definition": "将两个三角函数乘积化为和差的一组恒等式，包括 sinαcosβ=1/2[sin(α+β)+sin(α-β)] 等四个公式。",
+      "scope": "适用于三角恒等变换中积式与和差式互化，使用时需匹配正弦、余弦及角α、β的位置。",
+      "aliases": [
+        "积化和差"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:21df681c2741d199",
+      "canonical_name": "象限角的判断方法",
+      "node_type": "method",
+      "definition": "判断角α所在象限时，可先把角转化到 0°到360°范围内；判断 nα 或 α/n 所在象限可用分类讨论法或几何法等分象限并循环标号。",
+      "scope": "用于终边相同角、倍角、半角等所在象限的判定，需先明确角的表示形式和整数 k 的取值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:22d2add0c656e2f7",
+      "canonical_name": "三角函数值在各象限的符号",
+      "node_type": "law",
+      "definition": "正弦、余弦、正切函数值在各象限的符号规律为：第一象限全为正，第二象限只有正弦为正，第三象限只有正切为正，第四象限只有余弦为正。",
+      "scope": "用于由角所在象限判断三角函数值符号或由符号反推象限，前提是角为正常标准位置角且函数为基本三角函数。",
+      "aliases": [
+        "一全正，二正弦，三正切，四余弦",
+        "三角函数符号规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:283a9b64089a0019",
+      "canonical_name": "二倍角公式",
+      "node_type": "formula",
+      "definition": "二倍角公式包括 sin2α=2sinαcosα，cos2α=cos²α-sin²α=2cos²α-1=1-2sin²α，tan2α=2tanα/(1-tan²α)。",
+      "scope": "用于由单角三角函数值求二倍角三角函数值或进行恒等变形，正切二倍角公式要求 tanα 和 tan2α 有意义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:2d5d197ff985cc08",
+      "canonical_name": "三角函数零点问题",
+      "node_type": "method",
+      "definition": "处理三角函数零点问题时，可通过解方程求零点，用数形结合或分类讨论判断零点个数，已知零点求参数可代入、分离参数或数形结合。",
+      "scope": "适用于正弦、余弦、正切型函数及含参数的三角方程零点个数与零点关系问题，常需结合周期性和对称性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:2d7ed7b68a32c31d",
+      "canonical_name": "三角函数式的化简原则",
+      "node_type": "method",
+      "definition": "三角函数式化简遵循三看原则：看角、看函数名称、看结构特征；结果应尽量求值、统一函数名、减少项数，并使分母和被开方数不含三角函数。",
+      "scope": "适用于三角恒等变换中的化简与求值，强调目标形式；具体操作还需结合公式和代数变形。",
+      "aliases": [
+        "三角化简三看原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:2f5508cb614e8fc2",
+      "canonical_name": "同角三角函数基本关系的变形",
+      "node_type": "formula",
+      "definition": "由同角三角函数基本关系可得常见变形，如 sin²α=1-cos²α，cos²α=1-sin²α，sinα=tanαcosα，cosα=sinα/tanα 等。",
+      "scope": "用于同角三角函数式的求值、化简和证明，含开方时需根据角所在象限确定正负号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:34e968aeadd7407c",
+      "canonical_name": "图象变换平移量的区别",
+      "node_type": "property",
+      "definition": "在由 y=sin x 变换得到 y=A sin(ωx+φ) 时，先平移后伸缩的平移量是 |φ| 个单位长度，先伸缩后平移的平移量是 |φ|/ω 个单位长度。",
+      "scope": "用于辨析三角函数图象变换顺序不同导致的平移量差异，前提是横向伸缩变换中ω>0。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:3801a62c4f0f7690",
+      "canonical_name": "三角函数式的化简方法",
+      "node_type": "method",
+      "definition": "三角函数式化简常用去根号、化切为弦、因式分解、利用 sin²α+cos²α=1 降次等方法，使结果项数少、次数低、函数种类少且分母不含根号。",
+      "scope": "适用于三角恒等变换中的化简问题，需根据式子结构选择合适方法并保证变形等价。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:3e3acda87c50a6f8",
+      "canonical_name": "三角函数模型在匀速圆周运动中的应用",
+      "node_type": "application",
+      "definition": "用 y=R sin(ωt+φ) 描述匀速圆周运动中点的纵坐标随时间的变化，并由半径、周期和初始位置确定 R、ω、φ。",
+      "scope": "用于水车、摩天轮等匀速圆周运动情境中研究纵坐标、距离和单调性等，建模时需明确角速度与初相。",
+      "aliases": [
+        "匀速圆周运动的三角函数模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:3fbaabc5711e851b",
+      "canonical_name": "给值求角法",
+      "node_type": "method",
+      "definition": "给值求角先求待求角的某个三角函数值，再确定角的范围，最后根据该范围写出角。",
+      "scope": "适用于由已知三角函数值求角的问题；选取正弦、余弦或正切应兼顾已知值和角的范围，使函数在该范围上便于确定角。",
+      "aliases": [
+        "给值求角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4093d8e24666a268",
+      "canonical_name": "齐次式求值方法",
+      "node_type": "method",
+      "definition": "已知 tanα=m 时，求关于 sinα、cosα 的齐次式可将分子分母同除以 cosα 或 cos²α，化为关于 tanα 的式子再求值。",
+      "scope": "适用于 sinα 与 cosα 的同次齐次分式或可化为齐次式的整式求值，前提是 cosα≠0 且 tanα 存在。",
+      "aliases": [
+        "齐次式求值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:43c394b79c2289b9",
+      "canonical_name": "三角恒等变换与三角函数性质综合",
+      "node_type": "method",
+      "definition": "先利用三角恒等变换把三角函数解析式化为 y=A sin(ωx+φ)+k 等形式，再研究其奇偶性、对称性、单调性和最值等性质。",
+      "scope": "适用于解析式较复杂、需先化简再讨论性质的三角函数综合问题，化简目标通常是单一正弦或余弦型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4514101fb0709cb3",
+      "canonical_name": "利用诱导公式求值的方法",
+      "node_type": "method",
+      "definition": "给角求值时先用诱导公式把角化为锐角再求值；给值求值时寻找已知角与所求角的互余、互补等关系，选择公式并注意角的范围。",
+      "scope": "适用于任意角三角函数值求值及条件求值问题，关键是正确选用诱导公式并保持角的范围一致。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:46edf23e3f926a46",
+      "canonical_name": "正弦函数、余弦函数的图象与性质",
+      "node_type": "property",
+      "definition": "正弦函数和余弦函数的定义域均为 R，值域均为 [-1,1]，最小正周期为 2π；正弦函数为奇函数，余弦函数为偶函数，并具有确定的单调区间、最值、对称轴和对称中心。",
+      "scope": "概括基本函数 y=sin x 与 y=cos x 的图象和性质，不等同于一般形式 y=A sin(ωx+φ) 的性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4919d875fb92de24",
+      "canonical_name": "函数 y=A sin(ωx+φ) 的周期",
+      "node_type": "formula",
+      "definition": "函数 y=A sin(ωx+φ) 及 y=A cos(ωx+φ)（A≠0，ω≠0）的最小正周期为 T=2π/|ω|；y=A tan(ωx+φ) 的最小正周期为 T=π/|ω|。",
+      "scope": "用于求一般正弦、余弦、正切型函数的周期，周期只由ω的绝对值决定，与A和φ无关。",
+      "aliases": [
+        "一般正弦型函数周期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:51186998c416e9d8",
+      "canonical_name": "周期函数与最小正周期",
+      "node_type": "concept",
+      "definition": "若存在非零常数 T，使得对定义域 D 内每个 x 都有 x+T∈D 且 f(x+T)=f(x)，则 f(x) 为周期函数，T 为周期；若所有周期中存在最小正数，则称为最小正周期。",
+      "scope": "是周期函数的一般定义，适用于包括三角函数在内的周期函数；最小正周期不一定存在。",
+      "aliases": [
+        "周期函数定义",
+        "最小正周期定义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:524ea944b81bdc60",
+      "canonical_name": "函数 y=sin(ωx+φ) 的图象横向伸缩变换",
+      "node_type": "property",
+      "definition": "把 y=sin(x+φ) 图象上所有点的横坐标缩短（ω>1）或伸长（0<ω<1）到原来的 1/ω 倍且纵坐标不变，得到 y=sin(ωx+φ) 的图象，其周期为 2π/ω。",
+      "scope": "描述正弦型函数图象的横向伸缩变换，ω>0 且 ω≠1；与平移变换结合时需注意变换顺序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:547ad0a094088058",
+      "canonical_name": "扇形面积公式",
+      "node_type": "formula",
+      "definition": "扇形面积在角度制下为 S=nπR²/360；在弧度制下为 S=1/2 αR²=1/2 lR，其中 α 为圆心角弧度数，l 为弧长。",
+      "scope": "用于计算扇形面积，使用前需统一角度制或弧度制；公式中 lR 形式要求 l 与 R 对应同一扇形。",
+      "aliases": [
+        "扇形面积"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:5cdf49f0056afd44",
+      "canonical_name": "简谐运动",
+      "node_type": "concept",
+      "definition": "在物理学中，把物体受到的力总是指向平衡位置且正比于它离开平衡位置的距离的运动称为简谐运动。",
+      "scope": "是三角函数模型的重要物理背景，常用于用 y=A sin(ωx+φ) 描述位移随时间的变化；不等同于一般匀速圆周运动。",
+      "aliases": [
+        "简谐振动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:63cb73905f784c19",
+      "canonical_name": "三角恒等式的证明方法",
+      "node_type": "method",
+      "definition": "三角恒等式证明中，无条件恒等式可用直推法、左右归一法、化异为同法、变更命题法、比较法；条件恒等式可用直推法、代入法、换元法。",
+      "scope": "适用于证明含三角函数式的恒等式，需根据是否有附加条件及式子结构选择证明路径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:642bd4625754f325",
+      "canonical_name": "正切函数图象与单调性的应用",
+      "node_type": "method",
+      "definition": "利用正切函数图象可求定义域、解三角不等式；求 y=A tan(ωx+φ) 的单调区间时若ω<0先用诱导公式化正，已知单调性可求参数范围，比较大小需化到同一单调区间。",
+      "scope": "适用于正切型函数的定义域、不等式、单调性及值域问题，注意正切函数在每个区间内单调但在整个定义域上不单调。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:64fd27a425347c07",
+      "canonical_name": "正切函数的奇偶性与对称性",
+      "node_type": "property",
+      "definition": "y=tan x 是奇函数，图象关于原点对称；y=A tan(ωx+φ) 的对称中心横坐标由 ωx+φ=kπ/2 求得；若 y=tan(ωx+φ) 是奇函数，则 φ=kπ/2（k∈Z）。",
+      "scope": "用于研究正切型函数的奇偶性和对称中心，注意正切函数无对称轴，且定义域不连续。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

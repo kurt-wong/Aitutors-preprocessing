@@ -1,0 +1,428 @@
+{
+  "subject": "生物",
+  "batch": 24,
+  "request_ids": [
+    "kfch:生物:81ea74601f3e18fa",
+    "kfch:生物:956234e62d58ce3f",
+    "kfch:生物:ac6271288cd7d205",
+    "kfch:生物:b401c92eb618bf1f",
+    "kfch:生物:ca13154a19230067",
+    "kfch:生物:d5eef26d964dd26a",
+    "kfch:生物:daf6800954dfd699",
+    "kfch:生物:e110afbc8d6882d9",
+    "kfch:生物:f9b33d574ce564d2",
+    "kfch:生物:fe7ce2822a609904",
+    "kfch:生物:18712377c39ba50e",
+    "kfch:生物:1eaa6ae40c9aa318",
+    "kfch:生物:3af0fbd4cadca38e",
+    "kfch:生物:3f0858ec82c72667",
+    "kfch:生物:3f22fa1ed9474ba6",
+    "kfch:生物:4b9d1ac02118ca73",
+    "kfch:生物:4c0237500c0bc878",
+    "kfch:生物:50fbe1abf97ee2bf",
+    "kfch:生物:5a3cc52aee67a509",
+    "kfch:生物:74cb5a622b0c0a99",
+    "kfch:生物:8661875b4d3011eb",
+    "kfch:生物:98e6e72ca9f1a985",
+    "kfch:生物:98ea22e73242393e",
+    "kfch:生物:a4a49fd41f68cc6f",
+    "kfch:生物:b2b6ef35432735be",
+    "kfch:生物:ccacb11c9d13d5d2",
+    "kfch:生物:cd619f6493cd9799",
+    "kfch:生物:d7244619907ab8b6",
+    "kfch:生物:dad01093aa9fef76",
+    "kfch:生物:e8d7bbc912f47d50"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:81ea74601f3e18fa",
+      "canonical_name": "Ca2+处理法",
+      "node_type": "method",
+      "definition": "用Ca2+处理原核细胞，使其处于能吸收周围环境中DNA分子的感受态的方法。",
+      "scope": "适用于微生物基因工程中将重组DNA导入细菌等原核受体细胞，需与载体构建和目的基因导入步骤配合。",
+      "aliases": [
+        "钙离子处理法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:956234e62d58ce3f",
+      "canonical_name": "目的基因的检测与鉴定",
+      "node_type": "method",
+      "definition": "对转基因生物中目的基因是否插入、是否转录和是否翻译，以及是否表现目标性状进行检测与鉴定的方法。",
+      "scope": "用于基因工程操作后筛选和验证转基因材料，分子水平检测与个体生物学水平鉴定分层进行。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ac6271288cd7d205",
+      "canonical_name": "蛋白质工程的应用",
+      "node_type": "application",
+      "definition": "蛋白质工程在医药、农业和工业等领域改造或设计蛋白质产品的应用。",
+      "scope": "包括改造胰岛素、干扰素、抗体及酶等，范围以蛋白质功能改造和产品开发为界，不等同于蛋白质工程概念本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b401c92eb618bf1f",
+      "canonical_name": "农杆菌转化法",
+      "node_type": "method",
+      "definition": "利用农杆菌Ti质粒上的T-DNA可转移并整合到植物细胞染色体DNA的特性，将目的基因导入植物细胞的方法。",
+      "scope": "主要用于植物基因工程，需要Ti质粒、T-DNA和农杆菌侵染植物细胞等条件。",
+      "aliases": [
+        "农杆菌介导法",
+        "农杆菌介导转化法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:ca13154a19230067",
+      "canonical_name": "乳腺生物反应器",
+      "node_type": "concept",
+      "definition": "通过将药用蛋白基因与乳腺特异表达启动子等调控元件重组并导入哺乳动物受精卵，使转基因动物在乳汁中生产药用蛋白的技术体系。",
+      "scope": "适用于哺乳动物乳腺表达药用蛋白，产物从泌乳期雌性动物乳汁获取，受性别和年龄限制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:d5eef26d964dd26a",
+      "canonical_name": "基因工程",
+      "node_type": "concept",
+      "definition": "按照人们愿望，通过转基因等技术赋予生物新的遗传特性，在DNA分子水平上设计和施工，创造所需生物类型和生物产品的技术。",
+      "scope": "研究对象为DNA分子的重组与表达，适用于基因克隆、表达载体构建和转基因生物培育等，与以改造蛋白质为目标的蛋白质工程相区别。",
+      "aliases": [
+        "重组DNA技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:daf6800954dfd699",
+      "canonical_name": "基因文库",
+      "node_type": "concept",
+      "definition": "将含有某种生物不同基因的许多DNA片段导入受体菌群体储存，使各个受体菌分别含有该生物不同基因的集合。",
+      "scope": "用于基因克隆和目的基因筛选，包括基因组文库和cDNA文库等类型。",
+      "aliases": [
+        "DNA文库"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e110afbc8d6882d9",
+      "canonical_name": "DNA连接酶",
+      "node_type": "concept",
+      "definition": "催化连接两个DNA片段并恢复被限制酶切开的磷酸二酯键的酶。",
+      "scope": "基因工程中用于构建重组DNA分子，包括E.coli DNA连接酶和T4 DNA连接酶，后者可连接黏性末端和平末端。",
+      "aliases": [
+        "DNA ligase"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:f9b33d574ce564d2",
+      "canonical_name": "质粒",
+      "node_type": "concept",
+      "definition": "一种裸露、结构简单、独立于真核细胞细胞核或原核细胞拟核DNA之外并具有自我复制能力的环状双链DNA分子。",
+      "scope": "常被改造为基因工程载体，作为载体需有限制酶切割位点、自我复制能力和标记基因等条件，不等同于所有载体。",
+      "aliases": [
+        "plasmid"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:fe7ce2822a609904",
+      "canonical_name": "蛋白质工程",
+      "node_type": "concept",
+      "definition": "以蛋白质结构规律及其与生物功能关系为基础，通过改造或合成基因来改造现有蛋白质或制造新蛋白质的技术。",
+      "scope": "面向蛋白质功能改造和产品设计，以中心法则和基因改造为手段，与基因工程以DNA重组导入为主相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:18712377c39ba50e",
+      "canonical_name": "克隆",
+      "node_type": "concept",
+      "definition": "通过无性繁殖方式产生遗传上相同的个体或细胞群的技术及相关过程。",
+      "scope": "本章包括治疗性克隆和生殖性克隆，二者均属无性生殖，与试管婴儿的有性生殖相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:1eaa6ae40c9aa318",
+      "canonical_name": "CRISPR/Cas9基因编辑技术",
+      "node_type": "concept",
+      "definition": "由向导RNA和Cas9蛋白构成的基因编辑体系，向导RNA定位靶基因，Cas9切割DNA双链使靶基因失活或便于插入修饰片段。",
+      "scope": "用于基因敲除、插入和修饰，需要向导RNA、Cas9蛋白和靶基因序列，切割后产生平末端断裂。",
+      "aliases": [
+        "CRISPR-Cas9"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3af0fbd4cadca38e",
+      "canonical_name": "转基因产品安全性争论",
+      "node_type": "concept",
+      "definition": "围绕转基因产品尤其转基因食品是否安全而产生的社会争论。",
+      "scope": "涉及自然原因和社会原因，争论内容集中在食品安全性，不等同于理性看待转基因技术的方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3f0858ec82c72667",
+      "canonical_name": "设计试管婴儿",
+      "node_type": "concept",
+      "definition": "在胚胎移植前进行遗传学诊断、以选择符合特定遗传要求的胚胎的试管婴儿技术。",
+      "scope": "用于治疗白血病、贫血等疾病及避免遗传病，与一般试管婴儿的边界在于胚胎移植前增加遗传学诊断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:3f22fa1ed9474ba6",
+      "canonical_name": "试管婴儿",
+      "node_type": "concept",
+      "definition": "通过体外受精、早期胚胎培养和胚胎移植帮助不孕不育夫妇生育的辅助生殖技术，属于有性生殖。",
+      "scope": "适用于解决不孕不育问题，与克隆的无性生殖和设计试管婴儿的遗传学诊断相区分。",
+      "aliases": [
+        "体外受精胚胎移植"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:4b9d1ac02118ca73",
+      "canonical_name": "生殖性克隆",
+      "node_type": "concept",
+      "definition": "通过克隆技术产生独立生存的新个体、以繁殖新个体为目的的克隆。",
+      "scope": "属于无性生殖，与治疗性克隆以获得细胞组织器官治疗疾病为目的相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:4c0237500c0bc878",
+      "canonical_name": "生物安全",
+      "node_type": "concept",
+      "definition": "国家有效防范和应对危险生物因子及相关因素威胁，使人民生命健康和生态系统处于没有危险和不受威胁的状态。",
+      "scope": "涉及生物技术稳定健康发展、危险生物因子防控和生态安全，不等同于转基因产品安全性争论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:50fbe1abf97ee2bf",
+      "canonical_name": "转基因动物",
+      "node_type": "concept",
+      "definition": "通过转入外源基因培育的、具有新遗传性状的动物，包括转基因家禽家畜和人类疾病动物模型。",
+      "scope": "应用于农业改良和医学研究，以动物为受体，与转基因植物和转基因微生物相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:5a3cc52aee67a509",
+      "canonical_name": "转基因微生物",
+      "node_type": "concept",
+      "definition": "对微生物进行基因改造而获得的、带有外源基因或新遗传性状的微生物。",
+      "scope": "是基因工程中研究最早、应用成果最多的领域，微生物作为受体具有结构遗传物质简单、繁殖快、易操作等优点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:74cb5a622b0c0a99",
+      "canonical_name": "转基因作物的环境安全性",
+      "node_type": "concept",
+      "definition": "评估转基因作物对生态环境可能造成的影响，包括成为优势种群、形成超级杂草和影响生物多样性等风险。",
+      "scope": "关注基因漂移、生态平衡和生物多样性，区别于转基因产品的食品安全性。",
+      "aliases": [
+        "转基因作物生态安全性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:8661875b4d3011eb",
+      "canonical_name": "理性看待转基因技术",
+      "node_type": "method",
+      "definition": "基于转基因技术原理和操作规程，以确凿证据和严谨逻辑思考辩论并坚持正确舆论导向的态度和方法。",
+      "scope": "适用于分析和讨论转基因技术及其产品安全性争议，不等同于具体安全性检测技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:98e6e72ca9f1a985",
+      "canonical_name": "转基因产品安全性",
+      "node_type": "concept",
+      "definition": "关于转基因产品是否安全的知识主题，涵盖转基因成果、安全性争论和理性看待转基因技术。",
+      "scope": "作为第4章第1节主题，范围包括转基因产品安全性争论与理性态度，与单独的争论对象有包含关系但不合并。",
+      "aliases": [
+        "转基因安全性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:98ea22e73242393e",
+      "canonical_name": "禁止生物武器",
+      "node_type": "principle",
+      "definition": "我国在任何情况下不发展、不生产、不储存生物武器，并反对生物武器及其技术和设备扩散的原则。",
+      "scope": "属于生物技术安全与伦理中的国家立场和原则，与生物武器的组成和特点相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:a4a49fd41f68cc6f",
+      "canonical_name": "生物技术手段",
+      "node_type": "method",
+      "definition": "高中生物常用的操作技术集合，包括显微操作、临时装片制作、研磨过滤、恒温、纸层析、对照实验设计和PCR等。",
+      "scope": "属于实验方法归纳，适用于高中生物实验与探究，范围较宽，不等同于某一具体技术。",
+      "aliases": [
+        "常用生物技术手段"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称是多种常用生物技术手段的归纳条目，具体包括显微操作、临时装片制作、研磨过滤、恒温、纸层析、对照实验设计和PCR等技术。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:生物:b2b6ef35432735be",
+      "canonical_name": "实验设计程序",
+      "node_type": "method",
+      "definition": "按照科学性原则、单一变量原则、平行重复原则和对照原则进行实验分组、变量控制、观察记录和结果分析的程序。",
+      "scope": "适用于高中生物实验设计，强调原则和步骤，不等同于具体实验操作技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:ccacb11c9d13d5d2",
+      "canonical_name": "iPS细胞",
+      "node_type": "concept",
+      "definition": "诱导多能干细胞，是通过转录因子或小分子化合物诱导已分化细胞重编程获得的具有多能性的细胞。",
+      "scope": "可用于再生医学和疾病模型研究，与胚胎干细胞来源不同，不涉及胚胎破坏。",
+      "aliases": [
+        "诱导多能干细胞",
+        "化学诱导多能干细胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:cd619f6493cd9799",
+      "canonical_name": "生物学重要史实",
+      "node_type": "concept",
+      "definition": "高中生物涉及的重要科学家及其贡献等史实性知识，如细胞学说建立、DNA是遗传物质的证据、生长素发现和基因工程重要事件。",
+      "scope": "属于高考常考史实归纳，不等同于具体生物学概念或实验方法。",
+      "aliases": [
+        "生物学史实"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称是多个独立生物学史实的归纳条目，具体史实不宜合并为一个单一知识点。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:d7244619907ab8b6",
+      "canonical_name": "转基因植物",
+      "node_type": "concept",
+      "definition": "通过转入外源基因培育的、具有抗虫、抗病、抗除草剂或耐储藏等新性状的植物。",
+      "scope": "应用于农业性状改良，以植物为受体，与转基因动物和转基因微生物相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:dad01093aa9fef76",
+      "canonical_name": "生物武器",
+      "node_type": "concept",
+      "definition": "以致病菌类、病毒类和生化毒剂类等生物战剂构成的武器。",
+      "scope": "具有致病能力强、传染性、污染面广、难以防治、有潜伏期和受自然条件影响大等特点，与禁止生物武器的原则相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:e8d7bbc912f47d50",
+      "canonical_name": "治疗性克隆",
+      "node_type": "concept",
+      "definition": "利用克隆技术产生特定细胞、组织和器官，以修复或替代受损组织器官、治疗疾病为目的的克隆。",
+      "scope": "属于无性生殖相关技术应用，与以繁殖新个体为目的的生殖性克隆相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,433 @@
+{
+  "subject": "语文",
+  "batch": 4,
+  "request_ids": [
+    "kfch:语文:e756d95ab2d344ab",
+    "kfch:语文:1d0e2aca66e0b84a",
+    "kfch:语文:44ccbfab61fc0aef",
+    "kfch:语文:469493bbd5611cbb",
+    "kfch:语文:4768153c0cd4496f",
+    "kfch:语文:5600b786380e6eeb",
+    "kfch:语文:7ca578f1e6591d0b",
+    "kfch:语文:d520556e71ea5c1d",
+    "kfch:语文:de1df2205b70450d",
+    "kfch:语文:e289d1768e843917",
+    "kfch:语文:f2b0a37f2d9d43c0",
+    "kfch:语文:049c8cfd711c823e",
+    "kfch:语文:1ba1b2b44f6a3783",
+    "kfch:语文:26a20b5f95cf515f",
+    "kfch:语文:28f0f20cbe2007fa",
+    "kfch:语文:50a9a2337b308971",
+    "kfch:语文:57051de522cf64df",
+    "kfch:语文:5deb5f01af243279",
+    "kfch:语文:66d3f85dd5daaf59",
+    "kfch:语文:a58a8892cffb7228",
+    "kfch:语文:edf3660d73984795",
+    "kfch:语文:00e74a5d004d7c57",
+    "kfch:语文:010e02ae880eeeed",
+    "kfch:语文:03e0d9a87561dac7",
+    "kfch:语文:0b17deb08d4f9489",
+    "kfch:语文:10b74aaed58dd288",
+    "kfch:语文:17b6b45eb18f5874",
+    "kfch:语文:19a13a1967665017",
+    "kfch:语文:33d133d97dee200d",
+    "kfch:语文:38797cf84942837d"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:e756d95ab2d344ab",
+      "canonical_name": "敬辞",
+      "node_type": "concept",
+      "definition": "敬辞是含恭敬意味、用于称呼对方或与对方相关事物的词语。它常按字族分类，如拜、敬、垂、赐、惠、令、雅等。",
+      "scope": "适用于交际语言得体题中判断和选用敬辞；只用于对方，不能用于己方，与谦辞的使用对象相反。",
+      "aliases": [
+        "敬称"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:1d0e2aca66e0b84a",
+      "canonical_name": "行列表",
+      "node_type": "concept",
+      "definition": "行列表是以行和列组织数据、用表格形式呈现相关信息的图文材料。阅读时需研究表格项目、数值及关系，并把表格信息转述为准确文字。",
+      "scope": "适用于图文转换中的数据类表格材料；重点在准确读取行列对应关系并表述，与柱状图、曲线图等图形呈现方式相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:44ccbfab61fc0aef",
+      "canonical_name": "表格类图文转换",
+      "node_type": "concept",
+      "definition": "表格类图文转换是以表格或数据图呈现信息，并要求用文字准确说明、比较或概括的题型类别。它可包括行列表、柱状图、曲线图、饼状图等数据呈现形式。",
+      "scope": "适用于数据信息的读取与文字转述；与图片类、漫画类、徽标类、框架类图文转换的区别在于材料以数据和表格图形为主。",
+      "aliases": [
+        "表格类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:469493bbd5611cbb",
+      "canonical_name": "图片类图文转换",
+      "node_type": "concept",
+      "definition": "图片类图文转换是以绘画、摄影、剪纸等艺术性图片为材料，要求写解说词或描述画面内容的题型。",
+      "scope": "适用于非漫画、非徽标、非框架图的一般艺术图片；重点在观察画面并准确描述，不等同于概括漫画寓意。",
+      "aliases": [
+        "图片类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:4768153c0cd4496f",
+      "canonical_name": "柱状图",
+      "node_type": "concept",
+      "definition": "柱状图是用坐标轴和柱形高度表示两个或多个关系项数量对比的统计图形。",
+      "scope": "适用于图文转换中的数据比较和趋势分析，需读清项目、数值及变化；与曲线图相比更侧重不同项目间的数量对比。",
+      "aliases": [
+        "柱形图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:5600b786380e6eeb",
+      "canonical_name": "曲线图",
+      "node_type": "concept",
+      "definition": "曲线图是用纵横坐标和曲线走势反映数据变化情况的统计图形。",
+      "scope": "适用于呈现连续变化或发展趋势，读图时需区分真实数据与预估数据；与柱状图侧重数量对比不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:7ca578f1e6591d0b",
+      "canonical_name": "图文转换",
+      "node_type": "concept",
+      "definition": "图文转换是把图表、图片、徽标、漫画、框架图等非文字材料转换成准确文字表述的语文题型。",
+      "scope": "涵盖框架类、徽标类、漫画类、图片类、表格类五种；与单纯语言表达题的区别在于必须先读图提取信息。",
+      "aliases": [
+        "图文转换题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:d520556e71ea5c1d",
+      "canonical_name": "漫画类图文转换",
+      "node_type": "concept",
+      "definition": "漫画类图文转换是以漫画为材料，围绕标题、画面和寓意进行描述画面、拟写标题或概括寓意的题型。",
+      "scope": "适用于具有讽刺、教育或启示意味的漫画；需由画面细节提炼寓意，与一般图片描述和徽标解读相区别。",
+      "aliases": [
+        "漫画类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:de1df2205b70450d",
+      "canonical_name": "框架类图文转换",
+      "node_type": "concept",
+      "definition": "框架类图文转换是以结构式图表呈现事物框架、概念关系或活动流程，并要求用语言转述的题型。",
+      "scope": "适用于结构图、流程图、关系图等；重点在理清层级和逻辑顺序，与数据图表类图文转换相区别。",
+      "aliases": [
+        "框架图类图文转换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:e289d1768e843917",
+      "canonical_name": "饼状图",
+      "node_type": "concept",
+      "definition": "饼状图是用扇形面积表示各部分占整体比例的统计图形。",
+      "scope": "适用于展示部分与整体的比例关系，读图时需抓住各扇形占比及总体；不主要用于呈现时间上的连续变化。",
+      "aliases": [
+        "饼图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:f2b0a37f2d9d43c0",
+      "canonical_name": "徽标类图文转换",
+      "node_type": "concept",
+      "definition": "徽标类图文转换是以徽记、标志为材料，解读其构图要素和寓意的题型。",
+      "scope": "适用于高度凝练、象征性强的徽标；需由图形元素挖掘象征意义，与漫画寓意概括和一般图片描述相区别。",
+      "aliases": [
+        "徽标类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:049c8cfd711c823e",
+      "canonical_name": "解说词",
+      "node_type": "concept",
+      "definition": "解说词是对人物、画面、展品或旅游景观进行讲解、说明、介绍的应用性文体。",
+      "scope": "常用于展览、景观、图片等场景；写作需抓住对象特点、条理清晰、语言得体，与颁奖词的评价表彰功能不同。",
+      "aliases": [
+        "讲解词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:1ba1b2b44f6a3783",
+      "canonical_name": "颁奖词",
+      "node_type": "concept",
+      "definition": "颁奖词是在某一主题颁奖典礼上对获奖对象事迹进行陈述和评价的礼仪性文稿。",
+      "scope": "适用于表彰场合；需从大处概述事迹并开掘人物精神，语言精练、情感真挚，与解说词的说明介绍功能不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:26a20b5f95cf515f",
+      "canonical_name": "宣传语",
+      "node_type": "concept",
+      "definition": "宣传语是用简短文字写出的具有宣传、鼓动作用的口号。",
+      "scope": "适用于公益、商业、活动等宣传场景；要求字数适中、内容积极、用语通俗、句式整齐、修辞鲜明，与完整广告活动相区别。",
+      "aliases": [
+        "宣传标语"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:28f0f20cbe2007fa",
+      "canonical_name": "公益广告",
+      "node_type": "concept",
+      "definition": "公益广告是不以营利为目的、为社会提供免费服务的广告活动或广告作品。",
+      "scope": "具有公益性、非营利性、社会性和通俗性；拟写时要求简短上口、运用修辞、以情感人，与商业广告及一般宣传语相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:50a9a2337b308971",
+      "canonical_name": "比较句子表达效果",
+      "node_type": "concept",
+      "definition": "比较句子表达效果是指在阅读中比较原句与改句，分析二者在表达方式、内容侧重和表达效果上的差异的一种语言分析活动。",
+      "scope": "适用于现代文阅读和语言运用中句子改写的辨析，通常需结合语境、修辞、句式和文本主旨判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:57051de522cf64df",
+      "canonical_name": "赠言",
+      "node_type": "concept",
+      "definition": "赠言是临别或赠送礼物时写给对方的简短话语，内容多为忠告、鼓励或祝愿。",
+      "scope": "用于毕业、送别、赠礼等交际情境，拟写时需针对对象和场合，语言得体并有启发性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:5deb5f01af243279",
+      "canonical_name": "新闻时评",
+      "node_type": "concept",
+      "definition": "新闻时评又称时事评论，是就新近发生或发现的新闻事实、现象、问题发表看法的论说性文章。",
+      "scope": "适用于对新闻事件作及时评论，写作前需读懂新闻事实、背景、细节、后果及本质，再形成明确观点。",
+      "aliases": [
+        "时事评论",
+        "时评"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:66d3f85dd5daaf59",
+      "canonical_name": "串词",
+      "node_type": "concept",
+      "definition": "串词是主持人在联欢活动或节目演出中连接前后节目、贯通整场活动的关键性话语。",
+      "scope": "用于节目主持场景，拟写时要求内容简明、衔接自然、语言得体并与节目风格协调。",
+      "aliases": [
+        "串联词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:a58a8892cffb7228",
+      "canonical_name": "语言表达创新题型",
+      "node_type": "concept",
+      "definition": "语言表达创新题型是语言综合运用板块中的一类题型总称，涵盖公益广告、宣传语、串词、解说词、赠言、颁奖词、新闻时评、微写作和比较句子表达效果等。",
+      "scope": "适用于语言运用题的题型归类，不宜与其中某一具体题型混同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为板块标题，涵盖多个下位题型，不宜作为单一知识点处理。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:edf3660d73984795",
+      "canonical_name": "微写作",
+      "node_type": "concept",
+      "definition": "微写作即小作文，是用精练语言描述事物、表达观点或抒发情感的短篇写作形式。",
+      "scope": "常用于语文考试中的应用性语段写作，要求审题准确、切入巧妙、语言得体并符合目的和对象。",
+      "aliases": [
+        "小作文"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:00e74a5d004d7c57",
+      "canonical_name": "文言文翻译具体方法",
+      "node_type": "method",
+      "definition": "文言文翻译具体方法指翻译文言句子时常用的留、补、换、改、删五种操作性方法。",
+      "scope": "适用于实词、虚词和特殊句式均已基本理解后的句子转写，需先把握句意再按方法处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:010e02ae880eeeed",
+      "canonical_name": "古今异义词",
+      "node_type": "concept",
+      "definition": "古今异义词是古今字形相同而意义或用法不同的一组词。",
+      "scope": "文言文阅读中用于辨析词义变化，常需结合古义、今义和课文例句判断，避免以今义释古义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:03e0d9a87561dac7",
+      "canonical_name": "文言文阅读",
+      "node_type": "concept",
+      "definition": "文言文阅读是高考语文中围绕文言实词、虚词、古今异义、特殊句式、翻译与解题方法等展开的阅读专题。",
+      "scope": "适用于文言文文本的理解、分析和翻译，不等同于单个实词或句式知识点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为章节标题，涵盖文言实词、虚词、句式、翻译等多个下位知识点。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:0b17deb08d4f9489",
+      "canonical_name": "句位分析法",
+      "node_type": "method",
+      "definition": "句位分析法是根据文言虚词在句中的位置推断其意义和用法的一种方法。",
+      "scope": "适用于虚词多义辨析，尤其当同一虚词位于句首、句中或名词代词后时，可结合句位作初步判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:10b74aaed58dd288",
+      "canonical_name": "文言实词",
+      "node_type": "concept",
+      "definition": "文言实词是文言文中具有实在意义、能单独充当句子成分的词，复习时常按常考词例逐条掌握义项。",
+      "scope": "适用于文言文阅读中的词义理解，需结合一词多义、古今异义、词类活用和具体语境判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:17b6b45eb18f5874",
+      "canonical_name": "根据语境推义",
+      "node_type": "method",
+      "definition": "根据语境推义是依据多义词所在句子的上下文来判断其特定含义的方法。",
+      "scope": "适用于实词或虚词多义辨析，推断后还需代入原句检验语意是否通顺。",
+      "aliases": [
+        "语境推断法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:19a13a1967665017",
+      "canonical_name": "对称分析法",
+      "node_type": "method",
+      "definition": "对称分析法是利用结构相同或相似的对文，由对应位置熟悉词语的用法推断另一词语用法的方法。",
+      "scope": "适用于文言虚词或词义辨析，前提是句子存在对偶、排比等结构对称关系。",
+      "aliases": [
+        "对称推断法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:33d133d97dee200d",
+      "canonical_name": "文言文翻译方法",
+      "node_type": "method",
+      "definition": "文言文翻译方法是以信、达、雅为基本要求，并在评分中兼顾大意与关键词的文言句子翻译方法体系。",
+      "scope": "适用于文言文句子翻译，操作上包括留、补、换、改、删，需与具体语境和特殊句式结合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:38797cf84942837d",
+      "canonical_name": "代入检验法",
+      "node_type": "method",
+      "definition": "代入检验法是把推断出的词义或句意放回原文，联系上下文检验语意是否通畅的方法。",
+      "scope": "适用于文言实词、虚词释义和句子翻译的复核，不能替代对词法和句式的分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": "AttributeError(\"'NoneType' object has no attribute 'group'\") | split: None | None",
+  "coverage": "30/30"
+}

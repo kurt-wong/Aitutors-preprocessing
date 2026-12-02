@@ -1,0 +1,431 @@
+{
+  "subject": "语文",
+  "batch": 16,
+  "request_ids": [
+    "kfch2:语文:2f2a84a2bff3b133",
+    "kfch2:语文:37a296f90c44d51b",
+    "kfch2:语文:37febe12e907c2b5",
+    "kfch2:语文:48aa821acdbf8293",
+    "kfch2:语文:4cdac1ac9ac4a243",
+    "kfch2:语文:4cea13d2a2fd1780",
+    "kfch2:语文:4de4b8a31ff5802f",
+    "kfch2:语文:5102a3ef587981fe",
+    "kfch2:语文:55c72470831f492c",
+    "kfch2:语文:76927bdb5a65269c",
+    "kfch2:语文:7abb0394d0e82ca3",
+    "kfch2:语文:8378eccb2bbfcb01",
+    "kfch2:语文:87a0acf5d20980a4",
+    "kfch2:语文:8c75bc9b1cfe7436",
+    "kfch2:语文:922bafa36d6ed760",
+    "kfch2:语文:929d7ee148b582e5",
+    "kfch2:语文:9729338655e65c8f",
+    "kfch2:语文:992c5d99794fdcd2",
+    "kfch2:语文:9d9587ce79a5aaf0",
+    "kfch2:语文:9ef2c8c65f87a8d8",
+    "kfch2:语文:a4660b8f6119ba9c",
+    "kfch2:语文:aea65b570790b046",
+    "kfch2:语文:af6cca018423023a",
+    "kfch2:语文:be01e48e8023b2ad",
+    "kfch2:语文:beeb91ca5b288db5",
+    "kfch2:语文:c0d7845a6cb0ae32",
+    "kfch2:语文:c21ac24ea321e518",
+    "kfch2:语文:c34efee558660469",
+    "kfch2:语文:c80fdbdc90f5a1dc",
+    "kfch2:语文:cc1ab6b16246ddee"
+  ],
+  "items": [
+    {
+      "id": "kfch2:语文:2f2a84a2bff3b133",
+      "canonical_name": "鲁迅论《红楼梦》",
+      "node_type": "concept",
+      "definition": "鲁迅关于《红楼梦》的评论观点，指出不同读者因眼光不同看出不同命意，并肯定其如实描写、人物真实、打破传统思想和写法的价值。",
+      "scope": "用于说明《红楼梦》的写实精神与读者接受差异，属于对作品价值与创作特点的批评观点，不等同于小说情节或人物形象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:37a296f90c44d51b",
+      "canonical_name": "宝钗扑蝶",
+      "node_type": "event",
+      "definition": "《红楼梦》中薛宝钗追扑玉色蝴蝶，并在滴翠亭偷听红玉、坠儿私语后用金蝉脱壳转嫁嫌疑给林黛玉的情节。",
+      "scope": "用于分析薛宝钗性格中少女天真与心机并存的侧面，属于具体情节事件，不等同于薛宝钗整个人物形象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:37febe12e907c2b5",
+      "canonical_name": "宁国府上房内联语",
+      "node_type": "text_type",
+      "definition": "《红楼梦》第五回贾宝玉在宁国府上房所见的一副对联，与《燃藜图》共同引起宝玉厌恶，表现其讨厌仕途经济的思想。",
+      "scope": "研究对象是小说中这副对联及其叙事功能；原文未给出完整联语文字，不宜补拟具体对联内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:48aa821acdbf8293",
+      "canonical_name": "宝黛共读西厢记",
+      "node_type": "event",
+      "definition": "《红楼梦》中贾宝玉与林黛玉共读《西厢记》，宝玉借词句暗示爱慕，黛玉表面恼怒而内心爱不释手的情节。",
+      "scope": "用于分析宝黛思想性格与互相爱慕，属于二人情感发展中的具体事件，不等同于全书爱情主线概述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:4cdac1ac9ac4a243",
+      "canonical_name": "贾元春",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗第三，贾政与王夫人嫡长女、宝玉亲姐，入宫封贤德妃，是贾府政治靠山与家族荣誉象征。",
+      "scope": "用于分析贾府盛衰与封建宫廷关系；其暴病身亡是贾府败落的重要转折，不等同于一般贾府女性形象。",
+      "aliases": [
+        "元春",
+        "贤德妃"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:4cea13d2a2fd1780",
+      "canonical_name": "薛宝钗",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗之冠，薛姨妈之女、宝玉姨表姐，温柔大方、聪慧机敏、会做人，言行符合封建正统礼教。",
+      "scope": "用于分析封建正统礼教下的女性形象及其婚姻悲剧；既是封建婚姻的胜利者也是牺牲者，不等同于林黛玉式叛逆形象。",
+      "aliases": [
+        "宝姐姐",
+        "蘅芜君"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:4de4b8a31ff5802f",
+      "canonical_name": "圈点勾画批注",
+      "node_type": "method",
+      "definition": "一种用简洁语言在读物上做注释、写评语的读书方法，包括阐释型、赏析型、质疑型、补充型、感悟型、联想型等批注类型。",
+      "scope": "适用于整本书阅读中的文本细读与阅读记录，强调读、思、悟过程；不等同于一般摘抄或读后感写作。",
+      "aliases": [
+        "批注式阅读"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:5102a3ef587981fe",
+      "canonical_name": "曹雪芹",
+      "node_type": "concept",
+      "definition": "《红楼梦》作者，清代满洲正白旗包衣世家出身，少年富贵、中年败落、晚年穷困，创作了中国古代长篇小说高峰《红楼梦》。",
+      "scope": "用于了解《红楼梦》的作者生平、家世背景与创作条件；不等同于小说中的贾宝玉或曹家家史本身。",
+      "aliases": [
+        "芹溪居士"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:55c72470831f492c",
+      "canonical_name": "贾探春",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗第四，贾政与赵姨娘之女，精明能干、处事果断，工诗善书，曾代凤姐理家并主持大观园改革。",
+      "scope": "用于分析庶出身份、理家才能与改革意识；后远嫁海疆，不等同于迎春的懦弱或惜春的孤僻。",
+      "aliases": [
+        "探春",
+        "玫瑰花",
+        "蕉下客"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:76927bdb5a65269c",
+      "canonical_name": "巧姐",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗第十，凤姐与贾琏之女，原名大姐儿，由刘姥姥起名巧姐，贾府破败后险些被卖，后被救出成为乡村织女。",
+      "scope": "用于分析贾府败落后人物命运与因果报应式结构；其命运与刘姥姥救难情节相关，不等同于一般贾府小姐。",
+      "aliases": [
+        "大姐儿"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:7abb0394d0e82ca3",
+      "canonical_name": "关注序跋目录",
+      "node_type": "method",
+      "definition": "阅读文学名著时先快速阅读序、跋以了解全书梗概、时代背景、作者情况和创作意图，并关注章回目录以提纲挈领把握内容的方法。",
+      "scope": "适用于整本书阅读的起始环节和宏观把握；不等同于逐回精读或微观批注。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:8378eccb2bbfcb01",
+      "canonical_name": "红楼梦",
+      "node_type": "text_type",
+      "definition": "中国古典长篇小说，以贾宝玉、林黛玉、薛宝钗的爱情婚姻悲剧为主线，以贾、史、王、薛四大家族由盛而衰为暗线，揭示封建社会末期的社会生活与衰亡趋势。",
+      "scope": "研究对象是《红楼梦》全书及其主题、结构和价值；不等同于单个人物、情节或评论观点。",
+      "aliases": [
+        "石头记"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:语文:87a0acf5d20980a4",
+      "canonical_name": "红楼梦故事梗概",
+      "node_type": "concept",
+      "definition": "对《红楼梦》全书情节发展所作的五大段落概括，从一至五回序幕到七十九至一百二十回结局与贾府复兴。",
+      "scope": "用于宏观梳理全书情节脉络；属于内容梗概，不等同于具体回目的情节分析或人物形象分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:8c75bc9b1cfe7436",
+      "canonical_name": "大观园试才题对额",
+      "node_type": "event",
+      "definition": "《红楼梦》中贾政、众清客与贾宝玉巡看大观园并题写对额的情节，借以介绍大观园并在对比中赞美宝玉才学。",
+      "scope": "用于分析大观园格局与宝玉才学、贾政及清客形象；属于具体情节，不等同于元春省亲整体事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:922bafa36d6ed760",
+      "canonical_name": "平儿",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，王熙凤的陪嫁丫头和管家心腹助手，外表聪明清俊、做事周全、忠心事主，心地善良并常保护弱势。",
+      "scope": "用于分析凤姐理家体系中的辅助者与善良形象；后陪伴巧姐逃出贾府并被贾琏扶正，不等同于王熙凤本人。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:929d7ee148b582e5",
+      "canonical_name": "葫芦僧乱判葫芦案",
+      "node_type": "event",
+      "definition": "《红楼梦》中贾雨村补授应天府后审理薛蟠命案，得门子提示护官符而徇情枉法的情节。",
+      "scope": "用于揭露四大家族盘根错节的社会关系和官场司法腐朽，并引出薛宝钗；属于具体案件情节，不等同于贾雨村全部仕途经历。",
+      "aliases": [
+        "葫芦案"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:9729338655e65c8f",
+      "canonical_name": "贾宝玉",
+      "node_type": "concept",
+      "definition": "《红楼梦》主人公，荣国府衔玉而诞的公子，贾政与王夫人嫡次子，痛恨八股与仕途经济，平等对待女性、追求爱情婚姻自由，又有贵族公子顽劣习气。",
+      "scope": "用于分析小说中心人物及其叛逆性格、爱情悲剧和出家结局；不等同于作者曹雪芹本人。",
+      "aliases": [
+        "宝二爷",
+        "怡红公子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:语文:992c5d99794fdcd2",
+      "canonical_name": "王熙凤协理宁国府",
+      "node_type": "event",
+      "definition": "《红楼梦》中秦可卿死后王熙凤受贾珍之托协理宁国府，查花名册、立规矩、分派工作并赏罚分明的情节。",
+      "scope": "用于展现王熙凤威重令行、管理有方和办事利落的女强人特点；属于具体理家事件，不等同于王熙凤全部性格。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:9d9587ce79a5aaf0",
+      "canonical_name": "贾迎春",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗第七，贾赦之女，生性懦弱、才情平平，诨名二木头，出嫁后不久被孙家作践而死。",
+      "scope": "用于分析懦弱型贵族小姐形象及其婚姻悲剧；不等同于探春的精明或惜春的孤僻。",
+      "aliases": [
+        "二木头"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:9ef2c8c65f87a8d8",
+      "canonical_name": "晴雯补裘",
+      "node_type": "event",
+      "definition": "《红楼梦》中贾宝玉的雀金裘后襟烧眼，病中的晴雯力任织补，补几针便伏枕歇息仍咬牙完成的情节。",
+      "scope": "用于分析晴雯的勇和病中挣命状貌及精神；属于具体情节，不等同于晴雯整个人物判词或命运。",
+      "aliases": [
+        "勇晴雯病补雀金裘"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:a4660b8f6119ba9c",
+      "canonical_name": "谐音双关",
+      "node_type": "language_rule",
+      "definition": "《红楼梦》中大量运用的一种修辞与命名手法，通过读音相同或相近使词语兼含双重意义，如甄士隐、贾雨村、雪谐薛、元迎探惜谐原应叹息等。",
+      "scope": "用于分析小说立意、构思、人物命运和个性表达；不等同于一般语音修辞或全部象征手法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:aea65b570790b046",
+      "canonical_name": "宝玉挨打",
+      "node_type": "event",
+      "definition": "《红楼梦》中贾宝玉因见贾雨村时无精打采、与琪官交往犯政治大忌、被贾环诬陷逼死金钏儿等原因遭贾政毒打的情节。",
+      "scope": "用于分析父子矛盾、嫡庶矛盾及宝玉不愿走仕途经济之路；属于集中冲突事件，不等同于宝玉全部叛逆表现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:语文:af6cca018423023a",
+      "canonical_name": "李纨",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗第十一，贾珠之妻，年轻守寡，受女子无才便有德观念熏陶，是标准封建淑女和节妇。",
+      "scope": "用于分析守寡节妇形象及其进入大观园后恢复青春朝气、带领群芳起诗社的一面；不等同于王熙凤式管家形象。",
+      "aliases": [
+        "稻香老农"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:be01e48e8023b2ad",
+      "canonical_name": "红楼梦情节结构整体性",
+      "node_type": "property",
+      "definition": "《红楼梦》在情节结构上的整体性特征，即改变长篇小说情节和人物单线发展的写法，创造宏大完整而自然的艺术结构，使众多人物活动于同一时空。",
+      "scope": "用于分析小说多线交织、人物共时活动的结构特点；不等同于具体情节梗概或单一人物关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:语文:beeb91ca5b288db5",
+      "canonical_name": "林黛玉进贾府",
+      "node_type": "event",
+      "definition": "《红楼梦》中通过林黛玉初进贾府一路所见所闻描写贾府格局，并首次刻画贾母、三春、邢王二夫人、王熙凤、贾宝玉等人物的重要情节。",
+      "scope": "用于分析贾府环境、人物出场艺术和黛玉初入贾府的心理；不等同于宝黛爱情全部过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:语文:c0d7845a6cb0ae32",
+      "canonical_name": "刘姥姥二进荣国府",
+      "node_type": "event",
+      "definition": "《红楼梦》中刘姥姥第二次进荣国府，在宴席上被凤姐、鸳鸯等捉弄以博贾母欢心，引出众人各具情态笑声的情节。",
+      "scope": "用于分析贵族奢华生活、人物性格和场面描写艺术；不等同于刘姥姥一进荣国府或三进荣国府。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:c21ac24ea321e518",
+      "canonical_name": "葬花吟",
+      "node_type": "text_type",
+      "definition": "《红楼梦》第二十七回林黛玉所吟长诗，以花自喻感叹身世遭遇，体现其孤僻高傲性格并预示凄凉悲惨的结局。",
+      "scope": "研究对象是这首诗歌文本及其塑造黛玉形象、暗示命运的功能；不等同于黛玉全部诗作或小说情节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:c34efee558660469",
+      "canonical_name": "红楼梦人物关系图",
+      "node_type": "model",
+      "definition": "《红楼梦》人物关系图，以图示方式呈现人物之间的代际隶属、嫁娶和夫妻关系，并用符号说明关系类型。",
+      "scope": "用于宏观把握贾府及相关家族的人物关系；原文图片中具体连线不可读，不能据符号说明补拟完整关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:c80fdbdc90f5a1dc",
+      "canonical_name": "咏白海棠",
+      "node_type": "text_type",
+      "definition": "《红楼梦》第三十七回薛宝钗所作的咏白海棠诗，以花写人，表现其端庄矜持、淡雅宁静、清洁自诩的自我形象。",
+      "scope": "用于分析薛宝钗借诗言志和人物性格；李纨评此诗第一因有身份，不等同于海棠诗社全部诗作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:cc1ab6b16246ddee",
+      "canonical_name": "贾惜春",
+      "node_type": "concept",
+      "definition": "《红楼梦》人物，金陵十二钗第八，贾敬之女、贾珍胞妹，性格孤僻冷漠、心冷嘴冷，因家族没落与姐姐不幸结局立志出家修行。",
+      "scope": "用于分析冷漠型贵族小姐形象及其弃世出家结局；不等同于迎春的懦弱或妙玉的出家形象。",
+      "aliases": [
+        "惜春"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,420 @@
+{
+  "subject": "历史",
+  "batch": 36,
+  "request_ids": [
+    "kfch:历史:baa798fb0b895633",
+    "kfch:历史:c03f39f0078eb0db",
+    "kfch:历史:c0af3283cea52603",
+    "kfch:历史:c780b8072d5dd096",
+    "kfch:历史:c9de68105fd72b8f",
+    "kfch:历史:cbd5dac4493a3284",
+    "kfch:历史:ce4d73c160739c46",
+    "kfch:历史:d34d75078f170d8c",
+    "kfch:历史:d47b1f9d8c135d1a",
+    "kfch:历史:d9c180c1130bf4ba",
+    "kfch:历史:da989d973af50f27",
+    "kfch:历史:db03cc15dda3f7a6",
+    "kfch:历史:defcec004901cf49",
+    "kfch:历史:e0f63fde3e77d9b2",
+    "kfch:历史:e201005bc301cf85",
+    "kfch:历史:e2443757e7fe6224",
+    "kfch:历史:e32fd7a7a6526636",
+    "kfch:历史:e41a0013983d0270",
+    "kfch:历史:e9560126222a408a",
+    "kfch:历史:ed1c46eb7bf3b34f",
+    "kfch:历史:eeaee8fec7d2aa18",
+    "kfch:历史:f2ff14b0b1753b05",
+    "kfch:历史:f5585397cbbf9479",
+    "kfch:历史:f569e91a7b619f4a",
+    "kfch:历史:fa560a694e2bf8be",
+    "kfch:历史:fd49e46afa40be2e",
+    "kfch:历史:0fb8c649b2aba79b",
+    "kfch:历史:1cc1c65eac2656cb",
+    "kfch:历史:212c237be68ef805",
+    "kfch:历史:21a21d0a8d7439fd"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:baa798fb0b895633",
+      "canonical_name": "新型股份制贸易公司",
+      "node_type": "institution",
+      "definition": "新型股份制贸易公司是近代欧洲由国家授予特权、以垄断对外贸易和殖民掠夺为目的的商业组织。英国和荷兰的东印度公司、荷兰和法国的西印度公司是典型代表。",
+      "scope": "适用于新航路开辟后欧洲殖民扩张和商业经营方式变化；与一般合伙商号、个体商贩及现代股份公司不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c03f39f0078eb0db",
+      "canonical_name": "工商食官",
+      "node_type": "institution",
+      "definition": "工商食官是中国古代官府控制手工业和商业、由官府供养工商业者并使其世代服役的制度。工商业者在官府监督控制下劳动，职业世代相袭，没有经营和迁徙自由。",
+      "scope": "主要适用于商周至春秋战国前的官营工商业；春秋战国时期该格局逐渐被突破，与后世官营手工业和重农抑商政策有联系但不等同。",
+      "aliases": [
+        "工商食官制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c0af3283cea52603",
+      "canonical_name": "商品流通种类变化",
+      "node_type": "process",
+      "definition": "商品流通种类变化指新航路开辟后国际贸易商品结构扩展，烟草、咖啡、可可、茶叶等进入欧洲市场，东方香料由高级奢侈品变为大众化商品，黑奴和鸦片等也被纳入贸易。",
+      "scope": "属于近代商业贸易变化的表现之一，侧重商品种类和流向；与贸易中心转移、商业经营方式变化并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c780b8072d5dd096",
+      "canonical_name": "电子商务",
+      "node_type": "concept",
+      "definition": "电子商务是利用互联网技术和通信技术进行商品、技术和服务交换的商业活动。它能够突破时空障碍，提高商业效率，降低相关成本，便利人们生活。",
+      "scope": "主要适用于20世纪后期以来的网络化商业活动；与传统的实体商业相对，不包括仅在线展示而不发生交易的活动。",
+      "aliases": [
+        "电商"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c9de68105fd72b8f",
+      "canonical_name": "关税与贸易总协定",
+      "node_type": "concept",
+      "definition": "关税与贸易总协定是二战后在美国主导下、23个国家于1947年达成的多边贸易协定，旨在削减关税和其他贸易壁垒、取消国际贸易中的歧视待遇、促进国际贸易发展。",
+      "scope": "属于战后资本主义世界经济体系的重要支柱之一，主要调整缔约国之间的货物贸易关系；后来被世界贸易组织取代。",
+      "aliases": [
+        "关贸总协定",
+        "GATT"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:cbd5dac4493a3284",
+      "canonical_name": "工业革命后西方殖民扩张的双重性",
+      "node_type": "property",
+      "definition": "工业革命后西方殖民扩张的双重性指殖民扩张一方面掠夺原料、倾销商品、压迫奴役殖民地人民并带来灾难，另一方面传播先进生产方式和思想，客观上冲击或摧毁落后社会体制。",
+      "scope": "用于评价19世纪中期以来西方对亚非拉殖民扩张的历史影响；强调双重影响，不等同于完全肯定殖民主义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ce4d73c160739c46",
+      "canonical_name": "银行",
+      "node_type": "institution",
+      "definition": "银行是经营存款、贷款、汇兑等货币信用业务的金融机构。近代银行出现于16世纪意大利，1694年英格兰银行创立并最早全面发挥中央银行各项职能。",
+      "scope": "这里侧重近代商业经营方式中的银行机构；与唐代柜坊等货币存放借贷机构有渊源但不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d34d75078f170d8c",
+      "canonical_name": "柜坊",
+      "node_type": "concept",
+      "definition": "柜坊是唐代专营货币存放和借贷的机构，被视为我国最早的银行雏形。",
+      "scope": "属于中国古代商业信贷和金融组织；与近代银行在职能和制度环境上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d47b1f9d8c135d1a",
+      "canonical_name": "白银货币化",
+      "node_type": "concept",
+      "definition": "白银货币化指明后期美洲等地白银通过海外贸易大量流入中国并逐渐成为普遍使用货币的过程。它促进了长途和大额贸易发展，也有利于商业资本集聚。",
+      "scope": "主要适用于明清中国经济与全球贸易联系；指白银成为重要货币，不等同于全部货币都白银化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d9c180c1130bf4ba",
+      "canonical_name": "商品交易所",
+      "node_type": "institution",
+      "definition": "商品交易所是集中进行大宗商品交易的场所和组织，1531年安特卫普出现最早的商品交易所，此后阿姆斯特丹出现粮食交易所，伦敦办起综合交易所。",
+      "scope": "属于近代商业经营方式变化中的交易机构；与证券交易所的交易对象不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:da989d973af50f27",
+      "canonical_name": "重农抑商",
+      "node_type": "concept",
+      "definition": "重农抑商是中国古代以农业为本、以工商业为末并限制工商业发展的经济政策，清代仍奉行。",
+      "scope": "主要适用于战国以来封建国家的经济政策；与工商食官有联系，但侧重农商关系和国家对工商业的态度。",
+      "aliases": [
+        "重本抑末"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:db03cc15dda3f7a6",
+      "canonical_name": "朝贡贸易",
+      "node_type": "concept",
+      "definition": "朝贡贸易是中国古代对外贸易的重要方式之一，通过朝贡与赏赐完成交易，明清时期达到顶峰。",
+      "scope": "属于官方主导、政治外交色彩浓厚的对外贸易形式；与民间海外贸易和近代条约通商不同。",
+      "aliases": [
+        "贡赐贸易"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:defcec004901cf49",
+      "canonical_name": "贸易中心转移",
+      "node_type": "process",
+      "definition": "贸易中心转移指新航路开辟后欧洲国际贸易中心从地中海转移到大西洋沿岸，里斯本、塞维利亚、安特卫普、阿姆斯特丹、伦敦等先后成为国际贸易中心。",
+      "scope": "是近代商业贸易变化的表现之一，侧重世界贸易地理格局；亚洲同期也形成新的贸易中心。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e0f63fde3e77d9b2",
+      "canonical_name": "国际金融中心变迁",
+      "node_type": "process",
+      "definition": "国际金融中心变迁指近代以来国际金融中心从欧洲逐渐转移到美洲，由荷兰、英国转向美国，阿姆斯特丹、伦敦、纽约相继成为国际金融中心。",
+      "scope": "属于国际金融发展的时空演变；与贸易中心转移相关，但研究对象是金融中心。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e201005bc301cf85",
+      "canonical_name": "古代世界商业活动",
+      "node_type": "concept",
+      "definition": "古代世界商业活动指古埃及、古希腊、古罗马、拜占庭帝国和阿拉伯等地各具特色的商业贸易活动。古埃及对外贸易控制在国家手中，古希腊海外贸易活跃，古罗马海外贸易航线四通八达，拜占庭和阿拉伯商人从事中介贸易。",
+      "scope": "覆盖古代亚非欧主要文明区域，侧重国家控制、海外贸易和中介贸易；不包含近代世界市场。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:e2443757e7fe6224",
+      "canonical_name": "资本输出",
+      "node_type": "concept",
+      "definition": "资本输出是第二次工业革命后主要资本主义国家通过投资、贷款等方式控制落后国家经济命脉的经济扩张方式。",
+      "scope": "与商品输出、原材料掠夺和抢占市场投资场所有关；属于帝国主义阶段的经济扩张手段，不等同于一般对外投资。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e32fd7a7a6526636",
+      "canonical_name": "商业贸易",
+      "node_type": "concept",
+      "definition": "商业贸易是以社会分工、产品剩余和私有制为条件产生、通过交换满足所需的经济活动，起源于原始社会后期。商业贸易发展促进不同地区和国家的交流，丰富人们的物质生活和精神生活。",
+      "scope": "包括不同地区和国家之间的商品交换；与生产、分配、消费相区别。",
+      "aliases": [
+        "商贸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e41a0013983d0270",
+      "canonical_name": "斯大林计划经济体制",
+      "node_type": "concept",
+      "definition": "斯大林计划经济体制是斯大林时期逐渐建立的高度集中的计划经济体制，集中力量发展重工业。",
+      "scope": "主要适用于20世纪20年代末以来苏联的社会主义建设；与战时共产主义政策、新经济政策不同。",
+      "aliases": [
+        "斯大林模式",
+        "苏联斯大林模式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e9560126222a408a",
+      "canonical_name": "近代商业贸易的变化",
+      "node_type": "process",
+      "definition": "近代商业贸易的变化指新航路开辟及欧洲殖民扩张促进商业贸易发展，表现为贸易中心转移、商业经营方式变化、商品流通种类变化和世界贸易格局变化。",
+      "scope": "概括15世纪末以来至工业革命前后商业贸易转型；与古代商业贸易、当代电子商务有时代边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:ed1c46eb7bf3b34f",
+      "canonical_name": "国际货币基金组织",
+      "node_type": "concept",
+      "definition": "国际货币基金组织是1945年成立的国际金融机构，宗旨包括重建国际货币制度、维持汇率稳定和国际收支平衡、增强会员国信心，并向会员国发放短期贷款用于国际收支调整。",
+      "scope": "属于布雷顿森林体系的重要组成部分；主要关注国际货币金融稳定，与世界银行的职能不同。",
+      "aliases": [
+        "IMF"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:eeaee8fec7d2aa18",
+      "canonical_name": "世界市场扩展",
+      "node_type": "process",
+      "definition": "世界市场扩展指工业革命后资本主义国家为获取更广阔的世界市场和原料产地，通过建立殖民地和半殖民地等方式把更多地区纳入资本主义世界市场。",
+      "scope": "侧重工业革命后世界市场地理范围扩大；与世界市场形成、最终形成等阶段概念相关但不等同。",
+      "aliases": [
+        "资本主义世界市场扩展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f2ff14b0b1753b05",
+      "canonical_name": "商帮",
+      "node_type": "concept",
+      "definition": "商帮是明清时期以地域为中心、以血缘乡缘业缘为纽带、以会馆为活动场所的地域性商人群体。商帮活动地域和经营范围不断扩大，资本雄厚，并受儒家义利观影响。",
+      "scope": "主要适用于明清中国商业发展；与同业行会、个体商人不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f5585397cbbf9479",
+      "canonical_name": "20世纪90年代以来国际金融发展",
+      "node_type": "concept",
+      "definition": "20世纪90年代以来国际金融发展以资本流动全球化、金融市场一体化和金融机构全球扩张为主要趋势。非银行金融机构迅速发展，不同金融机构业务界限被打破，大型金融集团和跨国金融企业不断涌现。",
+      "scope": "侧重当代国际金融的发展趋势和全球金融风险；与近代国际金融中心变迁有联系但时间范围不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f569e91a7b619f4a",
+      "canonical_name": "近代中国商业经营形式的变化",
+      "node_type": "process",
+      "definition": "近代中国商业经营形式的变化指鸦片战争后新式商业经营形式被引入中国，出现近代银行、股份制企业、证券机构和大型百货公司。如1865年汇丰银行在香港开办，1897年中国通商银行创办，1900年香港成立先施百货公司。",
+      "scope": "主要适用于晚清至民国中国通商口岸和城市；与古代商帮、传统票号等经营形式相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:fa560a694e2bf8be",
+      "canonical_name": "证券交易所",
+      "node_type": "institution",
+      "definition": "证券交易所是集中进行股票、债券等有价证券交易的场所和组织。16世纪里昂、安特卫普已有证券交易所，17世纪后伦敦证券交易所成为国际证券交易中心。",
+      "scope": "属于近代商业经营方式变化中的金融机构；与商品交易所的交易对象不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:fd49e46afa40be2e",
+      "canonical_name": "中国古代商业发展的特点",
+      "node_type": "concept",
+      "definition": "中国古代商业发展的特点可从市场形式多样、城市商业发达、对外贸易发达、货币种类丰富、商人群体活跃但地位低下、商业信贷和契约发展等方面概括。",
+      "scope": "用于整体归纳中国古代商业；与近代商业贸易变化、世界市场等对象有时代和范围边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:0fb8c649b2aba79b",
+      "canonical_name": "中国古代的“城”和“市”",
+      "node_type": "concept",
+      "definition": "中国古代的城指用于军事攻防的建筑物或据点，具有民用和军用双重功效；市指市集，是人们进行商品贸易的地方。",
+      "scope": "用于辨析城与市的早期含义及城市功能演变；与今天的城市概念不完全相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含城和市两个相关概念，但对象整体是对二者含义的辨析。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1cc1c65eac2656cb",
+      "canonical_name": "中国古代城市",
+      "node_type": "concept",
+      "definition": "中国古代城市一般分为宫殿区、手工业区和商业区、居民区；商朝城市已初具规模，周朝营建城市形成制度并分三等。",
+      "scope": "侧重中国古代城市的空间布局和制度形态；与欧洲中世纪城市、近现代城市相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:212c237be68ef805",
+      "canonical_name": "中国古代与欧洲中世纪城市的差异",
+      "node_type": "concept",
+      "definition": "该对象比较欧洲中世纪城市与中国古代城市，涉及城市性质、起源职能、城乡关系、自治权以及经济基础、政治制度、思想文化等差异。欧洲中世纪城市是工商业者聚居地和市民共同体，中国古代城市主要是人口聚居地且未形成社会共同体。",
+      "scope": "属于中西城市比较；用于分析不同城市发展道路及其原因，不等同于单个城市史概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:21a21d0a8d7439fd",
+      "canonical_name": "城市化问题的应对措施",
+      "node_type": "concept",
+      "definition": "城市化问题的应对措施是针对城市化带来的环境、交通、住房等问题，采取加大科技投入、调整产业结构、加强宣传和法制建设、完善交通网络、改善居住环境等综合措施。",
+      "scope": "属于城市化进程中的治理对策；与城市化问题本身、城市化表现不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

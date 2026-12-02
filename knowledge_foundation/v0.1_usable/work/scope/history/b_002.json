@@ -1,0 +1,458 @@
+{
+  "subject": "历史",
+  "batch": 2,
+  "request_ids": [
+    "kfch2:历史:de3fe260076a6325",
+    "kfch2:历史:f47a6f82e386b97a",
+    "kfch2:历史:f68cd36a59ad1c7d",
+    "kfch2:历史:f7d18c5d4077f0ce",
+    "kfch2:历史:f845c5c7fdd85869",
+    "kfch2:历史:fa387033b9eaa7db",
+    "kfch2:历史:fbd3350196fe8e91",
+    "kfch:历史:0458878728aa1244",
+    "kfch:历史:0917a5c193cab64c",
+    "kfch:历史:0eb04e5e605025c3",
+    "kfch:历史:1080af77e8aec1fc",
+    "kfch:历史:11997fac05403d39",
+    "kfch:历史:11c97e4a2910122c",
+    "kfch:历史:16cf72fa68d01767",
+    "kfch:历史:1795337b579b9a6e",
+    "kfch:历史:1d9857725d7eadaa",
+    "kfch:历史:233bbaace4d36008",
+    "kfch:历史:2709704ecf6e0aa0",
+    "kfch:历史:2744610c6863ebfb",
+    "kfch:历史:2ed5676e2d49b8ec",
+    "kfch:历史:2eda57cbcc2a1ee3",
+    "kfch:历史:3187ee490308f609",
+    "kfch:历史:3859eda9208366bf",
+    "kfch:历史:3ae033da33db64a3",
+    "kfch:历史:3dddf691ae096554",
+    "kfch:历史:4e64dd99875bea42",
+    "kfch:历史:57278706a42fe2eb",
+    "kfch:历史:5944c236be01a064",
+    "kfch:历史:5ddba8cf6fae53a7",
+    "kfch:历史:606b2e97b6208453"
+  ],
+  "items": [
+    {
+      "id": "kfch2:历史:de3fe260076a6325",
+      "canonical_name": "中外朝制度",
+      "node_type": "institution",
+      "definition": "汉武帝设立直接听命于皇帝的中朝，与以丞相为首的外朝并存，从而加强皇权、削弱丞相权力。",
+      "scope": "适用于西汉武帝以后中央决策权力结构的调整；重点在皇帝近臣与丞相官僚系统之间的关系，不涵盖地方行政制度。",
+      "aliases": [
+        "中外朝制",
+        "中朝制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:f47a6f82e386b97a",
+      "canonical_name": "河姆渡文化",
+      "node_type": "concept",
+      "definition": "中国长江下游地区新石器时代文化，距今约7000至5000年，以栽培水稻和养蚕缫丝等为典型成就。",
+      "scope": "主要分布于今浙江东部及长江下游一带；用于说明早期稻作农业和南方史前文化，不等同于良渚文化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:f68cd36a59ad1c7d",
+      "canonical_name": "甲骨文",
+      "node_type": "concept",
+      "definition": "商代晚期刻写在龟甲和兽骨上的成熟文字，内容多为占卜记录，是研究商朝历史的重要一手资料。",
+      "scope": "主要出土于殷墟等商代遗址；可与金文等青铜器铭文相区别，不能泛指所有先秦文字。",
+      "aliases": [
+        "契文",
+        "殷墟文字",
+        "甲骨卜辞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:f7d18c5d4077f0ce",
+      "canonical_name": "七国之乱",
+      "node_type": "event",
+      "definition": "西汉景帝时期因削藩引发的吴、楚等七国诸侯王叛乱，约三个月内被中央政府平定。",
+      "scope": "发生于西汉景帝时期，核心是诸侯王势力与专制皇权的矛盾；不包含此后汉武帝推恩令等削藩措施。",
+      "aliases": [
+        "吴楚七国之乱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:f845c5c7fdd85869",
+      "canonical_name": "天人感应",
+      "node_type": "concept",
+      "definition": "董仲舒融合阴阳五行与儒家天命思想提出的学说，认为天象与人事相互感应，以此论证君权神授并警示君权受天制约。",
+      "scope": "主要适用于汉代董仲舒新儒学及君权合法性论证；与谶纬神学有联系但不能完全等同。",
+      "aliases": [
+        "天人感应说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:fa387033b9eaa7db",
+      "canonical_name": "郡国并行制",
+      "node_type": "institution",
+      "definition": "西汉初年在地方上同时实行郡县制和诸侯王分封制的行政制度，汉高祖分封大批诸侯王。",
+      "scope": "主要行于汉初至景帝、武帝削藩前后；重点指地方行政与封国并存，不等同于西周分封制。",
+      "aliases": [
+        "郡国并行",
+        "郡国制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:fbd3350196fe8e91",
+      "canonical_name": "良渚文化",
+      "node_type": "concept",
+      "definition": "中国长江下游地区新石器时代晚期文化，距今约5000年，以玉器、祭坛、神庙等遗存著称。",
+      "scope": "主要分布于太湖流域及长江下游；用于说明早期文明和复杂社会，不等同于河姆渡文化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:0458878728aa1244",
+      "canonical_name": "租调制",
+      "node_type": "concept",
+      "definition": "魏晋至隋唐时期按户征收粮食和绢帛等实物的赋税制度，北魏均田制下与受田农民承担的定额租调相结合。",
+      "scope": "以政府掌握大量无主荒地、实行均田等为重要条件；重点在赋税征收，不等同于唐代两税法。",
+      "aliases": [
+        "租调制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0917a5c193cab64c",
+      "canonical_name": "石窟艺术",
+      "node_type": "concept",
+      "definition": "伴随佛教传播而兴盛的宗教美术形式，以开凿石窟、雕造佛像和绘制壁画为主要表现，魏晋至隋唐时期代表有云冈石窟、龙门石窟和莫高窟。",
+      "scope": "主要适用于魏晋至隋唐佛教艺术遗存；龙门石窟等具体石窟可作为实例，但不把石窟艺术等同于佛教全部艺术。",
+      "aliases": [
+        "石窟寺艺术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:0eb04e5e605025c3",
+      "canonical_name": "唐朝灭亡",
+      "node_type": "concept",
+      "definition": "907年朱温废唐称帝、改国号为梁，史称后梁，唐朝至此灭亡。",
+      "scope": "标志唐朝结束和五代十国开端；只指唐王朝终结，不涵盖此前黄巢起义等全部唐末过程。",
+      "aliases": [
+        "唐亡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1080af77e8aec1fc",
+      "canonical_name": "三教合归儒",
+      "node_type": "concept",
+      "definition": "隋朝在思想文化上以儒学为主，调和并吸收佛教、道教理论的政策与趋势。",
+      "scope": "主要适用于隋朝思想政策；与唐朝三教并行、韩愈复兴儒学相区别。",
+      "aliases": [
+        "三教归儒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:11997fac05403d39",
+      "canonical_name": "隋朝",
+      "node_type": "concept",
+      "definition": "581年杨坚代周称帝建立的王朝，定都长安，589年灭陈结束南北长期分裂，618年隋炀帝在江都被杀后灭亡。",
+      "scope": "时间范围为581年至618年；重点包括统一、仓库、洛阳城和大运河等建设，与唐朝相区分。",
+      "aliases": [
+        "隋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:11c97e4a2910122c",
+      "canonical_name": "僧一行子午线测量",
+      "node_type": "concept",
+      "definition": "唐朝天文学家僧一行主持的天文测量成果，测算出地球子午线长度。",
+      "scope": "属于唐代天文学成就；只指子午线测量，不涵盖僧一行其他历法工作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:16cf72fa68d01767",
+      "canonical_name": "科举制",
+      "node_type": "concept",
+      "definition": "隋朝形成的通过分科考试选拔官员的制度，隋炀帝始建进士科，唐代进一步完善并扩大取士。",
+      "scope": "适用于隋唐至清末的选官制度；与九品中正制、察举制相区别，重点在考试选官。",
+      "aliases": [
+        "科举制度",
+        "科举"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1795337b579b9a6e",
+      "canonical_name": "安史之乱",
+      "node_type": "concept",
+      "definition": "755年安禄山在范阳起兵、与史思明发动的叛乱，历时八年被唐平定，是唐朝由盛转衰的转折点。",
+      "scope": "时间范围为755年至763年前后；原因包括外重内轻和朝政腐败，后果涉及中央集权削弱与边防空虚。",
+      "aliases": [
+        "安史叛乱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1d9857725d7eadaa",
+      "canonical_name": "察举制",
+      "node_type": "concept",
+      "definition": "两汉时期由地方长官考察并推荐人才、经中央任用的一种选官制度。",
+      "scope": "主要行于两汉；汉末乡里清议失去社会基础后逐渐被九品中正制取代，不等同于科举考试。",
+      "aliases": [
+        "察举制度",
+        "察举"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:233bbaace4d36008",
+      "canonical_name": "《千金方》",
+      "node_type": "concept",
+      "definition": "唐代孙思邈编著的医学著作，总结临床与药物经验，是古代重要医方书。",
+      "scope": "属于唐代医药学成就；作者为孙思邈，不等同于《唐本草》等其他医书。",
+      "aliases": [
+        "千金方"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:2709704ecf6e0aa0",
+      "canonical_name": "唐诗",
+      "node_type": "concept",
+      "definition": "唐代诗歌创作的总称，唐朝诗歌进入黄金时代，李白、杜甫分别被誉为诗仙和诗圣。",
+      "scope": "适用于唐代诗歌成就与代表作家；不涵盖唐代散文、传奇等其他文学形式。",
+      "aliases": [
+        "唐代诗歌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:2744610c6863ebfb",
+      "canonical_name": "魏晋南北朝文化繁荣",
+      "node_type": "concept",
+      "definition": "魏晋南北朝时期文化在多民族交融、江南开发和外来文化传播等条件下呈现活跃繁荣的局面。",
+      "scope": "时间范围为魏晋南北朝；特点包括分裂割据烙印、民族交融、思想活跃和科技突出，不等同于隋唐文化。",
+      "aliases": [
+        "魏晋南北朝文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:2ed5676e2d49b8ec",
+      "canonical_name": "韩愈复兴儒学",
+      "node_type": "concept",
+      "definition": "唐代韩愈以儒家天命论和封建纲常反对佛教观点，主张巩固儒学主流思想地位的思想活动。",
+      "scope": "主要适用于唐代儒学复兴思潮；与隋朝三教合归儒、唐朝三教并行相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2eda57cbcc2a1ee3",
+      "canonical_name": "祖冲之圆周率",
+      "node_type": "concept",
+      "definition": "南朝祖冲之精确计算圆周率介于3.1415926和3.1415927之间的数学成就。",
+      "scope": "属于南朝数学史；只指圆周率计算成果，不涵盖祖冲之其他天文历法贡献。",
+      "aliases": [
+        "祖率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:3187ee490308f609",
+      "canonical_name": "五代十国",
+      "node_type": "concept",
+      "definition": "唐朝灭亡后约50多年间，黄河流域相继出现后梁、后唐、后晋、后汉、后周五个短命王朝，南方及北汉等地出现多个割据政权，合称五代十国。",
+      "scope": "时间约为907年至979年；北方战乱较多、南方相对稳定，统一仍是趋势，不等同于唐朝藩镇割据本身。",
+      "aliases": [
+        "五代十国时期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:3859eda9208366bf",
+      "canonical_name": "儒学、道教与佛教的发展",
+      "node_type": "concept",
+      "definition": "汉朝至唐朝儒学、道教和佛教在中国传播、演变并相互吸收的思想文化发展过程。",
+      "scope": "涵盖汉朝儒学正统地位确立、道教兴起、佛教传入，以及魏晋南北朝至隋唐三教关系变化；是综合主题，不等同于单一宗教史。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖儒学、道教、佛教三条发展线索，可按三者分别拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:3ae033da33db64a3",
+      "canonical_name": "开元盛世",
+      "node_type": "concept",
+      "definition": "唐玄宗统治前期通过选贤任能、改革吏治、发展生产、大兴文治和改革兵制，使唐朝进入全盛的局面。",
+      "scope": "主要适用于唐玄宗开元年间；与贞观之治相区别，标志唐朝国力和社会繁荣的高峰。",
+      "aliases": [
+        "开元之治"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:3dddf691ae096554",
+      "canonical_name": "三省六部制",
+      "node_type": "concept",
+      "definition": "隋文帝时正式确立的中央官制，中书省草拟诏令、门下省审核、尚书省执行并下设六部，三省分工明确又相互制约。",
+      "scope": "适用于隋唐中央决策与行政体制；与汉武帝中外朝制度相区别，重点在宰相机构的分工制约。",
+      "aliases": [
+        "三省六部",
+        "三省六部制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:4e64dd99875bea42",
+      "canonical_name": "九品中正制",
+      "node_type": "concept",
+      "definition": "曹魏创立的选官制度，由中央委任中正官评定人才等级，朝廷据此授官，西晋时逐渐主要看重家世。",
+      "scope": "主要行于魏晋南北朝；士族没落后难以继续，后被科举制取代，不等同于察举制。",
+      "aliases": [
+        "九品中正制度",
+        "九品官人法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:57278706a42fe2eb",
+      "canonical_name": "三教并行",
+      "node_type": "concept",
+      "definition": "唐朝实行儒学、道教、佛教并行发展的思想政策，其中道教最受尊崇，佛教在武则天时得到很大发展。",
+      "scope": "主要适用于唐朝思想文化政策；与隋朝三教合归儒、韩愈复兴儒学相区别。",
+      "aliases": [
+        "三教并行政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:5944c236be01a064",
+      "canonical_name": "裴秀《禹贡地域图》",
+      "node_type": "concept",
+      "definition": "西晋裴秀绘制的历史地理地图，并在制图实践中提出绘制地图的方法。",
+      "scope": "属于西晋地图学成就；重点为《禹贡地域图》及制图方法，不涵盖裴秀全部政治活动。",
+      "aliases": [
+        "禹贡地域图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5ddba8cf6fae53a7",
+      "canonical_name": "唐朝民族交融",
+      "node_type": "concept",
+      "definition": "唐朝通过与突厥、回纥、吐蕃、靺鞨等民族政权和战、册封、和亲、会盟及设置都护府等方式，促进各民族交往交流交融的历史过程。",
+      "scope": "适用于唐朝边疆民族关系与边疆开发；涉及西北、北方、西南、东北等方向，不等同于唐朝全部对外关系。",
+      "aliases": [
+        "唐代民族交融"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:606b2e97b6208453",
+      "canonical_name": "《齐民要术》",
+      "node_type": "concept",
+      "definition": "北朝贾思勰所著的农书，总结6世纪以前黄河中下游农业生产经验，是中国现存最早完整农书。",
+      "scope": "属于北朝农业科技成就；重点在黄河中下游生产经验，被誉为中国古代农业百科全书。",
+      "aliases": [
+        "齐民要术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

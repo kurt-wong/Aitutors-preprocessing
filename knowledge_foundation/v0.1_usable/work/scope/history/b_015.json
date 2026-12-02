@@ -1,0 +1,431 @@
+{
+  "subject": "历史",
+  "batch": 15,
+  "request_ids": [
+    "kfch:历史:3e6c7b48a53687d7",
+    "kfch:历史:46e97b36331df99c",
+    "kfch:历史:596481151ce755ec",
+    "kfch:历史:5d76da4daed6c6c8",
+    "kfch:历史:73fb73f623ef13b1",
+    "kfch:历史:7afaf1822c5a2252",
+    "kfch:历史:83791fc33cb3774f",
+    "kfch:历史:8529ec424cb2d74d",
+    "kfch:历史:97ce936d14af8747",
+    "kfch:历史:9954ce3d696f0878",
+    "kfch:历史:af8e567ef686e82a",
+    "kfch:历史:be95d62c190754b0",
+    "kfch:历史:c274c55ba13dfd70",
+    "kfch:历史:c7506d18d2db57ba",
+    "kfch:历史:ca16140a8a12d23d",
+    "kfch:历史:d0780bbe78742c98",
+    "kfch:历史:d23b47b2b219cd0d",
+    "kfch:历史:e5a1e0c79e2e22eb",
+    "kfch:历史:f32a6a186b7d9a9f",
+    "kfch:历史:fcc55d5f5cf9069c",
+    "kfch:历史:fdddba8253d204ee",
+    "kfch:历史:0126b5217286b091",
+    "kfch:历史:02c1f04d1cdee081",
+    "kfch:历史:119367f126834706",
+    "kfch:历史:177a21f6cd0a30a9",
+    "kfch:历史:1a72ce1633cff86b",
+    "kfch:历史:1a96a012354606a6",
+    "kfch:历史:1c8d5ad78d3888e5",
+    "kfch:历史:2740d0d56119e46c",
+    "kfch:历史:2c1492bfc96d67df"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:3e6c7b48a53687d7",
+      "canonical_name": "全球治理观",
+      "node_type": "concept",
+      "definition": "全球治理观是主张以共商共建共享方式改革和建设全球治理体系、通过多边机制应对全球性问题的理念。",
+      "scope": "适用于分析中国参与全球治理体系改革、践行真正多边主义和维护以联合国为核心的国际体系等议题；不等同于具体外交政策或某一国际组织。",
+      "aliases": [
+        "共商共建共享的全球治理观"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:46e97b36331df99c",
+      "canonical_name": "中共十九大",
+      "node_type": "concept",
+      "definition": "中共十九大是2017年10月召开的中国共产党第十九次全国代表大会，作出中国特色社会主义进入新时代的重大判断，并将习近平新时代中国特色社会主义思想确立为党的指导思想。",
+      "scope": "用于理解新时代起点、党的指导思想确立和决胜全面建成小康社会等历史节点；与中共二十大区分。",
+      "aliases": [
+        "中国共产党第十九次全国代表大会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:596481151ce755ec",
+      "canonical_name": "“爱国者治港”原则",
+      "node_type": "concept",
+      "definition": "“爱国者治港”原则是“港人治港”的前提、条件和要求，指香港特别行政区治理者必须由爱国者担任。",
+      "scope": "适用于理解“一国两制”下香港治理的政治原则和香港国安法实施后的香港局势转折；不等于“港人治港”全部内容。",
+      "aliases": [
+        "爱国者治港"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5d76da4daed6c6c8",
+      "canonical_name": "中共二十大",
+      "node_type": "event",
+      "definition": "中共二十大是2022年10月召开的中国共产党第二十次全国代表大会，习近平作报告，明确大会主题、新时代三件大事和新时代新征程中国共产党的中心任务。",
+      "scope": "用于把握全面建设社会主义现代化国家新征程的起点和二十届中央领导机构产生等；与中共十九大区分。",
+      "aliases": [
+        "中国共产党第二十次全国代表大会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:73fb73f623ef13b1",
+      "canonical_name": "《中华人民共和国香港特别行政区维护国家安全法》",
+      "node_type": "concept",
+      "definition": "《中华人民共和国香港特别行政区维护国家安全法》是2020年6月十三届全国人大常委会第二十次会议通过、列入香港基本法附件三并由香港特别行政区公布实施的法律，对香港维护国家安全制度机制作出具体安排。",
+      "scope": "适用于分析香港维护国家安全的制度机制和香港局势由乱到治；不等同于香港基本法本身。",
+      "aliases": [
+        "香港国安法",
+        "香港特别行政区维护国家安全法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:7afaf1822c5a2252",
+      "canonical_name": "综合国力显著提升",
+      "node_type": "concept",
+      "definition": "综合国力显著提升是新时代我国经济实力、科技实力、人民生活、国防和军队建设等方面取得历史性进展的概括。",
+      "scope": "用于说明新时代发展成就和“两大奇迹”的物质基础；不宜等同于单一经济指标增长。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:83791fc33cb3774f",
+      "canonical_name": "人类命运共同体",
+      "node_type": "concept",
+      "definition": "人类命运共同体是习近平2013年在莫斯科国际关系学院首次提出、2015年在联合国大会全面阐述的全球治理与国际关系理念，主张构建以合作共赢为核心的新型国际关系。",
+      "scope": "适用于分析中国外交理念、全球治理主张和联合国文件中的相关表述；与“一带一路”等具体合作平台区分。",
+      "aliases": [
+        "命运共同体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:8529ec424cb2d74d",
+      "canonical_name": "中华民族伟大复兴的中国梦",
+      "node_type": "concept",
+      "definition": "中华民族伟大复兴的中国梦是习近平提出的重要理念，本质是实现国家富强、民族振兴、人民幸福，必须走中国道路、弘扬中国精神、凝聚中国力量。",
+      "scope": "用于理解新时代奋斗目标、中国道路与民族精神等；与作为历史进程表述的中华民族伟大复兴相关但不完全等同。",
+      "aliases": [
+        "中国梦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:97ce936d14af8747",
+      "canonical_name": "中美经贸摩擦",
+      "node_type": "event",
+      "definition": "中美经贸摩擦是美国单方面执意挑起、国际上保护主义抬头和单边霸凌逆流背景下发生的中美经贸争端，中国采取反制措施捍卫自身合法利益、自由贸易和多边体制。",
+      "scope": "适用于分析新时代中国外部环境与外交经济应对；不等同于全部中美关系。",
+      "aliases": [
+        "中美贸易摩擦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:9954ce3d696f0878",
+      "canonical_name": "全面建成小康社会",
+      "node_type": "event",
+      "definition": "全面建成小康社会是我国实现第一个百年奋斗目标的标志性成就，强调在发展水平达到小康基础上实现发展的平衡性、协调性和可持续性。",
+      "scope": "用于理解第一个百年奋斗目标完成和脱贫攻坚底线任务；与第二个百年奋斗目标区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:af8e567ef686e82a",
+      "canonical_name": "精准扶贫",
+      "node_type": "concept",
+      "definition": "精准扶贫是针对粗放扶贫而言，对扶贫对象实施精确识别、精确帮扶、精确管理的治贫方式，2013年由习近平提出。",
+      "scope": "适用于分析新时代扶贫工作的精髓和脱贫攻坚战的方法论；不等同于脱贫攻坚战全部过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:be95d62c190754b0",
+      "canonical_name": "习近平新时代中国特色社会主义思想",
+      "node_type": "principle",
+      "definition": "习近平新时代中国特色社会主义思想是中共十九大确立的党的指导思想，围绕新时代坚持和发展中国特色社会主义等重大时代课题提出原创性治国理政新理念新思想新战略。",
+      "scope": "适用于理解新时代党的指导思想和马克思主义中国化时代化新飞跃；不等同于中国特色社会主义理论体系全部内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:c274c55ba13dfd70",
+      "canonical_name": "中国特色大国外交",
+      "node_type": "institution",
+      "definition": "中国特色大国外交是2014年11月习近平在中央外事工作会议上明确提出的战略思想，主张中国坚定奉行独立自主的和平外交政策、走和平发展道路并推动构建人类命运共同体。",
+      "scope": "适用于分析新时代中国外交战略布局和对外关系；与具体外交事件如中美经贸摩擦区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c7506d18d2db57ba",
+      "canonical_name": "新冠疫情应对",
+      "node_type": "event",
+      "definition": "新冠疫情应对是2020年初新冠疫情暴发后，党中央坚持人民至上、生命至上，科学精准防控、因时因势优化调整措施并统筹疫情防控和经济社会发展的事件过程。",
+      "scope": "适用于分析重大突发公共卫生事件应对和伟大抗疫精神；不等同于一般医疗卫生体系建设。",
+      "aliases": [
+        "新冠疫情防控"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:ca16140a8a12d23d",
+      "canonical_name": "“一带一路”",
+      "node_type": "concept",
+      "definition": "“一带一路”是中国与参与国分享发展经验和资源、实现经济现代化和改善人民生活的国际合作平台，包括丝绸之路经济带和21世纪海上丝绸之路。",
+      "scope": "适用于分析新时代中国对外开放、国际合作和世界经济增长新动力；不等同于古代丝绸之路。",
+      "aliases": [
+        "丝绸之路经济带和21世纪海上丝绸之路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:d0780bbe78742c98",
+      "canonical_name": "脱贫攻坚战",
+      "node_type": "event",
+      "definition": "脱贫攻坚战是全面建成小康社会的底线任务，2013年提出精准扶贫，2020年最后九个贫困县退出，2021年2月宣告全面胜利。",
+      "scope": "适用于理解新时代消除绝对贫困、共同富裕进程和脱贫攻坚精神；与精准扶贫方法区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:d23b47b2b219cd0d",
+      "canonical_name": "共同富裕",
+      "node_type": "concept",
+      "definition": "共同富裕是中国特色社会主义的本质要求，也是长期历史过程，强调在现代化建设中维护和促进社会公平正义、防止两极分化。",
+      "scope": "适用于分析中国式现代化特征和新时代民生目标；不等同于同步富裕或平均主义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:e5a1e0c79e2e22eb",
+      "canonical_name": "中国式现代化",
+      "node_type": "concept",
+      "definition": "中国式现代化是中国共产党领导的社会主义现代化，既有各国现代化共同特征，更有基于国情的中国特色，是人口规模巨大、全体人民共同富裕、物质文明和精神文明相协调、人与自然和谐共生、走和平发展道路的现代化。",
+      "scope": "适用于分析新时代现代化道路及其与西方现代化老路的区别；不等同于一般现代化理论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:f32a6a186b7d9a9f",
+      "canonical_name": "中华民族伟大复兴",
+      "node_type": "concept",
+      "definition": "中华民族伟大复兴是新时代党和国家事业发展、中国式现代化和祖国统一等所指向的历史目标，原文称其进入不可逆转的历史进程。",
+      "scope": "适用于理解新时代奋斗目标的宏观表述；与“中华民族伟大复兴的中国梦”这一理念表述相关但不完全等同。",
+      "aliases": [
+        "民族复兴"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:fcc55d5f5cf9069c",
+      "canonical_name": "中国特色社会主义",
+      "node_type": "concept",
+      "definition": "中国特色社会主义是科学社会主义基本原理与当代中国具体实际相结合的产物，包括中国特色社会主义道路、理论体系、制度和文化。",
+      "scope": "适用于理解改革开放以来党的全部理论和实践的主题；不等同于习近平新时代中国特色社会主义思想这一指导思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:fdddba8253d204ee",
+      "canonical_name": "两个百年奋斗目标",
+      "node_type": "concept",
+      "definition": "两个百年奋斗目标指到建党一百年时全面建成小康社会、到新中国成立一百年时全面建成社会主义现代化强国的奋斗目标。",
+      "scope": "适用于分析我国现代化战略安排和第一个百年奋斗目标完成后的新征程；与具体“全面建成小康社会”事件区分。",
+      "aliases": [
+        "两个一百年奋斗目标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:0126b5217286b091",
+      "canonical_name": "《汉谟拉比法典》",
+      "node_type": "concept",
+      "definition": "《汉谟拉比法典》是古巴比伦王国颁布的成文法典，宣扬君权神授、维护奴隶主利益，是世界上现存最早的较为完整的成文法典。",
+      "scope": "适用于研究古代两河流域法律制度、社会结构和早期文明；不等同于其他古代成文法典。",
+      "aliases": [
+        "汉谟拉比法典"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:02c1f04d1cdee081",
+      "canonical_name": "古代文明的扩展",
+      "node_type": "concept",
+      "definition": "古代文明的扩展是古代农耕文明和海洋文明通过殖民、武力扩张、商贸往来等方式扩大活动范围与影响的历史过程。",
+      "scope": "适用于比较古代文明扩展的可能性、方式、范围和特点；包含海洋文明扩展等具体类型，不等同于某一帝国扩张。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:119367f126834706",
+      "canonical_name": "海洋文明的扩展",
+      "node_type": "concept",
+      "definition": "海洋文明的扩展是古希腊人凭借组织能力、航海技术和武器向地中海、黑海周边殖民并建立众多城邦国家的历史过程。",
+      "scope": "适用于分析古希腊殖民扩张的沿海点状分布、母邦与殖民城邦关系平等和未形成统一帝国等特点；是古代文明扩展的一种类型。",
+      "aliases": [
+        "古希腊人的殖民扩张"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:177a21f6cd0a30a9",
+      "canonical_name": "波斯帝国、亚历山大帝国、罗马帝国的共同特点",
+      "node_type": "concept",
+      "definition": "该对象概括波斯帝国、亚历山大帝国和罗马帝国的共同特点，即依靠武力扩张建立地跨欧亚非三洲的帝国，实行君主专制和行省制度，依靠官僚体系和军队等维护统治。",
+      "scope": "适用于比较古代帝国统治方式；不是单指其中任一帝国。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:1a72ce1633cff86b",
+      "canonical_name": "公民大会",
+      "node_type": "institution",
+      "definition": "公民大会是雅典国家的最高权力机关，公民出席并直接决定城邦大政方针。",
+      "scope": "适用于分析雅典直接民主制度；与平民政体等政体分类概念区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1a96a012354606a6",
+      "canonical_name": "丝绸之路",
+      "node_type": "concept",
+      "definition": "丝绸之路是古代贯通亚、欧、北非的重要贸易通道，汉朝与罗马帝国通过它进行间接经贸和文化交流。",
+      "scope": "适用于研究古代东西方物质文化交流；不等同于“一带一路”倡议。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1c8d5ad78d3888e5",
+      "canonical_name": "平民政体",
+      "node_type": "concept",
+      "definition": "平民政体指贫穷而又占多数的自由人执掌政权的政体形式。",
+      "scope": "适用于古希腊城邦政体分类分析；与公民大会等具体政治机构区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:2740d0d56119e46c",
+      "canonical_name": "人类文明的产生",
+      "node_type": "process",
+      "definition": "人类文明的产生是以农业和畜牧业产生为前提，经历社会分工、私有制与阶级、国家形成和文字出现等历程的历史过程。",
+      "scope": "适用于分析早期文明起源的标志和条件；不等同于某一具体古代文明。",
+      "aliases": [
+        "人类文明起源"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:2c1492bfc96d67df",
+      "canonical_name": "亚历山大帝国",
+      "node_type": "concept",
+      "definition": "亚历山大帝国是公元前4世纪晚期亚历山大灭亡波斯后建立的地跨欧亚非三大洲帝国，中央宣布君权神授并集权，地方实行行省制，推广希腊文化。",
+      "scope": "适用于分析亚历山大东征、希腊化时代和古代帝国统治；与波斯帝国、罗马帝国区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

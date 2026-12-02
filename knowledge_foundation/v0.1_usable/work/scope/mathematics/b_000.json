@@ -1,0 +1,428 @@
+{
+  "subject": "数学",
+  "batch": 0,
+  "request_ids": [
+    "kfch2:数学:3799b9e6f0848c56",
+    "kfch2:数学:429d1becf035cf43",
+    "kfch2:数学:45e83a0194300a13",
+    "kfch2:数学:494f568e538b75ad",
+    "kfch2:数学:55b50f811fc77294",
+    "kfch2:数学:6d4ffd5e861ea2d0",
+    "kfch2:数学:736f8b27b7611da9",
+    "kfch2:数学:78b24f8a35e754f0",
+    "kfch2:数学:8d10b4ad7d76e451",
+    "kfch2:数学:a52d2a75fb45f552",
+    "kfch2:数学:bd8ca97335fe8c7b",
+    "kfch2:数学:c1817a870b7832b8",
+    "kfch2:数学:cc40f5e551e9cae7",
+    "kfch2:数学:d6d916cc74cce90d",
+    "kfch2:数学:d807cde609ae5274",
+    "kfch2:数学:e7130189792e247e",
+    "kfch2:数学:f4517ba4e9495a4a",
+    "kfch2:数学:029ef333b4235805",
+    "kfch2:数学:0800891e313f6103",
+    "kfch2:数学:0cb625dc96cc7bd4",
+    "kfch2:数学:3b6ede079813fbf0",
+    "kfch2:数学:3d93bd08ce662459",
+    "kfch2:数学:46cbef68ac230536",
+    "kfch2:数学:795f060c5b222be8",
+    "kfch2:数学:7d62e096628b0441",
+    "kfch2:数学:8573ea81bc3868af",
+    "kfch2:数学:8bebd93466ff5080",
+    "kfch2:数学:a246055d56981ef9",
+    "kfch2:数学:abcf77db9797dd5b",
+    "kfch2:数学:b981046954b9a07e"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:3799b9e6f0848c56",
+      "canonical_name": "已知量词命题真假求参数",
+      "node_type": "method",
+      "definition": "在含参数的全称量词或存在量词命题中，依据命题真假确定参数取值范围的方法，常把恒成立转化为函数最值、把有解转化为方程或不等式有解。",
+      "scope": "适用于含量词且参数出现在命题内部的真假判断与求参问题；需区分全称命题恒成立与存在命题有解，并与单纯解不等式区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:429d1becf035cf43",
+      "canonical_name": "常用数集",
+      "node_type": "concept",
+      "definition": "数学中约定俗成的几类数集及其符号，包括自然数集N、正整数集N*或N+、整数集Z、有理数集Q、实数集R。",
+      "scope": "用于集合表示和数集归属判断，是集合语言的基础记号；不包含复数集等未列出的数集。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:45e83a0194300a13",
+      "canonical_name": "列举法",
+      "node_type": "method",
+      "definition": "把集合的所有元素按一定顺序一一列举出来，并用花括号括起来表示集合的方法。",
+      "scope": "适用于元素个数较少或可明确逐一列出的集合；元素多、无限且具共同特征时通常改用描述法。",
+      "aliases": [
+        "枚举法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:494f568e538b75ad",
+      "canonical_name": "全称量词命题的否定",
+      "node_type": "language_rule",
+      "definition": "对形如∀x∈M,p(x)的全称量词命题，其否定为∃x∈M,¬p(x)。",
+      "scope": "只改变量词和结论，不改变范围M；否定后成为存在量词命题，适用于含全称量词的命题否定。",
+      "aliases": [
+        "全称命题的否定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:55b50f811fc77294",
+      "canonical_name": "有限集与无限集",
+      "node_type": "concept",
+      "definition": "按集合中元素个数是否有限，把集合分为有限集和无限集；元素个数有限的集合是有限集，否则是无限集。",
+      "scope": "用于集合分类，只讨论元素个数属性；有限集可列举或不可列举，无限集元素个数无限。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列包含有限集和无限集两个概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:6d4ffd5e861ea2d0",
+      "canonical_name": "必要不充分条件",
+      "node_type": "concept",
+      "definition": "若p不能推出q，而q能推出p，则称p是q的必要不充分条件。",
+      "scope": "用于描述两个命题之间的条件关系，强调q⇒p且p⇏q；与充分不必要条件方向相反。",
+      "aliases": [
+        "必要非充分条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:736f8b27b7611da9",
+      "canonical_name": "由集合间关系求参数",
+      "node_type": "method",
+      "definition": "根据集合的包含或相等关系，通过列方程、不等式或数轴分析确定参数取值的方法。",
+      "scope": "适用于含参数的有限集或不等式表示的集合；需注意空集情形和端点是否可取，有限集还需检验元素互异性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:78b24f8a35e754f0",
+      "canonical_name": "有限集合子集个数公式",
+      "node_type": "formula",
+      "definition": "含n个元素的有限集合，其子集个数为2^n，真子集和非空子集个数为2^n−1，非空真子集个数为2^n−2。",
+      "scope": "仅适用于元素个数确定的有限集合；n为非负整数，空集情形需按公式单独理解。",
+      "aliases": [
+        "子集个数公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:8d10b4ad7d76e451",
+      "canonical_name": "命题的否定",
+      "node_type": "concept",
+      "definition": "对一个命题进行否定得到的新命题，记作¬p，它与原命题的真假相反。",
+      "scope": "适用于任意命题的否定；具体含量词命题时需同时否定量词和结论，不能只否定结论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:a52d2a75fb45f552",
+      "canonical_name": "补集思想的应用",
+      "node_type": "method",
+      "definition": "在正面求解复杂或情况较多时，先求其反面情形对应的参数范围，再取该范围在全集中的补集的方法。",
+      "scope": "适用于正难则反的参数范围或集合问题；使用前须明确全集和反面条件，且补集运算要与原问题范围一致。",
+      "aliases": [
+        "正难则反"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:bd8ca97335fe8c7b",
+      "canonical_name": "集合运算中的新定义问题",
+      "node_type": "method",
+      "definition": "在题目给出新集合运算或新关系定义时，先理解定义并转化为交、并、补等基本集合运算求解的问题类型。",
+      "scope": "适用于以新定义包装的集合运算题；关键在准确落实定义，而不是直接套用常见运算律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:c1817a870b7832b8",
+      "canonical_name": "描述法",
+      "node_type": "method",
+      "definition": "用集合中元素的共同特征来表示集合的方法，基本形式为{x∈A|P(x)}。",
+      "scope": "适用于元素较多、无限或需用条件刻画的集合；须写清代表元素及其满足的条件，避免与列举法混用。",
+      "aliases": [
+        "特征性质描述法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:cc40f5e551e9cae7",
+      "canonical_name": "充分不必要条件",
+      "node_type": "concept",
+      "definition": "若p能推出q，而q不能推出p，则称p是q的充分不必要条件。",
+      "scope": "用于描述两个命题之间的条件关系，强调p⇒q且q⇏p；与必要不充分条件方向相反。",
+      "aliases": [
+        "充分非必要条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:d6d916cc74cce90d",
+      "canonical_name": "判断充分条件与必要条件的方法",
+      "node_type": "method",
+      "definition": "判断p与q条件关系的方法，包括由p⇒q、q⇒p判断的定义法，利用集合包含关系判断的集合法，以及借助推出关系传递的判断。",
+      "scope": "适用于充分条件、必要条件和充要条件的判定；使用集合法时需先正确写出两个命题对应的集合。",
+      "aliases": [
+        "充分必要条件的判断方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:d807cde609ae5274",
+      "canonical_name": "集合中元素特性的应用",
+      "node_type": "method",
+      "definition": "利用集合元素的确定性、互异性和无序性解决含参数集合问题的方法。",
+      "scope": "适用于由元素与集合关系或集合相等求参数；求出参数后必须用互异性检验，涉及分类时利用无序性讨论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:e7130189792e247e",
+      "canonical_name": "充分必要条件的传递性",
+      "node_type": "property",
+      "definition": "充分条件、必要条件和充要条件关系具有传递性，例如p⇒q且q⇒s时可得p⇒s。",
+      "scope": "用于由多个推出关系链式判断条件关系；传递方向必须一致，不能把必要关系反向传递。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:f4517ba4e9495a4a",
+      "canonical_name": "存在量词命题的否定",
+      "node_type": "language_rule",
+      "definition": "对形如∃x∈M,p(x)的存在量词命题，其否定为∀x∈M,¬p(x)。",
+      "scope": "只改变量词和结论，不改变范围M；否定后成为全称量词命题，适用于含存在量词的命题否定。",
+      "aliases": [
+        "特称命题的否定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:029ef333b4235805",
+      "canonical_name": "一元二次不等式的解法",
+      "node_type": "method",
+      "definition": "求解不含参数的一元二次不等式的程序性方法，通常化为标准形式后借助判别式、求根、图象和解集步骤完成。",
+      "scope": "适用于二次项系数不为零且不含参数的一元二次不等式；含参数时需另行分类讨论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:0800891e313f6103",
+      "canonical_name": "作差比较法",
+      "node_type": "method",
+      "definition": "比较两个实数或代数式大小的常用方法，通过作差、变形、判断差的符号并下结论。",
+      "scope": "适用于两式大小比较；变形方向应便于判断符号，作商比较法适用于同号情形。",
+      "aliases": [
+        "作差法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:0cb625dc96cc7bd4",
+      "canonical_name": "二次函数的零点",
+      "node_type": "concept",
+      "definition": "使二次函数y=ax²+bx+c（a≠0）的值为0的实数x，称为该二次函数的零点。",
+      "scope": "零点本质是方程ax²+bx+c=0的实数根，也是图象与x轴交点的横坐标；与函数值非零的点相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:3b6ede079813fbf0",
+      "canonical_name": "利用基本不等式求最值",
+      "node_type": "method",
+      "definition": "通过加项、拆项、乘除系数、换元、平方等技巧构造定值，再运用基本不等式求代数式最值的方法。",
+      "scope": "适用于正数条件下的和积转化最值问题；必须检验一正、二定、三相等，连用不等式时取等条件要一致。",
+      "aliases": [
+        "基本不等式求最值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:3d93bd08ce662459",
+      "canonical_name": "不等式",
+      "node_type": "concept",
+      "definition": "用不等号连接两个数或代数式、表示不等关系的式子，常见符号有>、<、≥、≤、≠。",
+      "scope": "研究数与式之间的大小关系；不含不等号的式子不是不等式，方程研究相等关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:46cbef68ac230536",
+      "canonical_name": "作商比较法",
+      "node_type": "method",
+      "definition": "比较两个同号实数或代数式大小的方法，通过作商、变形、判断商与1的大小关系并下结论。",
+      "scope": "适用于两式同号且分母不为零的大小比较；异号或正负不明时不宜直接使用。",
+      "aliases": [
+        "作商法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:795f060c5b222be8",
+      "canonical_name": "一元二次不等式",
+      "node_type": "concept",
+      "definition": "只含一个未知数且未知数最高次数为2的不等式，一般形式为ax²+bx+c>0或ax²+bx+c<0（a≠0）。",
+      "scope": "研究二次不等式解集；最高次数必须为2且二次项系数不为零，一次或分式不等式不属于此对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:7d62e096628b0441",
+      "canonical_name": "恒成立求参问题",
+      "node_type": "method",
+      "definition": "含参数的代数不等式或函数不等式在给定范围内恒成立时，通过分离参数并转化为求最值来确定参数范围的问题。",
+      "scope": "适用于参数与变量可分离或可转化为最值比较的恒成立问题；若不能分离，需结合函数性质分类讨论。",
+      "aliases": [
+        "恒成立问题求参数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:8573ea81bc3868af",
+      "canonical_name": "三元基本不等式",
+      "node_type": "theorem",
+      "definition": "对正实数a,b,c，有(a+b+c)/3≥∛(abc)，当且仅当a=b=c时等号成立。",
+      "scope": "适用于三个正实数的和积不等关系；等号条件为三数相等，与二元基本不等式适用对象不同。",
+      "aliases": [
+        "三元均值不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:8bebd93466ff5080",
+      "canonical_name": "一正二定三相等",
+      "node_type": "condition",
+      "definition": "利用基本不等式求最值必须满足的三个条件：各项为正、和或积为定值、等号能够成立。",
+      "scope": "作为基本不等式求最值的使用条件，用于检验解法是否成立；缺少任一条件不能直接套用结论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:a246055d56981ef9",
+      "canonical_name": "基本不等式的常见变形及常用结论",
+      "node_type": "formula",
+      "definition": "由基本不等式推出的一组成立条件和常用结果，包括a+b≥2√(ab)、ab≤((a+b)/2)²以及b/a+a/b、x+1/x等结论。",
+      "scope": "适用于正数范围内的和积转化与最值判断；每个结论都有自己的等号成立条件和变量取值范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列包含常见变形和常用结论两类内容。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:abcf77db9797dd5b",
+      "canonical_name": "基本不等式的实际应用",
+      "node_type": "application",
+      "definition": "将实际问题建立为函数或代数模型，利用基本不等式求最值并结合实际变量范围作答的应用方法。",
+      "scope": "适用于可转化为正数和积最值的实际优化问题；最后需还原实际情境并检查变量取值范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:b981046954b9a07e",
+      "canonical_name": "重要不等式",
+      "node_type": "theorem",
+      "definition": "对任意实数a,b，有a²+b²≥2ab，当且仅当a=b时等号成立。",
+      "scope": "适用于任意实数的平方和与积的比较；与基本不等式不同，不要求a,b为正数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

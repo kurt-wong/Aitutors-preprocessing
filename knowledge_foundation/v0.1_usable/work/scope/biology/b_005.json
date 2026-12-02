@@ -1,0 +1,423 @@
+{
+  "subject": "生物",
+  "batch": 5,
+  "request_ids": [
+    "kfch:生物:28cfb7aadd882bac",
+    "kfch:生物:2950b6227688c93e",
+    "kfch:生物:29990c0acd8a8c71",
+    "kfch:生物:314f4ae8a73c8fb1",
+    "kfch:生物:39f544e45dd3c849",
+    "kfch:生物:3a7fcce60eb42161",
+    "kfch:生物:3c8ade4baca4e44d",
+    "kfch:生物:5eac4cd26274ca9d",
+    "kfch:生物:64ec9fe77b359ea5",
+    "kfch:生物:6aafec521d5c86a6",
+    "kfch:生物:878417fdd49e18cc",
+    "kfch:生物:acf19acaab7b8eec",
+    "kfch:生物:b10b491ef187d831",
+    "kfch:生物:c75c72a2205d63ed",
+    "kfch:生物:d61970ae42c478d0",
+    "kfch:生物:d85061e1dc2de27b",
+    "kfch:生物:de605952de7175ff",
+    "kfch:生物:e008a43829f979a7",
+    "kfch:生物:e770522068649305",
+    "kfch:生物:fd0dfba0183eed89",
+    "kfch:生物:02e13b74457b68fc",
+    "kfch:生物:1070546e948db73e",
+    "kfch:生物:14dff7154875b31e",
+    "kfch:生物:1650a72b5345df64",
+    "kfch:生物:1670de3dfdecd8ae",
+    "kfch:生物:291f3fe144d31f24",
+    "kfch:生物:316316a0e4863b93",
+    "kfch:生物:44f4b541e152d456",
+    "kfch:生物:46ea20f5a77b169e",
+    "kfch:生物:49a383758134515f"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:28cfb7aadd882bac",
+      "canonical_name": "无丝分裂",
+      "node_type": "process",
+      "definition": "无丝分裂是一种细胞增殖方式，分裂过程中不出现纺锤丝和染色体的规律性变化，但存在DNA复制和遗传物质分配。",
+      "scope": "常见于某些低等生物或特定组织细胞；与有丝分裂相比，其细胞核在分裂过程中始终存在，不形成纺锤体和染色体。",
+      "aliases": [
+        "直接分裂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:2950b6227688c93e",
+      "canonical_name": "赤道板",
+      "node_type": "concept",
+      "definition": "赤道板是细胞分裂中期着丝粒排列所在的假想平面，用以描述染色体在细胞中央的排列位置。",
+      "scope": "它不是真实存在的细胞结构，不能与植物细胞末期形成的细胞板混淆；主要用于描述有丝分裂中期的染色体位置。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:29990c0acd8a8c71",
+      "canonical_name": "细胞凋亡",
+      "node_type": "process",
+      "definition": "细胞凋亡是由基因决定的细胞自动结束生命的过程，属于程序性死亡。",
+      "scope": "受严格遗传机制调控，通常对生物体有利；与由不利因素引起的被动细胞坏死不同。",
+      "aliases": [
+        "凋亡",
+        "程序性细胞死亡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:314f4ae8a73c8fb1",
+      "canonical_name": "细胞板",
+      "node_type": "concept",
+      "definition": "细胞板是植物细胞有丝分裂末期在赤道板位置形成的结构，最终参与新细胞壁的形成。",
+      "scope": "主要在高等植物细胞分裂末期出现，其形成与高尔基体有关；动物细胞不形成细胞板，赤道板则是假想平面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:39f544e45dd3c849",
+      "canonical_name": "细胞增殖",
+      "node_type": "process",
+      "definition": "细胞增殖是细胞通过分裂增加细胞数量的过程，包括物质准备和细胞分裂两个相连续阶段。",
+      "scope": "是生物体生长、发育、繁殖和遗传的基础；单细胞生物通过增殖繁衍，多细胞生物从受精卵经增殖和分化发育为成体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:3a7fcce60eb42161",
+      "canonical_name": "观察根尖分生区组织细胞的有丝分裂",
+      "node_type": "experiment",
+      "definition": "该实验以洋葱根尖分生区组织细胞为材料，通过解离、漂洗、染色和制片，观察有丝分裂各时期染色体的行为与数目变化。",
+      "scope": "原理是分生区细胞分裂旺盛且染色体易被碱性染料着色；需按取材、解离、漂洗、染色、压片和镜检流程操作，先低倍镜后高倍镜观察。",
+      "aliases": [
+        "观察根尖分生组织细胞的有丝分裂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3c8ade4baca4e44d",
+      "canonical_name": "分裂期",
+      "node_type": "process",
+      "definition": "分裂期是细胞周期中完成细胞分裂的阶段，依次包括前期、中期、后期和末期。",
+      "scope": "主要发生染色体形态位置变化、纺锤体形成与消失、核膜核仁变化及胞质分裂；与进行物质准备的分裂间期相区分。",
+      "aliases": [
+        "M期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:5eac4cd26274ca9d",
+      "canonical_name": "分裂中期阻断法",
+      "node_type": "method",
+      "definition": "分裂中期阻断法是利用秋水仙素等抑制微管聚合和纺锤体形成，使细胞被阻断在分裂中期的方法。",
+      "scope": "常用于细胞周期同步化；被阻断细胞不能正常进入后期，从而在同一阶段积累。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:64ec9fe77b359ea5",
+      "canonical_name": "细胞衰老",
+      "node_type": "concept",
+      "definition": "细胞衰老是细胞随分裂次数增多或时间推移而发生的结构和功能衰退过程，表现为膜通透性改变、水分减少、酶活性降低和色素积累等。",
+      "scope": "其特征包括细胞核体积增大、核膜内折、染色质收缩染色加深；原因有自由基学说和端粒学说等解释。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:6aafec521d5c86a6",
+      "canonical_name": "细胞全能性",
+      "node_type": "concept",
+      "definition": "细胞全能性是指细胞经分裂和分化后仍具有产生完整有机体或分化成其他各种细胞的潜能。",
+      "scope": "基础是细胞含有本物种个体发育所需的全套遗传物质；潜能能否表达受细胞类型和外界条件限制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:878417fdd49e18cc",
+      "canonical_name": "细胞自噬",
+      "node_type": "process",
+      "definition": "细胞自噬是细胞在一定条件下通过溶酶体降解受损或功能退化的细胞结构，并再利用其产物的过程。",
+      "scope": "营养缺乏时可获得维持生存所需物质和能量；也可清除受损衰老细胞器、感染微生物和毒素，维持内部环境稳定。",
+      "aliases": [
+        "自噬"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:acf19acaab7b8eec",
+      "canonical_name": "纺锤体",
+      "node_type": "concept",
+      "definition": "纺锤体是有丝分裂前期形成的、由纺锤丝组成的结构，能牵引染色体移动。",
+      "scope": "动物细胞由中心粒周围发出星射线形成，高等植物细胞由细胞两极发出纺锤丝形成；着丝粒分裂与纺锤丝牵引无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:b10b491ef187d831",
+      "canonical_name": "自由基学说",
+      "node_type": "concept",
+      "definition": "自由基学说是解释细胞衰老原因的一种学说，认为自由基攻击生物膜、蛋白质和DNA等造成细胞损伤。",
+      "scope": "与端粒学说并列，用于解释细胞衰老机制；不是描述某一种具体细胞结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:c75c72a2205d63ed",
+      "canonical_name": "端粒酶",
+      "node_type": "concept",
+      "definition": "端粒酶是核糖核蛋白复合体，具有逆转录酶性质，能以自身RNA为模板合成端粒重复序列并加到染色体3'端。",
+      "scope": "生殖细胞和部分干细胞有端粒酶活性，其他正常体细胞尚未发现其活性；与端粒学说相关但不等同于端粒学说。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d61970ae42c478d0",
+      "canonical_name": "细胞周期同步化",
+      "node_type": "concept",
+      "definition": "细胞周期同步化是利用一定方法使细胞群体处于细胞周期同一阶段的技术状态。",
+      "scope": "主要方法有DNA合成阻断法和分裂中期阻断法；目的是获得阶段一致的细胞群体以便研究。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:d85061e1dc2de27b",
+      "canonical_name": "细胞周期检验点",
+      "node_type": "concept",
+      "definition": "细胞周期检验点是细胞周期中的监控机制，用于检测上一阶段过程是否异常或完成，决定周期能否进入下一阶段。",
+      "scope": "包括G1/S、S期、G2/M、M期中后期和M期末期等检验点；与细胞周期同步化不同，后者是人为使细胞阶段一致。",
+      "aliases": [
+        "细胞周期检查点",
+        "检验点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:de605952de7175ff",
+      "canonical_name": "细胞周期",
+      "node_type": "concept",
+      "definition": "细胞周期是连续分裂的细胞从一次分裂完成时开始，到下一次分裂完成时为止所经历的过程。",
+      "scope": "包括分裂间期和分裂期，其中分裂间期约占90%至95%；只适用于连续分裂的细胞，不适用于暂不分裂或高度分化的细胞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:e008a43829f979a7",
+      "canonical_name": "干细胞",
+      "node_type": "concept",
+      "definition": "干细胞是动物和人体内保留的少数具有分裂和分化能力的细胞。",
+      "scope": "按分化潜能可分为全能干细胞、多能干细胞和单能干细胞；如受精卵及卵裂早期细胞、造血干细胞、成肌细胞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:e770522068649305",
+      "canonical_name": "细胞坏死",
+      "node_type": "process",
+      "definition": "细胞坏死是在极端物理、化学因素或严重病理性刺激等不利因素下，由细胞正常代谢活动受损或中断引起的细胞损伤和死亡。",
+      "scope": "通常是被动病理性过程，一般不受基因控制，表现为细胞通透性增大、膜破裂和内容物释放，常引起炎症；与细胞凋亡不同。",
+      "aliases": [
+        "坏死"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:fd0dfba0183eed89",
+      "canonical_name": "端粒学说",
+      "node_type": "concept",
+      "definition": "端粒学说是解释细胞衰老原因的一种学说，认为端粒随细胞分裂缩短，缩短到一定长度后引发细胞衰老。",
+      "scope": "与自由基学说并列，用于解释细胞衰老机制；端粒酶可合成端粒重复序列，但端粒酶本身不是该学说。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:02e13b74457b68fc",
+      "canonical_name": "两对相对性状杂交实验",
+      "node_type": "experiment",
+      "definition": "两对相对性状杂交实验是孟德尔用黄色圆粒与绿色皱粒豌豆杂交，观察F2出现9:3:3:1数量比并用测交验证的遗传实验。",
+      "scope": "用于提出自由组合假说并验证；研究对象是两对相对性状分别由两对遗传因子控制的杂交过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:1070546e948db73e",
+      "canonical_name": "基因型",
+      "node_type": "concept",
+      "definition": "基因型是与表型有关的基因组成，例如高茎豌豆的基因型可为DD或Dd。",
+      "scope": "基因型是表型的内因，表型是基因型的外在表现；二者不一定一一对应，环境可影响表型。",
+      "aliases": [
+        "遗传型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:14dff7154875b31e",
+      "canonical_name": "分离定律的特殊类型",
+      "node_type": "concept",
+      "definition": "分离定律的特殊类型是指在孟德尔分离定律基本框架下，因不完全显性、致死、从性遗传、复等位基因、表型模拟或母性效应等而表现出的非典型分离现象。",
+      "scope": "仍以一对等位基因的分离为基础，但表型比例或正反交结果可能偏离3:1；需与标准分离定律及自由组合定律区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象是多个特殊遗传现象的类型集合，包含不完全显性、致死现象、从性遗传、复等位基因、表型模拟和母性效应等独立知识点。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:1650a72b5345df64",
+      "canonical_name": "自由组合定律",
+      "node_type": "law",
+      "definition": "自由组合定律是指控制不同性状的遗传因子的分离和组合互不干扰，形成配子时决定同一性状的成对遗传因子彼此分离，决定不同性状的遗传因子自由组合。",
+      "scope": "适用于进行有性生殖的真核生物、细胞核内染色体上的基因以及控制不同对相对性状的基因的独立遗传；不适用于连锁基因或细胞质遗传。",
+      "aliases": [
+        "孟德尔第二定律",
+        "独立分配定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:1670de3dfdecd8ae",
+      "canonical_name": "花性与传粉方式",
+      "node_type": "concept",
+      "definition": "花性与传粉方式是关于植物花性别类型和花粉传播方式的概念集合，包括单性花、两性花、自花传粉、异花传粉、闭花受粉、雌雄同株、雌雄异株及父本母本等。",
+      "scope": "用于分析豌豆等植物杂交实验中的传粉控制和亲本关系；闭花受粉指花未开放时已完成受粉，异花传粉中供粉植株为父本、受粉植株为母本。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含花性别类型、传粉方式和杂交亲本等多个概念，宜分别理解。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:291f3fe144d31f24",
+      "canonical_name": "相对性状",
+      "node_type": "concept",
+      "definition": "相对性状是一种生物的同一种性状的不同表现类型。",
+      "scope": "判断时须同时满足同种生物、同一性状和不同表现类型三个要素；与不同种生物的相似性状或同种生物的不同性状相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:316316a0e4863b93",
+      "canonical_name": "杂合子",
+      "node_type": "concept",
+      "definition": "杂合子是由不同等位基因组成的个体，不能稳定遗传，其自交后代会发生性状分离。",
+      "scope": "与纯合子相对；其表现型可能由显性基因决定，但遗传组成中同时含有显性和隐性等位基因。",
+      "aliases": [
+        "杂合体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:44f4b541e152d456",
+      "canonical_name": "人工异花传粉",
+      "node_type": "method",
+      "definition": "人工异花传粉是在杂交实验中人为将一株植物的花粉传到另一株植物雌蕊柱头上的操作。",
+      "scope": "豌豆花较大便于操作，教材以图示呈现去雄、套袋、授粉和再套袋等过程；用于控制杂交亲本和避免自然传粉干扰。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:46ea20f5a77b169e",
+      "canonical_name": "重组性状",
+      "node_type": "concept",
+      "definition": "重组性状是在两对相对性状的杂交后代中，与亲本原有性状组合不同的新性状组合。",
+      "scope": "F2中重组性状所占比例因亲本组合不同而不同；如亲本为YYRR和yyrr时为6/16，亲本为YYrr和yyRR时为10/16。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:49a383758134515f",
+      "canonical_name": "孟德尔遗传规律的应用",
+      "node_type": "application",
+      "definition": "孟德尔遗传规律的应用是指利用分离定律和自由组合定律进行杂交育种以及推断遗传病在后代中的患病概率。",
+      "scope": "杂交育种通过杂交组合优良性状并自交筛选；医学实践中为遗传咨询提供理论依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含杂交育种和医学实践中的遗传病概率推断两类应用场景。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,424 @@
+{
+  "subject": "思想政治",
+  "batch": 1,
+  "request_ids": [
+    "kfch:思想政治:58147f93444852bf",
+    "kfch:思想政治:74be2e1d48533c71",
+    "kfch:思想政治:7bbb5d1bf374548b",
+    "kfch:思想政治:8053d35ca1242cd0",
+    "kfch:思想政治:83caf639ce08b6d6",
+    "kfch:思想政治:96d9205004445163",
+    "kfch:思想政治:ae40b240df25d8a1",
+    "kfch:思想政治:c2950867507b3c59",
+    "kfch:思想政治:ca9231cba9876f4f",
+    "kfch:思想政治:cb740fdbb713976d",
+    "kfch:思想政治:dcd5cf0794a29882",
+    "kfch:思想政治:df821af7960ec713",
+    "kfch:思想政治:e3865c1dfb20b514",
+    "kfch:思想政治:fba887cd5eb7ce32",
+    "kfch:思想政治:ff518ddd30b62db1",
+    "kfch:思想政治:02d4cf61b03280d8",
+    "kfch:思想政治:105c02553e7a49f6",
+    "kfch:思想政治:1ab52bf06f828284",
+    "kfch:思想政治:1d93a9e1179196c2",
+    "kfch:思想政治:47a8bd91674398cb",
+    "kfch:思想政治:67b13548991acdc9",
+    "kfch:思想政治:7ca58570536e1486",
+    "kfch:思想政治:862d98d12f24f03a",
+    "kfch:思想政治:9a7cdaa3a59dedce",
+    "kfch:思想政治:a7dd34c89e9cedac",
+    "kfch:思想政治:a95072af29e493a3",
+    "kfch:思想政治:bfa2ce8abb0edf47",
+    "kfch:思想政治:c221c7c66f165a9c",
+    "kfch:思想政治:ce733b6e218085c5",
+    "kfch:思想政治:d1010de3f90d36ac"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:58147f93444852bf",
+      "canonical_name": "过渡时期总路线",
+      "node_type": "principle",
+      "definition": "中国共产党在由新民主主义向社会主义过渡时期提出的总路线和总任务，核心是逐步实现国家社会主义工业化，并逐步实现对农业、手工业和资本主义工商业的社会主义改造。",
+      "scope": "适用于1949年新中国成立到1956年社会主义改造基本完成的历史阶段，用于说明从新民主主义向社会主义过渡的必然性与路径。",
+      "aliases": [
+        "一化三改"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:74be2e1d48533c71",
+      "canonical_name": "中华民族从“东亚病夫”到站起来的伟大飞跃",
+      "node_type": "concept",
+      "definition": "指新民主主义革命胜利、中华人民共和国成立、社会主义制度确立和社会主义建设全面展开，使中华民族结束任人宰割和受歧视状态、实现站起来的伟大历史飞跃。",
+      "scope": "用于概括近代以来中华民族命运第一次根本转变，区别于富起来、强起来的飞跃。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7bbb5d1bf374548b",
+      "canonical_name": "只有社会主义才能救中国的易混易错辨析",
+      "node_type": "method",
+      "definition": "教材关键能力拓展中对只有社会主义才能救中国相关认识误区进行集中辨析的学习内容，涉及五四运动与中共成立、新民主主义革命领导权、两个革命关系、新中国成立意义、社会主义制度建立标志、主要矛盾等。",
+      "scope": "适用于复习辨析该课易混点，不构成独立历史事件或理论原理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象是多个易混易错点的辨析集合，涵盖五四运动、革命领导权、两个革命关系等多个独立辨析点。",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:思想政治:8053d35ca1242cd0",
+      "canonical_name": "1954年《中华人民共和国宪法》",
+      "node_type": "concept",
+      "definition": "1954年通过的《中华人民共和国宪法》是规定我国基本政治制度、经济制度和文化制度，明确建立社会主义社会根本任务并肯定从新民主主义转变到社会主义具体途径的国家根本法。",
+      "scope": "适用于1954年宪法制定及过渡时期制度安排，区别于《共同纲领》。",
+      "aliases": [
+        "五四宪法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:83caf639ce08b6d6",
+      "canonical_name": "只有社会主义才能救中国",
+      "node_type": "concept",
+      "definition": "第二课的核心结论，指近代中国资本主义道路走不通，只有经过新民主主义革命走向社会主义、建立社会主义制度，才能实现民族独立、人民解放并推动社会主义建设。",
+      "scope": "用于评价社会主义制度确立和社会主义建设探索的历史意义，不直接等同于只有中国特色社会主义才能发展中国。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:96d9205004445163",
+      "canonical_name": "中国革命两个步骤",
+      "node_type": "concept",
+      "definition": "由中国半殖民地半封建社会基本国情决定，中国革命必须分民主革命和社会主义革命两个步骤，前者为后者必要准备，后者为前者必然趋势，两个阶段互相衔接。",
+      "scope": "说明新民主主义革命与社会主义革命的关系，不把两个阶段相互割裂或相互替代。",
+      "aliases": [
+        "中国革命分两步走"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:ae40b240df25d8a1",
+      "canonical_name": "旧民主主义革命",
+      "node_type": "concept",
+      "definition": "1840—1919年由资产阶级等领导的资产阶级革命，以建立资产阶级共和国和资本主义制度为前途，属于世界资产阶级革命的一部分。",
+      "scope": "与新民主主义革命相对照，用于说明领导阶级、指导思想、革命前途、群众基础和世界革命范畴的差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:c2950867507b3c59",
+      "canonical_name": "社会主义制度的确立",
+      "node_type": "event",
+      "definition": "1956年生产资料私有制社会主义改造取得决定性胜利，标志着我国进入社会主义社会、社会主义制度在中国确立。",
+      "scope": "是中华民族有史以来最为广泛而深刻的社会变革，区别于中华人民共和国成立这一政治前提事件。",
+      "aliases": [
+        "社会主义制度建立"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:ca9231cba9876f4f",
+      "canonical_name": "资本主义道路在近代中国走不通",
+      "node_type": "concept",
+      "definition": "指在半殖民地半封建的近代中国，由于帝国主义不允许、封建势力阻碍和民族资产阶级软弱妥协，资本主义道路不能实现中国独立富强。",
+      "scope": "用于论证只有社会主义才能救中国，说明走社会主义道路的历史必然性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:cb740fdbb713976d",
+      "canonical_name": "中华人民共和国成立",
+      "node_type": "event",
+      "definition": "1949年新民主主义革命取得伟大胜利、中华人民共和国建立，彻底结束旧中国半殖民地半封建社会历史和封建专制政治，实现从封建专制政治向人民民主的伟大飞跃。",
+      "scope": "是向社会主义过渡的前提条件并从根本上改变中国社会发展方向，不同于1956年社会主义制度确立。",
+      "aliases": [
+        "新中国成立"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:dcd5cf0794a29882",
+      "canonical_name": "《论十大关系》",
+      "node_type": "concept",
+      "definition": "1956年4月毛泽东发表的重要著作，初步总结我国社会主义建设经验，提出探索适合中国国情的社会主义建设道路的任务。",
+      "scope": "用于说明社会主义建设探索的开端，不把它等同于社会主义制度确立本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:df821af7960ec713",
+      "canonical_name": "近代中国人民的历史任务",
+      "node_type": "concept",
+      "definition": "近代以后中国人民面临的历史任务是争取民族独立、人民解放和实现国家富强、人民幸福。",
+      "scope": "用于概括近代中国两大历史任务，区别于中国共产党在特定阶段的中心任务。",
+      "aliases": [
+        "近代中国两大历史任务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e3865c1dfb20b514",
+      "canonical_name": "社会主义建设探索",
+      "node_type": "process",
+      "definition": "社会主义制度确立后，中国共产党以苏联经验教训为鉴戒，结合中国具体实际，艰辛探索适合中国国情的社会主义建设道路的历史过程。",
+      "scope": "包括工业、农业、基础设施、教育医疗科技等方面成就，用于说明社会主义建设全面展开，不等同于社会主义改造。",
+      "aliases": [
+        "社会主义建设道路的探索"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:fba887cd5eb7ce32",
+      "canonical_name": "社会主义革命",
+      "node_type": "process",
+      "definition": "1949年至1956年底无产阶级领导的社会主义革命，通过过渡时期总路线和社会主义改造确立社会主义制度。",
+      "scope": "教材以最为广泛而深刻的社会变革概括，区别于新民主主义革命和社会主义建设探索。",
+      "aliases": [
+        "社会主义改造"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ff518ddd30b62db1",
+      "canonical_name": "毛泽东思想",
+      "node_type": "principle",
+      "definition": "以毛泽东同志为主要代表的中国共产党人把马克思列宁主义基本原理同中国具体实际相结合，在开辟农村包围城市、武装夺取政权正确革命道路中创立的科学理论。",
+      "scope": "是马克思主义中国化时代化的第一次历史性飞跃，不属于中国特色社会主义理论体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:02d4cf61b03280d8",
+      "canonical_name": "党的十一届三中全会",
+      "node_type": "event",
+      "definition": "1978年召开的党的十一届三中全会重新确立马克思主义思想路线、政治路线和组织路线，实现党和国家工作中心战略转移。",
+      "scope": "开启改革开放和社会主义现代化建设新时期，是新中国成立以来党的历史上具有深远意义的伟大转折。",
+      "aliases": [
+        "十一届三中全会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:105c02553e7a49f6",
+      "canonical_name": "中国特色社会主义道路、理论、制度、文化",
+      "node_type": "concept",
+      "definition": "中国特色社会主义的四个组成部分，分别构成实现途径、行动指南、根本保障和精神力量，相互联系、相互作用并统一于中国特色社会主义伟大实践。",
+      "scope": "用于整体把握中国特色社会主义体系，不能与其中某一方面单独等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称并列包含中国特色社会主义道路、理论、制度、文化四个相对独立方面，宜分别理解。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:1ab52bf06f828284",
+      "canonical_name": "习近平新时代中国特色社会主义思想",
+      "node_type": "principle",
+      "definition": "党的十八大以来，以习近平同志为主要代表的中国共产党人从新的实际出发创立的马克思主义中国化时代化最新理论成果。",
+      "scope": "是党和国家必须长期坚持的指导思想，推动党和国家事业取得历史性成就、发生历史性变革，使中国特色社会主义进入新时代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:1d93a9e1179196c2",
+      "canonical_name": "中国特色社会主义道路",
+      "node_type": "concept",
+      "definition": "在中国共产党领导下立足基本国情，以经济建设为中心，坚持四项基本原则和改革开放，解放和发展社会生产力，建设社会主义现代化强国，逐步实现全体人民共同富裕的道路。",
+      "scope": "是实现社会主义现代化、创造人民美好生活的必由之路，区别于中国特色社会主义理论、制度、文化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:47a8bd91674398cb",
+      "canonical_name": "改革开放前后两个时期的关系",
+      "node_type": "principle",
+      "definition": "指改革开放前和改革开放后两个历史时期不能相互否定，前者为后者积累条件，后者对前者坚持、改革和发展。",
+      "scope": "用于正确评价社会主义实践探索的连续性，不把两个时期割裂或对立。",
+      "aliases": [
+        "两个历史时期的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:67b13548991acdc9",
+      "canonical_name": "改革开放",
+      "node_type": "concept",
+      "definition": "1978年党的十一届三中全会开启的对内改革、对外开放，是社会主义制度的自我完善和发展。",
+      "scope": "是决定当代中国命运的关键一招，包括从起步到全面深化等阶段，不等同于对外开放单项政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:7ca58570536e1486",
+      "canonical_name": "中国特色社会主义文化",
+      "node_type": "concept",
+      "definition": "以马克思主义为指导，坚守中华文化立场，发展面向现代化、面向世界、面向未来的，民族的科学的大众的社会主义文化。",
+      "scope": "源自中华优秀传统文化、熔铸于革命文化和社会主义先进文化、植根于中国特色社会主义伟大实践，是中国特色社会主义的精神力量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:862d98d12f24f03a",
+      "canonical_name": "中国特色社会主义制度",
+      "node_type": "concept",
+      "definition": "以马克思主义为指导、植根中国大地、具有深厚中华文化根基、深得人民拥护的制度和治理体系。",
+      "scope": "是当代中国发展进步的根本制度保障，具有强大生命力和巨大优越性，区别于具体体制机制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:9a7cdaa3a59dedce",
+      "canonical_name": "中共八大",
+      "node_type": "event",
+      "definition": "中国共产党第八次全国代表大会，对社会主义制度确立后我国社会主要矛盾和主要任务进行了探索。",
+      "scope": "用于说明社会主义建设道路探索中的重要会议，不把它与十一届三中全会混淆。",
+      "aliases": [
+        "中国共产党第八次全国代表大会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:a7dd34c89e9cedac",
+      "canonical_name": "“三个代表”重要思想",
+      "node_type": "principle",
+      "definition": "党的十三届四中全会以后，以江泽民同志为主要代表的中国共产党人形成的关于建设中国特色社会主义和建设党的理论成果。",
+      "scope": "成功把中国特色社会主义推向二十一世纪，属于中国特色社会主义理论体系的重要组成部分。",
+      "aliases": [
+        "三个代表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:a95072af29e493a3",
+      "canonical_name": "全面深化改革",
+      "node_type": "institution",
+      "definition": "2012年以来改革开放全面深化阶段，党以巨大政治勇气加强顶层设计、破除体制机制弊端、系统整体推进改革。",
+      "scope": "使中国特色社会主义制度更加成熟更加定型，属于改革开放进程中的阶段和任务，不等同于对外开放。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:bfa2ce8abb0edf47",
+      "canonical_name": "科学发展观",
+      "node_type": "principle",
+      "definition": "党的十六大以后以胡锦涛同志为主要代表的中国共产党人形成的，回答新形势下实现什么样的发展、怎样发展等重大问题的理论成果。",
+      "scope": "成功在新形势下坚持和发展了中国特色社会主义，属于中国特色社会主义理论体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:c221c7c66f165a9c",
+      "canonical_name": "中国特色社会主义理论体系",
+      "node_type": "concept",
+      "definition": "改革开放以来从新的实践和时代特征出发坚持和发展马克思主义，科学回答建设中国特色社会主义一系列基本问题的理论体系。",
+      "scope": "包括邓小平理论、三个代表重要思想、科学发展观、习近平新时代中国特色社会主义思想，不包括毛泽东思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:ce733b6e218085c5",
+      "canonical_name": "改革开放的意义",
+      "node_type": "concept",
+      "definition": "指改革开放极大改变中国、中华民族、中国人民和中国共产党的面貌，迎来三个伟大飞跃，是重要法宝、必由之路和两个关键一招。",
+      "scope": "用于评价改革开放的历史和现实意义，不展开改革开放的具体阶段和措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d1010de3f90d36ac",
+      "canonical_name": "对外开放",
+      "node_type": "institution",
+      "definition": "中国的基本国策，主要指对外开放，广泛意义上还包括对内开放，已形成全方位、多层次、宽领域开放格局。",
+      "scope": "与全面深化改革同属改革开放的重要内容，但侧重对外经济联系和开放布局。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

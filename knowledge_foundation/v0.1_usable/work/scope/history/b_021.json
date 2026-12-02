@@ -1,0 +1,453 @@
+{
+  "subject": "历史",
+  "batch": 21,
+  "request_ids": [
+    "kfch:历史:c009bb4bf0d957ab",
+    "kfch:历史:c1a25f3cb7c8f1ec",
+    "kfch:历史:c61e397e66daa689",
+    "kfch:历史:cf4f1a7237269f16",
+    "kfch:历史:cf5a471e0f97bbae",
+    "kfch:历史:d021b06892b37247",
+    "kfch:历史:e13c74603d49a7e2",
+    "kfch:历史:f37319a145dbc445",
+    "kfch:历史:f389cbdf21b3b74e",
+    "kfch:历史:f5b5e7d95b166a81",
+    "kfch:历史:fd69eae07e152dbe",
+    "kfch:历史:1ba4d597003ac648",
+    "kfch:历史:30d981bd1ea190cf",
+    "kfch:历史:3c81c34f39e3f189",
+    "kfch:历史:4d9cc2ba22690f06",
+    "kfch:历史:667e2850e7f406ae",
+    "kfch:历史:759aad090a84a22e",
+    "kfch:历史:7fab1edf4ce83eba",
+    "kfch:历史:86517ac69620861b",
+    "kfch:历史:8ae552f49622aac1",
+    "kfch:历史:ad4f4b8785cafc5e",
+    "kfch:历史:ba0411beea7f08ee",
+    "kfch:历史:cda9db11ba580336",
+    "kfch:历史:d158347ba9478d40",
+    "kfch:历史:d6a6fcbc319d2e94",
+    "kfch:历史:e18731a72a183bba",
+    "kfch:历史:f35ec352a5326214",
+    "kfch:历史:0107689034064580",
+    "kfch:历史:04a22f766ff69cff",
+    "kfch:历史:058dcb4354148c14"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:c009bb4bf0d957ab",
+      "canonical_name": "联邦制共和制",
+      "node_type": "institution",
+      "definition": "美国1787年宪法确立的国家结构形式与政体原则，联邦政府拥有最高权力，各州保留一定自治权，国家元首与政府首脑由选举产生而非世袭。",
+      "scope": "适用于美国等实行联邦制并采用共和政体的资本主义国家；与单一制、君主立宪制相区别。",
+      "aliases": [
+        "联邦共和制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c1a25f3cb7c8f1ec",
+      "canonical_name": "资本主义制度",
+      "node_type": "concept",
+      "definition": "以资本家占有生产资料和雇佣劳动为基础的社会制度，经济上以市场经济和雇佣劳动为核心，政治上通常实行代议制与法治。",
+      "scope": "包括资本主义经济制度与政治制度；与封建制度、社会主义制度相区别，不限于某一国家或某一政体。",
+      "aliases": [
+        "资本主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:c61e397e66daa689",
+      "canonical_name": "资本主义的扩展",
+      "node_type": "process",
+      "definition": "19世纪中期前后资本主义制度通过改革、战争、统一和维新等方式从西欧北美向更多国家扩展的历史过程。",
+      "scope": "包括俄国1861年农奴制改革、美国南北战争、意大利与德意志统一、日本明治维新等；不等同于资本主义制度本身。",
+      "aliases": [
+        "资本主义制度的扩展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:cf4f1a7237269f16",
+      "canonical_name": "《王位继承法》",
+      "node_type": "concept",
+      "definition": "英国1701年通过的法律，规定王位继承资格并限制国王宗教信仰，同时保留国王行政权，是君主立宪制发展中的重要法律文件。",
+      "scope": "适用于英国王位继承与王权限制问题；与《权利法案》共同构成英国君主立宪制的法律基础，但内容侧重继承与宗教资格。",
+      "aliases": [
+        "王位继承法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:cf5a471e0f97bbae",
+      "canonical_name": "美国南北战争",
+      "node_type": "concept",
+      "definition": "1861年至1865年美国北方与南方之间因奴隶制存废、关税和西部领土建州等问题爆发的内战。",
+      "scope": "核心是维护联邦统一与废除奴隶制；林肯政府颁布《宅地法》和《解放黑人奴隶宣言》，战争结果在法律上承认黑人公民权利。",
+      "aliases": [
+        "美国内战",
+        "南北战争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:d021b06892b37247",
+      "canonical_name": "英美法资产阶级革命比较",
+      "node_type": "concept",
+      "definition": "对英国资产阶级革命、美国独立战争和法国大革命在对象、任务、领导阶级、性质、程度、政体和文献等方面进行对比的知识主题。",
+      "scope": "用于归纳三国革命的异同及共同规律；属于比较分析框架，不等同于其中任何一次革命。",
+      "aliases": [
+        "英美法资产阶级革命对比"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:e13c74603d49a7e2",
+      "canonical_name": "《解放黑人奴隶宣言》",
+      "node_type": "concept",
+      "definition": "美国南北战争期间林肯领导的联邦政府颁布的文件，宣布解放叛乱地区奴隶，赢得民众支持并增强北方战争力量。",
+      "scope": "适用于美国内战中的奴隶制政策与战争动员；与《宅地法》并列，但侧重奴隶解放而非土地分配。",
+      "aliases": [
+        "解放黑人奴隶宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:f37319a145dbc445",
+      "canonical_name": "资产阶级革命与资本主义制度的确立",
+      "node_type": "process",
+      "definition": "17至19世纪英美法等国通过资产阶级革命或改革确立君主立宪制、共和制等资本主义政治制度的历史过程。",
+      "scope": "涵盖英国光荣革命与《权利法案》、美国独立战争与1787年宪法、法国大革命与共和制度确立；不等同于资本主义经济制度或某一国政体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:f389cbdf21b3b74e",
+      "canonical_name": "近代资本主义政治制度的特点与影响",
+      "node_type": "concept",
+      "definition": "对近代资本主义政治制度在理论依据、建立方式、过程、政体类型和原则等方面的特点及其历史影响进行归纳的知识主题。",
+      "scope": "用于总结君主立宪制、民主共和制等制度的共性与作用；属于分析结论，不等同于具体国家的制度史实。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f5b5e7d95b166a81",
+      "canonical_name": "英国君主立宪制",
+      "node_type": "concept",
+      "definition": "英国以议会为国家最高立法机关和权力机关、君主权力受法律限制、内阁掌握行政权并对议会负责的政治制度。",
+      "scope": "以《权利法案》《王位继承法》和责任内阁制为制度支撑；与美国共和制、法国共和制相区别。",
+      "aliases": [
+        "英国君主立宪政体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:fd69eae07e152dbe",
+      "canonical_name": "美国1787年宪法",
+      "node_type": "concept",
+      "definition": "美国1787年制定并生效的联邦宪法，确立联邦制、共和制和三权分立原则，是第一部比较完善的资产阶级成文宪法。",
+      "scope": "规定联邦与州的分权、联邦政府三权分立；同时保留奴隶制并排斥妇女、黑人和印第安人的平等公民权。",
+      "aliases": [
+        "1787年美国宪法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1ba4d597003ac648",
+      "canonical_name": "第一国际",
+      "node_type": "concept",
+      "definition": "1864年在伦敦成立的国际工人协会，是历史上第一个国际性工人组织，马克思是其创始人之一。",
+      "scope": "存在于19世纪工人运动国际联合阶段；与巴黎公社不同，第一国际是组织，巴黎公社是政权尝试。",
+      "aliases": [
+        "国际工人协会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:30d981bd1ea190cf",
+      "canonical_name": "国际工人运动",
+      "node_type": "concept",
+      "definition": "19世纪以来工人阶级为改善处境、争取政治权利和实现解放而开展的国际性联合斗争与运动。",
+      "scope": "包括第一国际、巴黎公社等实践；侧重运动整体，不等同于某一组织或某一事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3c81c34f39e3f189",
+      "canonical_name": "第一次工业革命",
+      "node_type": "concept",
+      "definition": "18世纪60年代至19世纪中期以蒸汽机使用为主要标志、从棉纺织业开始并由手工劳动转向机器生产的第一次技术革命。",
+      "scope": "首先发生在英国并扩展到欧美；与第二次工业革命以电力和内燃机等为标志相区别。",
+      "aliases": [
+        "第一次产业革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:4d9cc2ba22690f06",
+      "canonical_name": "剩余价值学说",
+      "node_type": "concept",
+      "definition": "马克思在《资本论》中创立的揭示资本家剥削工人秘密、说明剩余价值来源的政治经济学理论。",
+      "scope": "属于马克思主义政治经济学核心内容；与唯物史观并列，但侧重分析资本主义经济关系。",
+      "aliases": [
+        "剩余价值理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:667e2850e7f406ae",
+      "canonical_name": "蒸汽机",
+      "node_type": "concept",
+      "definition": "瓦特改进并推广的复动式蒸汽机，1785年起用于棉纺织工厂，为机器生产提供动力并成为第一次工业革命的主要标志。",
+      "scope": "特指工业革命中改良蒸汽机的动力技术；不涵盖所有蒸汽装置，与电力、内燃机等第二次工业革命动力相区别。",
+      "aliases": [
+        "瓦特蒸汽机",
+        "改良蒸汽机"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:759aad090a84a22e",
+      "canonical_name": "巴黎公社",
+      "node_type": "concept",
+      "definition": "1871年巴黎工人武装起义后建立的无产阶级政权，实行打碎旧国家机器和多项社会经济措施，同年5月失败。",
+      "scope": "是无产阶级建立政权的第一次伟大尝试；与第一国际不同，巴黎公社是地方性革命政权而非国际工人组织。",
+      "aliases": [
+        "巴黎公社革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:7fab1edf4ce83eba",
+      "canonical_name": "工厂制度",
+      "node_type": "concept",
+      "definition": "工业革命中形成的将机器与工人集中生产、以机械化劳动代替手工劳动的资本主义生产组织形式。",
+      "scope": "取代手工工场并提高社会生产力；与手工工场、垄断组织相区别，侧重生产组织形式而非市场垄断。",
+      "aliases": [
+        "工厂制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:86517ac69620861b",
+      "canonical_name": "垄断组织",
+      "node_type": "concept",
+      "definition": "资本主义大企业为独占生产和市场、攫取高额利润而联合组成的垄断性经济同盟。",
+      "scope": "19世纪末20世纪初在主要资本主义国家普遍发展；与工厂制度不同，侧重企业间联合和市场控制。",
+      "aliases": [
+        "垄断同盟"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:8ae552f49622aac1",
+      "canonical_name": "马克思主义",
+      "node_type": "concept",
+      "definition": "马克思和恩格斯创立的理论体系，1848年《共产党宣言》发表标志其诞生，包括唯物史观、剩余价值学说和科学社会主义等。",
+      "scope": "是工人运动和民族民主运动的重要指导思想；与空想社会主义不同，强调科学论证和现实革命力量。",
+      "aliases": [
+        "马克思主义理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:历史:ad4f4b8785cafc5e",
+      "canonical_name": "空想社会主义",
+      "node_type": "concept",
+      "definition": "19世纪初以圣西门、傅立叶、欧文为代表的社会思潮，批判资本主义弊端并主张建立合作、平等、和谐的理想社会。",
+      "scope": "是马克思主义的理论来源之一；因未找到实现理想社会的现实力量和正确途径而与科学社会主义相区别。",
+      "aliases": [
+        "乌托邦社会主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:ba0411beea7f08ee",
+      "canonical_name": "工业革命",
+      "node_type": "concept",
+      "definition": "由一系列技术变革引起的从手工劳动转向机器生产的重大飞跃，首先发生在英国，包括第一次和第二次工业革命。",
+      "scope": "涵盖18世纪60年代至20世纪初的技术、生产组织和社会经济变革；不等同于某一具体发明或单次革命阶段。",
+      "aliases": [
+        "产业革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:cda9db11ba580336",
+      "canonical_name": "早期工人运动",
+      "node_type": "concept",
+      "definition": "19世纪三四十年代工人阶级为改善劳动条件、维护权益和争取政治权利而开展的斗争，包括里昂起义、宪章运动和西里西亚织工起义。",
+      "scope": "标志工人阶级开始作为独立政治力量登上历史舞台；与第一国际成立后的国际工人运动相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:d158347ba9478d40",
+      "canonical_name": "《共产党宣言》",
+      "node_type": "concept",
+      "definition": "1848年2月发表的马克思、恩格斯著作，第一次较为完整系统地阐述科学社会主义基本原理，标志马克思主义诞生。",
+      "scope": "是马克思主义诞生的标志性文献；与《资本论》不同，后者侧重政治经济学和剩余价值学说。",
+      "aliases": [
+        "共产党宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:历史:d6a6fcbc319d2e94",
+      "canonical_name": "手工工场",
+      "node_type": "concept",
+      "definition": "资本主义生产发展早期以手工技术和雇佣工人分工为基础的生产组织形式，是向机器大工业过渡的准备阶段。",
+      "scope": "存在于工业革命前的工场手工业阶段；与工厂制度不同，尚未普遍使用机器生产。",
+      "aliases": [
+        "工场手工业"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:e18731a72a183bba",
+      "canonical_name": "唯物史观",
+      "node_type": "concept",
+      "definition": "马克思主义关于生产力与生产关系、经济基础与上层建筑辩证关系以及人民群众历史作用的历史观。",
+      "scope": "是马克思主义哲学和史学理论的核心内容；与剩余价值学说分别侧重历史发展规律和资本主义经济分析。",
+      "aliases": [
+        "历史唯物主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:历史:f35ec352a5326214",
+      "canonical_name": "第二次工业革命",
+      "node_type": "concept",
+      "definition": "19世纪中后期至20世纪初欧美主要资本主义国家几乎同时发生的技术革命，以电力技术广泛应用等为突出成果，人类进入电气时代。",
+      "scope": "与第一次工业革命以蒸汽机为标志相区别；科技与生产紧密结合，并推动垄断组织形成。",
+      "aliases": [
+        "第二次产业革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0107689034064580",
+      "canonical_name": "孟买政治总罢工",
+      "node_type": "concept",
+      "definition": "1908年印度孟买工人因提拉克被捕而举行的政治总罢工，表明印度无产阶级开始登上政治斗争舞台。",
+      "scope": "属于印度民族解放运动中的工人斗争事件；与提拉克个人活动相关但不等同于提拉克。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:04a22f766ff69cff",
+      "canonical_name": "资本主义世界殖民体系",
+      "node_type": "concept",
+      "definition": "19世纪末20世纪初亚非拉绝大部分地区沦为殖民地或半殖民地后形成的世界性殖民统治体系。",
+      "scope": "形成于帝国主义阶段列强争夺商品市场、原料产地和投资场所的背景下；与单个殖民地或民族独立运动相区别。",
+      "aliases": [
+        "世界殖民体系",
+        "资本主义殖民体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:058dcb4354148c14",
+      "canonical_name": "提拉克",
+      "node_type": "concept",
+      "definition": "印度民族解放运动领导人之一，1908年被英国殖民当局逮捕，其被捕引发孟买政治总罢工。",
+      "scope": "作为历史人物对象，侧重其印度民族解放运动活动；与孟买政治总罢工事件相区别。",
+      "aliases": [
+        "巴尔·甘加达尔·提拉克"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

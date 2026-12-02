@@ -1,0 +1,418 @@
+{
+  "subject": "历史",
+  "batch": 42,
+  "request_ids": [
+    "kfch:历史:3b49f922ad37f0c9",
+    "kfch:历史:3bebc8e7e535de56",
+    "kfch:历史:4b81e59704d925d0",
+    "kfch:历史:4e9891bfb8cc749b",
+    "kfch:历史:592fbcb733f35635",
+    "kfch:历史:688482ec63f16b70",
+    "kfch:历史:69cc2a69ee3a617a",
+    "kfch:历史:6b6bd664d0292fdb",
+    "kfch:历史:6f02239e4fd82015",
+    "kfch:历史:6f48d5ef91af6de5",
+    "kfch:历史:7a47103875389980",
+    "kfch:历史:89307852e8d12282",
+    "kfch:历史:add8a156cf22baa6",
+    "kfch:历史:aef81fc710b4dec8",
+    "kfch:历史:c920c8c8e7489561",
+    "kfch:历史:cded55bc569fcfda",
+    "kfch:历史:d13bb82682ad3d44",
+    "kfch:历史:eb51e38b94876a85",
+    "kfch:历史:f12aa4cc28e1d817",
+    "kfch:历史:f7c3bad32b0921c1",
+    "kfch:历史:010706cadbdffdd3",
+    "kfch:历史:03eb37b2278d0be2",
+    "kfch:历史:071b2343e26fbcb6",
+    "kfch:历史:17105485992799b4",
+    "kfch:历史:2dc883edc167f5be",
+    "kfch:历史:33b16e350aa325eb",
+    "kfch:历史:395034cb811d077a",
+    "kfch:历史:3a4429fdd28b499d",
+    "kfch:历史:3c44420f6351e690",
+    "kfch:历史:3c543e2230ce2f79"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:3b49f922ad37f0c9",
+      "canonical_name": "指南针传播",
+      "node_type": "process",
+      "definition": "指中国古代指南针技术向海外传播并应用于航海的历史过程。",
+      "scope": "以指南针的航海应用及对外传播为对象，区别于指南针在中国本土的发明与改进。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:3bebc8e7e535de56",
+      "canonical_name": "佛教外传",
+      "node_type": "process",
+      "definition": "指佛教自中国向朝鲜、日本等周边国家传播的过程，时间约在4世纪以后。",
+      "scope": "聚焦以中国为中转的东亚传播，不包含佛教最初传入中国。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:4b81e59704d925d0",
+      "canonical_name": "中华文化源远流长的原因",
+      "node_type": "concept",
+      "definition": "解释中华文化延续不断、历史悠久的多方面原因的知识概念，通常从政治、经济、地理、文化、教育、人物等角度归纳。",
+      "scope": "说明中华文化连续性的成因，不讨论其具体表现或对外影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:4e9891bfb8cc749b",
+      "canonical_name": "火药传播",
+      "node_type": "process",
+      "definition": "指中国火药技术经阿拉伯人传入欧洲并影响欧洲军事与社会变迁的过程，时间约在13世纪。",
+      "scope": "聚焦火药外传至欧洲及其军事社会后果，区别于火药在中国发明和本土使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:592fbcb733f35635",
+      "canonical_name": "汉字外传",
+      "node_type": "process",
+      "definition": "指汉字向朝鲜半岛、日本列岛和东南亚传播，并影响当地文字创制的历史过程。",
+      "scope": "覆盖汉字传播及当地在汉字基础上造字，不包含汉字在中国境内的演变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:688482ec63f16b70",
+      "canonical_name": "造纸术传播",
+      "node_type": "process",
+      "definition": "指中国造纸术自8世纪以后逐渐传入中亚、西亚和欧洲的过程。",
+      "scope": "以造纸术的对外传播路线和影响为对象，不涉及造纸术的发明与改进。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:69cc2a69ee3a617a",
+      "canonical_name": "儒学外传",
+      "node_type": "process",
+      "definition": "指儒学向东亚、东南亚传播并成为朝鲜、日本等国官学的过程。",
+      "scope": "聚焦儒学在周边国家的传播与制度化，不包含儒学在中国本土的发展。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:6b6bd664d0292fdb",
+      "canonical_name": "印刷术传播",
+      "node_type": "process",
+      "definition": "指中国活字印刷术外传并影响欧洲活字印刷机创制、文艺复兴和宗教改革的过程。",
+      "scope": "以印刷术跨区域传播及其对欧洲思想文化的影响为对象，不区分雕版与活字的具体技术细节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:6f02239e4fd82015",
+      "canonical_name": "近代西学东渐",
+      "node_type": "process",
+      "definition": "指鸦片战争至新文化运动时期西学传入中国并不断深入、中国向西方学习的过程。",
+      "scope": "聚焦近代中国对西方知识、技术与思想的吸收，区别于明末清初的西学东渐。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:6f48d5ef91af6de5",
+      "canonical_name": "中国政治制度对东亚的影响",
+      "node_type": "process",
+      "definition": "指中国尤其是唐代政治制度、教育科举、律令历法建筑等对朝鲜、日本、越南等东亚国家的影响。",
+      "scope": "覆盖东亚国家制度层面的仿效，不涵盖文字、宗教等文化传播。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:历史:7a47103875389980",
+      "canonical_name": "佛教的传入与融合",
+      "node_type": "process",
+      "definition": "指佛教于两汉之际传入中国，经隋唐本土化并逐渐融入中华文化的过程。",
+      "scope": "聚焦佛教入华及其中国化，不包含佛教从中国再向外传播。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:89307852e8d12282",
+      "canonical_name": "中华文化的世界意义",
+      "node_type": "concept",
+      "definition": "指从世界范围评价中华文化在交流中发展并对外产生积极影响的意义。",
+      "scope": "作为本课主题总体概括中华文化发展与世界影响，不等同于具体某项文化传播过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.68
+    },
+    {
+      "id": "kfch:历史:add8a156cf22baa6",
+      "canonical_name": "明清西学东渐",
+      "node_type": "process",
+      "definition": "指明末清初西方传教士传入天文、地理、数学等新知识，中国士人部分接受与会通中西文化的过程。",
+      "scope": "聚焦明末清初，不包括鸦片战争后的近代西学东渐。",
+      "aliases": [
+        "明末清初西学东渐"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:aef81fc710b4dec8",
+      "canonical_name": "中华文化对世界的影响",
+      "node_type": "concept",
+      "definition": "指中华文化通过汉字、儒学、佛教、政治制度、四大发明及周边和欧洲传播等途径对世界产生的影响。",
+      "scope": "具体列举中华文化对外影响领域，区别于本课主题层面的世界意义概述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:历史:c920c8c8e7489561",
+      "canonical_name": "16—18世纪中华文化在欧洲传播",
+      "node_type": "process",
+      "definition": "指16至18世纪中国思想、经典、学术、科技、文学及生活器物传入欧洲并引起反响的过程。",
+      "scope": "聚焦欧洲范围和中国文化在欧洲的接受，不包含东亚地区的中华文化传播。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:cded55bc569fcfda",
+      "canonical_name": "四大发明外传",
+      "node_type": "process",
+      "definition": "指造纸术、火药、指南针和印刷术传播到世界并产生重要影响的过程。",
+      "scope": "概括四大发明的对外传播，具体单项传播另有对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d13bb82682ad3d44",
+      "canonical_name": "宋明理学",
+      "node_type": "concept",
+      "definition": "宋明时期以儒家学说为核心、兼容佛教和道教理论而形成的思想体系。",
+      "scope": "作为思想体系讨论其形成与融合功能，不具体展开程朱陆王等学派。",
+      "aliases": [
+        "理学"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:eb51e38b94876a85",
+      "canonical_name": "中华文化在交流中发展",
+      "node_type": "concept",
+      "definition": "指中华文化通过吸收佛教、接受西学等对外交流不断丰富发展的主线。",
+      "scope": "概括交流发展机制，与具体传播过程如佛教传入和西学东渐相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:历史:f12aa4cc28e1d817",
+      "canonical_name": "中华优秀传统文化的价值",
+      "node_type": "concept",
+      "definition": "指中华优秀传统文化在历史发展和现实社会中具有的思想源泉、精神动力、价值标准及治理借鉴等价值。",
+      "scope": "从历史价值和现实价值两方面评价，不列举具体文化成就。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f7c3bad32b0921c1",
+      "canonical_name": "师夷长技以制夷",
+      "node_type": "concept",
+      "definition": "魏源提出的学习西方先进技术以抵抗外来侵略的主张。",
+      "scope": "属于近代早期向西方学习的思想主张，不等同于洋务运动实践。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:010706cadbdffdd3",
+      "canonical_name": "阿兹特克文化",
+      "node_type": "concept",
+      "definition": "古代中美洲阿兹特克人创造的文化，以铜器、图画文字、精美工艺品、多神崇拜和金字塔神庙为特征。",
+      "scope": "限定阿兹特克文明，区别于玛雅文化和印加文化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:03eb37b2278d0be2",
+      "canonical_name": "玛雅文化",
+      "node_type": "concept",
+      "definition": "古代中美洲玛雅人创造的文化，以独特文字、玛雅历、零的概念和20进制等为特征。",
+      "scope": "限定玛雅文明，不涵盖阿兹特克和印加文化。",
+      "aliases": [
+        "玛雅文明"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:071b2343e26fbcb6",
+      "canonical_name": "古代埃及文化",
+      "node_type": "concept",
+      "definition": "古代埃及在尼罗河流域形成的文化，包括象形文字、文学、宗教建筑、太阳历及数学医学等成就。",
+      "scope": "限定古代埃及文明，注意与古代西亚、印度文化区分。",
+      "aliases": [
+        "古埃及文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:17105485992799b4",
+      "canonical_name": "欧洲文化的形成",
+      "node_type": "concept",
+      "definition": "指欧洲文化由古典希腊罗马、中古西欧、拜占庭和俄罗斯等多元文化来源汇合形成的历史过程与格局。",
+      "scope": "作为本课主题总体概述欧洲文化来源，不展开某一国别或时期的具体文化成就。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.68
+    },
+    {
+      "id": "kfch:历史:2dc883edc167f5be",
+      "canonical_name": "《天方夜谭》",
+      "node_type": "concept",
+      "definition": "阿拉伯民间故事集《天方夜谭》，又译《一千零一夜》。",
+      "scope": "作为文学作品对象，不涵盖阿拉伯文化整体。",
+      "aliases": [
+        "一千零一夜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:33b16e350aa325eb",
+      "canonical_name": "神道",
+      "node_type": "concept",
+      "definition": "日本古代以崇拜太阳、海、河、树、山、龟、蛇等神灵为基础逐渐发展起来的传统宗教信仰。",
+      "scope": "限定日本神道，注意其后来与佛教等融合形成武士道。",
+      "aliases": [
+        "神道教"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:历史:395034cb811d077a",
+      "canonical_name": "古印度两大史诗",
+      "node_type": "concept",
+      "definition": "指《摩诃婆罗多》和《罗摩衍那》两部古代印度史诗，约定型于2至4世纪。",
+      "scope": "限定两部史诗，不涵盖古印度其他文学作品。",
+      "aliases": [
+        "印度两大史诗"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3a4429fdd28b499d",
+      "canonical_name": "印加文化",
+      "node_type": "concept",
+      "definition": "古代南美洲印加人创造的文化，以驿道、太阳庙、麻醉解剖、太阳历太阴历、结绳记事和多神金字塔崇拜为特征。",
+      "scope": "限定印加文明，区别于阿兹特克和玛雅文化。",
+      "aliases": [
+        "印加文明"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3c44420f6351e690",
+      "canonical_name": "《医典》",
+      "node_type": "concept",
+      "definition": "伊本·西那所著的阿拉伯医学百科全书，长期作为医学标准教科书。",
+      "scope": "限定该医学著作，不泛指阿拉伯医学全部成就。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3c543e2230ce2f79",
+      "canonical_name": "俄罗斯文化",
+      "node_type": "concept",
+      "definition": "指受拜占庭文化影响、以东正教、文学和圆顶多塔教堂建筑等为重要表现的俄罗斯文化。",
+      "scope": "聚焦俄罗斯文化形成与东正教影响，不涵盖苏联时期文化。",
+      "aliases": [
+        "俄国文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,425 @@
+{
+  "subject": "语文",
+  "batch": 0,
+  "request_ids": [
+    "kfch:语文:0f63b50445386027",
+    "kfch:语文:14bdfa13eccc90dc",
+    "kfch:语文:151504e5964e9fe6",
+    "kfch:语文:1fea78722d98a6be",
+    "kfch:语文:2935fe508fb112be",
+    "kfch:语文:3a8bcccd9761aa8e",
+    "kfch:语文:3d9b0a6b417b433a",
+    "kfch:语文:49a2f04cb97a66a2",
+    "kfch:语文:5749e8553c75c1b6",
+    "kfch:语文:6006ba139e857bb5",
+    "kfch:语文:6867bfd5143c6285",
+    "kfch:语文:7316cc246413cc65",
+    "kfch:语文:76efd82d08bc5e43",
+    "kfch:语文:7dfb8ab6bb8408be",
+    "kfch:语文:83fac8d691d6cf79",
+    "kfch:语文:92376af1fbd6c939",
+    "kfch:语文:929f0769c5783df9",
+    "kfch:语文:934f1f31cc511709",
+    "kfch:语文:b0f4762480e3452e",
+    "kfch:语文:bb447af51d095f1f",
+    "kfch:语文:cd2ba825efbb4b7e",
+    "kfch:语文:d9def0fe3dd29c79",
+    "kfch:语文:df8a5168c1561c6e",
+    "kfch:语文:e858a1237e42d4d1",
+    "kfch:语文:ea33c46657afe2b9",
+    "kfch:语文:f69dd86ff40aaf0c",
+    "kfch:语文:0628fac8b7b33a49",
+    "kfch:语文:093f50ea1a1430f1",
+    "kfch:语文:229ffbfcd7bf1ba2",
+    "kfch:语文:2be2455f197698b0"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:0f63b50445386027",
+      "canonical_name": "点号",
+      "node_type": "concept",
+      "definition": "点号是标点符号的一类，作用在点断，主要表示语句中的停顿和语气。常用点号包括句号、问号、叹号、逗号、顿号、分号和冒号。",
+      "scope": "用于句内或句末的停顿与语气标示，不承担标明词语特定性质或作用的功能；与标号相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:14bdfa13eccc90dc",
+      "canonical_name": "括号",
+      "node_type": "concept",
+      "definition": "括号是标号的一种，用来标示语段中的注释内容、补充说明或其他具有特定意义的语句。",
+      "scope": "常用于行文中对正文作注释或补充；与破折号等兼具注释功能的标号在形式和用法上有边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:151504e5964e9fe6",
+      "canonical_name": "标点符号的修辞功能",
+      "node_type": "method",
+      "definition": "标点符号的修辞功能指在特定语境中利用标点符号突出重点、创造修辞效果、刻画人物或表达情感的特殊表达作用。",
+      "scope": "关注标点在语法逻辑之外的表情达意效果，适用于阅读鉴赏和表达效果分析；不等同于标点的基本用法规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:1fea78722d98a6be",
+      "canonical_name": "分号",
+      "node_type": "concept",
+      "definition": "分号是句内点号的一种，表示复句内部并列关系分句之间的停顿，也可表示非并列关系多重复句中第一层分句之间的停顿。",
+      "scope": "用于句内分句之间的较大停顿，通常与逗号、顿号形成层次差异；句末停顿不用分号。",
+      "aliases": [
+        "；"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:2935fe508fb112be",
+      "canonical_name": "逗号",
+      "node_type": "concept",
+      "definition": "逗号是句内点号的一种，表示句子或语段内部的一般性停顿。",
+      "scope": "用于句子内部较分号小、较顿号大的停顿；当词语单独作谓语或补语时，通常用逗号而非顿号。",
+      "aliases": [
+        "，"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:3a8bcccd9761aa8e",
+      "canonical_name": "辨析不同语境下同一标点的用法",
+      "node_type": "method",
+      "definition": "指通过通读语句归纳大意、结合标点用法具体分析、带入验证比较异同，判断同一标点在不同语境中的具体用法。",
+      "scope": "面向标点符号辨析类题目和文本细读，处理同一标点的多义或多功能现象；不用于比较不同标点之间的易混规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:3d9b0a6b417b433a",
+      "canonical_name": "冒号",
+      "node_type": "concept",
+      "definition": "冒号是句内点号的一种，表示语段中提示下文或总结上文的停顿。",
+      "scope": "用于提示性、总括性停顿；与逗号在说、道等动词后的使用需按语境和搭配区分。",
+      "aliases": [
+        "："
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:49a2f04cb97a66a2",
+      "canonical_name": "标点符号",
+      "node_type": "concept",
+      "definition": "标点符号是辅助文字记录语言的符号，是书面语的有机组成部分。常用标点符号有十六种，分为点号和标号。",
+      "scope": "覆盖书面语中停顿、语气以及词语特定性质、作用的标示；与文字、词语等语言单位相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:5749e8553c75c1b6",
+      "canonical_name": "连接号",
+      "node_type": "concept",
+      "definition": "连接号是标号的一种，标示某些相关联成分之间的连接。",
+      "scope": "用于连接时间、地域、数值等相关项目的起止或关联；标示起止时通常用一字线，不用破折号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:6006ba139e857bb5",
+      "canonical_name": "问号",
+      "node_type": "concept",
+      "definition": "问号是句末点号的一种，主要表示句子的疑问语气，也可用于反问、设问等疑问类型。",
+      "scope": "用于句末疑问语气；选择问、倒装问等复杂句式中问号的位置需依句意和结构判定。",
+      "aliases": [
+        "？"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:6867bfd5143c6285",
+      "canonical_name": "句号",
+      "node_type": "concept",
+      "definition": "句号是句末点号的一种，主要表示句子的陈述语气。",
+      "scope": "用于句末陈述停顿，也可表示较缓和的祈使、感叹语气；句内停顿不用句号。",
+      "aliases": [
+        "。"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:7316cc246413cc65",
+      "canonical_name": "正确使用标点符号",
+      "node_type": "concept",
+      "definition": "本章专题标题，统摄标点符号定义与分类、常用标点基本用法、易混标点比较及相关方法。",
+      "scope": "用于教材专题目录和复习组织，不作为独立知识点单独考查；具体知识落点在各类标点及其用法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:76efd82d08bc5e43",
+      "canonical_name": "省略号",
+      "node_type": "concept",
+      "definition": "省略号是标号的一种，标示语段中某些内容的省略或意义的断续等。",
+      "scope": "用于省略、断续等标示；省略号后一般不再同时使用“等”之类表示列举未尽。",
+      "aliases": [
+        "……"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:7dfb8ab6bb8408be",
+      "canonical_name": "易混标点符号用法比较",
+      "node_type": "concept",
+      "definition": "指对易混标点符号用法进行辨析比较，如分号、逗号、顿号的层次停顿，冒号与逗号在说、道后的区别，以及引号内外、括号内外、省略号前后和标题标点等用法。",
+      "scope": "聚焦不同标点之间的边界和易错规则；与同一标点在不同语境中的用法辨析相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:83fac8d691d6cf79",
+      "canonical_name": "间隔号",
+      "node_type": "concept",
+      "definition": "间隔号是标号的一种，标示某些相关联成分之间的分界。",
+      "scope": "用于人名、书名、并列短语标题等成分之间的分界；并列短语标题已用间隔号隔开时不再加“和”等连词。",
+      "aliases": [
+        "·"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:92376af1fbd6c939",
+      "canonical_name": "专名号",
+      "node_type": "concept",
+      "definition": "专名号是标号的一种，标示古籍和某些文史类著作中出现的特定类专有名词。",
+      "scope": "主要适用于古籍和文史类著作；现代汉语文本中的专有名词以及单位名、官职名、事件名、会议名、书名等一般不用专名号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:929f0769c5783df9",
+      "canonical_name": "破折号",
+      "node_type": "concept",
+      "definition": "破折号是标号的一种，标示语段中某些成分的注释、补充说明或语音、意义的变化。",
+      "scope": "用于注释、补充、转折、延长等；与括号的注释功能相近，但突出程度和阅读语气不同。",
+      "aliases": [
+        "——"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:934f1f31cc511709",
+      "canonical_name": "着重号",
+      "node_type": "concept",
+      "definition": "着重号是标号的一种，标示语段中某些重要的或需要指明的文字。",
+      "scope": "通过相应文字下加小圆点等方式标示重点；不同于引号、书名号等标示特定性质或名称的标号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:b0f4762480e3452e",
+      "canonical_name": "标号",
+      "node_type": "concept",
+      "definition": "标号是标点符号的一类，作用是标明某些成分特别是词语的特定性质和作用。常用标号包括引号、括号、破折号、省略号、书名号、着重号、连接号、间隔号和专名号。",
+      "scope": "用于标明词语或成分的性质、作用、名称等，不主要承担停顿和语气标示；与点号相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:bb447af51d095f1f",
+      "canonical_name": "叹号",
+      "node_type": "concept",
+      "definition": "叹号是句末点号的一种，主要表示句子的感叹语气。",
+      "scope": "用于句末感叹语气，也可表示强烈的祈使、反问等语气；倒装句中叹号通常放在全句末尾。",
+      "aliases": [
+        "！"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:cd2ba825efbb4b7e",
+      "canonical_name": "书名号",
+      "node_type": "concept",
+      "definition": "书名号是标号的一种，标示语段中出现的各种作品的名称。",
+      "scope": "用于书名、篇名、报刊名、影视戏剧名等作品名称；非作品名称一般不用书名号。",
+      "aliases": [
+        "《》",
+        "〈〉"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:d9def0fe3dd29c79",
+      "canonical_name": "标点符号运用口诀",
+      "node_type": "concept",
+      "definition": "标点符号运用口诀是用简明押韵语句归纳问号、叹号、顿号、分号、冒号、引号、括号等标点使用要点的记忆性表述。",
+      "scope": "用于辅助记忆和快速判断标点规则，不能替代对标点基本用法的理解与语境分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:df8a5168c1561c6e",
+      "canonical_name": "标点符号解题3法",
+      "node_type": "method",
+      "definition": "标点符号解题3法指反复试读以停顿长短确定句内点号、理解文意根据层次和语意确定标点、根据功用确定标点符号三种解题方法。",
+      "scope": "面向标点符号选择题和辨析题的一般解题流程；具体作答仍需结合题干语境和标点规范。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:e858a1237e42d4d1",
+      "canonical_name": "常用标点符号分类",
+      "node_type": "concept",
+      "definition": "常用标点符号分类指常用标点符号共十六种，按功能分为点号和标号两类。点号包括句号、问号、叹号、逗号、顿号、分号、冒号，标号包括引号、括号、破折号、省略号、书名号、着重号、连接号、间隔号、专名号。",
+      "scope": "用于建立标点符号体系框架和归类记忆；不等同于逐类标点的具体用法规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:ea33c46657afe2b9",
+      "canonical_name": "引号",
+      "node_type": "concept",
+      "definition": "引号是标号的一种，标示语段中直接引用的内容或需要特别指出的成分。",
+      "scope": "用于引用、强调、特殊含义等；引号内外标点的位置需依引用完整性和句法关系判定。",
+      "aliases": [
+        "“”"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:f69dd86ff40aaf0c",
+      "canonical_name": "顿号",
+      "node_type": "concept",
+      "definition": "顿号是句内点号的一种，表示语段中并列词语之间或某些序次语之后的停顿。",
+      "scope": "用于较小层次的并列词语停顿；词语单独作句子谓语或补语时用逗号，不同层级并列成分不应都使用顿号。",
+      "aliases": [
+        "、"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:0628fac8b7b33a49",
+      "canonical_name": "格言",
+      "node_type": "concept",
+      "definition": "格言是简洁明了、含意深刻并具有教育意义的固定语句。",
+      "scope": "常用于警策、劝勉和说明道理；与谚语同属熟语性语句，但格言更偏书面提炼和教化意味。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:093f50ea1a1430f1",
+      "canonical_name": "成语创新题应对策略",
+      "node_type": "method",
+      "definition": "指针对成语综合性、创新性考查，通过掌握成语重点字的具体含义、本义、比喻义、引申义，并梳理教材古诗文、历史故事、名人典故类成语故事梗概来应对的方法。",
+      "scope": "面向成语创新题复习与作答；强调成语语义来源和文化背景，不等同于一般近义词语辨析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:229ffbfcd7bf1ba2",
+      "canonical_name": "近义虚词辨析3法",
+      "node_type": "method",
+      "definition": "近义虚词辨析3法指从辨析固定搭配、辨析语法特征、辨析词语意思三方面辨析近义虚词的方法。",
+      "scope": "适用于意义相近的虚词选择和填空；不直接用于实词或熟语的意义辨析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:2be2455f197698b0",
+      "canonical_name": "谚语",
+      "node_type": "concept",
+      "definition": "谚语是民间流传的固定语句，通俗易懂、言简意赅，常总结生活经验或道理。",
+      "scope": "常用于口语和书面表达中的引证；与格言相比更突出民间流传性和通俗性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

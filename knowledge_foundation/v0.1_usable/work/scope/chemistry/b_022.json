@@ -1,0 +1,424 @@
+{
+  "subject": "化学",
+  "batch": 22,
+  "request_ids": [
+    "kfch:化学:e83660e3a47873d5",
+    "kfch:化学:f442933f0a8fbf61",
+    "kfch:化学:f8cf1de95053eb81",
+    "kfch:化学:2153f17c6c8c71cd",
+    "kfch:化学:428e5407604d27ca",
+    "kfch:化学:537856f9c5c2ed27",
+    "kfch:化学:55f01a4727b24a17",
+    "kfch:化学:576c8a97c7b662d1",
+    "kfch:化学:5a07d89e32faa1ca",
+    "kfch:化学:5fdf1aaebd0a5715",
+    "kfch:化学:622c6c00b776935f",
+    "kfch:化学:62f01ea3f909de38",
+    "kfch:化学:6cdfb124bc98cd0a",
+    "kfch:化学:6f0c6abcd5818cc5",
+    "kfch:化学:80ee53f9476dab6c",
+    "kfch:化学:95b3c4804b0d7135",
+    "kfch:化学:9de016c872781721",
+    "kfch:化学:b6bef6aa084a6636",
+    "kfch:化学:c3aff14ca2f98e61",
+    "kfch:化学:d358572697027ffc",
+    "kfch:化学:db02eea44b47bd96",
+    "kfch:化学:f8ddee88d6d784b4",
+    "kfch:化学:fd7be6ffef4f6d5e",
+    "kfch:化学:01172acc2e4ae55a",
+    "kfch:化学:01e7432d69f87429",
+    "kfch:化学:061c5c4c114293d4",
+    "kfch:化学:0869a4cf76ec3768",
+    "kfch:化学:0eb5d22359274c19",
+    "kfch:化学:1fbfd0cafc1395ec",
+    "kfch:化学:217dde7b03afee3d"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:e83660e3a47873d5",
+      "canonical_name": "酶",
+      "node_type": "concept",
+      "definition": "酶是由活细胞产生、对生物体内化学反应起催化作用的有机化合物，绝大多数为蛋白质。",
+      "scope": "研究酶催化反应时关注其温和条件、高度专一性和高效性；与无机催化剂及普通有机催化剂相区别。",
+      "aliases": [
+        "生物催化剂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f442933f0a8fbf61",
+      "canonical_name": "蛋白质盐析",
+      "node_type": "property",
+      "definition": "蛋白质盐析是向蛋白质溶液中加入一定量盐使其溶解度降低而析出的过程。",
+      "scope": "盐析是可逆的，不改变蛋白质空间结构，常用于蛋白质的分离和提纯；与蛋白质变性相区分。",
+      "aliases": [
+        "盐析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f8cf1de95053eb81",
+      "canonical_name": "脱氧核糖",
+      "node_type": "concept",
+      "definition": "脱氧核糖是分子式为C5H10O4的戊糖，是DNA的组成成分。",
+      "scope": "作为核酸中的糖组分，与核糖在2位羟基有无上相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2153f17c6c8c71cd",
+      "canonical_name": "缩合聚合反应",
+      "node_type": "concept",
+      "definition": "缩合聚合反应是单体分子间通过缩合反应生成高分子的反应，简称缩聚反应。",
+      "scope": "单体通常含两个或多官能团，聚合时同时生成小分子副产物；与加聚反应在副产物和原子利用率上不同。",
+      "aliases": [
+        "缩聚反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:428e5407604d27ca",
+      "canonical_name": "高分子分离膜",
+      "node_type": "concept",
+      "definition": "高分子分离膜是具有选择性分离功能的高分子材料，属于功能高分子材料。",
+      "scope": "用于气体或液体混合物的分离、浓缩等；与高吸水性树脂等同属功能高分子但功能不同。",
+      "aliases": [
+        "分离膜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:537856f9c5c2ed27",
+      "canonical_name": "高吸水性树脂",
+      "node_type": "concept",
+      "definition": "高吸水性树脂是能吸收大量水并保持水分的高分子材料，属于功能高分子材料。",
+      "scope": "可由淀粉、纤维素等天然吸水材料改性，或由带强亲水基团的烯类单体聚合制得；用于吸水保水材料。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:55f01a4727b24a17",
+      "canonical_name": "单体",
+      "node_type": "concept",
+      "definition": "单体是能通过聚合反应形成高分子化合物的小分子物质。",
+      "scope": "在加聚或缩聚中作为高分子链的结构来源；与链节、聚合物等概念区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:576c8a97c7b662d1",
+      "canonical_name": "合成纤维",
+      "node_type": "concept",
+      "definition": "合成纤维是以合成高分子为原料制成的纤维，属于通用高分子材料。",
+      "scope": "常见有聚酯纤维、聚酰胺纤维等，性能包括强度高、弹性好、耐腐蚀、不缩水、保暖等；与天然纤维相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:5a07d89e32faa1ca",
+      "canonical_name": "加聚反应与缩聚反应的比较",
+      "node_type": "concept",
+      "definition": "该对象比较加聚反应和缩聚反应在生成物、高分子相对分子质量、单体特征和原子利用率等方面的差异。",
+      "scope": "用于判断聚合反应类型和推断产物；不是单独的反应类型，而是两类反应的对照知识。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:5fdf1aaebd0a5715",
+      "canonical_name": "缩聚产物与单体的相互推断",
+      "node_type": "method",
+      "definition": "缩聚产物与单体的相互推断是根据缩聚物链节中的酯键、酰胺键或酚醛结构反推单体，或由单体判断缩聚产物的方法。",
+      "scope": "适用于酯类、酰胺类、酚醛树脂及一种单体缩聚物等；通过断键、加氢或加羟基恢复官能团。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:622c6c00b776935f",
+      "canonical_name": "缩聚反应类型",
+      "node_type": "concept",
+      "definition": "缩聚反应类型是按参与缩聚的单体官能团划分的常见反应类别。",
+      "scope": "包括羟基酸缩聚、二元醇与二元羧酸缩聚、氨基酸缩聚和酚醛树脂型缩聚；用于识别缩聚单体和产物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:62f01ea3f909de38",
+      "canonical_name": "加成聚合反应",
+      "node_type": "concept",
+      "definition": "加成聚合反应是单体通过加成反应生成高分子的反应，简称加聚反应。",
+      "scope": "单体一般含碳碳双键、碳碳三键等不饱和键，聚合中无小分子副产物，原子利用率为100%；与缩聚反应相区别。",
+      "aliases": [
+        "加聚反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6cdfb124bc98cd0a",
+      "canonical_name": "加聚反应类型",
+      "node_type": "concept",
+      "definition": "加聚反应类型是按单体不饱和键和聚合方式划分的常见加聚反应类别。",
+      "scope": "包括单烯烃加聚、二烯烃加聚、多种单体共聚、炔烃加聚和环状化合物加聚；用于书写加聚产物和判断单体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6f0c6abcd5818cc5",
+      "canonical_name": "链节",
+      "node_type": "concept",
+      "definition": "链节是高分子化合物中化学组成相同、可重复的最小结构单元。",
+      "scope": "又称重复结构单元；与单体、聚合度共同描述高分子组成。",
+      "aliases": [
+        "重复结构单元"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:80ee53f9476dab6c",
+      "canonical_name": "聚合度",
+      "node_type": "concept",
+      "definition": "聚合度是高分子链中所含链节的数目，通常用n表示。",
+      "scope": "用于表示高分子相对分子质量大小和重复单元数量；与链节数、单体数相区分。",
+      "aliases": [
+        "n"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:95b3c4804b0d7135",
+      "canonical_name": "塑料",
+      "node_type": "concept",
+      "definition": "塑料是以合成高分子为主要成分、可加工成制品的一类通用高分子材料。",
+      "scope": "常见有聚乙烯、酚醛树脂等；按受热行为可分为热塑性塑料和热固性塑料。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:9de016c872781721",
+      "canonical_name": "有机高分子化合物",
+      "node_type": "concept",
+      "definition": "有机高分子化合物是由许多小分子通过加聚或缩聚形成、相对分子质量很大的一类有机物质。",
+      "scope": "通常是混合物，相对分子质量为平均值，由若干重复结构单元组成；与低分子有机物相区别。",
+      "aliases": [
+        "高分子化合物",
+        "聚合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b6bef6aa084a6636",
+      "canonical_name": "橡胶",
+      "node_type": "concept",
+      "definition": "橡胶是具有高弹性、可在外力作用下变形并在除去外力后恢复原状的高分子材料。",
+      "scope": "属于通用高分子材料，原料可来自石油、天然气，性能包括耐磨、耐油、耐寒、耐热、耐腐蚀等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c3aff14ca2f98e61",
+      "canonical_name": "功能高分子材料",
+      "node_type": "concept",
+      "definition": "功能高分子材料是具有特殊功能的高分子材料。",
+      "scope": "包括高吸水性树脂、高分子分离膜等；区别于以力学和结构用途为主的通用高分子材料。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d358572697027ffc",
+      "canonical_name": "聚合物",
+      "node_type": "concept",
+      "definition": "聚合物是由单体聚合形成、相对分子质量较大的物质。",
+      "scope": "常与高分子化合物同义使用；其相对分子质量通常为平均值，结构由重复单元组成。",
+      "aliases": [
+        "高分子",
+        "高聚物"
+      ],
+      "duplicate_of": "kfch:化学:9de016c872781721",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:db02eea44b47bd96",
+      "canonical_name": "加聚产物与单体的相互推断",
+      "node_type": "method",
+      "definition": "加聚产物与单体的相互推断是根据加聚物链节中碳骨架和双键位置推断单体，或由单体判断加聚产物的方法。",
+      "scope": "适用于单烯烃、二烯烃、共聚和炔烃等加聚体系；通过断键、闭合半键及单双键互换处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:f8ddee88d6d784b4",
+      "canonical_name": "高分子化合物分类",
+      "node_type": "concept",
+      "definition": "高分子化合物分类是按来源、分子链形状、受热行为、工艺特点和用途等标准对高分子化合物进行划分的知识。",
+      "scope": "不同分类标准产生不同类别，如天然与合成、线型与网状、热塑性与热固性、塑料橡胶纤维等；用于系统认识高分子材料。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:fd7be6ffef4f6d5e",
+      "canonical_name": "通用高分子材料",
+      "node_type": "concept",
+      "definition": "通用高分子材料是按工艺特点和用途划分、产量大且应用广的高分子材料。",
+      "scope": "包括塑料、橡胶、纤维、涂料、黏合剂与密封材料；本章重点涉及合成纤维、橡胶和塑料。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:01172acc2e4ae55a",
+      "canonical_name": "常见阳离子的检验",
+      "node_type": "method",
+      "definition": "常见阳离子的检验是利用焰色试验、沉淀生成、颜色变化等特征反应鉴定K+、Na+、NH4+、Fe3+、Fe2+、Mg2+、Ba2+、Cu2+、Al3+、Ag+等阳离子的方法。",
+      "scope": "适用于实验化学中离子鉴定；需注意试纸、钴玻璃和试剂顺序等条件控制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:01e7432d69f87429",
+      "canonical_name": "装置气密性的检查方法",
+      "node_type": "method",
+      "definition": "装置气密性的检查方法是通过微热、液差或抽气造成温度或压强变化，观察气泡、水柱等现象判断装置是否漏气的方法。",
+      "scope": "适用于实验装置组装后、气体反应前；包括微热法、液差法和抽气法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:061c5c4c114293d4",
+      "canonical_name": "化学实验安全的六防",
+      "node_type": "method",
+      "definition": "化学实验安全的六防是防爆炸、防暴沸、防失火、防中毒、防倒吸和防炸裂等实验安全要求的统称。",
+      "scope": "用于规范可燃性气体点燃、液体加热、有毒气体制取和实验操作；属于实验安全基本要求。",
+      "aliases": [
+        "实验安全六防"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0869a4cf76ec3768",
+      "canonical_name": "常见实验事故的处理",
+      "node_type": "method",
+      "definition": "常见实验事故的处理是针对浓硫酸、浓NaOH、苯酚、重金属盐、水银等造成的伤害或污染采取应急处理的方法。",
+      "scope": "适用于实验室意外事故的初步处置；不同试剂采用大量水冲洗、弱酸弱碱中和、酒精擦洗或硫粉处理等措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0eb5d22359274c19",
+      "canonical_name": "物质的分离与提纯",
+      "node_type": "concept",
+      "definition": "物质的分离与提纯是依据混合物中各组分性质差异，将物质分开或除去少量杂质以得到纯净物质的操作知识。",
+      "scope": "分离得到几种纯净物，提纯除去少量杂质；选择方法遵循不增、不减、易分离、易复原原则。",
+      "aliases": [
+        "分离提纯"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:1fbfd0cafc1395ec",
+      "canonical_name": "尾气处理",
+      "node_type": "method",
+      "definition": "尾气处理是对实验产生的有毒有害气体进行吸收、转化或点燃，使其变为无毒无害物质后再排放的方法。",
+      "scope": "适用于Cl2、SO2、NO2、H2S、CO等尾气；无毒无害气体可直接排空。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:217dde7b03afee3d",
+      "canonical_name": "实验基本操作",
+      "node_type": "concept",
+      "definition": "实验基本操作是化学实验中药品取用、试纸使用、物质溶解、物质加热、仪器洗涤和装置气密性检查等基础操作的总称。",
+      "scope": "适用于各类化学实验的准备和实施；是完成分离提纯、气体制备和性质检验等实验的基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

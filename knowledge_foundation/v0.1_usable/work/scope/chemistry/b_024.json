@@ -1,0 +1,38 @@
+{
+  "subject": "化学",
+  "batch": 24,
+  "request_ids": [
+    "kfch:化学:fcc4d42a732275f0",
+    "kfch:化学:fd27778a5194e81d"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:fcc4d42a732275f0",
+      "canonical_name": "干燥、洗气装置",
+      "node_type": "concept",
+      "definition": "是指用于气体除杂、干燥或存放干燥物质的实验装置，主要包括洗气瓶、球形干燥管、U形管和干燥器等。不同装置的试剂状态不同：洗气瓶盛液体吸收剂，干燥管和U形管盛固体干燥剂或吸收剂。",
+      "scope": "适用于实验室气体净化流程中除去杂质气体或水蒸气；使用时需按试剂状态选装置，洗气瓶一般长进短出，固体干燥装置注意气流方向与防止倒吸。不涉及具体气体的制备反应和装置组装顺序。",
+      "aliases": [
+        "气体除杂与干燥装置"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称并列了干燥装置与洗气装置两类功能相关的装置，作为同一装置类知识对象处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:fd27778a5194e81d",
+      "canonical_name": "常见气体的实验室制备原理",
+      "node_type": "concept",
+      "definition": "是指用实验室常用试剂通过分解、复分解、氧化还原等反应制取O2、H2、NH3、CO2、Cl2、SO2、NO、NO2、HCl、H2S、ClO2、C2H2、C2H4等气体的化学反应原理，通常以化学方程式表示。",
+      "scope": "适用于依据反应物状态、反应条件与气体性质选择实验室制法和书写制备方程式；与工业制法、气体制备装置与收集方法、气体净化干燥等对象相邻但互不包含。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    }
+  ],
+  "error": null,
+  "coverage": "2/2"
+}

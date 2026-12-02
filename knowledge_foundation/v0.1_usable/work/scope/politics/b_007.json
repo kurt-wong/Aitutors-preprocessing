@@ -1,0 +1,450 @@
+{
+  "subject": "思想政治",
+  "batch": 7,
+  "request_ids": [
+    "kfch:思想政治:3a1d7a1458db80bb",
+    "kfch:思想政治:3c209be3182eda12",
+    "kfch:思想政治:3d35f51b2b02ef79",
+    "kfch:思想政治:50ae3c3c3741346d",
+    "kfch:思想政治:51e5ce489fef7aad",
+    "kfch:思想政治:523be63d8f9f60e2",
+    "kfch:思想政治:527612b6ceaf778c",
+    "kfch:思想政治:576cfe8d558bcb05",
+    "kfch:思想政治:598861a20a67f116",
+    "kfch:思想政治:6047652d881997bb",
+    "kfch:思想政治:60bfbb6369157901",
+    "kfch:思想政治:64352d0e1663e770",
+    "kfch:思想政治:668103dc657f17cd",
+    "kfch:思想政治:68397cbdd287901d",
+    "kfch:思想政治:688b8aa3a6825f5a",
+    "kfch:思想政治:6c08689152b411af",
+    "kfch:思想政治:740e61477867d062",
+    "kfch:思想政治:78ff377fba572ed7",
+    "kfch:思想政治:83154af4301765a2",
+    "kfch:思想政治:91e1ac296358977a",
+    "kfch:思想政治:95b5b32e95b58cf3",
+    "kfch:思想政治:a152259269ff66e0",
+    "kfch:思想政治:a63d9698404cef11",
+    "kfch:思想政治:afbfd14d5ed83416",
+    "kfch:思想政治:b080bdbdb6f446fd",
+    "kfch:思想政治:b6438fe478ccf6f7",
+    "kfch:思想政治:b6689ae05dc8d939",
+    "kfch:思想政治:b7c5ad20837fbe1b",
+    "kfch:思想政治:cb5fb95851fc4a89",
+    "kfch:思想政治:d30127bb6d2372f8"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:3a1d7a1458db80bb",
+      "canonical_name": "专政",
+      "node_type": "concept",
+      "definition": "专政是依靠国家暴力实行的政治统治，是统治阶级对被统治阶级实施强制和压迫的国家形式。它以国家力量的强制实施为基本特征，目的在于巩固特定国家政权、维护社会秩序。",
+      "scope": "专政适用于被统治阶级，与适用于统治阶级内部的民主相对；不能把专政等同于专制或个人独裁。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:3c209be3182eda12",
+      "canonical_name": "全国人大常委会",
+      "node_type": "concept",
+      "definition": "全国人大常委会是全国人民代表大会的常设机关，在全国人大闭会期间行使全国人大的部分职权。它由委员长、副委员长、秘书长组成委员长会议处理重要日常工作。",
+      "scope": "它不等于全国人大本身，也不是全国人大的执行机关或职能部门；其职权来自宪法和法律，并在全国人大闭会期间代行部分职权。",
+      "aliases": [
+        "全国人民代表大会常务委员会",
+        "全国人大常务委员会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:3d35f51b2b02ef79",
+      "canonical_name": "各民主党派",
+      "node_type": "concept",
+      "definition": "各民主党派是各自所联系的一部分社会主义劳动者、建设者和爱国者的政治联盟，在我国政治生活中是参政党。它们依法享有参政权，但不是执政党。",
+      "scope": "参政党地位和参政权范围由宪法法律和我国政党制度确定；其参政不是参与执政，与中国共产党领导的多党合作和政治协商制度相联系。",
+      "aliases": [
+        "民主党派"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:50ae3c3c3741346d",
+      "canonical_name": "各专门委员会",
+      "node_type": "concept",
+      "definition": "各专门委员会是全国人民代表大会为更好开展经常性工作而设立的机构。在全国人大闭会期间，它们受全国人大常委会领导。",
+      "scope": "专门委员会承担审议、研究等经常性工作，不等同于全国人大或其常委会，也不能代替国家权力机关行使最高立法权等职权。",
+      "aliases": [
+        "全国人大专门委员会",
+        "全国人民代表大会各专门委员会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:51e5ce489fef7aad",
+      "canonical_name": "基层群众性自治组织",
+      "node_type": "concept",
+      "definition": "基层群众性自治组织包括农村的村民委员会和城市的居民委员会，是村（居）民依法实行自我管理、自我教育、自我服务的自治组织。它不是国家机关。",
+      "scope": "其职能限于办理本村或本社区公共事务和公益事业、调解民间纠纷、协助维护社会治安、向政府反映意见等，自治活动受宪法法律约束并接受基层政府指导。",
+      "aliases": [
+        "基层群众自治组织",
+        "村（居）民委员会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:523be63d8f9f60e2",
+      "canonical_name": "工人阶级",
+      "node_type": "concept",
+      "definition": "工人阶级是我国国家政权的领导阶级，是先进生产力的代表，具有严格的组织性和纪律性。它是中国革命和社会主义建设事业的中坚力量。",
+      "scope": "该概念用于说明我国国体的阶级基础与领导力量，并与工农联盟一起构成人民民主专政的阶级基础。",
+      "aliases": [
+        "无产阶级"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:527612b6ceaf778c",
+      "canonical_name": "人民当家作主",
+      "node_type": "concept",
+      "definition": "人民当家作主是人民民主专政的本质，表明人民是国家的主人，国家一切权力属于人民。它通过人民代表大会制度等制度体系实现。",
+      "scope": "该概念用于说明我国国家政权的本质和社会主义民主政治的核心，不等同于人民直接行使国家权力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:576cfe8d558bcb05",
+      "canonical_name": "我国的国家职能",
+      "node_type": "concept",
+      "definition": "我国的国家职能是国家在阶级统治与社会管理中的职责和功能，分为对内职能和对外职能。它由我国国家性质决定，又反映国家性质。",
+      "scope": "我国国家职能与人民民主专政的国体相适应，为社会主义现代化建设提供保障；应与国家性质、国家机构职权等相邻概念区分。",
+      "aliases": [
+        "我国国家职能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:598861a20a67f116",
+      "canonical_name": "民主集中制",
+      "node_type": "concept",
+      "definition": "民主集中制是民主基础上的集中和集中指导下的民主相结合的制度，是人民代表大会制度的组织和活动原则。它要求在民主讨论基础上集中决定，并保障集中统一领导。",
+      "scope": "主要表现在人大与人民、人大与其他国家机关、中央与地方国家机构的关系上；不同于一般的管理方法或单纯的民主制、集中制。",
+      "aliases": [
+        "民主集中制原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6047652d881997bb",
+      "canonical_name": "中国共产党领导的多党合作和政治协商制度",
+      "node_type": "concept",
+      "definition": "中国共产党领导的多党合作和政治协商制度是我国的一项基本政治制度，是具有鲜明中国特色的政党制度。其基本方针是长期共存、互相监督、肝胆相照、荣辱与共，中国共产党领导是首要前提和根本保证。",
+      "scope": "该制度规范中国共产党与各民主党派的关系，中国共产党执政、民主党派参政，各政党以宪法为根本活动准则；既不是多党制也不是一党制。",
+      "aliases": [
+        "我国政党制度",
+        "中国特色政党制度",
+        "多党合作和政治协商制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:60bfbb6369157901",
+      "canonical_name": "人民与公民",
+      "node_type": "concept",
+      "definition": "人民与公民是既有区别又相联系的两个概念：人民是政治概念，公民是法律概念。在我国，人民是国家的主人，公民则指具有一国国籍并依法享有权利和承担义务的自然人。",
+      "scope": "该比较用于说明国家性质与公民法律地位的差异；不能把人民等同于全体公民，也不能把公民权利简单等同于人民当家作主的政治地位。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称同时包含人民和公民两个概念，应分别界定政治概念与法律概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:64352d0e1663e770",
+      "canonical_name": "协商民主",
+      "node_type": "concept",
+      "definition": "协商民主是我国社会主义民主政治的特有形式和独特优势，强调在决策前后和决策实施中开展广泛协商。它是实现党的领导的重要方式。",
+      "scope": "协商民主与选举民主相互补充，贯穿政治协商、民主决策、民主管理、民主监督等环节；不等同于政治协商制度本身。",
+      "aliases": [
+        "社会主义协商民主"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:668103dc657f17cd",
+      "canonical_name": "我国的国家性质",
+      "node_type": "concept",
+      "definition": "我国的国家性质是人民民主专政的社会主义国家，国家一切权力属于人民。它在社会主义制度中具有根本性意义，决定人民是国家和社会的主人。",
+      "scope": "该概念与人民民主专政同指我国国体，用于说明国家政权归属和阶级基础；不同于政体即人民代表大会制度。",
+      "aliases": [
+        "我国国体",
+        "人民民主专政"
+      ],
+      "duplicate_of": "b7c5ad20837fbe1b",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:68397cbdd287901d",
+      "canonical_name": "我国的基本政治制度",
+      "node_type": "concept",
+      "definition": "我国的基本政治制度是教材第六课的主题，正文分别展开中国共产党领导的多党合作和政治协商制度、民族区域自治制度、基层群众自治制度。",
+      "scope": "该条目属于课程单元或课节的主题统摄，不是单一制度概念；学习时需分别对应三个具体基本政治制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:688b8aa3a6825f5a",
+      "canonical_name": "专制",
+      "node_type": "concept",
+      "definition": "专制是一种国家制度，其突出特征是在统治阶级内部权力高度集中在个别人手中，对国家重大问题实行个人专断。专制是对民主的否定。",
+      "scope": "该概念用于说明与民主相对的国家制度类型，区别于专政；专政讲一个阶级对另一个阶级的统治，专制讲权力集中与个人专断。",
+      "aliases": [
+        "专制独裁",
+        "独裁专制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6c08689152b411af",
+      "canonical_name": "人民代表大会的职权",
+      "node_type": "concept",
+      "definition": "人民代表大会的职权包括立法权、决定权、任免权和监督权；全国人民代表大会行使最高立法权、最高决定权、最高任免权和最高监督权。这些职权分别对应法律立改废释、重大事项决定、国家机关干部任免和监督其他国家机关工作等。",
+      "scope": "区分四种职权要结合具体内容判断，不能把所有决定都笼统归为决定权；地方人大与全国人大的职权层级不同。",
+      "aliases": [
+        "人大职权",
+        "人民代表大会职权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:740e61477867d062",
+      "canonical_name": "民族区域自治制度",
+      "node_type": "concept",
+      "definition": "民族区域自治制度是在国家统一领导下，各少数民族聚居的地方实行区域自治，设立自治机关，行使自治权的制度。它是我国的一项基本政治制度。",
+      "scope": "该制度以国家统一为前提和基础，适用于少数民族聚居地区；自治地方不包括民族乡，自治机关是自治地方的人大和人民政府。",
+      "aliases": [
+        "民族区域自治"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:78ff377fba572ed7",
+      "canonical_name": "我国宗教政策与法律",
+      "node_type": "institution",
+      "definition": "我国宗教政策与法律包括实行宗教信仰自由政策、依法管理宗教事务、坚持独立自主自办原则、积极引导宗教与社会主义社会相适应。宗教信仰自由不等于宗教活动不受法律约束。",
+      "scope": "适用于处理宗教事务和规范宗教活动，要求保护合法、制止非法、遏制极端、抵御渗透、打击犯罪，坚持教育与宗教相分离；宗教不得干预行政、司法等国家事务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:83154af4301765a2",
+      "canonical_name": "全国人民代表大会",
+      "node_type": "concept",
+      "definition": "全国人民代表大会是最高国家权力机关，在我国国家机关组织体系中居于最高地位。它行使最高立法权、最高决定权、最高任免权和最高监督权。",
+      "scope": "它由省、自治区、直辖市、特别行政区和军队选出的代表组成，各少数民族都应当有适当名额的代表；其常设机关是全国人大常委会，不能与全国人大常委会混同。",
+      "aliases": [
+        "全国人大"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:91e1ac296358977a",
+      "canonical_name": "民族自治地方和自治机关",
+      "node_type": "concept",
+      "definition": "民族自治地方分为自治区、自治州、自治县三级，自治机关是民族自治地方的人民代表大会和人民政府。自治机关在行使一般行政地方国家机关职权的同时依法行使自治权。",
+      "scope": "民族乡不是民族自治地方；自治机关不包括法院、检察院和人民政府所属部门。自治权包括制定自治条例和单行条例、管理地方财政、自主安排地方性经济建设等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称同时包含民族自治地方和自治机关两个对象，应分别界定其层级与构成。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:95b5b32e95b58cf3",
+      "canonical_name": "人民代表大会",
+      "node_type": "concept",
+      "definition": "人民代表大会是我国人民行使国家权力的机关，由人民通过民主选举选出的代表组成。各级人大对人民负责、受人民监督，代表人民统一行使国家权力，决定全国和各级地方的一切重大事务。",
+      "scope": "我国一切权力属于人民，但人民不直接行使国家权力，而是通过各级人民代表大会代表人民统一行使；它区别于全国人大常委会和专门委员会。",
+      "aliases": [
+        "人大",
+        "各级人民代表大会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:a152259269ff66e0",
+      "canonical_name": "对极少数敌人实行专政",
+      "node_type": "concept",
+      "definition": "对极少数敌人实行专政是人民民主专政的一个方面，指国家政权对极少数敌对分子实行专政，维护国内正常社会秩序。它还担负抵御国外敌对势力侵略和颠覆活动的历史任务。",
+      "scope": "这一方面与人民民主即对人民实行民主相辅相成；适用于极少数敌对分子，不是对全体公民实行专政。",
+      "aliases": [
+        "对极少数敌对分子实行专政"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a63d9698404cef11",
+      "canonical_name": "中国共产党",
+      "node_type": "concept",
+      "definition": "中国共产党在我国政党制度中处于执政党地位，是社会主义事业的领导核心。中国共产党对民主党派的领导是政治领导，主要是政治方向、政治原则和重大方针政策的领导。",
+      "scope": "其领导核心地位是历史和人民的选择，得到各民主党派一致拥护；在政党制度中要与民主党派参政地位相区分。",
+      "aliases": [
+        "中共"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:afbfd14d5ed83416",
+      "canonical_name": "民主",
+      "node_type": "concept",
+      "definition": "民主作为国家制度，是指在统治阶级范围内按照平等原则和少数服从多数原则共同管理国家事务。民主适用于统治阶级内部，以政治权利平等实现和少数服从多数为基本特征。",
+      "scope": "民主具有阶级性，与专政相对；用于说明国家制度时不等同于一般工作作风或协商方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b080bdbdb6f446fd",
+      "canonical_name": "最广泛的民主",
+      "node_type": "concept",
+      "definition": "最广泛的民主是全过程人民民主的特征之一，指全过程人民民主是全链条、全方位、全覆盖的民主。全链条民主意味着民主选举、民主协商、民主决策、民主管理、民主监督五个环节形成完整闭环。",
+      "scope": "该概念用于说明民主覆盖主体和环节的广泛性，与最真实的民主、最管用的民主相并列；不能只理解为选举范围广。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b6438fe478ccf6f7",
+      "canonical_name": "对外职能",
+      "node_type": "concept",
+      "definition": "对外职能是我国国家职能的一类，主要是防御外来侵略、保卫国家安全。它包括坚定维护国家独立和主权、领土完整、各项安全和发展利益、国家尊严，构建和维护有利于社会主义现代化建设的国际环境。",
+      "scope": "对外职能与对内职能相区分；维护国家领土完整应归入对外职能，不能误作对内职能。",
+      "aliases": [
+        "国家对外职能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b6689ae05dc8d939",
+      "canonical_name": "最真实的民主",
+      "node_type": "concept",
+      "definition": "最真实的民主是全过程人民民主的特征之一，指全过程人民民主不仅有完整的制度程序，而且有完整的参与实践，真正做到了人民当家作主。我国已形成全面、广泛、有机衔接的人民当家作主制度体系。",
+      "scope": "该概念用于说明民主的真实性和实践性，与最广泛的民主、最管用的民主相并列；不等同于民主的阶级性本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b7c5ad20837fbe1b",
+      "canonical_name": "人民民主专政",
+      "node_type": "concept",
+      "definition": "人民民主专政是我国国体，即工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家。它的本质是人民当家作主，明确规定了社会各阶级在国家中的地位。",
+      "scope": "该概念与我国国家性质同指国体，包括对人民实行民主和对极少数敌人实行专政两个方面；不同于政体即人民代表大会制度。",
+      "aliases": [
+        "我国国体",
+        "人民民主专政的社会主义国家"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:cb5fb95851fc4a89",
+      "canonical_name": "基层民主",
+      "node_type": "concept",
+      "definition": "基层民主是人民群众直接行使民主权利的生动实践，包括民主选举、民主协商、民主决策、民主管理、民主监督。它具有基层性、直接性、自治性等特点。",
+      "scope": "基层民主主要通过村民委员会、居民委员会等基层群众性自治组织运行，并接受基层政府指导；它不是国家权力机关行使职权的活动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d30127bb6d2372f8",
+      "canonical_name": "人大代表",
+      "node_type": "concept",
+      "definition": "人大代表是人民代表大会的组成人员，全国人大代表是最高国家权力机关的组成人员，地方各级人大代表是地方各级国家权力机关的组成人员。人大代表享有审议权、表决权、提案权和质询权，并与人民群众保持密切联系、接受人民监督。",
+      "scope": "人大代表个人不等同于人民代表大会，不能直接行使国家权力机关的整体职权；其产生方式因层级不同分为直接选举和间接选举。",
+      "aliases": [
+        "人民代表大会代表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,425 @@
+{
+  "subject": "思想政治",
+  "batch": 11,
+  "request_ids": [
+    "kfch:思想政治:f960cddfcc06b89f",
+    "kfch:思想政治:fb2b20df7860a077",
+    "kfch:思想政治:fe167509e06b2c51",
+    "kfch:思想政治:02efc719f5e51eed",
+    "kfch:思想政治:0c28b145047b890b",
+    "kfch:思想政治:118df459e98457fc",
+    "kfch:思想政治:1a8fa2300f83dcbb",
+    "kfch:思想政治:252fceb40dc18f69",
+    "kfch:思想政治:257ff4515232d82e",
+    "kfch:思想政治:45ab0ea6b9c4b02e",
+    "kfch:思想政治:4cd41f95ea7928fe",
+    "kfch:思想政治:59864286f6991565",
+    "kfch:思想政治:5acf19a107657643",
+    "kfch:思想政治:60664a86e922fd74",
+    "kfch:思想政治:69182d1572604b6b",
+    "kfch:思想政治:773207a0740d0f05",
+    "kfch:思想政治:888a90a0b090c115",
+    "kfch:思想政治:8ab6170156ca2418",
+    "kfch:思想政治:91dc69706158acc4",
+    "kfch:思想政治:92526dc0e7ebc147",
+    "kfch:思想政治:96c226d54eebb5bc",
+    "kfch:思想政治:997fcfa24f727c65",
+    "kfch:思想政治:9d5c0f943384b10a",
+    "kfch:思想政治:b33d7888194f0f2f",
+    "kfch:思想政治:b40c819ea4309429",
+    "kfch:思想政治:b6a8d3c6d4009a43",
+    "kfch:思想政治:b9f924155b1f5460",
+    "kfch:思想政治:c109920b7e977d13",
+    "kfch:思想政治:cb8ba8a5f6603b5d",
+    "kfch:思想政治:d6a103da22d24028"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:f960cddfcc06b89f",
+      "canonical_name": "人民法院",
+      "node_type": "concept",
+      "definition": "我国的国家审判机关，依法独立行使审判权，对产生它的国家权力机关负责。",
+      "scope": "适用于国家机关体系中审判机关的定位；与人民检察院的法律监督机关属性相区别。",
+      "aliases": [
+        "法院"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:fb2b20df7860a077",
+      "canonical_name": "国家行政机关",
+      "node_type": "concept",
+      "definition": "国家权力机关的执行机关，依法行使行政管理职权，负责组织和管理国家行政事务。",
+      "scope": "包括国务院即中央人民政府、地方各级人民政府及其工作部门；与审判机关、检察机关等国家机关相区别。",
+      "aliases": [
+        "政府",
+        "行政机关"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:fe167509e06b2c51",
+      "canonical_name": "依法治国",
+      "node_type": "concept",
+      "definition": "党领导人民治理国家的基本方式，即广大人民群众在党的领导下依照宪法和法律规定管理国家事务、经济文化事业和社会事务。",
+      "scope": "覆盖国家治理各领域；与依法执政、依法行政相联系但主体和侧重点不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:02efc719f5e51eed",
+      "canonical_name": "物质",
+      "node_type": "concept",
+      "definition": "不依赖于人的意识并能为人的意识所反映的客观实在。",
+      "scope": "标示世界的本原和客观实在性；唯一特性是客观实在性，区别于具体物质形态和客观存在。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:0c28b145047b890b",
+      "canonical_name": "马克思主义中国化时代化的重大理论成果",
+      "node_type": "concept",
+      "definition": "中国共产党把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合形成的理论成果。",
+      "scope": "包括毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想；属于理论成果体系而非单一理论。",
+      "aliases": [
+        "马克思主义中国化时代化理论成果"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:118df459e98457fc",
+      "canonical_name": "哲学",
+      "node_type": "concept",
+      "definition": "系统化理论化的世界观，是世界观和方法论的统一，是对自然、社会和思维知识的概括和总结。",
+      "scope": "研究整个世界最一般本质和最普遍规律；与具体科学是共性与个性、概括与基础的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:1a8fa2300f83dcbb",
+      "canonical_name": "马克思主义哲学",
+      "node_type": "concept",
+      "definition": "辩证唯物主义和历史唯物主义，是科学的世界观和方法论。",
+      "scope": "以实现无产阶级和全人类解放为历史使命，核心观点是实践观点，独特理论品质是与时俱进；与一般哲学和具体科学相区别。",
+      "aliases": [
+        "辩证唯物主义和历史唯物主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:252fceb40dc18f69",
+      "canonical_name": "辩证法",
+      "node_type": "concept",
+      "definition": "主张用联系、发展、全面的观点看问题的哲学观点和方法。",
+      "scope": "与形而上学用孤立、静止、片面观点看问题相对立；属于世界观和方法论层面的思维方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:257ff4515232d82e",
+      "canonical_name": "尊重客观规律与发挥主观能动性",
+      "node_type": "concept",
+      "definition": "二者是辩证统一关系：尊重客观规律是正确发挥主观能动性的前提，充分发挥主观能动性是正确认识和利用客观规律的必要条件。",
+      "scope": "用于说明人处理与规律关系时的基本要求；既反对消极宿命论，也反对不顾规律的主观主义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含尊重客观规律和发挥主观能动性两个概念及其辩证关系，宜按关系专题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:45ab0ea6b9c4b02e",
+      "canonical_name": "哲学与马克思主义哲学",
+      "node_type": "concept",
+      "definition": "比较哲学与马克思主义哲学在内涵、科学性、内容和发展阶段上的区别与联系的综合性知识。",
+      "scope": "用于辨析二者关系；不宜与单列的哲学或马克思主义哲学概念等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含哲学与马克思主义哲学两个概念及其比较关系，宜按比较专题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:4cd41f95ea7928fe",
+      "canonical_name": "唯物论答题要点",
+      "node_type": "concept",
+      "definition": "围绕物质决定意识、意识能动作用、规律客观性普遍性、发挥主观能动性以及两个结合、两个反对整合的答题框架。",
+      "scope": "用于唯物论主观题作答；不是单一哲学概念，而是多个原理的方法论整合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称是答题要点整合，包含物质决定作用、意识能动作用、规律客观性、主观能动性等多个原理。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:59864286f6991565",
+      "canonical_name": "近代形而上学唯物主义",
+      "node_type": "concept",
+      "definition": "把自然科学中不可再分的、最小的物质结构如原子看作世界本原的唯物主义形态。",
+      "scope": "属于唯物主义发展形态之一；与古代朴素唯物主义、辩证唯物主义和历史唯物主义相区别。",
+      "aliases": [
+        "机械唯物主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:5acf19a107657643",
+      "canonical_name": "真正的哲学",
+      "node_type": "concept",
+      "definition": "从最一般本质和最普遍规律层面反映时代任务和要求、把握时代脉搏并总结时代实践经验和认识成果的哲学。",
+      "scope": "是时代精神的精华；任何哲学都是一定社会和时代精神生活的构成部分，但并非任何哲学都等于真正的哲学。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:60664a86e922fd74",
+      "canonical_name": "主观唯心主义",
+      "node_type": "concept",
+      "definition": "把人的主观精神理解为世界本原，认为客观事物乃至整个世界都依赖于人的主观精神的唯心主义形态。",
+      "scope": "与客观唯心主义相对；常见表述如心外无物、存在即被感知等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:69182d1572604b6b",
+      "canonical_name": "自然界的物质性",
+      "node_type": "principle",
+      "definition": "自然界在本质上是物质的，自然界中的事物按照自身固有规律形成和发展。",
+      "scope": "用于说明自然界的客观性及人与自然关系；要求尊重自然、顺应自然、保护自然，反对征服自然和主宰自然的错误说法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:773207a0740d0f05",
+      "canonical_name": "具体科学",
+      "node_type": "concept",
+      "definition": "揭示自然、社会和思维某一具体领域规律的知识体系。",
+      "scope": "包括自然科学、社会科学和思维科学知识；与哲学研究整个世界最一般规律相区别，并为哲学提供基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:888a90a0b090c115",
+      "canonical_name": "绝对运动与相对静止",
+      "node_type": "concept",
+      "definition": "绝对运动指宇宙间一切事物、现象的变化和过程，无条件、绝对、永恒；相对静止指物质运动在一定条件下的稳定状态，有条件、相对、暂时。",
+      "scope": "用于说明物质世界是绝对运动和相对静止的统一；只承认运动否认静止会导致相对主义和诡辩论，只承认静止否认运动会导致形而上学不变论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含绝对运动和相对静止两个概念及其统一关系，宜按关系专题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8ab6170156ca2418",
+      "canonical_name": "一切从实际出发，实事求是",
+      "node_type": "concept",
+      "definition": "做事情要尊重物质运动的客观规律，从客观存在的事物出发，经过调查研究找出事物本身固有的规律性，作为行动依据。",
+      "scope": "是唯物论的方法论要求；需要发挥主观能动性，做到把发挥主观能动性和尊重客观规律结合、把革命热情同科学态度结合，反对唯意志主义和安于现状。",
+      "aliases": [
+        "从实际出发，实事求是"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:91dc69706158acc4",
+      "canonical_name": "古代朴素唯物主义",
+      "node_type": "concept",
+      "definition": "把世界本原归结为某一种或某几种具体物质形态的唯物主义形态。",
+      "scope": "属于唯物主义发展形态之一；与近代形而上学唯物主义、辩证唯物主义和历史唯物主义相区别。",
+      "aliases": [
+        "朴素唯物主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:92526dc0e7ebc147",
+      "canonical_name": "世界的物质统一性",
+      "node_type": "principle",
+      "definition": "世界是物质的世界，世界的真正统一性在于它的物质性。",
+      "scope": "包括自然界、人类社会和意识的物质根源性；方法论上要求坚持辩证唯物主义物质统一性原则，坚定无神论立场，反对有神论。",
+      "aliases": [
+        "世界物质统一性原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:96c226d54eebb5bc",
+      "canonical_name": "形而上学",
+      "node_type": "concept",
+      "definition": "用孤立、静止、片面的观点看问题的哲学观点和方法。",
+      "scope": "与辩证法用联系、发展、全面的观点看问题相对立；在哲学史上与辩证法构成两个对子之一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:997fcfa24f727c65",
+      "canonical_name": "主观能动性",
+      "node_type": "concept",
+      "definition": "意识积极能动地认识世界和改造世界的能力和表现。",
+      "scope": "表现为能动认识世界和能动改造世界；其发挥受客观规律制约，不能脱离物质条件和规律。",
+      "aliases": [
+        "自觉能动性",
+        "意识能动性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:9d5c0f943384b10a",
+      "canonical_name": "方法论",
+      "node_type": "concept",
+      "definition": "人们用世界观作指导去认识世界和改造世界的根本原则和根本方法。",
+      "scope": "与世界观相互联系，世界观决定方法论，方法论体现世界观；区别于具体方法和技术手段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b33d7888194f0f2f",
+      "canonical_name": "哲学基本问题",
+      "node_type": "concept",
+      "definition": "思维和存在的关系问题，也就是意识和物质的关系问题。",
+      "scope": "包括思维和存在何者是本原、思维和存在有无同一性两个方面；是划分唯物主义和唯心主义、可知论和不可知论的基础。",
+      "aliases": [
+        "思维和存在的关系问题",
+        "意识和物质的关系问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b40c819ea4309429",
+      "canonical_name": "实践观点",
+      "node_type": "concept",
+      "definition": "马克思主义哲学的核心观点、首要和基本观点。",
+      "scope": "要求从实践出发理解人与世界关系、社会存在和发展以及认识的基础；区别于一般认识论中的实践概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b6a8d3c6d4009a43",
+      "canonical_name": "运动",
+      "node_type": "concept",
+      "definition": "哲学上指宇宙间一切事物、现象的变化和过程。",
+      "scope": "运动是物质固有的根本属性和存在方式，物质是运动的载体；与相对静止相区别又相统一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b9f924155b1f5460",
+      "canonical_name": "哲学史上的“两个对子”",
+      "node_type": "concept",
+      "definition": "指唯物主义与唯心主义、辩证法与形而上学这两组对立。",
+      "scope": "前者回答世界本原是什么，后者回答世界怎样存在；用于梳理哲学派别关系，不等同于哲学基本问题的两个方面。",
+      "aliases": [
+        "两个对子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:c109920b7e977d13",
+      "canonical_name": "人类社会的物质性",
+      "node_type": "principle",
+      "definition": "人类社会是物质世界长期发展的产物，社会物质生活条件的基本要素具有客观物质性。",
+      "scope": "表现为地理环境、人口因素和生产方式都是客观的物质的要素；劳动创造了人和人类社会。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:cb8ba8a5f6603b5d",
+      "canonical_name": "唯物主义",
+      "node_type": "concept",
+      "definition": "认为物质是本原、意识是派生，先有物质后有意识、物质决定意识的哲学派别。",
+      "scope": "与唯心主义围绕物质和意识谁是本原展开分歧；包括古代朴素唯物主义、近代形而上学唯物主义、辩证唯物主义和历史唯物主义等形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d6a103da22d24028",
+      "canonical_name": "规律",
+      "node_type": "concept",
+      "definition": "事物运动过程中固有的本质的、必然的、稳定的联系。",
+      "scope": "具有客观性和普遍性；既不能被创造也不能被消灭，人能够认识和利用规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

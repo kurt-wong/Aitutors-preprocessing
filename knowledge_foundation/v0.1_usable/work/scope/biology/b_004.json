@@ -1,0 +1,451 @@
+{
+  "subject": "生物",
+  "batch": 4,
+  "request_ids": [
+    "kfch:生物:5ef04d2aee0dd159",
+    "kfch:生物:60884cb9203177c3",
+    "kfch:生物:61e544cccbba9bc6",
+    "kfch:生物:64737953389e853d",
+    "kfch:生物:7b82a5fc98565339",
+    "kfch:生物:8246ca34ff30c531",
+    "kfch:生物:843ba13628fad3b0",
+    "kfch:生物:88263ff987bb7102",
+    "kfch:生物:90149ec0bb5a7d89",
+    "kfch:生物:a7b73a7a22ed42da",
+    "kfch:生物:aef229cc5528e5f7",
+    "kfch:生物:af683e6f75e70d55",
+    "kfch:生物:b249492410ad69a6",
+    "kfch:生物:b94ca6c8e7ed871f",
+    "kfch:生物:c170185912b85ca2",
+    "kfch:生物:c18fae443efd1164",
+    "kfch:生物:c7a7162c620a3d64",
+    "kfch:生物:c8a95def776b6e6c",
+    "kfch:生物:d14f238ad405cf5c",
+    "kfch:生物:eb152c18ff759fa1",
+    "kfch:生物:f72b57a5c285da2f",
+    "kfch:生物:fbb64793fdf23f62",
+    "kfch:生物:fc433aa170c002e6",
+    "kfch:生物:025b15411530d101",
+    "kfch:生物:0659c8050bdcf938",
+    "kfch:生物:0b387ae187183bc5",
+    "kfch:生物:12b2ab2c5810d4d5",
+    "kfch:生物:153e673b071bca8b",
+    "kfch:生物:1c085fc17b79f34a",
+    "kfch:生物:253a020f03b0e00c"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:5ef04d2aee0dd159",
+      "canonical_name": "光合作用",
+      "node_type": "concept",
+      "definition": "光合作用是绿色植物等光合自养生物利用光能，将二氧化碳和水合成储存能量的有机物并释放氧气的过程。",
+      "scope": "发生在叶绿体或光合膜上，需要光合色素、酶和适宜光照；与化能合成作用的能量来源不同。",
+      "aliases": [
+        "光合作用过程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:60884cb9203177c3",
+      "canonical_name": "过氧化氢在不同条件下的分解实验",
+      "node_type": "experiment",
+      "definition": "该实验比较水浴加热、FeCl3溶液和新鲜肝脏研磨液中的过氧化氢酶对H2O2分解速率的影响。",
+      "scope": "用于探究温度及无机催化剂和酶对反应速率的影响，实验需控制H2O2浓度、pH和滴加体积等无关变量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:61e544cccbba9bc6",
+      "canonical_name": "酶的高效性",
+      "node_type": "concept",
+      "definition": "酶的高效性是指酶的催化效率远高于无机催化剂。",
+      "scope": "通常通过与FeCl3等无机催化剂在相同条件下催化H2O2分解进行比较来体现。",
+      "aliases": [
+        "高效性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:64737953389e853d",
+      "canonical_name": "光合速率测定方法",
+      "node_type": "concept",
+      "definition": "光合速率测定方法是通过单位时间内CO2固定量、O2产生量或有机物制造量等指标测定光合作用强弱的方法。",
+      "scope": "包括气体变化量法、半叶法和黑白瓶法等；测定时需区分净光合速率与真正光合速率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7b82a5fc98565339",
+      "canonical_name": "控制变量和对照实验",
+      "node_type": "concept",
+      "definition": "控制变量和对照实验是在实验设计中明确自变量、因变量与无关变量，并设置对照组以排除额外因素干扰的方法。",
+      "scope": "适用于探究性实验；除自变量外，各对照组和实验组的无关变量应保持相同且适宜。",
+      "aliases": [
+        "变量控制与对照实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称兼含控制变量和设置对照两个实验设计要点，宜在实验设计情境中整体理解。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:8246ca34ff30c531",
+      "canonical_name": "暗反应",
+      "node_type": "concept",
+      "definition": "暗反应是光合作用中利用光反应产生的NADPH和ATP还原C3，生成糖类并再生C5的循环过程。",
+      "scope": "在叶绿体基质中进行，不直接需要光，但依赖光反应提供NADPH和ATP；与光反应共同完成光合作用。",
+      "aliases": [
+        "碳反应",
+        "光合碳反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:843ba13628fad3b0",
+      "canonical_name": "环境因素对光合作用强度的影响",
+      "node_type": "concept",
+      "definition": "环境因素对光合作用强度的影响是指光照强度、CO2浓度、温度、矿质元素和叶面积指数等条件改变光合速率的规律。",
+      "scope": "多通过光合速率随环境因素变化的曲线分析；各因素可分别影响光反应、暗反应或酶活性。",
+      "aliases": [
+        "环境因素对光合速率的影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:88263ff987bb7102",
+      "canonical_name": "细胞呼吸",
+      "node_type": "concept",
+      "definition": "细胞呼吸是细胞内有机物经过一系列氧化分解，释放能量并生成ATP的化学反应总称。",
+      "scope": "包括有氧呼吸和无氧呼吸，是细胞代谢的枢纽；与人体呼吸运动不是同一概念。",
+      "aliases": [
+        "呼吸作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:90149ec0bb5a7d89",
+      "canonical_name": "绿叶中色素的提取和分离",
+      "node_type": "experiment",
+      "definition": "绿叶中色素的提取和分离是用无水乙醇提取绿叶色素，并用层析液通过纸层析分离不同色素的实验。",
+      "scope": "依据色素在无水乙醇中的溶解性和在层析液中溶解度不同；层析时滤液细线不能触及层析液。",
+      "aliases": [
+        "叶绿体色素的提取和分离"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:a7b73a7a22ed42da",
+      "canonical_name": "光合色素",
+      "node_type": "concept",
+      "definition": "光合色素是叶绿体中能吸收、传递和转化光能的色素，包括叶绿素和类胡萝卜素。",
+      "scope": "分布于类囊体薄膜；叶绿素主要吸收红光和蓝紫光，类胡萝卜素主要吸收蓝紫光。",
+      "aliases": [
+        "叶绿体色素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:aef229cc5528e5f7",
+      "canonical_name": "酶",
+      "node_type": "concept",
+      "definition": "酶是活细胞产生的具有催化作用的有机物，绝大多数是蛋白质，少数是RNA。",
+      "scope": "可在细胞内或细胞外发挥作用，具有高效性、专一性和作用条件较温和等特性。",
+      "aliases": [
+        "生物催化剂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:af683e6f75e70d55",
+      "canonical_name": "光反应",
+      "node_type": "concept",
+      "definition": "光反应是光合作用中在类囊体薄膜上依赖光能分解水、生成NADPH和ATP并释放氧气的过程。",
+      "scope": "需要光、光合色素和电子传递链；其产物NADPH和ATP供暗反应利用。",
+      "aliases": [
+        "光反应阶段"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:b249492410ad69a6",
+      "canonical_name": "有氧呼吸",
+      "node_type": "concept",
+      "definition": "有氧呼吸是细胞在氧参与下，通过多种酶催化将葡萄糖等有机物彻底氧化分解，产生二氧化碳和水并释放大量ATP的过程。",
+      "scope": "第一阶段在细胞质基质进行，后续阶段主要在线粒体进行；与无氧呼吸相比有机物分解更彻底。",
+      "aliases": [
+        "需氧呼吸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:b94ca6c8e7ed871f",
+      "canonical_name": "光系统与电子传递链",
+      "node_type": "concept",
+      "definition": "光系统与电子传递链是光反应中由光系统吸收光能、传递电子并通过电子传递建立质子梯度，进而驱动ATP和NADPH生成的机制。",
+      "scope": "位于类囊体薄膜，包括光系统II、光系统I及相连的电子传递链；与暗反应在位置和能量转换上相衔接。",
+      "aliases": [
+        "光系统及电子传递链"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称并列光系统与电子传递链，涉及光反应中相互衔接的结构与过程。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c170185912b85ca2",
+      "canonical_name": "化能合成作用",
+      "node_type": "concept",
+      "definition": "化能合成作用是某些自养生物利用无机物氧化释放的化学能，将二氧化碳和水合成有机物的过程。",
+      "scope": "与光合作用同属自养方式，但能量来源是无机物氧化而非光能；常见于硝化细菌、硫化细菌等。",
+      "aliases": [
+        "化能合成"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:c18fae443efd1164",
+      "canonical_name": "酶的催化机理",
+      "node_type": "principle",
+      "definition": "酶的催化机理是酶通过降低化学反应所需的活化能，使反应更容易进行，从而加快反应速率。",
+      "scope": "酶不改变反应的平衡点和产物性质，只缩短达到平衡所需时间；属于酶催化作用的原因解释。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:c7a7162c620a3d64",
+      "canonical_name": "净光合速率与真正光合速率",
+      "node_type": "concept",
+      "definition": "净光合速率与真正光合速率分别表示植物实际积累有机物的速率和光合作用实际固定CO2或制造有机物的速率，二者相差呼吸速率。",
+      "scope": "关系为真正光合速率等于净光合速率加呼吸速率；可用CO2、O2或有机物变化量表示。",
+      "aliases": [
+        "表观光合速率与真正光合速率"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称并列净光合速率和真正光合速率两个相关指标，应分别界定。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:c8a95def776b6e6c",
+      "canonical_name": "探究酵母菌细胞呼吸的方式",
+      "node_type": "experiment",
+      "definition": "探究酵母菌细胞呼吸的方式是通过有氧和无氧两组装置检测CO2与酒精，探究酵母菌细胞呼吸方式和产物的实验。",
+      "scope": "有氧组需持续通气，无氧组需密封；CO2可用澄清石灰水或溴麝香草酚蓝检测，酒精可用酸性重铬酸钾检测。",
+      "aliases": [
+        "酵母菌细胞呼吸方式探究实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:d14f238ad405cf5c",
+      "canonical_name": "磷酸肌酸",
+      "node_type": "concept",
+      "definition": "磷酸肌酸是主要分布在肌肉组织中的高能磷酸化合物，可作为能量的暂时储存形式。",
+      "scope": "当ATP不足时，磷酸肌酸可将磷酸基团转移给ADP生成ATP；与ATP相互转化但不直接长期供能。",
+      "aliases": [
+        "肌酸磷酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:eb152c18ff759fa1",
+      "canonical_name": "酶的特性",
+      "node_type": "concept",
+      "definition": "酶的特性是酶作为生物催化剂表现出的高效性、专一性和作用条件较温和等性质。",
+      "scope": "常通过与无机催化剂比较及温度、pH对酶活性影响实验体现；不包括酶的化学本质。",
+      "aliases": [
+        "酶的三大特性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:f72b57a5c285da2f",
+      "canonical_name": "细胞代谢",
+      "node_type": "concept",
+      "definition": "细胞代谢是细胞中全部化学反应的总称，包括合成代谢和分解代谢。",
+      "scope": "以酶为催化条件，是生命活动的基础；细胞呼吸等具体过程属于细胞代谢的一部分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:fbb64793fdf23f62",
+      "canonical_name": "酶的专一性",
+      "node_type": "concept",
+      "definition": "酶的专一性是一种酶只能催化一种或一类特定化学反应的性质。",
+      "scope": "由酶活性部位与底物结构相适应决定；常通过淀粉酶对淀粉和蔗糖作用的比较实验验证。",
+      "aliases": [
+        "专一性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:fc433aa170c002e6",
+      "canonical_name": "酶的化学本质",
+      "node_type": "concept",
+      "definition": "酶的化学本质是指酶的化学组成属性，绝大多数酶是蛋白质，少数酶是RNA。",
+      "scope": "据此可将酶分为蛋白质酶和RNA酶；与酶的催化功能和特性属于不同认识层面。",
+      "aliases": [
+        "酶的本质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:025b15411530d101",
+      "canonical_name": "有丝分裂",
+      "node_type": "process",
+      "definition": "有丝分裂是真核细胞体细胞增殖的主要方式，染色体复制后经纺锤体牵引平均分配到两个子细胞。",
+      "scope": "包括分裂间期和分裂期，保证子细胞染色体数目与亲代相同；与减数分裂在过程和结果上不同。",
+      "aliases": [
+        "间接分裂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:0659c8050bdcf938",
+      "canonical_name": "染色单体",
+      "node_type": "concept",
+      "definition": "染色单体是染色体复制后由同一着丝粒连接的两条姐妹染色单体中的一条。",
+      "scope": "只在染色体复制后到着丝粒分裂前存在；着丝粒分裂后姐妹染色单体分开，不再称为染色单体。",
+      "aliases": [
+        "姐妹染色单体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:0b387ae187183bc5",
+      "canonical_name": "细胞不能无限长大",
+      "node_type": "principle",
+      "definition": "细胞不能无限长大是指细胞体积增大受相对表面积和核质比限制，因而不能无限增大。",
+      "scope": "用于解释细胞大小限制和细胞分裂的必要性；相对表面积越小，物质运输效率越低。",
+      "aliases": [
+        "细胞大小限制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:12b2ab2c5810d4d5",
+      "canonical_name": "DNA合成阻断法",
+      "node_type": "method",
+      "definition": "DNA合成阻断法是利用DNA合成抑制剂可逆抑制S期DNA复制，使细胞同步化于S期或G1/S交界处的方法。",
+      "scope": "常用TdR或羟基脲；需洗脱抑制剂使细胞继续运转，属于细胞周期同步化技术。",
+      "aliases": [
+        "DNA合成抑制同步法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:153e673b071bca8b",
+      "canonical_name": "分裂间期",
+      "node_type": "process",
+      "definition": "分裂间期是细胞周期中分裂期之前的阶段，完成DNA复制、相关蛋白质合成和细胞适度生长。",
+      "scope": "包括G1期、S期和G2期，占细胞周期大部分；与分裂期共同组成一个细胞周期。",
+      "aliases": [
+        "间期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:1c085fc17b79f34a",
+      "canonical_name": "染色体",
+      "node_type": "concept",
+      "definition": "染色体是由DNA和蛋白质组成的遗传物质载体，在细胞分裂中经复制和分配传递遗传信息。",
+      "scope": "染色体数目按着丝粒数计算；其形态和核DNA含量随细胞周期发生规律性变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:253a020f03b0e00c",
+      "canonical_name": "细胞分化",
+      "node_type": "process",
+      "definition": "细胞分化是由一种或一类细胞增殖产生的后代，在形态、结构和生理功能上发生稳定性差异的过程。",
+      "scope": "贯穿个体发育，具有持久性、不可逆性和遗传物质不变性；与细胞癌变有本质区别。",
+      "aliases": [
+        "分化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

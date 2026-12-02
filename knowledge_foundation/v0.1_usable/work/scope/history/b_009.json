@@ -1,0 +1,441 @@
+{
+  "subject": "历史",
+  "batch": 9,
+  "request_ids": [
+    "kfch:历史:ee33955cdd1adf3f",
+    "kfch:历史:f1dd32b48fa7789b",
+    "kfch:历史:f492d4958337a1d4",
+    "kfch:历史:f5c730eafa3591f5",
+    "kfch:历史:f83b062fe202c967",
+    "kfch:历史:f979c39e7025974e",
+    "kfch:历史:3bc7923999e26427",
+    "kfch:历史:3d4068843c50766b",
+    "kfch:历史:45fe76d45ce15270",
+    "kfch:历史:757228e6af10cb64",
+    "kfch:历史:91151fd5ef7fd3fc",
+    "kfch:历史:9d9eb5d8179bc3ac",
+    "kfch:历史:a5322944a5065679",
+    "kfch:历史:a85e4248195f640f",
+    "kfch:历史:046962c80e291908",
+    "kfch:历史:21a145a26d8990dc",
+    "kfch:历史:443a5b5b2aae186d",
+    "kfch:历史:eb7362f43e57bdd7",
+    "kfch:历史:ffdb9cdce13cc736",
+    "kfch:历史:05315fd6442f4792",
+    "kfch:历史:0c44d8a521ecfc6d",
+    "kfch:历史:1cf7f165e9d4d7cb",
+    "kfch:历史:1d03d5a81cf060bd",
+    "kfch:历史:238663abf364d681",
+    "kfch:历史:28db1bb79c6582d5",
+    "kfch:历史:320e040f82498c07",
+    "kfch:历史:3bcb17d8818184c3",
+    "kfch:历史:406cde25c299ab57",
+    "kfch:历史:4302ccd561a5dc06",
+    "kfch:历史:7ae83e383b399c06"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:ee33955cdd1adf3f",
+      "canonical_name": "明清小说",
+      "node_type": "concept",
+      "definition": "明清时期以章回体白话长篇小说和现实主义、讽刺小说为主要成就的文学现象。包括《水浒传》《三国志通俗演义》《红楼梦》等代表作。",
+      "scope": "适用于元末明初至清朝中期的文学史教学；与诗词、戏曲、文言小说等相邻文学样式区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f1dd32b48fa7789b",
+      "canonical_name": "内阁",
+      "node_type": "institution",
+      "definition": "明成祖时形成的常设辅佐皇帝处理政务的秘书机构，为皇帝提供顾问，不是法定中央一级行政或决策机构。阁臣职权大小由皇帝决定，票拟是否采纳取决于批红。",
+      "scope": "适用于明朝中央政治制度；与宰相制、军机处等机构区分，强调其非法定决策权。",
+      "aliases": [
+        "明内阁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:f492d4958337a1d4",
+      "canonical_name": "宰相制与内阁制比较",
+      "node_type": "concept",
+      "definition": "对宰相制和明朝内阁制在地位权力来源、职权、性质及对皇权作用等方面的比较。相同点是均辅助皇帝处理政务，不同点在于宰相法定参与决策并有一定制约皇权，内阁非法定秘书机构且无决策权。",
+      "scope": "用于辨析中国古代中央辅政制度演变；不把内阁等同于宰相，也不把内阁视为中央正式行政机构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f5c730eafa3591f5",
+      "canonical_name": "传统小农经济与专制统治的局限",
+      "node_type": "concept",
+      "definition": "明清时期男耕女织、自给自足的小农经济占压倒优势，同时专制统治日益僵化，二者共同压制社会进步和转型。",
+      "scope": "用于解释明清社会发展停滞或转型困难的经济政治原因；不等同于全部明清经济政治内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f83b062fe202c967",
+      "canonical_name": "清朝君主专制加强",
+      "node_type": "concept",
+      "definition": "清朝前中期通过皇帝勤政、奏折制度、设立军机处、大兴文字狱等方式强化君主专制的政治现象。",
+      "scope": "适用于清朝前中期中央政治；与明朝内阁制、军机处具体机构等对象区分。",
+      "aliases": [
+        "清朝君主专制强化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f979c39e7025974e",
+      "canonical_name": "西学东渐",
+      "node_type": "concept",
+      "definition": "明朝后期起欧洲天主教传教士来华，以传播科学知识辅助传教，并在一定范围内传播西方科技知识的现象。利玛窦是代表人物。",
+      "scope": "适用于明末清初中西文化交流；与近代全面学习西方、新文化运动等阶段区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:3bc7923999e26427",
+      "canonical_name": "两次鸦片战争",
+      "node_type": "concept",
+      "definition": "1840年鸦片战争和1856年第二次鸦片战争，中国战败并签订《南京条约》《天津条约》《北京条约》等不平等条约，逐步沦为半殖民地半封建社会。",
+      "scope": "适用于晚清列强侵华与不平等条约体系形成；涵盖两次战争，不替代对单个条约的细化学习。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖第一次鸦片战争和第二次鸦片战争两个事件，本对象按教材主题合并处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3d4068843c50766b",
+      "canonical_name": "开眼看世界",
+      "node_type": "concept",
+      "definition": "鸦片战争前后林则徐、魏源、徐继畬等编译《四洲志》《海国图志》《瀛寰志略》，了解并介绍世界，提出师夷之长技以制夷的思想潮流。",
+      "scope": "适用于晚清初期先进中国人向西方学习的开端；与洋务运动、戊戌维新等后续学习西方运动区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:45fe76d45ce15270",
+      "canonical_name": "洋务运动",
+      "node_type": "concept",
+      "definition": "晚清以自强、求富为目标，创办军事工业、官督商办民用企业、新式学堂和新式海军的新政运动。它是中国早期现代化尝试，但未能真正保障国家安全。",
+      "scope": "适用于19世纪60至90年代清政府内部洋务派活动；与戊戌维新、清末新政等改革区分。",
+      "aliases": [
+        "洋务新政",
+        "自强运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:757228e6af10cb64",
+      "canonical_name": "义和团运动与八国联军侵华",
+      "node_type": "concept",
+      "definition": "义和团以扶清灭洋为口号的反帝爱国运动，以及1900年八国联军以镇压义和团为借口发动的侵华战争。东南互保使清政府统治根基动摇。",
+      "scope": "适用于晚清反帝运动与列强联合侵华；涵盖两个相关事件，不替代对《辛丑条约》的单独学习。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含义和团运动和八国联军侵华两个独立事件，本对象按教材关联主题合并处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:91151fd5ef7fd3fc",
+      "canonical_name": "《辛丑条约》与半殖民地半封建社会完全形成",
+      "node_type": "concept",
+      "definition": "1901年清政府与11国签订《辛丑条约》，是中国近代史上主权丧失最严重、赔款数目最庞大的不平等条约，标志中国完全陷入半殖民地半封建社会深渊。",
+      "scope": "适用于晚清不平等条约体系和半殖民地半封建社会最终形成；与《南京条约》《马关条约》等区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称把《辛丑条约》及其历史影响合在一起，教学时可拆为条约内容和半殖民地半封建社会完全形成两个要点。",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9d9eb5d8179bc3ac",
+      "canonical_name": "戊戌维新运动",
+      "node_type": "concept",
+      "definition": "19世纪末康有为、梁启超等宣传维新思想，公车上书拉开序幕，百日维新推动除旧布新，但最终失败并起思想启蒙作用的政治改革运动。",
+      "scope": "适用于1895年后资产阶级维新派救亡图存活动；与洋务运动、清末新政、辛亥革命区分。",
+      "aliases": [
+        "戊戌变法",
+        "百日维新"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:a5322944a5065679",
+      "canonical_name": "太平天国运动",
+      "node_type": "concept",
+      "definition": "1851年金田起义后洪秀全等建立太平天国，定都天京，颁布《天朝田亩制度》和《资政新篇》，最终失败的农民战争。它引起清朝权力结构变化。",
+      "scope": "适用于19世纪中期农民反清运动；与义和团运动、辛亥革命等区分。",
+      "aliases": [
+        "太平天国",
+        "太平天国起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:a85e4248195f640f",
+      "canonical_name": "甲午中日战争与瓜分狂潮",
+      "node_type": "concept",
+      "definition": "1894年甲午中日战争爆发，中国战败签订《马关条约》，列强随后掀起瓜分中国狂潮。",
+      "scope": "适用于晚清民族危机加深和列强侵华方式转变；涵盖战争、条约与瓜分狂潮，不替代对《马关条约》的细化学习。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含甲午中日战争和列强瓜分中国狂潮两个相关事件，本对象按教材主题合并处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:046962c80e291908",
+      "canonical_name": "辛亥革命",
+      "node_type": "concept",
+      "definition": "资产阶级革命派组织中国同盟会、提出三民主义，发动武昌起义，建立中华民国，结束君主专制制度的革命运动。",
+      "scope": "适用于1911年武昌起义至中华民国建立；与戊戌维新、国民革命等区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:21a145a26d8990dc",
+      "canonical_name": "北洋军阀统治",
+      "node_type": "concept",
+      "definition": "袁世凯复辟帝制失败后，北洋军阀派系纷争、割据混战的政治局面，期间出现府院之争、张勋复辟和护法运动等。",
+      "scope": "适用于1912年后至国民革命前的北洋政府时期；与南京国民政府统治区分。",
+      "aliases": [
+        "北洋政府统治",
+        "北洋军阀统治时期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:443a5b5b2aae186d",
+      "canonical_name": "近代中国民族工业发展",
+      "node_type": "concept",
+      "definition": "民国初年，南京临时政府鼓励实业、群众反帝爱国运动和一战期间西方列强忙于欧战，推动民族工业迅速发展，轻工业突出，产业工人增加。",
+      "scope": "适用于民国初年民族资本主义发展；与洋务企业、官僚资本等区分。",
+      "aliases": [
+        "民族资本主义发展",
+        "民族工业发展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:eb7362f43e57bdd7",
+      "canonical_name": "《中华民国临时约法》",
+      "node_type": "concept",
+      "definition": "1912年3月11日颁布，规定中华民国主权属于全体国民，目的在于防止袁世凯专权，实际上确立责任内阁制，具有资产阶级共和国宪法性质。",
+      "scope": "适用于南京临时政府时期法制建设；与《中华民国约法》等北洋时期宪法文件区分。",
+      "aliases": [
+        "临时约法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:ffdb9cdce13cc736",
+      "canonical_name": "新文化运动",
+      "node_type": "concept",
+      "definition": "1915年陈独秀创办《青年杂志》开始，以北京大学和《新青年》为主要阵地，拥护民主与科学，推动文学革命和思想解放的文化运动。",
+      "scope": "适用于民国初年思想文化变革；与五四运动、马克思主义传播等区分但相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:05315fd6442f4792",
+      "canonical_name": "国共合作",
+      "node_type": "process",
+      "definition": "中国共产党认识到必须建立革命统一战线，1923年中共三大通过国共合作决议；1924年国民党一大提出新三民主义，通过联俄、联共、扶助农工三大政策，第一次国共合作正式形成。",
+      "scope": "适用于国民革命时期的第一次国共合作；与抗日战争时期第二次国共合作区分。",
+      "aliases": [
+        "第一次国共合作"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:0c44d8a521ecfc6d",
+      "canonical_name": "北伐战争",
+      "node_type": "event",
+      "definition": "1926年国共两党合作开始北伐，使革命势力从珠江流域发展到长江流域，基本推翻了北洋军阀的反动统治。",
+      "scope": "适用于国民革命高潮阶段；与抗日战争、解放战争等战争区分。",
+      "aliases": [
+        "北伐",
+        "国民革命军北伐"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1cf7f165e9d4d7cb",
+      "canonical_name": "南昌起义",
+      "node_type": "event",
+      "definition": "1927年8月1日周恩来、贺龙、叶挺、朱德、刘伯承等领导，占领南昌后南下广东，转战湖南和海陆丰；打响了武装反抗国民党反动派的第一枪。",
+      "scope": "适用于中国共产党独立领导武装斗争和创建人民军队的开端；与秋收起义、广州起义等区分。",
+      "aliases": [
+        "八一起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1d03d5a81cf060bd",
+      "canonical_name": "古田会议",
+      "node_type": "event",
+      "definition": "1929年召开，确立思想建党、政治建军的建党建军原则。",
+      "scope": "适用于中国共产党和红军建设；与中共一大、遵义会议等会议区分。",
+      "aliases": [
+        "中共红四军第九次代表大会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:238663abf364d681",
+      "canonical_name": "东北易帜",
+      "node_type": "event",
+      "definition": "1928年底张学良通电全国，东北三省服从国民政府、改旗易帜，国民政府形式上基本统一全国。",
+      "scope": "适用于南京国民政府形式统一过程；与宁汉合流、北伐战争等区分。",
+      "aliases": [
+        "东北改旗易帜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:28db1bb79c6582d5",
+      "canonical_name": "中国共产党的成立",
+      "node_type": "event",
+      "definition": "在工人运动发展、马克思主义传播、各地共产党早期组织建立和共产国际帮助下，1921年7月23日中共一大召开，标志中国共产党成立。这是开天辟地的大事变，使中国革命面貌焕然一新。",
+      "scope": "适用于中国共产党创建史；与中共二大、遵义会议等区分。",
+      "aliases": [
+        "中共成立",
+        "建党"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:320e040f82498c07",
+      "canonical_name": "南京国民政府",
+      "node_type": "concept",
+      "definition": "1927年秋宁汉合流后国民党专制统治确立，1928年底东北易帜后形式上基本统一全国；经济上民族资本主义获得一定发展，官僚资本迅速聚敛财富。",
+      "scope": "适用于1927年后国民党政权；与广州国民政府、中华苏维埃共和国临时中央政府区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3bcb17d8818184c3",
+      "canonical_name": "中华苏维埃共和国临时中央政府",
+      "node_type": "concept",
+      "definition": "1931年11月中华苏维埃第一次全国代表大会在江西瑞金召开，宣布成立临时中央政府，是中国共产党人创建人民革命政权的宝贵探索与尝试。",
+      "scope": "适用于土地革命时期农村革命根据地政权建设；与南京国民政府区分。",
+      "aliases": [
+        "中华苏维埃临时中央政府"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:406cde25c299ab57",
+      "canonical_name": "工农武装割据",
+      "node_type": "concept",
+      "definition": "中国共产党领导下把土地革命、武装斗争和根据地建设结合起来的道路，是农村包围城市、武装夺取政权道路的重要内容。",
+      "scope": "适用于土地革命时期农村革命道路；与城市中心暴动道路、单纯军事斗争区分。",
+      "aliases": [
+        "工农武装割据道路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:4302ccd561a5dc06",
+      "canonical_name": "新民主主义革命",
+      "node_type": "concept",
+      "definition": "在半殖民地半封建社会的中国，由无产阶级领导的、人民大众的、反帝反封建的民主革命。其性质属于资产阶级民主革命范畴，但以马克思主义为指导，以社会主义和共产主义为最终奋斗目标。",
+      "scope": "以五四运动为开端，延续到新中国成立；与旧民主主义革命、社会主义革命区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:7ae83e383b399c06",
+      "canonical_name": "五四运动",
+      "node_type": "event",
+      "definition": "1919年因巴黎和会中国外交失败而爆发，青年学生揭开序幕，运动由北京扩展到全国，第二阶段上海工人罢工、商人罢市。它是一场彻底反帝反封建的伟大爱国革命运动，是中国旧民主主义革命走向新民主主义革命的转折点。",
+      "scope": "适用于1919年爱国运动及其历史转折意义；与新文化运动、中国共产党成立区分但相关。",
+      "aliases": [
+        "五四"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

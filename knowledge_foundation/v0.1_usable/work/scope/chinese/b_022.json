@@ -1,0 +1,108 @@
+{
+  "subject": "语文",
+  "batch": 22,
+  "request_ids": [
+    "kfch2:语文:f4339e42a31a37b8",
+    "kfch2:语文:f4a040f9302663e3",
+    "kfch2:语文:f652c6a4aadf8f0e",
+    "kfch2:语文:f78152b7702f0096",
+    "kfch2:语文:f9083c081e15b988",
+    "kfch2:语文:fec72a4142afe5bd",
+    "kfch2:语文:fed849198cd3ce14"
+  ],
+  "items": [
+    {
+      "id": "kfch2:语文:f4339e42a31a37b8",
+      "canonical_name": "斑竹",
+      "node_type": "concept",
+      "definition": "斑竹又称湘妃竹，是带有斑纹的竹。传说舜死后，娥皇和女英在湘水边啼哭，眼泪洒在竹上形成斑点，因此斑竹常与哀怨、思念相关。",
+      "scope": "用于识记古代诗歌中的意象，尤其涉及湘妃传说、哀怨思念等语境时；不等于一般竹类植物。",
+      "aliases": [
+        "湘妃竹"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:f4a040f9302663e3",
+      "canonical_name": "冰心",
+      "node_type": "concept",
+      "definition": "冰心指晶莹的冰雪，在古代诗歌中常用来比喻忠贞的心志和高尚的品格。",
+      "scope": "适用于诗歌意象中的品格、心志表达；不等同于现代作家冰心这一人名。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:f652c6a4aadf8f0e",
+      "canonical_name": "松柏",
+      "node_type": "concept",
+      "definition": "松柏四季常青、经寒不衰，在文人笔下常象征坚贞、孤直和高洁。",
+      "scope": "用于古代诗歌意象中表达品格节操、坚贞不屈等意义；与一般植物说明相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:f78152b7702f0096",
+      "canonical_name": "大雁",
+      "node_type": "concept",
+      "definition": "大雁是候鸟，春秋迁徙。古代诗歌中常借秋雁南飞牵动游子的思乡之情，并有鸿雁传书之义。",
+      "scope": "适用于边塞、思乡思亲、音信传递等诗歌语境；不等同于单纯的动物知识条目。",
+      "aliases": [
+        "雁",
+        "鸿雁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:语文:f9083c081e15b988",
+      "canonical_name": "关山",
+      "node_type": "concept",
+      "definition": "关山指关塞和山川，在古代诗歌中可象征困难险阻。",
+      "scope": "适用于边塞、征戍、行旅等语境中的意象理解；不作普通地理名词处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:fec72a4142afe5bd",
+      "canonical_name": "画眉",
+      "node_type": "concept",
+      "definition": "画眉原指描画眉毛，典出西汉张敞为妻画眉，后常用以形容夫妻恩爱。",
+      "scope": "适用于古代诗歌典故理解，特指张敞画眉的恩爱典故；不等同于鸟名画眉。",
+      "aliases": [
+        "张敞画眉"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:语文:fed849198cd3ce14",
+      "canonical_name": "婵娟",
+      "node_type": "concept",
+      "definition": "婵娟原指形态美好的样子，多用来形容女子，也可代指美女。因人们常以美女喻月亮，故也可称月亮为婵娟。",
+      "scope": "适用于诗词语境中依据上下文判断指女子、美女或月亮；不是单一固定指称。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "7/7"
+}

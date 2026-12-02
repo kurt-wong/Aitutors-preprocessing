@@ -1,0 +1,444 @@
+{
+  "subject": "生物",
+  "batch": 7,
+  "request_ids": [
+    "kfch:生物:070c22a878099d8a",
+    "kfch:生物:163309c21292a6db",
+    "kfch:生物:20cbe8aba30f4a5d",
+    "kfch:生物:3448bcb762292f00",
+    "kfch:生物:34c1c296966862cf",
+    "kfch:生物:37c1596a188681ac",
+    "kfch:生物:3af26304dc98ba8e",
+    "kfch:生物:475016615b782693",
+    "kfch:生物:4bc32a7f52d571c2",
+    "kfch:生物:559d52a31b1ef00a",
+    "kfch:生物:5988500acde5e8f9",
+    "kfch:生物:665d37d3fdde88d9",
+    "kfch:生物:67f90e33d5cec19d",
+    "kfch:生物:69a18d5b18687c6c",
+    "kfch:生物:76c46ab779d18e0f",
+    "kfch:生物:7b4bcd3becf98300",
+    "kfch:生物:901d3043dfb9e172",
+    "kfch:生物:99a5abb1326cdadf",
+    "kfch:生物:9b04f7cf9ca251d8",
+    "kfch:生物:9b9c732a187e5bb6",
+    "kfch:生物:a1752204aae3eedc",
+    "kfch:生物:ac533876d01caecb",
+    "kfch:生物:b5e0db7f96db28b0",
+    "kfch:生物:bd5e92bcc25ac26a",
+    "kfch:生物:c031e5077f08b30a",
+    "kfch:生物:d32b739fe6c66c4c",
+    "kfch:生物:db27b1d428f63d16",
+    "kfch:生物:e57704cc5524c67b",
+    "kfch:生物:ec53a6d544d5dbb1",
+    "kfch:生物:ef6f090ade2568fa"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:070c22a878099d8a",
+      "canonical_name": "原位杂交定位技术",
+      "node_type": "concept",
+      "definition": "一种将待定位基因的DNA序列、RNA或cDNA制成标记探针，与变性染色体DNA杂交，并通过放射自显影或显色显示探针位置以确定基因在染色体上位置的定位技术。",
+      "scope": "适用于染色体水平上对特定核酸序列进行定位；需探针标记、染色体变性及杂交信号检测。",
+      "aliases": [
+        "原位杂交技术",
+        "染色体原位杂交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:163309c21292a6db",
+      "canonical_name": "非同源染色体",
+      "node_type": "concept",
+      "definition": "细胞中形状大小一般不同、在减数分裂过程中不进行配对的两条或多条染色体。",
+      "scope": "用于描述减数分裂中不联会的染色体；非同源染色体在减数第一次分裂后期可自由组合，并可来自父方或母方。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:20cbe8aba30f4a5d",
+      "canonical_name": "染色体互换",
+      "node_type": "concept",
+      "definition": "减数第一次分裂前期四分体中的非姐妹染色单体之间交换相应片段的现象。",
+      "scope": "发生在同源染色体的非姐妹染色单体之间，可增加配子多样性；不等同于染色体结构变异中的易位。",
+      "aliases": [
+        "交叉互换",
+        "同源染色体非姐妹染色单体交叉互换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3448bcb762292f00",
+      "canonical_name": "配子染色体组合多样性",
+      "node_type": "concept",
+      "definition": "由于减数第一次分裂后期非同源染色体自由组合，以及四分体时期同源染色体非姐妹染色单体互换，配子中染色体组合呈现多种类型。",
+      "scope": "适用于有性生殖生物减数分裂产生配子时；n对同源染色体自由组合可产生2^n种组合，互换可进一步增加组合类型。",
+      "aliases": [
+        "配子染色体组合多样"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:34c1c296966862cf",
+      "canonical_name": "孟德尔遗传规律现代解释",
+      "node_type": "concept",
+      "definition": "用减数分裂中染色体行为解释孟德尔分离定律和自由组合定律的细胞学基础。",
+      "scope": "分离定律对应等位基因随同源染色体分开而分离；自由组合定律对应非同源染色体上非等位基因的自由组合。",
+      "aliases": [
+        "孟德尔定律的细胞学解释"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:37c1596a188681ac",
+      "canonical_name": "观察蝗虫精母细胞减数分裂装片",
+      "node_type": "experiment",
+      "definition": "以蝗虫精母细胞减数分裂装片为材料，用显微镜观察不同细胞中染色体形态和位置，以推测减数分裂连续过程的实验。",
+      "scope": "装片细胞已死亡，不能观察同一细胞连续分裂；需根据多个细胞图像推断减数分裂时期顺序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3af26304dc98ba8e",
+      "canonical_name": "伴性遗传",
+      "node_type": "concept",
+      "definition": "位于性染色体上的基因所控制的性状在遗传上总是与性别相关联的现象。",
+      "scope": "包括伴X显性、伴X隐性和伴Y等类型；性状表现与性别相关，但并非所有性染色体基因都决定性别。",
+      "aliases": [
+        "性连锁遗传"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:475016615b782693",
+      "canonical_name": "受精作用",
+      "node_type": "concept",
+      "definition": "卵细胞和精子相互识别、融合形成受精卵的过程。",
+      "scope": "受精卵染色体一半来自父方一半来自母方，恢复体细胞染色体数目并含同源染色体；与减数分裂共同维持有性生殖生物染色体数目恒定。",
+      "aliases": [
+        "受精"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:4bc32a7f52d571c2",
+      "canonical_name": "摩尔根果蝇实验",
+      "node_type": "experiment",
+      "definition": "摩尔根以果蝇为材料，用假说—演绎法研究红眼和白眼遗传，证明控制眼色的基因位于X染色体上并支持基因在染色体上的实验。",
+      "scope": "实验关键包括F1表现、测交以及白眼雌果蝇与红眼雄果蝇杂交验证；用于说明伴性遗传和基因位于染色体上。",
+      "aliases": [
+        "摩尔根果蝇杂交实验",
+        "果蝇杂交实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:559d52a31b1ef00a",
+      "canonical_name": "伴Y遗传",
+      "node_type": "concept",
+      "definition": "位于Y染色体上的基因所控制性状的遗传方式，表现为父传子、子传孙的世代连续。",
+      "scope": "患者全为男性，女性全部正常，通常无显隐性之分；例如人类外耳道多毛症。",
+      "aliases": [
+        "Y连锁遗传",
+        "伴Y染色体遗传"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:5988500acde5e8f9",
+      "canonical_name": "同源染色体",
+      "node_type": "concept",
+      "definition": "在减数分裂中能两两配对的一对染色体，通常一条来自父方、一条来自母方，形状大小一般相同。",
+      "scope": "同源染色体在减数第一次分裂前期联会并可形成四分体；X和Y染色体大小不同但存在同源区段，也可视为同源染色体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:665d37d3fdde88d9",
+      "canonical_name": "细胞分裂图像判断方法",
+      "node_type": "method",
+      "definition": "根据染色体数目和形态、同源染色体行为、细胞质分裂是否均等等特征，判断细胞分裂方式及所处时期的方法。",
+      "scope": "用于有丝分裂和减数分裂图像的识别；如看到同源染色体分离可判断为减数第一次分裂后期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:67f90e33d5cec19d",
+      "canonical_name": "减数分裂数量变化模型",
+      "node_type": "concept",
+      "definition": "用曲线图或柱形图表示减数分裂及有丝分裂过程中染色体、染色单体和核DNA数量变化，并据此判断分裂时期的概念模型。",
+      "scope": "用于分析数量变化规律；如染色单体数可能为0，核DNA与染色体数之比可为1:1或2:1。",
+      "aliases": [
+        "减数分裂数量变化曲线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:69a18d5b18687c6c",
+      "canonical_name": "性染色体",
+      "node_type": "concept",
+      "definition": "与性别决定有关的染色体，在雌雄个体中组成常不同。",
+      "scope": "性染色体上的基因并非都决定性别；性染色体存在于生殖细胞和正常体细胞中，并非所有生物都有性染色体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:76c46ab779d18e0f",
+      "canonical_name": "四分体",
+      "node_type": "concept",
+      "definition": "减数第一次分裂前期联会后的每对同源染色体含四条染色单体，这时的结构称为四分体。",
+      "scope": "一个四分体含1对同源染色体、2条染色体、4条染色单体、4个DNA分子；只出现在减数分裂且有同源染色体联会时。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:7b4bcd3becf98300",
+      "canonical_name": "探究基因位置实验法",
+      "node_type": "method",
+      "definition": "用自交法或测交法分析两对等位基因的遗传比例，以判断它们是否遵循自由组合定律并推断基因是否位于一对同源染色体上的实验设计方法。",
+      "scope": "自交后代出现9:3:3:1或其变式、测交后代出现1:1:1:1或其变式，支持两对基因位于非同源染色体上；比例偏离则应考虑连锁。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:901d3043dfb9e172",
+      "canonical_name": "其他性别决定方式",
+      "node_type": "concept",
+      "definition": "除性染色体决定性别之外的性别决定方式，包括染色体组倍数决定、环境因子决定和基因决定等。",
+      "scope": "例如蜜蜂的染色体组倍数决定性别、喷瓜的基因决定性别；用于补充XY型和ZW型性别决定。",
+      "aliases": [
+        "非性染色体性别决定方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "可细分为染色体组倍数决定、环境因子决定和基因决定等类型。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:99a5abb1326cdadf",
+      "canonical_name": "减数分裂",
+      "node_type": "concept",
+      "definition": "进行有性生殖的生物产生成熟生殖细胞时，染色体只复制一次而细胞连续分裂两次，使成熟生殖细胞染色体数目比原始生殖细胞减少一半的细胞分裂方式。",
+      "scope": "包括减数第一次分裂和减数第二次分裂；减数第一次分裂有同源染色体联会、互换、分离和非同源染色体自由组合，减数第二次分裂类似有丝分裂但无同源染色体。",
+      "aliases": [
+        "成熟分裂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:9b04f7cf9ca251d8",
+      "canonical_name": "伴性遗传应用",
+      "node_type": "application",
+      "definition": "利用伴性遗传规律指导人类优生优育，以及根据性状推断后代性别以服务生产实践的应用。",
+      "scope": "例如红绿色盲女性与正常男性婚配建议生女孩，抗维生素D佝偻病男性与正常女性婚配建议生男孩；也可用于芦花鸡雌雄鉴别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9b9c732a187e5bb6",
+      "canonical_name": "伴X显性遗传",
+      "node_type": "concept",
+      "definition": "位于X染色体上的显性基因所控制性状的遗传方式。",
+      "scope": "常表现为代代遗传、女性患者多于男性患者；患病男性的母亲和女儿一定患病，正常女性的父亲和儿子一定正常。例如抗维生素D佝偻病。",
+      "aliases": [
+        "X连锁显性遗传"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:a1752204aae3eedc",
+      "canonical_name": "萨顿假说",
+      "node_type": "concept",
+      "definition": "萨顿提出基因由染色体携带从亲代传递给下一代，即基因在染色体上的假说。",
+      "scope": "依据是基因和染色体行为存在明显平行关系；该假说后来由摩尔根果蝇实验等提供证据支持。",
+      "aliases": [
+        "基因在染色体上的假说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:ac533876d01caecb",
+      "canonical_name": "特殊减数分裂",
+      "node_type": "concept",
+      "definition": "与常规减数分裂不同的特殊形式，包括蜜蜂单倍体雄蜂的假减数分裂和逆反减数分裂等。",
+      "scope": "假减数分裂见于蜜蜂雄蜂；逆反减数分裂中姐妹染色单体分开发生在减数第一次分裂，同源染色体分离发生在减数第二次分裂。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "包含蜜蜂雄蜂假减数分裂和逆反减数分裂等独立特殊类型。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:b5e0db7f96db28b0",
+      "canonical_name": "配子种类与异常配子分析",
+      "node_type": "method",
+      "definition": "分析一个精原细胞、卵原细胞或次级精母细胞等产生配子的种类和数量，并据配子中染色体组成判断减数分裂异常时期的方法。",
+      "scope": "用于解释减数第一次分裂同源染色体未分离或减数第二次分裂姐妹染色单体未分离所产生的异常配子；需区分一个细胞与一个个体产生配子的种类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "包含正常配子种类分析和异常配子成因分析两个分析任务。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:bd5e92bcc25ac26a",
+      "canonical_name": "荧光标记技术",
+      "node_type": "concept",
+      "definition": "将荧光基团共价连接到蛋白质、核酸等识别分子上，利用荧光信号检测目标分子位置或表达量的技术。",
+      "scope": "可用于检测目的基因表达位置和表达量等；标记依赖荧光基团与识别分子的特定基团反应，信号检测需荧光检测设备。",
+      "aliases": [
+        "荧光标记"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c031e5077f08b30a",
+      "canonical_name": "伴X隐性遗传",
+      "node_type": "concept",
+      "definition": "位于X染色体上的隐性基因所控制性状的遗传方式。",
+      "scope": "常表现为交叉遗传、男性患者多于女性患者；患病女性的父亲和儿子一定患病，正常男性的母亲和女儿一定正常。例如红绿色盲和血友病。",
+      "aliases": [
+        "X连锁隐性遗传"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d32b739fe6c66c4c",
+      "canonical_name": "联会",
+      "node_type": "concept",
+      "definition": "减数第一次分裂前期同源染色体两两配对的现象。",
+      "scope": "联会后可形成四分体并可能发生非姐妹染色单体互换；有丝分裂过程中同源染色体一般不联会。",
+      "aliases": [
+        "同源染色体联会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:db27b1d428f63d16",
+      "canonical_name": "基因位置推断",
+      "node_type": "method",
+      "definition": "根据杂交后代表型及性别比例等遗传证据，判断目标基因位于常染色体、X染色体或X、Y同源区段的方法。",
+      "scope": "常用已知显隐性的杂交组合、统计法和调查法；需区分基因位于常染色体与仅位于X染色体，以及位于X、Y同源区段与常染色体的边界。",
+      "aliases": [
+        "基因定位推断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:e57704cc5524c67b",
+      "canonical_name": "基因在染色体上线性排列",
+      "node_type": "concept",
+      "definition": "一条染色体上携带许多基因，这些基因在染色体上按线性顺序排列的现象。",
+      "scope": "每种生物的基因数量远多于染色体数量；该排列关系是基因在染色体上的空间组织特征，不等同于等位基因关系。",
+      "aliases": [
+        "基因线性排列"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:ec53a6d544d5dbb1",
+      "canonical_name": "性别决定",
+      "node_type": "concept",
+      "definition": "生物个体性别形成中由遗传因素或环境因素决定性别的方式和过程。",
+      "scope": "常见XY型和ZW型由性染色体决定，XY型后代性别取决于雄配子，ZW型后代性别取决于雌配子；决定发生在受精作用精卵结合时。",
+      "aliases": [
+        "性决定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:ef6f090ade2568fa",
+      "canonical_name": "精子形成",
+      "node_type": "concept",
+      "definition": "精原细胞经有丝分裂增殖或经减数分裂产生精细胞，精细胞再变形为精子的过程。",
+      "scope": "一个精原细胞经减数分裂形成4个精子，细胞质均等分裂；精细胞变形涉及细胞核、高尔基体、中心体和线粒体等结构的变化。",
+      "aliases": [
+        "精子发生"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

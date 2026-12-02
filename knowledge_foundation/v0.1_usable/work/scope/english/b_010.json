@@ -1,0 +1,429 @@
+{
+  "subject": "英语",
+  "batch": 10,
+  "request_ids": [
+    "kfch:英语:5080617374953ed9",
+    "kfch:英语:50e8d31241b36dff",
+    "kfch:英语:536cdaaf5344bb69",
+    "kfch:英语:5803718255a74c35",
+    "kfch:英语:5ea08546683a8beb",
+    "kfch:英语:64c7042f73e8e6ba",
+    "kfch:英语:7380d319eba1fa2b",
+    "kfch:英语:746ea7ac8047d0fe",
+    "kfch:英语:74f2aae67db34f2a",
+    "kfch:英语:7552d089305c09ba",
+    "kfch:英语:757f86a39b28d9ab",
+    "kfch:英语:7898d762f06dee47",
+    "kfch:英语:7b31f331593fcbe2",
+    "kfch:英语:7d5428e25a6b8325",
+    "kfch:英语:80c4a5deab1af056",
+    "kfch:英语:82bef42f174a28b8",
+    "kfch:英语:8590b8c37713db05",
+    "kfch:英语:88aef2421e36fcd8",
+    "kfch:英语:89f1d4efeaf55059",
+    "kfch:英语:8b5713a24bd68208",
+    "kfch:英语:8b943f745c186f5e",
+    "kfch:英语:8c6cb4f96bd7c088",
+    "kfch:英语:9b95af3fe4d87c29",
+    "kfch:英语:9fa53eb5e9210903",
+    "kfch:英语:a00431b889a8b810",
+    "kfch:英语:ac2af7ddbac3360e",
+    "kfch:英语:ae777ccc39017742",
+    "kfch:英语:b4d46c1555f39ab1",
+    "kfch:英语:b585533f7bb6429e",
+    "kfch:英语:b770563ff6f3cd62"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:5080617374953ed9",
+      "canonical_name": "细节句题",
+      "node_type": "concept",
+      "definition": "细节句题是七选五阅读中考查段落内部句子逻辑关系的设空题型，设空位置可在段中、段首或段末。解题需依据前后句的词汇线索和并列、递进、转折、因果等逻辑关系判断。",
+      "scope": "适用于七选五阅读中补全段落细节句的题目；与主旨句题、过渡句题以设空功能和所依据的篇章信息相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:50e8d31241b36dff",
+      "canonical_name": "关键词法",
+      "node_type": "method",
+      "definition": "关键词法是阅读中通过反复出现的主题词、关键词和多次重复的观点归纳主旨大意的方法。",
+      "scope": "适用于主旨大意类阅读题，尤其文章主题词或观点反复出现时；与选珠连串法相比更依赖高频词和显性重复信息。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:536cdaaf5344bb69",
+      "canonical_name": "开放性问题",
+      "node_type": "concept",
+      "definition": "开放性问题阅读表达中的压轴题型，要求基于文章主旨联系实际发表个人观点或提出解决问题的办法，可分为应用类、评价类和创新类。",
+      "scope": "适用于阅读表达的主观作答题，答案需观点明确、言之有理、逻辑一致并符合词数和书写规范；不同于有唯一标准答案的客观选择题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:5803718255a74c35",
+      "canonical_name": "逻辑衔接法",
+      "node_type": "concept",
+      "definition": "逻辑衔接法是根据设空处前后句中的逻辑关系或写作手法信号词，选择符合并列递进、转折对比让步、因果、选择、例证、定义、总结等关系的选项的方法。",
+      "scope": "适用于七选五等篇章补全题中依据句际逻辑选择衔接项；与代词指代法、词汇复现法等词汇线索法互补。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:5ea08546683a8beb",
+      "canonical_name": "告知信",
+      "node_type": "concept",
+      "definition": "告知信是向对方告知活动、比赛、安排等信息的应用文信件。",
+      "scope": "适用于高中英语应用文写作中的信息告知类任务；需按背景目的、主体详述和结尾期盼组织内容，并根据告知内容选择时态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:64c7042f73e8e6ba",
+      "canonical_name": "记人类记叙文",
+      "node_type": "concept",
+      "definition": "记人类记叙文是以介绍人物身份、事迹、影响并总结升华的记叙文。",
+      "scope": "适用于高中英语写作中介绍人物类记叙文；与写事类记叙文以事件过程为主不同，重点在人物性格、贡献和影响。",
+      "aliases": [
+        "写人记叙文"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:7380d319eba1fa2b",
+      "canonical_name": "间接信息题",
+      "node_type": "concept",
+      "definition": "间接信息题是阅读理解细节题中正确选项不直接复现原文、而通过语义转换、词性转换、句式转换或语言简化概括转述原文信息的题型。",
+      "scope": "适用于细节理解题中需要识别同义转述的题目；与直接信息题以原文词句直接对应相区分。",
+      "aliases": [
+        "间接细节题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:746ea7ac8047d0fe",
+      "canonical_name": "议论文",
+      "node_type": "concept",
+      "definition": "议论文是提出论点、用理由和论据论证论点并得出结论的短文。",
+      "scope": "适用于高中英语阅读和写作中的议论性语篇；与说明文以解释说明为主、记叙文以叙述事件为主相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:74f2aae67db34f2a",
+      "canonical_name": "数字信息题",
+      "node_type": "concept",
+      "definition": "数字信息题是阅读理解细节题中考查数字比较、筛选、简单计算或统计文中同类信息数量的题型。",
+      "scope": "适用于材料含价格、时间、数量等数字信息的细节题；解题需结合Each additional day等限定语，避免只看表面数字误算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:7552d089305c09ba",
+      "canonical_name": "最佳标题类",
+      "node_type": "concept",
+      "definition": "最佳标题类主旨大意题要求为文章选择最佳标题，标题应概括主要内容且范围程度恰当、语言简洁。",
+      "scope": "适用于主旨大意题中的标题选择，需基于全文信息归纳并从积极或中立角度判断；与段落主旨题关注局部不同。",
+      "aliases": [
+        "最佳标题题",
+        "标题归纳题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:757f86a39b28d9ab",
+      "canonical_name": "读后续写情绪描写",
+      "node_type": "skill",
+      "definition": "读后续写情绪描写是按不同情绪类别积累并运用心理、神态、动作等描写表达人物感受的写作技能。",
+      "scope": "适用于读后续写中刻画人物情绪和增强情节感染力的片段；需与人物性格、情节发展和语境一致，不能堆砌套语。",
+      "aliases": [
+        "情绪描写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:7898d762f06dee47",
+      "canonical_name": "选珠连串法",
+      "node_type": "method",
+      "definition": "选珠连串法是通读结构或主题不鲜明的文章后，寻找相关联信息并归纳能串珠引线的要点以确定主旨的方法。",
+      "scope": "适用于主旨大意题中文章线索分散、结构不明显的文本；与关键词法依赖高频词不同，更强调关联信息的串联归纳。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:7b31f331593fcbe2",
+      "canonical_name": "申请信",
+      "node_type": "concept",
+      "definition": "申请信是个人向单位或组织申请职位、活动、留学机会等的应用文信件。",
+      "scope": "适用于高中英语应用文写作中的申请类任务；通常包括自我介绍与申请、分条陈述个人优势、表达决心和期盼回复。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:7d5428e25a6b8325",
+      "canonical_name": "细节排序题",
+      "node_type": "concept",
+      "definition": "细节排序题是要求根据时间、空间或逻辑线索排列事件、动作、流程正确顺序的细节题。",
+      "scope": "适用于阅读理解中顺序排列类细节题；常用首尾定位法和排除法缩小范围，与一般事实细节题侧重信息定位不同。",
+      "aliases": [
+        "排序题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:80c4a5deab1af056",
+      "canonical_name": "结合生活常识解题",
+      "node_type": "concept",
+      "definition": "结合生活常识解题是利用生活经验或常识对听力题目作出合理判断的解题方式。",
+      "scope": "适用于听力理解中部分信息可由常识推断的题目；需以录音信息和常识共同支持为条件，不能脱离材料随意猜测。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:82bef42f174a28b8",
+      "canonical_name": "舍弃",
+      "node_type": "concept",
+      "definition": "舍弃是听力考试中对接没听清或有疑点的题目当机立断暂时放弃、把注意力转移到下一题的应试策略。",
+      "scope": "适用于听力过程不能重复、尤其只播放一遍的短对话题目；与反复纠结导致后续信息漏听的情形相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:8590b8c37713db05",
+      "canonical_name": "演讲稿/发言稿/致辞稿/宣传稿",
+      "node_type": "concept",
+      "definition": "该类文稿是面向听众进行宣传、交流、致辞或推荐活动的应用文，包含演讲稿、发言稿、致辞稿和宣传稿等类型。",
+      "scope": "适用于高中英语应用文写作中面向听众的口头表达类任务；需基于听众特点和需求确定主题，语言合乎口语习惯，首尾呼应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称合列演讲稿、发言稿、致辞稿、宣传稿四类文稿，宜分别处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:88aef2421e36fcd8",
+      "canonical_name": "词汇衔接法",
+      "node_type": "concept",
+      "definition": "词汇衔接法是借助设空处前后与选项之间的代词指代、词汇复现等词汇线索解题的方法。",
+      "scope": "适用于七选五等篇章补全题中依据词汇衔接选择选项；包含代词指代法和词汇复现法等子方法，但不与子方法合并为同一对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:89f1d4efeaf55059",
+      "canonical_name": "下文推断题",
+      "node_type": "concept",
+      "definition": "下文推断题是考查根据文本信息推断文章后续发展内容的阅读理解题型。",
+      "scope": "适用于阅读中要求预测下文内容的题目；解题需关注文章末句或末几句，选择与话题一致、衔接紧密且逻辑顺畅的选项。",
+      "aliases": [
+        "推断下文题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:8b5713a24bd68208",
+      "canonical_name": "七选五常见题型",
+      "node_type": "concept",
+      "definition": "七选五常见题型是对七选五阅读设空功能的分类，主要包括主旨句题、过渡句题和细节句题。",
+      "scope": "适用于七选五阅读题型识别与解题方法选择；它是对题型的概括分类，不等同于某一种具体设空题。",
+      "aliases": [
+        "七选五题型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:8b943f745c186f5e",
+      "canonical_name": "感谢信",
+      "node_type": "concept",
+      "definition": "感谢信是向对方表达感谢并说明感谢事由的应用文信件。",
+      "scope": "适用于高中英语应用文写作中的感谢类任务；通常包括表达感谢、详述帮助及影响、再次致谢并表达祝愿，语气礼貌真诚。",
+      "aliases": [
+        "致谢信"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:8c6cb4f96bd7c088",
+      "canonical_name": "隐含信息推断题",
+      "node_type": "concept",
+      "definition": "隐含信息推断题是考查透过字面意义理解作者弦外之音、依据信息句和上下文进行合乎逻辑推断的阅读理解题型。",
+      "scope": "适用于阅读推断题中需要理解隐含意义和作者意图的题目；推断必须以文章主旨和上下文为依据，不能主观臆断。",
+      "aliases": [
+        "隐含推断题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:9b95af3fe4d87c29",
+      "canonical_name": "代词指代法",
+      "node_type": "concept",
+      "definition": "代词指代法是借助设空处前后句或选项中的代词，结合指代关系、指代内容和代词单复数迅速解题的方法。",
+      "scope": "适用于七选五等篇章补全题中依据代词线索选择衔接项；是词汇衔接法的子方法，与词汇复现法并列而非同一对象。",
+      "aliases": [
+        "代词线索法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:9fa53eb5e9210903",
+      "canonical_name": "词汇线索法",
+      "node_type": "method",
+      "definition": "词汇线索法是利用上下文中的代词、复现原词、近义词、构词法等词汇线索推测词义或确定答案的方法。",
+      "scope": "适用于词义猜测和阅读填空等需要依据上下文词汇线索判断的题目；与侧重篇章句际衔接的词汇衔接法适用范围不完全相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:a00431b889a8b810",
+      "canonical_name": "听力速记",
+      "node_type": "concept",
+      "definition": "听力速记是用首字母、简单符号或缩略词快速记录人名、地名、时间、价格等重点信息的听力策略。",
+      "scope": "适用于听力考试中信息密集、需要边听边记的题目；记录应简便可辨，并在听后将速记信息还原分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:ac2af7ddbac3360e",
+      "canonical_name": "读后续写情节预测原则",
+      "node_type": "method",
+      "definition": "读后续写情节预测原则是预测续写情节时应遵循合理性、原文一致、曲折性和正能量四项原则的方法要求。",
+      "scope": "适用于读后续写写作前的情节构思；与具体情绪描写、语言表达等技能分属不同层面，用于保证情节方向合理连贯。",
+      "aliases": [
+        "情节预测原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:ae777ccc39017742",
+      "canonical_name": "归纳概括",
+      "node_type": "concept",
+      "definition": "归纳概括是对涉及多个连续或非连续句子的答案信息进行前后联系和归纳概括的听力解题能力。",
+      "scope": "适用于听力题目中答案信息分散在多句、需要整合判断的题目；与单句定位题以直接获取信息为主不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:b4d46c1555f39ab1",
+      "canonical_name": "报道",
+      "node_type": "concept",
+      "definition": "报道是由标题、导语、主体和结语构成、如实描述最近事件的应用文短文。",
+      "scope": "适用于高中英语应用文写作中的新闻报道类任务；导语概括核心内容，主体详述事件经过，结语可总结、预测或评价。",
+      "aliases": [
+        "新闻报道"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:b585533f7bb6429e",
+      "canonical_name": "词汇复现法",
+      "node_type": "concept",
+      "definition": "词汇复现法是利用原词、同近义词、同根词、反义词、同话题词在文中不同位置重复出现来定位答案的方法。",
+      "scope": "适用于七选五等篇章补全题中依据词汇复现选择衔接项；原词复现不必然是正确答案，仍需结合语境和逻辑关系判断。",
+      "aliases": [
+        "词语复现法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:b770563ff6f3cd62",
+      "canonical_name": "高考听力常考话题词汇",
+      "node_type": "concept",
+      "definition": "高考听力常考话题词汇是按家庭生活、校园生活、运动、购物、餐饮、医疗健康、交通、旅游、酒店、职场等话题归类积累的听力词汇集合。",
+      "scope": "适用于高考英语听力备考中的话题词汇积累与快速建立语境联系；属于词汇学习内容，不等同于某一具体听力解题方法。",
+      "aliases": [
+        "听力话题词汇"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

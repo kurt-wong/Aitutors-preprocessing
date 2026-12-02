@@ -1,0 +1,418 @@
+{
+  "subject": "思想政治",
+  "batch": 25,
+  "request_ids": [
+    "kfch:思想政治:d3eaa6c5839bf124",
+    "kfch:思想政治:d6afa85ecbc266ef",
+    "kfch:思想政治:dd566d22b4c9eef3",
+    "kfch:思想政治:e1a3c1220f41d0de",
+    "kfch:思想政治:e49809ca24a289d2",
+    "kfch:思想政治:ed8948fd48c9587b",
+    "kfch:思想政治:ee289c3540dfe4f0",
+    "kfch:思想政治:063a608fb502b496",
+    "kfch:思想政治:12d41a4adeb97581",
+    "kfch:思想政治:22066c6f8f623f1f",
+    "kfch:思想政治:24767023ff76c0e6",
+    "kfch:思想政治:402a2e0cc54149a2",
+    "kfch:思想政治:43b61e8525b4a387",
+    "kfch:思想政治:445dc62dc38c8634",
+    "kfch:思想政治:4ca1dc25a3d38720",
+    "kfch:思想政治:5582e4cd7544e747",
+    "kfch:思想政治:55b0b2f968275291",
+    "kfch:思想政治:59778faacb6d0dd9",
+    "kfch:思想政治:5c1d40de090f3230",
+    "kfch:思想政治:60b6af121178357a",
+    "kfch:思想政治:639263a3c560dbfd",
+    "kfch:思想政治:64a1973e89885908",
+    "kfch:思想政治:66c15c73f8097c60",
+    "kfch:思想政治:68bdd9a39b8397df",
+    "kfch:思想政治:69f0c10b1705c871",
+    "kfch:思想政治:7149f7865ae9739e",
+    "kfch:思想政治:7792d9aeba70961c",
+    "kfch:思想政治:8f8bbcefb1c850ea",
+    "kfch:思想政治:92e1828e62ab559a",
+    "kfch:思想政治:a381646fcab62212"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:d3eaa6c5839bf124",
+      "canonical_name": "结婚登记程序",
+      "node_type": "concept",
+      "definition": "结婚登记程序是婚姻登记机关依法对结婚申请进行审查并办理登记的法定步骤，包括申请、审查、登记三个环节。",
+      "scope": "适用于符合结婚条件的当事人办理结婚登记；以双方提出申请、接受审查并办理登记为必要。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d6afa85ecbc266ef",
+      "canonical_name": "继承制度",
+      "node_type": "concept",
+      "definition": "继承制度是规定将自然人死亡后遗留的个人合法财产依法转移给他人所有的法律制度。",
+      "scope": "调整死者个人合法财产在继承人等主体之间的转移，以自然人死亡并留有合法个人财产为前提；与生前赠与相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:dd566d22b4c9eef3",
+      "canonical_name": "家庭暴力、虐待、遗弃",
+      "node_type": "concept",
+      "definition": "家庭暴力、虐待、遗弃是侵犯家庭成员权利、破坏家庭和睦的违法行为，其中家庭暴力是偶尔的、不经常的，虐待是经常的、持续的，遗弃是负有扶养义务而拒绝扶养。",
+      "scope": "适用于家庭成员之间侵权责任认定；构成犯罪时应依法追究刑事责任。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称实际包含家庭暴力、虐待、遗弃三种可分别识别的行为。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:e1a3c1220f41d0de",
+      "canonical_name": "夫妻个人财产",
+      "node_type": "concept",
+      "definition": "夫妻个人财产是依法归夫妻一方所有、不属于夫妻共同财产的财产，包括婚前财产、人身损害赔偿或补偿、遗嘱或赠与合同确定只归一方的财产、一方专用生活用品等。",
+      "scope": "适用于婚姻关系存续期间及离婚时财产归属认定；与夫妻共同财产以财产来源和法定或约定归属相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:e49809ca24a289d2",
+      "canonical_name": "夫妻共同财产",
+      "node_type": "concept",
+      "definition": "夫妻共同财产是婚姻关系存续期间所得、依法归夫妻共同所有的财产，包括工资、奖金、劳务报酬、生产经营投资收益、知识产权收益、继承或受赠财产等，遗嘱或赠与合同确定只归一方的财产除外。",
+      "scope": "适用于婚姻关系存续期间财产归属认定和离婚分割；与夫妻个人财产相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ed8948fd48c9587b",
+      "canonical_name": "继承权丧失",
+      "node_type": "concept",
+      "definition": "继承权丧失是继承人因实施故意杀害被继承人、为争夺遗产杀害其他继承人、遗弃或严重虐待被继承人、严重妨害遗嘱等法定行为，依法失去继承资格。",
+      "scope": "适用于法定继承和遗嘱继承中继承人资格认定；部分情形经被继承人表示宽恕或事后在遗嘱中列为继承人可恢复继承权。",
+      "aliases": [
+        "丧失继承权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ee289c3540dfe4f0",
+      "canonical_name": "夫妻共同债务",
+      "node_type": "concept",
+      "definition": "夫妻共同债务是夫妻双方共同签名或一方事后追认等共同意思表示所负债务，以及一方在婚姻关系存续期间以个人名义为家庭日常生活需要所负债务。",
+      "scope": "适用于夫妻债务性质认定及债权人主张；以共同意思表示或为家庭日常生活需要为必要，与夫妻一方个人债务相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:063a608fb502b496",
+      "canonical_name": "劳动法",
+      "node_type": "concept",
+      "definition": "劳动法是主要调整劳动者与用人单位在劳动过程中发生的社会关系即劳动关系的法律。",
+      "scope": "适用于劳动关系，不适用于劳务关系；其首要原则是保护劳动者合法权益，并体现劳动者平等竞争原则和特殊劳动保护原则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:12d41a4adeb97581",
+      "canonical_name": "劳动者权利",
+      "node_type": "concept",
+      "definition": "劳动者权利是劳动者依法享有的取得劳动报酬、休息休假、劳动安全卫生保护、社会保险福利、平等就业选择职业、职业技能培训、参加组织工会、参与民主管理、提请劳动争议处理等权利。",
+      "scope": "适用于劳动关系中劳动者权益保障；与劳动者依法承担的义务相对应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:22066c6f8f623f1f",
+      "canonical_name": "无效劳动合同",
+      "node_type": "concept",
+      "definition": "无效劳动合同是因主体资格、内容或程序不合法等情形，从订立起就没有法律约束力的劳动合同。",
+      "scope": "适用于劳动合同效力认定；包括欺诈胁迫乘人之危、用人单位免除法定责任排除劳动者权利、违反法律行政法规强制性规定等情形。",
+      "aliases": [
+        "劳动合同无效"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:24767023ff76c0e6",
+      "canonical_name": "企业信用信息公示",
+      "node_type": "concept",
+      "definition": "企业信用信息公示是将企业登记相关信息以及企业生产经营、政府履职中形成的能够反映企业状况的信息，通过国家企业信用信息公示系统向社会公示的制度。",
+      "scope": "适用于企业信息透明和信用监管；公示主体包括企业及政府部门，公示平台为国家企业信用信息公示系统。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:402a2e0cc54149a2",
+      "canonical_name": "七天无理由退货",
+      "node_type": "concept",
+      "definition": "七天无理由退货是经营者采用网络、电视、电话、邮购等方式销售商品时，消费者有权自收到商品之日起七日内退货且无需说明理由的制度。",
+      "scope": "适用于特定远程销售方式；特殊商品除外，并非所有商品交易均适用。",
+      "aliases": [
+        "七日无理由退货"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:43b61e8525b4a387",
+      "canonical_name": "混淆行为",
+      "node_type": "concept",
+      "definition": "混淆行为是经营者利用他人已经建立的商业信誉，通过假冒或仿冒手段使消费者发生误认的不正当竞争行为。",
+      "scope": "适用于市场经营中商业标识和商业信誉保护；包括擅自使用他人有一定影响的商品名称、包装、装潢、企业名称、姓名、域名主体部分、网站名称、网页等。",
+      "aliases": [
+        "商业混淆行为"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:445dc62dc38c8634",
+      "canonical_name": "消费者维权途径",
+      "node_type": "method",
+      "definition": "消费者维权途径是消费者与经营者发生争议时，依法可选择的协商和解、调解、行政投诉、仲裁或诉讼等解决方式。",
+      "scope": "适用于消费者权益争议解决；消费者可依法选择协商和解、请求调解、向有关行政部门投诉、仲裁或诉讼。",
+      "aliases": [
+        "消费者争议解决途径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4ca1dc25a3d38720",
+      "canonical_name": "企业登记",
+      "node_type": "concept",
+      "definition": "企业登记是创办企业时依法向相关主管部门办理登记、领取营业执照的法定程序；企业变更、终止也应办理相应登记。",
+      "scope": "适用于企业设立、变更和终止；未经相关主管部门登记不得以企业名义从事经营活动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5582e4cd7544e747",
+      "canonical_name": "依法纳税",
+      "node_type": "concept",
+      "definition": "依法纳税是公民和企业依照税法规定履行纳税义务的行为。",
+      "scope": "适用于税收征纳关系；税收取之于民、用之于民，企业诚信纳税构成企业信用和市场名片。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:55b0b2f968275291",
+      "canonical_name": "消费者权利",
+      "node_type": "concept",
+      "definition": "消费者权利是消费者在消费活动中依法享有的安全消费、知情、自主选择、公平交易、获得赔偿、成立维权组织、获得知识、受尊重及信息保护、监督等权利。",
+      "scope": "适用于生活消费领域消费者权益保护；与经营者义务相对应，搭配销售主要侵害消费者的自主选择权。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:59778faacb6d0dd9",
+      "canonical_name": "劳动法律体系",
+      "node_type": "concept",
+      "definition": "劳动法律体系是以劳动法为代表，包括劳动合同法、就业促进法、社会保险法、劳动争议调解仲裁法等法律法规在内的法律规范体系。",
+      "scope": "适用于调整劳动关系及相关社会保障、就业促进、争议处理等事项；与单一劳动法相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5c1d40de090f3230",
+      "canonical_name": "劳动争议",
+      "node_type": "concept",
+      "definition": "劳动争议是用人单位和劳动者因履行劳动合同而发生的纠纷，即双方因劳动合同中权利义务实现而发生的纠纷。",
+      "scope": "适用于劳动关系存续和履行中的争议认定；除此之外的纠纷不属于劳动争议。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:60b6af121178357a",
+      "canonical_name": "劳动报酬",
+      "node_type": "institution",
+      "definition": "劳动报酬是劳动者因提供劳动而从用人单位获得的工资等报酬，工资分配遵循按劳分配、同工同酬，不得低于当地最低工资标准，不得克扣或无故拖欠。",
+      "scope": "适用于工资支付和劳动报酬权保障；以劳动者与用人单位存在劳动关系并实际提供劳动为必要。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:639263a3c560dbfd",
+      "canonical_name": "特殊劳动保护",
+      "node_type": "institution",
+      "definition": "特殊劳动保护是国家对女职工和年满16周岁未满18周岁的未成年工实行的有别于一般劳动者的劳动保护制度。",
+      "scope": "适用于女职工和未成年工；除特殊情况外禁止招用未满16周岁的未成年人。",
+      "aliases": [
+        "特殊劳动保护制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:64a1973e89885908",
+      "canonical_name": "营业执照",
+      "node_type": "concept",
+      "definition": "营业执照是工商行政管理机关发给工商企业、个体经营者准许从事某项生产经营活动的凭证，其格式由国家市场监督管理总局统一规定。",
+      "scope": "适用于市场主体取得经营资格和开展经营活动；与企业登记、企业信用信息公示相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:66c15c73f8097c60",
+      "canonical_name": "企业所得税",
+      "node_type": "concept",
+      "definition": "企业所得税是对我国境内企业和其他取得收入组织的生产经营所得和其他所得征收的一种税。",
+      "scope": "适用于企业所得税征纳；纳税人为我国境内企业和其他取得收入的组织，个人独资企业与合伙企业除外，负税人为企业自身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:68bdd9a39b8397df",
+      "canonical_name": "增值税",
+      "node_type": "concept",
+      "definition": "增值税是以商品流转过程中产生的增值额为计税依据征收的一种税。",
+      "scope": "适用于商品流转环节的税收征管；纳税人为生产经营者，负税人为消费者，有利于减少重复征税、减轻企业税收负担。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:69f0c10b1705c871",
+      "canonical_name": "虚假宣传",
+      "node_type": "concept",
+      "definition": "虚假宣传是经营者对商品性能、功能、质量、销售状况、用户评价、曾获荣誉等作虚假或引人误解的商业宣传，欺骗、误导消费者，或帮助他人进行此类宣传的行为。",
+      "scope": "适用于不正当竞争和消费者权益保护；包括经营者自行宣传和通过组织虚假交易等方式帮助他人宣传。",
+      "aliases": [
+        "虚假商业宣传"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7149f7865ae9739e",
+      "canonical_name": "无效婚姻",
+      "node_type": "concept",
+      "definition": "无效婚姻是因重婚、有禁止结婚的亲属关系、未到法定婚龄等法定情形而不具有婚姻效力的婚姻。",
+      "scope": "适用于婚姻效力认定；当事人、利害关系人和相关组织可申请，人民法院可依法宣告，宣告没有时间限制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7792d9aeba70961c",
+      "canonical_name": "劳动仲裁",
+      "node_type": "concept",
+      "definition": "劳动仲裁是劳动争议仲裁委员会以第三方身份居中裁决劳动争议的活动。",
+      "scope": "适用于劳动争议处理；一般作为诉讼前置程序，裁决有法律约束力，特定小额简单纠纷终局裁决。",
+      "aliases": [
+        "劳动争议仲裁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8f8bbcefb1c850ea",
+      "canonical_name": "自主创业",
+      "node_type": "concept",
+      "definition": "自主创业是创业者选择市场主体形式、依法创办企业并开展经营活动的过程。",
+      "scope": "适用于创业主体选择个体工商户、个人独资企业、合伙企业、有限责任公司等形式；需办理企业登记、领取营业执照并了解法律规定和风险管理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:92e1828e62ab559a",
+      "canonical_name": "劳动争议解决途径",
+      "node_type": "concept",
+      "definition": "劳动争议解决途径是处理劳动争议的法定方式，包括协商和解、申请调解、劳动仲裁和向法院提起诉讼。",
+      "scope": "适用于用人单位与劳动者之间的劳动争议；协商和解不是必经程序，劳动仲裁一般作为诉讼前置。",
+      "aliases": [
+        "劳动争议处理方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a381646fcab62212",
+      "canonical_name": "劳动者权利与义务的关系",
+      "node_type": "concept",
+      "definition": "劳动者权利与义务的关系表现为二者是统一的，权利与义务相辅相成、不可分割。",
+      "scope": "适用于劳动关系中劳动者权益维护与义务承担的分析；劳动者在维护自身劳动权益的同时也要承担相应义务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

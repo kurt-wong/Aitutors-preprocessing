@@ -1,0 +1,432 @@
+{
+  "subject": "物理",
+  "batch": 14,
+  "request_ids": [
+    "kfch2:物理:059e0018cbc1a400",
+    "kfch2:物理:084d4312720400d4",
+    "kfch2:物理:123c1ece0c7a7145",
+    "kfch2:物理:17a966ed5a3bcf09",
+    "kfch2:物理:1a3b55fe188ba19b",
+    "kfch2:物理:21e219799cb71b3e",
+    "kfch2:物理:3137d1f7aac684a1",
+    "kfch2:物理:32a8b1284ae66c24",
+    "kfch2:物理:36346b6f5137aebc",
+    "kfch2:物理:4df789830158cae1",
+    "kfch2:物理:58c3fc3988d493dd",
+    "kfch2:物理:682c00f3373c1b33",
+    "kfch2:物理:73b4bd2fff012b25",
+    "kfch2:物理:77cb96c4eedb56be",
+    "kfch2:物理:7ff6dfb8a4f01f6c",
+    "kfch2:物理:8b462742a6c19c4a",
+    "kfch2:物理:972824e3189c8e84",
+    "kfch2:物理:979b7e8a3b3d2edc",
+    "kfch2:物理:a54a4e43d5b95e9e",
+    "kfch2:物理:b75ef3fd11fcfa8e",
+    "kfch2:物理:b959aedf4d34e55f",
+    "kfch2:物理:bfa0d287109280fa",
+    "kfch2:物理:d21e85b046e5eebd",
+    "kfch2:物理:d311f4834a7b6110",
+    "kfch2:物理:df69cc7dc1570f19",
+    "kfch2:物理:e209831d5b531648",
+    "kfch2:物理:f6687fdf34217462",
+    "kfch2:物理:148f3750abda282c",
+    "kfch2:物理:1f45b12392b7a630",
+    "kfch2:物理:2164d80a65e05584"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:059e0018cbc1a400",
+      "canonical_name": "弹性碰撞",
+      "node_type": "concept",
+      "definition": "弹性碰撞是碰撞前后系统总动能不变的一类碰撞。碰撞过程中动量守恒，机械能也守恒。",
+      "scope": "发生于可产生弹性形变或可视为刚性体的物体之间，通常在碰撞时间极短、内力远大于外力的条件下研究；与动能减少的非弹性碰撞相区别。",
+      "aliases": [
+        "完全弹性碰撞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:084d4312720400d4",
+      "canonical_name": "外力",
+      "node_type": "concept",
+      "definition": "外力是系统以外的物体施加给系统内物体的力。",
+      "scope": "其判定依赖于所选系统；同一作用力在另一系统划分下可能成为内力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:123c1ece0c7a7145",
+      "canonical_name": "动量守恒定律",
+      "node_type": "law",
+      "definition": "动量守恒定律指出，若系统不受外力或所受外力的矢量和为零，则系统的总动量保持不变。其数学表达为系统相互作用前后的总动量相等。",
+      "scope": "适用于满足合外力为零的系统，包括理想守恒、近似守恒和某一方向上的守恒；碰撞、爆炸、反冲等短时强相互作用过程常近似适用。",
+      "aliases": [
+        "动量守恒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:17a966ed5a3bcf09",
+      "canonical_name": "非弹性碰撞",
+      "node_type": "concept",
+      "definition": "非弹性碰撞是碰撞后系统总动能减少的一类碰撞。此类碰撞中动量守恒，但部分动能转化为内能。",
+      "scope": "包含完全非弹性碰撞等情形；与弹性碰撞以碰撞前后动能是否保持不变相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:1a3b55fe188ba19b",
+      "canonical_name": "完全非弹性碰撞",
+      "node_type": "concept",
+      "definition": "完全非弹性碰撞是非弹性碰撞的特例，碰后两物体黏合在一起并以共同速度运动。该过程动量守恒，而系统动能损失最大。",
+      "scope": "仅当碰后两物体速度相同、不再分离时适用；与非完全非弹性碰撞和弹性碰撞相区别。",
+      "aliases": [
+        "塑性碰撞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:21e219799cb71b3e",
+      "canonical_name": "系统",
+      "node_type": "concept",
+      "definition": "系统是由两个或多个相互作用的物体构成的整体，在力学中也称力学系统。",
+      "scope": "系统的选取决定内力与外力的划分；动量守恒定律常以系统为研究对象。",
+      "aliases": [
+        "力学系统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:3137d1f7aac684a1",
+      "canonical_name": "爆炸",
+      "node_type": "process",
+      "definition": "爆炸是一个物体在内力巨大作用下分裂为两个或两个以上物体的过程。爆炸时间短、内力远大于外力，系统动量守恒，并有其他形式的能转化为动能。",
+      "scope": "与一般碰撞相比，爆炸后系统总动能增加，但短时过程中位置可视为不变；适用于内力远大于外力的瞬时分裂过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:32a8b1284ae66c24",
+      "canonical_name": "多级火箭",
+      "node_type": "application",
+      "definition": "多级火箭是通过逐级抛弃燃料用完的箭体来减小火箭质量，从而提高最终速度的火箭方案。",
+      "scope": "用于实际航天发射的速度提升；级数受连接机构、控制机构质量和可靠性限制，实际应用中一般不超过四级。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:36346b6f5137aebc",
+      "canonical_name": "动量",
+      "node_type": "concept",
+      "definition": "动量是物体的质量与速度的乘积，是描述物体运动状态的矢量，符号为p。定义式为p=mv。",
+      "scope": "具有瞬时性、矢量性和相对性，其方向与速度方向相同；与只取非负值的动能不同。",
+      "aliases": [
+        "p"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:4df789830158cae1",
+      "canonical_name": "弹性碰撞“一动碰一静”模型",
+      "node_type": "model",
+      "definition": "该模型研究质量为m1的物体以速度v1与静止的质量为m2的物体发生弹性正碰的问题。由动量守恒和机械能守恒可求得碰后速度v1'和v2'。",
+      "scope": "适用于光滑水平面上的一维弹性正碰，且初始仅有一个物体运动；结果随m1与m2的大小关系变化。",
+      "aliases": [
+        "一动碰一静弹性碰撞模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:58c3fc3988d493dd",
+      "canonical_name": "冰壶的碰撞",
+      "node_type": "application",
+      "definition": "冰壶的碰撞是运用冰壶比赛情境分析摩擦减速、弹性正碰和碰后匀减速等过程的综合应用。",
+      "scope": "通常在水平冰面上建模，需综合动能定理、动量守恒和机械能守恒；属于碰撞规律的实际情境应用而非独立规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:682c00f3373c1b33",
+      "canonical_name": "概念规律对比",
+      "node_type": "method",
+      "definition": "概念规律对比是通过列表或对照方式辨析动量与动能、冲量与功以及相关定理异同的学习方法。",
+      "scope": "用于章节复习和规律选择，比较维度包括定义、公式、单位、标矢性、因果关系和适用范围；本身不是物理定律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称统括多组独立对比内容，宜拆分为动量与动能、冲量与功、牛顿第二定律与动量定理和动能定理等具体对比条目。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:73b4bd2fff012b25",
+      "canonical_name": "冲量",
+      "node_type": "concept",
+      "definition": "冲量是力与力的作用时间的乘积，是描述力在时间上累积效果的矢量，符号为I。定义式为I=FΔt。",
+      "scope": "冲量是过程量，方向与力同向，且与参考系选取无关；与功描述力在空间上的累积效果相区别。",
+      "aliases": [
+        "I"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:77cb96c4eedb56be",
+      "canonical_name": "类碰撞模型",
+      "node_type": "model",
+      "definition": "类碰撞模型是把弹簧连接体、滑块在木板上、小球在曲面或槽上等情境类比为碰撞，按动量守恒和能量转化关系分析的一类模型。",
+      "scope": "适用于系统内力作用显著、动量守恒而机械能可能转化或损失的过程；按共速、恢复原长、滑离等临界状态分别类比完全非弹性碰撞或弹性碰撞。",
+      "aliases": [
+        "类碰撞问题模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称统括弹簧模型、滑块在木板上、小球在曲面或槽上等独立子模型。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:7ff6dfb8a4f01f6c",
+      "canonical_name": "内力",
+      "node_type": "concept",
+      "definition": "内力是系统中物体之间的相互作用力。",
+      "scope": "内力与外力的划分取决于所选系统；对系统整体而言内力不改变总动量，但可改变系统内各物体的动量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:8b462742a6c19c4a",
+      "canonical_name": "多物体、多过程动量守恒问题",
+      "node_type": "method",
+      "definition": "该方法是处理涉及多个物体或多个阶段的动量守恒问题，通过合理划分系统和分解过程来求解。",
+      "scope": "适用于大系统或复杂过程中可选择不同子系统、子过程分别应用动量守恒及能量关系的题目；需先判断每个阶段的守恒条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称统括多物体系统划分与多过程分解两类处理思路。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:972824e3189c8e84",
+      "canonical_name": "动量变化量",
+      "node_type": "concept",
+      "definition": "动量变化量是物体末动量与初动量的矢量差，表达式为Δp=p'-p。",
+      "scope": "它是矢量，方向与速度变化量Δv的方向相同；用于表述动量定理和碰撞前后动量关系。",
+      "aliases": [
+        "Δp"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:979b7e8a3b3d2edc",
+      "canonical_name": "人船模型",
+      "node_type": "model",
+      "definition": "人船模型是两物体组成的系统初态静止且动量守恒时，用位移与质量成反比关系处理相对运动问题的模型。",
+      "scope": "适用条件为系统初态静止且动量守恒，常见于人在船上行走等一维相对运动；位移需相对同一惯性参考系或满足相对位移关系。",
+      "aliases": [
+        "人船模型问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:a54a4e43d5b95e9e",
+      "canonical_name": "火箭",
+      "node_type": "application",
+      "definition": "火箭是利用反冲原理，通过向后喷出高温燃气使箭体向前运动的航天器。",
+      "scope": "喷气过程内力远大于外力、时间极短，可近似应用动量守恒；与多级火箭的级数优化问题相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:b75ef3fd11fcfa8e",
+      "canonical_name": "动量定理",
+      "node_type": "theorem",
+      "definition": "动量定理指出，物体在一个过程中所受力的冲量等于它在这个过程始末的动量变化量。表达式为I=p'-p或F(t'-t)=mv'-mv。",
+      "scope": "适用于单个物体或可视为整体的系统，对变力过程可用平均作用力表示；与动能定理分别反映力在时间和空间上的累积效果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:b959aedf4d34e55f",
+      "canonical_name": "判断碰撞可能性问题",
+      "node_type": "method",
+      "definition": "该方法是依据动量守恒、碰撞前后动能不增加以及速度关系合理三个条件，判断给定碰撞状态是否可能的方法。",
+      "scope": "适用于已知部分碰撞前后动量或速度、要求筛选可能结果的题目；三个条件需同时满足。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:bfa0d287109280fa",
+      "canonical_name": "滑块-平板模型",
+      "node_type": "model",
+      "definition": "滑块-平板模型研究滑块在木板上相对滑动的问题，系统在水平方向动量守恒，结合动量定理、动能定理和能量守恒求解。",
+      "scope": "适用于滑块与木板间有摩擦或相对滑动的水平系统；临界条件常为二者速度相等，用于求共同速度、相对位移和板长最小值。",
+      "aliases": [
+        "滑块木板模型",
+        "滑块—木板模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d21e85b046e5eebd",
+      "canonical_name": "碰撞",
+      "node_type": "process",
+      "definition": "碰撞是物体间持续时间极短、内力远大于外力且碰后系统动能不增加的过程。",
+      "scope": "研究时可忽略碰撞期间的位移，认为碰撞前后在同一位置且物体不穿透；按能量变化分为弹性碰撞、非弹性碰撞和完全非弹性碰撞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:d311f4834a7b6110",
+      "canonical_name": "用动量定理求平均作用力",
+      "node_type": "method",
+      "definition": "该方法是利用动量定理求力在时间上的平均作用力，即由冲量等于动量变化量反推平均力。",
+      "scope": "适用于已知或可求初末动量及作用时间的过程；高中物理中的平均力通常指时间平均值，恒力匀变速时与动能定理求平均力效果相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:df69cc7dc1570f19",
+      "canonical_name": "流体问题",
+      "node_type": "model",
+      "definition": "流体问题模型是选取极短时间Δt内一小段流体元为研究对象，构建柱体模型并应用动量定理求解的问题模型。",
+      "scope": "适用于连续流动的液体或气体冲击、喷出等过程；需用ΔV=vSΔt和Δm=ρΔV确定微元质量。",
+      "aliases": [
+        "流体模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e209831d5b531648",
+      "canonical_name": "验证动量守恒定律实验",
+      "node_type": "experiment",
+      "definition": "该实验通过测量相互作用物体的质量和碰撞前后速度，检验系统碰撞前后总动量是否相等。",
+      "scope": "常用气垫导轨配合光电计时器或斜槽末端小球碰撞等方案；实际中需尽量减小合外力影响并用水平距离替代速度测量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:f6687fdf34217462",
+      "canonical_name": "反冲",
+      "node_type": "process",
+      "definition": "反冲是一个静止物体在内力作用下分裂为两部分，一部分向某方向运动而另一部分向相反方向运动的现象。过程中内力远大于外力，系统动量守恒，并有其他形式能转化为机械能。",
+      "scope": "适用于火箭喷气、射击等短时内力作用过程；与爆炸相关但强调分裂后各部分向相反方向运动。",
+      "aliases": [
+        "反冲运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:148f3750abda282c",
+      "canonical_name": "波的衍射",
+      "node_type": "concept",
+      "definition": "波的衍射是波绕过障碍物继续传播的现象。",
+      "scope": "当缝孔宽度或障碍物尺寸跟波长相差不多或更小时，衍射现象明显；与波的干涉、反射、折射相区别。",
+      "aliases": [
+        "衍射",
+        "波的衍射现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:1f45b12392b7a630",
+      "canonical_name": "振动方向与波的传播方向互判方法",
+      "node_type": "method",
+      "definition": "该方法是根据质点振动方向判断波的传播方向，或根据波的传播方向判断质点振动方向的一类方法。",
+      "scope": "常用带动法、微平移法、同侧法和上下坡法；适用于机械波图像中已知一个方向推另一个方向的问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称统括带动法、微平移法、同侧法、上下坡法等多种具体判断方法。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2164d80a65e05584",
+      "canonical_name": "相位",
+      "node_type": "concept",
+      "definition": "相位是简谐运动表达式中的ωt+φ，表示简谐运动物体在不同时刻所处的状态。",
+      "scope": "用于比较两个简谐运动的步调关系；初相位φ是t=0时的相位，与相位本身相区别。",
+      "aliases": [
+        "相位角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

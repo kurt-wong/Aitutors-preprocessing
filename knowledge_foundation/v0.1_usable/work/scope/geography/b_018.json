@@ -1,0 +1,431 @@
+{
+  "subject": "地理",
+  "batch": 18,
+  "request_ids": [
+    "kfch:地理:6d074bfa8eca85b4",
+    "kfch:地理:71c0ebf8d8330d69",
+    "kfch:地理:7511e040a18acfd5",
+    "kfch:地理:768cb56dc9c3758f",
+    "kfch:地理:7af563d0b450b081",
+    "kfch:地理:81e76a035b222aee",
+    "kfch:地理:84f606380bc1a727",
+    "kfch:地理:8fbb96ed0727d7c7",
+    "kfch:地理:996d9da14b2f8f61",
+    "kfch:地理:9c33711b592770d7",
+    "kfch:地理:9eb63cdfc9e4f428",
+    "kfch:地理:ac9dd22d64aa493d",
+    "kfch:地理:c050d358cf0d1ca4",
+    "kfch:地理:cf9b1f2f3e631393",
+    "kfch:地理:e138247d581c44f1",
+    "kfch:地理:f23423729471d4ad",
+    "kfch:地理:f27598fb982a74f8",
+    "kfch:地理:0b3f44f8023cf020",
+    "kfch:地理:0c63a16a51d5cd6c",
+    "kfch:地理:19018bf476c00adf",
+    "kfch:地理:2a802c75daa52299",
+    "kfch:地理:365898bf1027c81f",
+    "kfch:地理:5ccf89ea61594df3",
+    "kfch:地理:8b7522a00091d3d5",
+    "kfch:地理:98c18f110c103805",
+    "kfch:地理:9ebd6dc30b03407a",
+    "kfch:地理:a68fe63c4f755e9f",
+    "kfch:地理:ae6753a22b71e0b6",
+    "kfch:地理:aed8cdb52b090fb0",
+    "kfch:地理:b45f6c699cc330ea"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:6d074bfa8eca85b4",
+      "canonical_name": "经济全球化",
+      "node_type": "concept",
+      "definition": "经济全球化是跨国界的经济活动驱使各国经济相互依赖程度不断加深的过程。",
+      "scope": "其研究对象为商品、服务、生产要素和信息的跨国流动及国际分工、跨国投资等；不等同于区域经济一体化或单一国家的对外开放。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:71c0ebf8d8330d69",
+      "canonical_name": "西气东输工程",
+      "node_type": "concept",
+      "definition": "西气东输工程是我国西部大开发标志性工程，以新疆生产及中亚进口天然气为来源，向长三角、珠三角等东南沿海地区输气。",
+      "scope": "研究对象为天然气的跨区域调配，典型气源在西部和境外，目标市场在东部沿海；与北煤南运在资源品种和运输方式上不同。",
+      "aliases": [
+        "西气东输"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:7511e040a18acfd5",
+      "canonical_name": "小浪底水利枢纽工程",
+      "node_type": "concept",
+      "definition": "小浪底水利枢纽工程是黄河干流上利用水库进行调水调沙、遏制下游河道淤积的重要水利工程。",
+      "scope": "主要服务黄河下游防洪减淤和调水调沙；与全流域水土保持、水资源统一调配措施有联系但不等同。",
+      "aliases": [
+        "小浪底工程",
+        "小浪底水利枢纽"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:768cb56dc9c3758f",
+      "canonical_name": "产品生命周期",
+      "node_type": "principle",
+      "definition": "产品生命周期指产品经历开发期、增长期、成熟期和衰退期的过程，不同阶段的利润水平和产业布局指向不同。",
+      "scope": "常用于解释发达地区与发展中地区之间的产业转移和产业分工；不等同于单个企业产品的具体寿命。",
+      "aliases": [
+        "产品生命周期理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7af563d0b450b081",
+      "canonical_name": "北煤南运工程",
+      "node_type": "concept",
+      "definition": "北煤南运工程是将山西、陕西、内蒙古西部等煤炭生产区的煤炭运往华东、华南消费区的资源跨区域调配工程。",
+      "scope": "研究对象为煤炭的跨区域运输，运输方式由铁路、公路、海运和内河等组成；与西气东输在资源品种和运输方式上不同。",
+      "aliases": [
+        "北煤南运"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:81e76a035b222aee",
+      "canonical_name": "流域",
+      "node_type": "concept",
+      "definition": "流域是由分水岭所包围的河流或水系的集水区域。",
+      "scope": "流域边界由分水岭确定，内部通过水系汇流联系；与行政区边界不一定重合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:地理:84f606380bc1a727",
+      "canonical_name": "长江经济带",
+      "node_type": "concept",
+      "definition": "长江经济带是以长江黄金水道为依托、覆盖沿江多省市并强调生态优先绿色发展的区域经济带。",
+      "scope": "包括上海、江苏、浙江、安徽、江西、湖北、湖南、重庆、四川、贵州、云南等省市；研究对象为流域型区域协调发展和绿色发展，与长江流域自然区不完全等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:8fbb96ed0727d7c7",
+      "canonical_name": "长江流域环境保护区域协调新机制",
+      "node_type": "concept",
+      "definition": "长江流域环境保护区域协调新机制是长江流域为协调环境保护而建立的制度与机制组合，包括负面清单管理、污染联防联控、生态保护补偿和生态文明先行示范区建设等。",
+      "scope": "适用于长江流域跨区域环境治理与协调；河长制和湖长制是其制度组成之一，但本对象不是单一制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:996d9da14b2f8f61",
+      "canonical_name": "黄河调沙减淤",
+      "node_type": "concept",
+      "definition": "黄河调沙减淤是针对黄河含沙量大和下游河道淤积，通过侵蚀区减少入河泥沙、堆积区减少河道淤积的综合治理。",
+      "scope": "覆盖黄河中上游侵蚀区和下游堆积区的协调治理；小浪底调水调沙是其中工程措施之一而非全部。",
+      "aliases": [
+        "调沙减淤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:9c33711b592770d7",
+      "canonical_name": "产业转移对区域发展的影响",
+      "node_type": "principle",
+      "definition": "产业转移对区域发展的影响指产业转移对转出地和承接地的产业结构、产业分工合作及劳动力就业空间分布产生的效应。",
+      "scope": "分析对象包括转出地与承接地的利弊，不等同于产业转移的原因或产业转移的定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:9eb63cdfc9e4f428",
+      "canonical_name": "六大经济走廊",
+      "node_type": "concept",
+      "definition": "六大经济走廊是一带一路框架下推进国际经济合作的六条走廊，包括新亚欧大陆桥、中蒙俄、中国—中亚—西亚、中国—中南半岛、中巴和孟中印缅经济走廊。",
+      "scope": "用于说明一带一路国际经济合作走廊和区域经济一体化空间组织；不等同于全部一带一路项目。",
+      "aliases": [
+        "一带一路六大经济走廊"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:ac9dd22d64aa493d",
+      "canonical_name": "东亚、东南亚产业转移",
+      "node_type": "concept",
+      "definition": "东亚、东南亚产业转移指20世纪60年代以来日本及东亚东南亚有关国家和地区之间出现的多轮次产业转移过程。",
+      "scope": "时间范围自20世纪60年代起，空间以东亚东南亚为主，涉及劳动密集型、重化工、家电电子等产业；与一般产业转移概念是具体案例与一般概念的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c050d358cf0d1ca4",
+      "canonical_name": "河长制",
+      "node_type": "institution",
+      "definition": "河长制是由地方各级党政主要负责人担任河长，负责组织领导相应河湖管理和保护工作的制度。",
+      "scope": "适用于河湖管理保护责任落实，强调属地党政领导责任；与湖长制常并行但对象侧重河流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:cf9b1f2f3e631393",
+      "canonical_name": "黄河流域水资源统一调配",
+      "node_type": "concept",
+      "definition": "黄河流域水资源统一调配是由黄河水利委员会统一调度分配黄河水量，依据径流量和用水需求进行宏观控制和年度调整的制度安排。",
+      "scope": "适用于黄河流域水资源管理和枯水年份下游不断流保障；与调水调沙工程措施不同。",
+      "aliases": [
+        "黄河水量统一调度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e138247d581c44f1",
+      "canonical_name": "影响产业转移的因素",
+      "node_type": "concept",
+      "definition": "影响产业转移的因素指劳动力、市场和政策等促使企业将生产环节转移到其他地区的条件，现实产业转移常为多因素综合作用。",
+      "scope": "用于分析产业转移的动因和目的地选择；不等同于产业转移的后果。",
+      "aliases": [
+        "产业转移的因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:f23423729471d4ad",
+      "canonical_name": "产业转移",
+      "node_type": "concept",
+      "definition": "产业转移是企业将产品生产的部分或全部由原生产地转移到其他地区的经济现象，通常由相对发达区域向欠发达区域转移。",
+      "scope": "其目的是降低生产成本、获得更多收益和利润；与产业转移的影响和影响因素分属不同知识对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:f27598fb982a74f8",
+      "canonical_name": "“一带一路”",
+      "node_type": "concept",
+      "definition": "一带一路是丝绸之路经济带和21世纪海上丝绸之路的简称，是以国际经济合作走廊和区域经济一体化为重点的国家发展战略。",
+      "scope": "用于说明中国推动和深化国际合作、构建人类命运共同体的空间合作框架；不等同于六大经济走廊或全部对外投资项目。",
+      "aliases": [
+        "丝绸之路经济带和21世纪海上丝绸之路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:0b3f44f8023cf020",
+      "canonical_name": "水足迹贸易",
+      "node_type": "concept",
+      "definition": "水足迹贸易指公众消费产品和服务过程中看不见的水资源在区域间流动的现象。",
+      "scope": "关注虚拟水流动和消费端水资源占用，可用于分析缺水地区水资源供需；不等同于实体调水工程。",
+      "aliases": [
+        "虚拟水贸易"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:0c63a16a51d5cd6c",
+      "canonical_name": "影响环境的主要因素",
+      "node_type": "concept",
+      "definition": "影响环境的主要因素指人口数量、人均资源消费量和技术水平等决定人类对环境作用程度的条件。",
+      "scope": "用于分析人类活动对资源环境压力的来源；不等同于具体环境问题类型或环境问题的危害。",
+      "aliases": [
+        "影响环境的因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:19018bf476c00adf",
+      "canonical_name": "支撑服务",
+      "node_type": "concept",
+      "definition": "支撑服务是维持自然环境自身相对稳定状态的服务，是供给、调节和文化服务的基础和前提。",
+      "scope": "属于生态系统服务分类中的基础类别；其功能极限常作为可持续利用自然环境的约束。",
+      "aliases": [
+        "支持服务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:2a802c75daa52299",
+      "canonical_name": "环境问题的主要类型",
+      "node_type": "concept",
+      "definition": "环境问题的主要类型包括资源短缺、生态破坏和环境污染等。",
+      "scope": "用于按表现对资源环境问题分类；不等同于环境问题的成因或危害。",
+      "aliases": [
+        "环境问题类型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:365898bf1027c81f",
+      "canonical_name": "可持续利用自然环境的服务",
+      "node_type": "concept",
+      "definition": "可持续利用自然环境的服务指在不超过自然环境服务功能极限特别是支撑服务极限的前提下，综合权衡并选择最优利用方案。",
+      "scope": "适用于自然资源和生态系统服务利用决策；强调功能极限和代际约束，不等同于单纯保护不利用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:5ccf89ea61594df3",
+      "canonical_name": "可再生资源与非可再生资源",
+      "node_type": "concept",
+      "definition": "可再生资源与非可再生资源是按自我再生性质划分的自然资源类型；前者在合理利用下可更新或循环，后者在人类历史尺度上难以自然再生。",
+      "scope": "分类具有相对性，不合理利用可能使可再生资源再生周期延长甚至变为非可再生；不等同于能源资源中的可再生能源分类。",
+      "aliases": [
+        "可再生资源和非可再生资源"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:8b7522a00091d3d5",
+      "canonical_name": "调节服务",
+      "node_type": "concept",
+      "definition": "调节服务是自然环境为人类提供相对适宜生存环境、化解环境问题的服务，如净化空气、调节气候、减缓土壤侵蚀和抑制病虫害。",
+      "scope": "属于生态系统服务分类的一类；区别于提供资源的供给服务和维持稳定的支撑服务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:98c18f110c103805",
+      "canonical_name": "环境问题的危害",
+      "node_type": "principle",
+      "definition": "环境问题的危害指环境问题损害自然环境服务功能、影响生活质量和人类健康并制约社会经济发展。",
+      "scope": "用于分析环境问题后果，包括供给服务下降、调节服务失常和污染健康损害；不等同于环境问题类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9ebd6dc30b03407a",
+      "canonical_name": "供给服务",
+      "node_type": "concept",
+      "definition": "供给服务是自然环境为人类提供自然资源，满足生存发展所需空间、物质和能量的服务。",
+      "scope": "包括食物、淡水、矿产和生物资源等；与调节、文化和支撑服务并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:a68fe63c4f755e9f",
+      "canonical_name": "自然资源的主要类型",
+      "node_type": "concept",
+      "definition": "自然资源的主要类型包括气候资源、生物资源、水资源、土地资源、矿产资源、能源资源和海洋资源等。",
+      "scope": "用于按资源属性认识自然资源；不同类型可交叉，如海洋资源可包含生物和矿产等。",
+      "aliases": [
+        "自然资源类型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:ae6753a22b71e0b6",
+      "canonical_name": "自然资源的空间分布特征",
+      "node_type": "concept",
+      "definition": "自然资源的空间分布特征指自然资源分布不均匀但有规律，可再生资源具地带性，矿产资源富集于特定地区。",
+      "scope": "用于解释区域经济差异、资源调配与贸易需求；不等同于自然资源的质量特征。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:aed8cdb52b090fb0",
+      "canonical_name": "自然资源的质量特征",
+      "node_type": "concept",
+      "definition": "自然资源的质量特征指自然资源满足人类需求的优劣程度及获取经济社会生态效益的差异，可用不同指标衡量。",
+      "scope": "判断指标因资源类型而异，影响开发利用成本和方向；不等同于数量或空间分布。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:b45f6c699cc330ea",
+      "canonical_name": "自然资源的属性",
+      "node_type": "concept",
+      "definition": "自然资源的属性包括自然属性与社会属性，前者表现为数量质量和空间分布遵循客观规律，后者表现为利用受历史需求和社会发展水平影响。",
+      "scope": "用于理解自然资源兼具自然规律和社会经济约束；不等同于自然资源类型划分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

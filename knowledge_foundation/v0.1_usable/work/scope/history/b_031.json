@@ -1,0 +1,419 @@
+{
+  "subject": "历史",
+  "batch": 31,
+  "request_ids": [
+    "kfch:历史:fd044e787086e07f",
+    "kfch:历史:125e76cd8ea404e4",
+    "kfch:历史:3b02fb1c6eb3dc9f",
+    "kfch:历史:3d150af279fd64ae",
+    "kfch:历史:8a4432c381d8e258",
+    "kfch:历史:989d2d7495e39e13",
+    "kfch:历史:0502fb123c3f5147",
+    "kfch:历史:0d26043b9d98c44c",
+    "kfch:历史:5934c1f48218d245",
+    "kfch:历史:60145d186798cf2a",
+    "kfch:历史:892eebb72399dbaa",
+    "kfch:历史:a1f24e74078962ed",
+    "kfch:历史:c7c971ceac9dbba0",
+    "kfch:历史:d0e9a5a91e02cc1a",
+    "kfch:历史:de2f31cac86de879",
+    "kfch:历史:1ab1f3f32040fb0c",
+    "kfch:历史:31b36f974491a2b2",
+    "kfch:历史:3b8bb34d1e1eac76",
+    "kfch:历史:62b7aad8a04a7829",
+    "kfch:历史:8f0a2c6b74d3be73",
+    "kfch:历史:94b9a30e947c4070",
+    "kfch:历史:a8b5442f2085e53f",
+    "kfch:历史:c5bf18855b927d1f",
+    "kfch:历史:c6c2e1612d0dc7f0",
+    "kfch:历史:0580f58460e1556c",
+    "kfch:历史:0a2edb81254a3a18",
+    "kfch:历史:1d5af2c2d899885a",
+    "kfch:历史:22020611e1e8339a",
+    "kfch:历史:264a6249a166666e",
+    "kfch:历史:35983d5bf2e87c57"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:fd044e787086e07f",
+      "canonical_name": "《拿破仑法典》",
+      "node_type": "law",
+      "definition": "1804年拿破仑颁布《法国民法典》，此后又制定四部法典，共同统称《拿破仑法典》，最终确立法国资产阶级法律制度。",
+      "scope": "适用于法国资产阶级法律体系的确立；与单指1804年《法国民法典》相区别，本条目指五部法典的统称。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:125e76cd8ea404e4",
+      "canonical_name": "民族区域自治制度",
+      "node_type": "concept",
+      "definition": "新中国的基本政治制度之一，在国家统一领导下，各少数民族聚居地方设立自治机关、行使自治权；1947年内蒙古自治区成立，1984年《民族区域自治法》颁布实施。",
+      "scope": "适用于我国少数民族聚居地区的国家治理；以国家统一和领土完整为前提，与普通地方行政制度相区别。",
+      "aliases": [
+        "民族区域自治"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3b02fb1c6eb3dc9f",
+      "canonical_name": "求同存异",
+      "node_type": "principle",
+      "definition": "中国在1955年万隆亚非会议上提出并坚持的方针，主张亚非国家超越社会制度和意识形态差异，在共同利益基础上加强团结合作。",
+      "scope": "适用于亚非国家和发展中国家间的外交协调；其中“同”指反对殖民主义、谋求发展的共同目标，不要求意识形态相同。",
+      "aliases": [
+        "求同存异方针"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3d150af279fd64ae",
+      "canonical_name": "一边倒",
+      "node_type": "institution",
+      "definition": "新中国成立初期外交方针之一，指中国坚定站在社会主义和世界和平民主阵营一边，以避免在保障革命成果、捍卫和平和维护独立主权的斗争中陷入孤立。",
+      "scope": "适用于新中国成立初期对外关系选择；与另起炉灶、打扫干净屋子再请客等方针共同构成新中国初期外交政策。",
+      "aliases": [
+        "一边倒外交方针"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8a4432c381d8e258",
+      "canonical_name": "铸牢中华民族共同体意识",
+      "node_type": "concept",
+      "definition": "中共十九大报告提出的民族工作理念，要求加强各民族交往交流交融，增强中华民族共同体认同，并已写入新修订的《中国共产党章程》。",
+      "scope": "适用于新时代民族关系与民族工作；与民族区域自治制度相互配合，侧重共同体认同和交往交流交融。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:989d2d7495e39e13",
+      "canonical_name": "和平共处五项原则",
+      "node_type": "principle",
+      "definition": "中国1954年倡导的国际关系准则，包括互相尊重主权和领土完整、互不侵犯、互不干涉内政、平等互利、和平共处。",
+      "scope": "适用于国际关系特别是不同社会制度国家间关系；逐渐摆脱国家制度和意识形态束缚，与求同存异等外交方针相联系。",
+      "aliases": [
+        "五项原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0502fb123c3f5147",
+      "canonical_name": "布雷顿森林体系",
+      "node_type": "concept",
+      "definition": "1944年布雷顿森林会议确立的以美元为中心的国际货币体系，确定35美元兑换1盎司黄金，各国货币与美元挂钩。",
+      "scope": "适用于二战后资本主义世界货币金融秩序；体现美国主导地位，与国际金本位制和后来牙买加体系相区别。",
+      "aliases": [
+        "布雷顿森林货币体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0d26043b9d98c44c",
+      "canonical_name": "货币与赋税制度",
+      "node_type": "concept",
+      "definition": "高中历史教材中的单元主题，统摄中国货币演进、世界货币体系、中国赋税制度、关税与个人所得税等内容。",
+      "scope": "作为单元主题用于组织货币史与赋税史知识；不是单一制度，具体知识应落到货币体系、赋税制度等子对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称统摄货币与赋税两个子主题，本条目按单元主题处理。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:5934c1f48218d245",
+      "canonical_name": "摊丁入亩",
+      "node_type": "institution",
+      "definition": "清朝雍正帝推行的赋役改革，将丁银分摊到田赋中征收，从而废除中国历史上存在约2000年的人头税。",
+      "scope": "适用于清代赋役制度尤其是人头税废除；与一条鞭法等赋役改革相联系，但以丁银并入田赋为特征。",
+      "aliases": [
+        "摊丁入地",
+        "地丁合一"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:60145d186798cf2a",
+      "canonical_name": "个人所得税",
+      "node_type": "concept",
+      "definition": "以个人所得为征税对象的税种；我国个人所得税制度起步于民国时期，1980年全国人大通过《中华人民共和国个人所得税法》后正式确立。",
+      "scope": "适用于国家对个人收入所得进行征收的税制领域；与关税、商税等税种相区别。",
+      "aliases": [
+        "个税"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:892eebb72399dbaa",
+      "canonical_name": "中国古代赋役制度演变",
+      "node_type": "concept",
+      "definition": "中国古代赋役制度在征税标准、人身控制、赋税形态、征税时间和税种繁简等方面逐步变化的历史过程。",
+      "scope": "研究对象为中国古代赋役改革的原因、趋势和认识；与具体制度如摊丁入亩、两税法等是总体与个案的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:a1f24e74078962ed",
+      "canonical_name": "关税自主权",
+      "node_type": "concept",
+      "definition": "国家独立自主制定和调整关税税率的权力；鸦片战争后中国开始丧失关税自主权，新中国成立后才真正收回。",
+      "scope": "适用于中国近现代关税与主权问题；与关税征收、税率政策相关，但核心是国家制定税率的自主权力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c7c971ceac9dbba0",
+      "canonical_name": "宋代商税征收制度化",
+      "node_type": "concept",
+      "definition": "宋代商税征收进入制度化时期，政府广泛设置税务机构，并加强对所有权的保护。",
+      "scope": "适用于宋代商税管理；与一般赋役制度演变相关，但聚焦商税征收机构和制度化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d0e9a5a91e02cc1a",
+      "canonical_name": "国际金本位制",
+      "node_type": "concept",
+      "definition": "1816年英国实行后形成的以英镑为中心、以金币或黄金在国际间流通为主的国际货币制度。",
+      "scope": "适用于19世纪至20世纪初国际货币体系；与布雷顿森林体系同属国际货币制度，但本位基础不同。",
+      "aliases": [
+        "国际金本位货币制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:de2f31cac86de879",
+      "canonical_name": "人民币",
+      "node_type": "concept",
+      "definition": "1948年中国人民银行成立后开始统一发行的货币，新中国成立后成为中华人民共和国法定货币。",
+      "scope": "适用于中国法定货币体系；与古代铜钱、白银等货币形态及外币相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1ab1f3f32040fb0c",
+      "canonical_name": "编户齐民",
+      "node_type": "concept",
+      "definition": "中国古代政府将控制的平民按姓名、年龄、籍贯、身份、相貌、财富等载入户籍，被正式编入政府户籍的平民百姓称为编户齐民。",
+      "scope": "适用于中国古代户籍管理与人身控制；编户齐民具有独立身份并承担赋税、徭役、兵役，与流民等未编籍人口相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:31b36f974491a2b2",
+      "canonical_name": "中国古代基层组织",
+      "node_type": "institution",
+      "definition": "秦汉至明清县以下承担基层管理职能的组织，如乡里、亭、坊村、里甲等。",
+      "scope": "适用于中国古代基层行政与社会管理；与户籍制度、社会治理机制相关，但聚焦基层组织设置和职能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3b8bb34d1e1eac76",
+      "canonical_name": "中国古代社会治理",
+      "node_type": "concept",
+      "definition": "历代政府建立的基层民众自我管理与相互监督机制，包括什伍组织、邻保制度、保甲制、十家牌法等。",
+      "scope": "适用于中国古代基层秩序维护与社会控制；与基层组织设置、乡村治理特点相关，但侧重治理机制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:62b7aad8a04a7829",
+      "canonical_name": "现代社会保障制度",
+      "node_type": "institution",
+      "definition": "近现代国家通过社会保险、社会救助、福利服务等保障公民基本生活的制度；西方经历济贫法、社会保险立法到福利国家的发展，中国形成特色社会保障制度。",
+      "scope": "适用于近现代社会保障与福利国家研究；与中国古代社会救济优抚政策在时代和制度性质上相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8f0a2c6b74d3be73",
+      "canonical_name": "中国古代社会救济与优抚政策",
+      "node_type": "institution",
+      "definition": "中国古代政府和社会通过储粮赈灾、救济弱势群体、宗族救助和慈善组织等方式提供社会救济与优抚的政策。",
+      "scope": "适用于中国古代救灾、济贫和优抚实践；救济主体以政府为主、民间组织辅助，与现代社会保障制度相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:94b9a30e947c4070",
+      "canonical_name": "黄籍与白籍",
+      "node_type": "concept",
+      "definition": "东晋为区分本地居民和外来流民而分别使用黄籍、白籍登记户籍的制度。",
+      "scope": "适用于东晋户籍管理；黄籍登记本地居民，白籍登记外来流民，与后世黄册、保甲等户籍制度相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列黄籍与白籍两种户籍登记类型，本条目按一组对照制度处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:a8b5442f2085e53f",
+      "canonical_name": "西方主要国家基层治理",
+      "node_type": "concept",
+      "definition": "西方主要国家基层治理的演变，包括古希腊村社自治、西欧封建庄园与行会、近代自治市以及二战后社区自治等形式。",
+      "scope": "适用于西方基层治理史；与中国古代基层组织和社会治理相区别，侧重村社、庄园、行会、自治市和社区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c5bf18855b927d1f",
+      "canonical_name": "中国古代户籍制度演变",
+      "node_type": "concept",
+      "definition": "战国至清代户籍编审制度的发展变化，包括分类登记、黄册、永停编审等，总体趋势是政府对百姓人身控制逐步减弱。",
+      "scope": "适用于中国古代人口管理与赋役基础；与具体户籍类型如黄籍白籍、编户齐民相关，但侧重制度演变趋势。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c6c2e1612d0dc7f0",
+      "canonical_name": "中国古代乡村治理特点",
+      "node_type": "concept",
+      "definition": "中国古代乡村治理中宗族势力较强、皇权与族权结合、以忠孝观念治理乡村、乡绅有限自治等特点。",
+      "scope": "适用于概括中国古代乡村治理模式；与基层组织、社会治理机制相关，但聚焦特点和治理结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:0580f58460e1556c",
+      "canonical_name": "影响农作物物种扩散和传播的基本因素",
+      "node_type": "method",
+      "definition": "分析农作物物种扩散和传播时需考虑的基本条件，包括区域交流、政府重视、经济全球化、科技进步和劳动人民经验总结等。",
+      "scope": "适用于解释食物物种交流的动因；与食物物种交流的影响相区别，前者关注原因和条件，后者关注结果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0a2edb81254a3a18",
+      "canonical_name": "粮食安全",
+      "node_type": "concept",
+      "definition": "因耕地减少和食物供需矛盾而产生的保障所有人获得足够、安全食物的安全问题；世界和中国通过粮农组织、白皮书、保护耕地和储备调节等措施应对。",
+      "scope": "适用于全球与中国粮食供给保障；与粮食储备技术相关，但粮食安全是目标与问题，储备技术是手段之一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1d5af2c2d899885a",
+      "canonical_name": "食物物种交流的影响",
+      "node_type": "concept",
+      "definition": "食物物种跨区域交流对全球粮食产量、饮食习惯、经济贸易和生态环境产生的结果。",
+      "scope": "适用于评价食物物种交流的意义与后果；与影响物种扩散传播的基本因素相区别，侧重结果而非原因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:22020611e1e8339a",
+      "canonical_name": "小麦",
+      "node_type": "concept",
+      "definition": "由欧洲移民带到美洲的粮食作物，最初仅供富人享用，后来迅速推广并成为美洲主要粮食作物之一。",
+      "scope": "适用于食物物种交流中的小麦传播；本条目聚焦小麦在美洲的推广，不涵盖小麦全部起源与全球生产史。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:264a6249a166666e",
+      "canonical_name": "粮食储备技术",
+      "node_type": "concept",
+      "definition": "粮食储存与保鲜的技术手段，从地窖陶器、粮仓到机械通风、机械制冷低温、低温低氧和自动化智能化储粮逐步演进。",
+      "scope": "适用于粮食储备环节的技术进步；与粮食安全相关，但属于保障粮食安全的技术手段。",
+      "aliases": [
+        "储粮技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:35983d5bf2e87c57",
+      "canonical_name": "不同地区的食物生产与社会生活",
+      "node_type": "concept",
+      "definition": "古代两河流域、尼罗河流域、中国、古希腊、古罗马和古代美洲等地区在食物生产、土地制度和社会生活方面的差异。",
+      "scope": "适用于比较不同古代文明的食物生产与社会生活；与具体作物如小麦、玉米等是总体与个案的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖多个古代地区的食物生产与社会生活，本条目按比较主题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

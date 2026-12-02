@@ -1,0 +1,434 @@
+{
+  "subject": "生物",
+  "batch": 23,
+  "request_ids": [
+    "kfch:生物:aa20640e6f9e6555",
+    "kfch:生物:b34d5ac5f7c8db77",
+    "kfch:生物:cf6d0fe21ab669bf",
+    "kfch:生物:d4ba7a410737f7ba",
+    "kfch:生物:db14bbac3392a8d9",
+    "kfch:生物:dc25e8e60777a5bd",
+    "kfch:生物:e7b8cd5add0c4ccd",
+    "kfch:生物:e9bc25fa2aabfb34",
+    "kfch:生物:04d5f8396f803953",
+    "kfch:生物:09b62a0eaa694da8",
+    "kfch:生物:12b8ceceb0f80af0",
+    "kfch:生物:14dbe20ec60e7ab8",
+    "kfch:生物:19eed55a31c6d63a",
+    "kfch:生物:1c988c86b35fd6f2",
+    "kfch:生物:2321782e32e0e8ea",
+    "kfch:生物:24ba21e83a97baab",
+    "kfch:生物:31cef4315008b1b5",
+    "kfch:生物:31ee716c2f05dd70",
+    "kfch:生物:3ad98558df436601",
+    "kfch:生物:3ed66070e9ec6989",
+    "kfch:生物:44832349d0d48fd0",
+    "kfch:生物:470e8183bb991f24",
+    "kfch:生物:4d9fa47fd4b8c932",
+    "kfch:生物:51e9595b9fd4ea51",
+    "kfch:生物:54aa1f524df15eb7",
+    "kfch:生物:5b960007bb7a4e79",
+    "kfch:生物:67dc0ec2dcd325d8",
+    "kfch:生物:7a48f0dff26e680d",
+    "kfch:生物:7c1e96efc330dda8",
+    "kfch:生物:7d0a6f2c5da29587"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:aa20640e6f9e6555",
+      "canonical_name": "胚胎分割",
+      "node_type": "concept",
+      "definition": "胚胎分割是采用机械方法将早期胚胎切割成2等份、4等份或8等份等，再经移植获得同卵双胎或多胎的动物繁殖技术。",
+      "scope": "适用于早期胚胎，尤其囊胚分割时需保证内细胞团均等分割，以避免影响胚胎恢复和后续发育。",
+      "aliases": [
+        "胚胎切割"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:b34d5ac5f7c8db77",
+      "canonical_name": "原生质体",
+      "node_type": "concept",
+      "definition": "原生质体是植物细胞去除细胞壁后剩余的部分，包括细胞膜、细胞质和细胞核。",
+      "scope": "通常用纤维素酶和果胶酶处理植物细胞制备，注意与成熟植物细胞中原生质层的概念区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:cf6d0fe21ab669bf",
+      "canonical_name": "体外受精",
+      "node_type": "concept",
+      "definition": "体外受精是使卵母细胞与精子在体外完成受精过程的技术，主要包括卵母细胞的采集、精子的获取和受精等步骤。",
+      "scope": "用于提高动物繁殖能力，并为胚胎移植提供可用胚胎；不等同于体内自然受精。",
+      "aliases": [
+        "IVF"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:d4ba7a410737f7ba",
+      "canonical_name": "胚胎早期发育",
+      "node_type": "process",
+      "definition": "胚胎早期发育指受精卵在透明带内进行卵裂，经桑葚胚、囊胚、原肠胚等阶段，细胞数量增加而胚胎总体积不增加的发育过程。",
+      "scope": "描述受精后早期胚胎的形态与分化进程；原肠胚阶段分化程度高，但细胞分化贯穿整个个体发育。",
+      "aliases": [
+        "早期胚胎发育"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:db14bbac3392a8d9",
+      "canonical_name": "胚胎工程",
+      "node_type": "concept",
+      "definition": "胚胎工程是对生殖细胞、受精卵或早期胚胎细胞进行显微操作和处理，再将获得的胚胎移植到雌性动物体内生产后代的技术体系。",
+      "scope": "技术手段包括体外受精、胚胎移植和胚胎分割等，服务于动物繁殖和人类需求。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:dc25e8e60777a5bd",
+      "canonical_name": "植物组织培养技术",
+      "node_type": "concept",
+      "definition": "植物组织培养技术是将离体植物器官、组织或细胞培养在人工培养基上，给予适宜条件诱导形成完整植株的技术。",
+      "scope": "以植物细胞全能性为原理，经脱分化和再分化完成，要求无菌操作并控制适宜激素比例。",
+      "aliases": [
+        "植物组织培养",
+        "组织培养"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:e7b8cd5add0c4ccd",
+      "canonical_name": "生长素与细胞分裂素的比例",
+      "node_type": "principle",
+      "definition": "生长素与细胞分裂素的比例是植物组织培养中决定外植体发育方向的重要激素配比原则。",
+      "scope": "比值高利于根分化，比值低利于芽分化，比值适中促进愈伤组织形成；讨论的是浓度和比例而非单一激素绝对量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:e9bc25fa2aabfb34",
+      "canonical_name": "单克隆抗体",
+      "node_type": "concept",
+      "definition": "单克隆抗体是由杂交瘤细胞产生的、能特异性识别抗原细微差异并可大量制备的抗体。",
+      "scope": "用于疾病诊断、病原体鉴定、治疗和药物运载等；强调来自单一杂交瘤细胞克隆。",
+      "aliases": [
+        "单抗"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:04d5f8396f803953",
+      "canonical_name": "基因工程在农牧业的应用",
+      "node_type": "application",
+      "definition": "基因工程在农牧业的应用指利用转基因技术改良植物抗虫、抗病、抗除草剂性状和品质，以及提高动物生长速率和改善畜产品品质。",
+      "scope": "包括转基因作物和转基因动物等农牧业生产场景，不涵盖医药、食品工业等应用领域。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:09b62a0eaa694da8",
+      "canonical_name": "同尾酶",
+      "node_type": "concept",
+      "definition": "同尾酶是识别DNA分子中不同核苷酸序列，但能切割产生相同黏性末端的限制酶。",
+      "scope": "用于扩大构建载体时切割位点的选择范围，例如BamH I和Bgl II；其识别序列并不相同。",
+      "aliases": [
+        "同尾限制酶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:12b8ceceb0f80af0",
+      "canonical_name": "RT-PCR",
+      "node_type": "method",
+      "definition": "RT-PCR是从mRNA逆转录获得cDNA并进行PCR扩增的实验技术。",
+      "scope": "用于检测或获取特定基因的编码序列，需先以RNA为模板进行逆转录，再进入PCR扩增。",
+      "aliases": [
+        "逆转录PCR"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:14dbe20ec60e7ab8",
+      "canonical_name": "单酶切与双酶切",
+      "node_type": "concept",
+      "definition": "单酶切与双酶切是基因工程中切割目的基因和质粒的两种限制酶切策略，区别在于使用一种还是两种限制酶。",
+      "scope": "单酶切易导致目的基因自身环化或与质粒反向连接；双酶切可降低这些风险并简化筛选。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际对比单酶切法和双酶切法两个相关方法，但通常作为一个对比概念处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:19eed55a31c6d63a",
+      "canonical_name": "显微注射法",
+      "node_type": "method",
+      "definition": "显微注射法是在显微镜下用显微注射针将目的基因导入动物受精卵的方法。",
+      "scope": "主要用于动物基因工程，以受精卵为受体细胞；不同于植物常用的农杆菌转化法和花粉管通道法。",
+      "aliases": [
+        "显微注射"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:1c988c86b35fd6f2",
+      "canonical_name": "PCR",
+      "node_type": "method",
+      "definition": "PCR是聚合酶链式反应的简称，是在体外依据DNA半保留复制原理大量扩增目的基因核苷酸序列的技术。",
+      "scope": "基本步骤为变性、复性和延伸，需要模板、引物、耐热DNA聚合酶和脱氧核苷酸等条件；扩增产物常用琼脂糖凝胶电泳鉴定。",
+      "aliases": [
+        "聚合酶链式反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:2321782e32e0e8ea",
+      "canonical_name": "标记基因筛选",
+      "node_type": "method",
+      "definition": "标记基因筛选是利用目的基因插入标记基因内部导致标记基因失活，再通过含不同抗生素的培养基和影印法筛选重组质粒的方法。",
+      "scope": "适用于载体含两种抗生素抗性基因且目的基因插入其中一个抗性基因内部的情形；通过比较两种培养基上的生长情况区分重组质粒。",
+      "aliases": [
+        "影印法筛选"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:24ba21e83a97baab",
+      "canonical_name": "限制酶的选择",
+      "node_type": "method",
+      "definition": "限制酶的选择是基因工程中根据目的基因两端序列、质粒结构和标记基因等因素确定切割用限制酶的方法。",
+      "scope": "要求不破坏目的基因、标记基因和复制原点等结构，常采用双酶切以避免自身环化和反向连接；涉及Ti质粒时应选择T-DNA片段上的位点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:31cef4315008b1b5",
+      "canonical_name": "基因工程在食品工业领域的应用",
+      "node_type": "application",
+      "definition": "基因工程在食品工业领域的应用指通过基因工程菌或转基因生物大规模生产氨基酸、食品工业用酶和维生素等。",
+      "scope": "如生产天冬氨酸和苯丙氨酸用于阿斯巴甜、生产凝乳酶和淀粉酶等；不等同于农牧业或医药卫生应用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:31ee716c2f05dd70",
+      "canonical_name": "基因工程菌",
+      "node_type": "concept",
+      "definition": "基因工程菌是用基因工程方法改造后能使外源基因高效表达的微生物菌类。",
+      "scope": "作为基因工程产品的表达系统，常用于工业发酵生产；强调外源基因的高效表达。",
+      "aliases": [
+        "工程菌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3ad98558df436601",
+      "canonical_name": "DNA粗提取与鉴定",
+      "node_type": "experiment",
+      "definition": "DNA粗提取与鉴定是利用DNA与蛋白质在酒精中溶解度差异、DNA在不同浓度NaCl溶液中溶解度不同以及DNA与二苯胺沸水浴呈蓝色等原理提取并鉴定DNA的实验。",
+      "scope": "实验需充分破碎细胞、预冷酒精、轻缓并沿一个方向搅拌，二苯胺试剂现配现用；属于粗提取而非高度纯化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3ed66070e9ec6989",
+      "canonical_name": "qPCR",
+      "node_type": "method",
+      "definition": "qPCR是实时荧光定量PCR，是在PCR体系中加入荧光基团，通过实时监测荧光信号积累并借助标准曲线对未知模板进行定量分析的方法。",
+      "scope": "Ct值与待测样本中目的基因个数呈负相关；可使用TaqMan探针，探针水解后释放荧光信号。",
+      "aliases": [
+        "实时荧光定量PCR"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:44832349d0d48fd0",
+      "canonical_name": "限制性内切核酸酶",
+      "node_type": "concept",
+      "definition": "限制性内切核酸酶是主要存在于原核细胞中、能识别双链DNA特定核苷酸序列并切开特定部位磷酸二酯键的酶。",
+      "scope": "切割后可形成黏性末端或平末端，识别序列长度多为6个核苷酸，也有4个、8个或其他数量。",
+      "aliases": [
+        "限制酶",
+        "限制性内切酶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:470e8183bb991f24",
+      "canonical_name": "目的基因",
+      "node_type": "concept",
+      "definition": "目的基因是基因工程设计和操作中用于改变受体细胞性状或获得预期表达产物的基因，主要指编码蛋白质的基因。",
+      "scope": "可涉及抗逆性、优良品质、药物生产、毒物降解和工业用酶等；是基因表达载体构建和导入的对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:4d9fa47fd4b8c932",
+      "canonical_name": "PCR定点突变技术",
+      "node_type": "method",
+      "definition": "PCR定点突变技术是通过设计含非特异性配对碱基的引物，并利用PCR将突变位点引入扩增产物的方法。",
+      "scope": "包括大引物PCR和重叠延伸PCR等类型；大引物PCR需三条引物两轮PCR，重叠延伸PCR需四条引物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:51e9595b9fd4ea51",
+      "canonical_name": "花粉管通道法",
+      "node_type": "method",
+      "definition": "花粉管通道法是将含目的基因的DNA溶液注入子房或滴加在花柱切面，使目的基因借助花粉管通道进入胚囊的植物转基因方法。",
+      "scope": "适用于植物基因工程，操作包括子房微量注射和受粉后剪去柱头滴加DNA溶液两种方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:54aa1f524df15eb7",
+      "canonical_name": "基因工程基本操作程序",
+      "node_type": "process",
+      "definition": "基因工程基本操作程序包括目的基因的筛选与获取、基因表达载体的构建、将目的基因导入受体细胞、目的基因的检测与鉴定四个步骤。",
+      "scope": "基因表达载体的构建是核心步骤；四个步骤按操作流程依次衔接，构成基因工程的总体框架。",
+      "aliases": [
+        "基因工程操作程序"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:5b960007bb7a4e79",
+      "canonical_name": "电泳鉴定",
+      "node_type": "method",
+      "definition": "电泳鉴定是利用DNA分子在一定pH下带电荷、在电场中向相反电极移动，并根据迁移速率差异分离和检测DNA片段的方法。",
+      "scope": "迁移速率与凝胶浓度、DNA分子大小和构象等有关，染色后可在紫外灯下检测；常用于PCR产物和酶切产物分析。",
+      "aliases": [
+        "凝胶电泳鉴定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:67dc0ec2dcd325d8",
+      "canonical_name": "基因表达载体",
+      "node_type": "concept",
+      "definition": "基因表达载体是由目的基因、启动子、终止子和标记基因等组成的DNA分子，用于使目的基因在受体细胞中稳定存在、遗传并表达。",
+      "scope": "构建基因表达载体是基因工程的核心步骤；需保证目的基因可表达并便于筛选。",
+      "aliases": [
+        "表达载体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:7a48f0dff26e680d",
+      "canonical_name": "基因工程在医药卫生领域的应用",
+      "node_type": "application",
+      "definition": "基因工程在医药卫生领域的应用指通过改造微生物或动植物细胞生产药物、让哺乳动物批量生产药物以及用转基因动物作器官移植供体等。",
+      "scope": "包括生产细胞因子、抗体、疫苗和激素，培育转基因克隆器官等；不涵盖农牧业和食品工业应用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7c1e96efc330dda8",
+      "canonical_name": "与DNA有关的酶",
+      "node_type": "concept",
+      "definition": "与DNA有关的酶是限制酶、DNA连接酶、DNA聚合酶、DNA水解酶和解旋酶等作用于DNA的酶类总称。",
+      "scope": "比较时需区分作用底物、作用部位和作用结果，如限制酶和连接酶作用于磷酸二酯键，解旋酶作用于氢键。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称概括多种独立酶，教学上常作为比较类概念处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:7d0a6f2c5da29587",
+      "canonical_name": "蛋白质工程与基因工程的比较",
+      "node_type": "concept",
+      "definition": "蛋白质工程与基因工程的比较是围绕操作场所、操作对象、操作起点、原理和结果等维度区分两类基因层次技术的对比性概念。",
+      "scope": "两者操作场所均在生物体外、操作对象均为基因；蛋白质工程从预期蛋白质功能出发逆推基因，基因工程从目的基因出发，原则上生产自然界已存在的蛋白质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际对比蛋白质工程和基因工程两个对象，但通常作为一个比较专题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

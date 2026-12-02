@@ -1,0 +1,436 @@
+{
+  "subject": "历史",
+  "batch": 45,
+  "request_ids": [
+    "kfch:历史:ac0f38543e78edc8",
+    "kfch:历史:b103b23694b5c7f1",
+    "kfch:历史:b413cac5b950e878",
+    "kfch:历史:bedd830a7efd81f4",
+    "kfch:历史:c64bde83c7571dfd",
+    "kfch:历史:cb595cac3256de50",
+    "kfch:历史:e1b9c9c41310038d",
+    "kfch:历史:e31b3cd4565c63b1",
+    "kfch:历史:e6798c36cc63ddea",
+    "kfch:历史:e78d1f578c34de2d",
+    "kfch:历史:f969b133a7664c2b",
+    "kfch:历史:022055cfbb3d6233",
+    "kfch:历史:02c6f5ccfcb51b75",
+    "kfch:历史:126af17a0aa2fca3",
+    "kfch:历史:14c0f717cc1d84ed",
+    "kfch:历史:25e65b7caa4aa8e7",
+    "kfch:历史:26897b1edc4f4c8f",
+    "kfch:历史:365dc05bb4cda231",
+    "kfch:历史:3b1679ba1b4be487",
+    "kfch:历史:49483c1a453917e3",
+    "kfch:历史:66c2a17b9bea1cdf",
+    "kfch:历史:7ad1bd5da9912ec9",
+    "kfch:历史:a04f2a8f6bccd20b",
+    "kfch:历史:b46dcdc7112d0407",
+    "kfch:历史:bf11c83e21260d7b",
+    "kfch:历史:d36aa44b5038aea2",
+    "kfch:历史:dcdcf69ca7b9bf7f",
+    "kfch:历史:dd07aec220c4e494",
+    "kfch:历史:ee3b6f68fa5263b3",
+    "kfch:历史:06c082a1597cc70b"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:ac0f38543e78edc8",
+      "canonical_name": "难民救助",
+      "node_type": "process",
+      "definition": "国际社会通过设立专门机构、立法和设立纪念日等方式，对因战乱、迫害等被迫离开原居地的人提供人道主义援助的实践。",
+      "scope": "主要适用于国际难民保护领域，与国内救灾和一般移民管理相区别；对象是跨国流动中失去家园和保护的人。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b103b23694b5c7f1",
+      "canonical_name": "唐人街",
+      "node_type": "concept",
+      "definition": "华人移民在海外城市中聚集形成的社区，保留并传播中华文化，同时参与当地经济文化发展。",
+      "scope": "以海外华人聚居区为对象，不等同于所有华人街区的正式行政区；强调移民社区和文化认同功能。",
+      "aliases": [
+        "华埠",
+        "中国城"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b413cac5b950e878",
+      "canonical_name": "华工开发美洲和大洋洲",
+      "node_type": "concept",
+      "definition": "华工在美洲和大洋洲的金矿、铁路工地、种植园和矿山等场所从事繁重劳动并促进当地开发的历史现象。",
+      "scope": "研究对象是华工群体及其劳动贡献，不等同于一般移民史或华侨社区文化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:bedd830a7efd81f4",
+      "canonical_name": "佛教",
+      "node_type": "concept",
+      "definition": "起源于古代印度、以佛陀教义为核心并向外传播形成多种流派的世界性宗教。",
+      "scope": "作为宗教文化对象，不等同于佛教传入中国等具体传播事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c64bde83c7571dfd",
+      "canonical_name": "游牧世界与农耕世界",
+      "node_type": "concept",
+      "definition": "历史学中用以概括以游牧经济为主的社会与以农耕经济为主的社会之间长期互动、冲突与交流的分析框架。",
+      "scope": "关注两类经济文化形态的接触地带和相互影响，不等同于具体某次游牧民族迁徙。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:cb595cac3256de50",
+      "canonical_name": "精英迁移",
+      "node_type": "process",
+      "definition": "20世纪80年代以来，在新兴产业、发达国家产业升级、劳动力素质要求提高和跨国公司推动下出现的国际高层次人才迁移趋势。",
+      "scope": "主要分析高教育、高专业素养人才的跨国流动；与普通劳务移民和难民流动相区别。",
+      "aliases": [
+        "人才迁移",
+        "国际人才迁移"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e1b9c9c41310038d",
+      "canonical_name": "亚欧游牧民族大迁徙",
+      "node_type": "concept",
+      "definition": "公元前2世纪至公元6世纪间，亚欧草原游牧民族多次大规模迁徙并冲击周边农耕文明的历史过程，通常包括第一次和第二次大迁徙。",
+      "scope": "涉及中国、欧洲和西亚的政治格局变化与区域文化交融，不等同于单一人群如匈奴的西迁。",
+      "aliases": [
+        "游牧民族大迁徙"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e31b3cd4565c63b1",
+      "canonical_name": "贵霜帝国",
+      "node_type": "concept",
+      "definition": "由大月氏人西迁后建立、势力一度到达印度北部的古代帝国。",
+      "scope": "作为中亚和南亚北部历史政权，与月氏人迁徙及丝绸之路区域交流相关，不等同于大月氏本身。",
+      "aliases": [
+        "贵霜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e6798c36cc63ddea",
+      "canonical_name": "古代希腊人",
+      "node_type": "concept",
+      "definition": "公元前2000年左右进入巴尔干地区的印欧人与当地居民融合形成的族群，其文明成为西方文明的重要源头之一。",
+      "scope": "指古希腊族群及其文明源头，不等同于现代希腊民族国家公民。",
+      "aliases": [
+        "古希腊人"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e78d1f578c34de2d",
+      "canonical_name": "美洲族群变化",
+      "node_type": "concept",
+      "definition": "欧洲殖民扩张后，美洲印第安人因屠杀、奴役和传染病大量死亡，非洲黑人被贩入为奴，白人和混血人口增加，人口结构发生深刻变化的过程。",
+      "scope": "聚焦美洲殖民时期的人口构成和文化认同变化，不等同于黑奴贸易本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f969b133a7664c2b",
+      "canonical_name": "黑奴贸易",
+      "node_type": "concept",
+      "definition": "约16世纪起，为弥补美洲劳动力不足，欧洲殖民者将非洲黑人贩卖到美洲为奴的跨大西洋人口贩运活动。",
+      "scope": "主要研究非洲与美洲之间被迫移民及其对非洲人口结构和社会发展的影响，不等同于美洲族群变化的全过程。",
+      "aliases": [
+        "奴隶贸易",
+        "大西洋奴隶贸易"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:022055cfbb3d6233",
+      "canonical_name": "西南丝绸之路",
+      "node_type": "concept",
+      "definition": "从关中平原入蜀至成都平原，沿横断山麓南下，跨越澜沧江、怒江，进入缅甸和印度，再通往中亚、西亚等地的古代商路。",
+      "scope": "主要沟通中国西南与东南亚、南亚，长期发挥贸易和文化联系作用，不等同于西北绿洲丝绸之路。",
+      "aliases": [
+        "南方丝绸之路",
+        "蜀身毒道"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:02c6f5ccfcb51b75",
+      "canonical_name": "商品流动与文化交流国际化",
+      "node_type": "process",
+      "definition": "国际贸易中商品把不同地区生产者和消费者联系起来，并通过商品所承载的知识、信念、道德、艺术和习俗推动文化交流国际化的过程。",
+      "scope": "关注商品流动作为文化传播渠道，不等同于人员迁徙或战争征服带来的文化交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:126af17a0aa2fca3",
+      "canonical_name": "文化交流国际化的影响",
+      "node_type": "concept",
+      "definition": "文化交流国际化对民族文化互鉴、世界文化繁荣、国际贸易和国家间理解具有积极影响，也可能因外来文化扩张而威胁文化多样性。",
+      "scope": "用于评价文化交流国际化的正反两方面后果，不等同于文化交流国际化过程本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:14c0f717cc1d84ed",
+      "canonical_name": "中国饮茶风俗的国际化",
+      "node_type": "process",
+      "definition": "中国茶及饮茶习俗从周边传播到欧洲、美洲、非洲和大洋洲，并在日本、英国、俄国等地形成茶道、下午茶、万里茶道等新茶文化的过程。",
+      "scope": "聚焦中国茶文化的跨区域传播与本土化，不等同于中国茶叶贸易的经济影响本身。",
+      "aliases": [
+        "中国茶文化国际传播"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:25e65b7caa4aa8e7",
+      "canonical_name": "两次工业革命",
+      "node_type": "event",
+      "definition": "第一次工业革命和第二次工业革命推动生产力、交通通信和世界贸易发展，促进全球贸易网拓展的历史进程。",
+      "scope": "作为世界经济贸易发展的背景，不等同于新航路开辟和殖民扩张。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖第一次工业革命和第二次工业革命两个既独立又常并称的事件。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:26897b1edc4f4c8f",
+      "canonical_name": "中国茶叶世界性流动的影响",
+      "node_type": "concept",
+      "definition": "中国茶叶在世界范围内流动和消费，改变各国饮食结构，推动世界经济发展，影响人们生活方式并促进不同文明交流传播。",
+      "scope": "评价茶叶全球流动的多方面后果，不等同于饮茶风俗国际化过程或万里茶道本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:365dc05bb4cda231",
+      "canonical_name": "服饰文化的国际交流",
+      "node_type": "process",
+      "definition": "中国服饰的面料、款式和纹样融入法国等西方服装设计，西方设计师吸收东方女装样式，中山装兼具中西服装特点等跨国服饰文化交流现象。",
+      "scope": "聚焦服饰设计、款式和审美上的跨文化互动，不等同于一般商品贸易。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3b1679ba1b4be487",
+      "canonical_name": "佛教传入中国",
+      "node_type": "event",
+      "definition": "汉朝时佛教从印度经中亚传入中国，此后逐渐中国化并深刻影响中国思想、文学和艺术创作的历史事件。",
+      "scope": "关注佛教入华及中国化，不等同于佛教作为古代印度宗教的一般概念；石窟艺术是其传播遗存之一。",
+      "aliases": [
+        "佛教东传"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:49483c1a453917e3",
+      "canonical_name": "全球贸易网",
+      "node_type": "concept",
+      "definition": "近代以来逐渐形成的世界性贸易联系网络，经历新航路开辟后初步形成、工业革命后拓展、二战后尤其冷战后突飞猛进。",
+      "scope": "描述洲际和全球贸易联系的整体格局，不等同于某一条商路或某次贸易事件。",
+      "aliases": [
+        "世界贸易网"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:66c2a17b9bea1cdf",
+      "canonical_name": "古代商路上的中西文化交流",
+      "node_type": "concept",
+      "definition": "古代陆海商路推动中国与西方之间物质技术、宗教艺术和物种医药知识双向交流的历史现象。",
+      "scope": "涵盖丝绸之路等古代商路上的中西互动，不等同于近代全球贸易网或20世纪文化交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7ad1bd5da9912ec9",
+      "canonical_name": "草原丝绸之路",
+      "node_type": "concept",
+      "definition": "位于丝绸之路北面，从漠北草原或南西伯利亚西行，经咸海、里海以北通往欧洲或小亚细亚的古代商路。",
+      "scope": "主要联系欧亚草原地带，与绿洲丝绸之路、西南丝绸之路等相区别。",
+      "aliases": [
+        "草原丝路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:a04f2a8f6bccd20b",
+      "canonical_name": "钟表传入中国",
+      "node_type": "event",
+      "definition": "约16世纪中期欧洲钟表经澳门传入中国内地，18世纪中国进口增多并逐渐在社会中下层流行的历史事件。",
+      "scope": "关注欧洲钟表作为商品和器物在中国的传播，不等同于中国本土钟表制造史。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b46dcdc7112d0407",
+      "canonical_name": "三彩釉陶载乐骆驼",
+      "node_type": "concept",
+      "definition": "造型优美生动、釉色鲜明润泽、代表唐三彩最高水平的载乐骆驼釉陶器物，现藏于中国国家博物馆。",
+      "scope": "作为具体文物对象，不等同于唐三彩这一陶器类别。",
+      "aliases": [
+        "三彩载乐骆驼俑",
+        "唐三彩载乐骆驼俑"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:bf11c83e21260d7b",
+      "canonical_name": "张骞出使西域",
+      "node_type": "event",
+      "definition": "公元前138年汉武帝派遣张骞出使西域，推进丝绸之路畅通和贸易繁荣的历史事件，常被称为凿空。",
+      "scope": "关注张骞出使及其对丝绸之路开通的作用，不等同于整个丝绸之路贸易史。",
+      "aliases": [
+        "张骞通西域",
+        "凿空"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d36aa44b5038aea2",
+      "canonical_name": "西域",
+      "node_type": "concept",
+      "definition": "西汉时期指今甘肃玉门关和阳关以西，即现在新疆地区和更西地方的区域概念。",
+      "scope": "作为历史地理概念，其范围随时代和语境有所变化，不等同于今天的新疆行政区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dcdcf69ca7b9bf7f",
+      "canonical_name": "20世纪文化的交流",
+      "node_type": "process",
+      "definition": "20世纪电影、音乐、电视节目、动漫、书籍等文化产品广销世界各地，推动各国文化跨国传播和交流的现象。",
+      "scope": "聚焦20世纪大众文化产品的国际流通，不等同于古代商路文化交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dd07aec220c4e494",
+      "canonical_name": "万里茶道",
+      "node_type": "concept",
+      "definition": "17至19世纪以销售中国茶叶为目的、横跨东西方的商贸之路，以武夷茶为主要商品，经晋商北运至恰克图交易并传播至俄国莫斯科等城市。",
+      "scope": "作为特定茶叶贸易路线，不等同于中国饮茶风俗国际化的全部内容。",
+      "aliases": [
+        "万里茶路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ee3b6f68fa5263b3",
+      "canonical_name": "新航路开辟和殖民扩张",
+      "node_type": "event",
+      "definition": "地理大发现后新航路开辟与西欧各国殖民扩张推动洲际贸易扩大、以欧洲为中心的世界市场初步形成的历史进程。",
+      "scope": "作为全球贸易网形成的重要背景，不等同于两次工业革命。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖新航路开辟和西欧殖民扩张两个相互关联但可独立叙述的历史进程。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:06c082a1597cc70b",
+      "canonical_name": "蒙古西征",
+      "node_type": "event",
+      "definition": "13世纪蒙古发动三次西征，灭花剌子模、征服俄罗斯和乌克兰地区诸公国、攻占巴格达等，给被征服地区带来破坏并客观上推动东西方交流。",
+      "scope": "关注蒙古军事扩张及其对欧亚交流与民族迁徙的影响，不等同于蒙古帝国全部统治史。",
+      "aliases": [
+        "蒙古三次西征"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,309 @@
+{
+  "subject": "思想政治",
+  "batch": 34,
+  "request_ids": [
+    "kfch:思想政治:576164705cdef436",
+    "kfch:思想政治:5e13a2d414d3d97a",
+    "kfch:思想政治:6156285b28a6db76",
+    "kfch:思想政治:67851fc39bdc4819",
+    "kfch:思想政治:686a2d1a3f08d73b",
+    "kfch:思想政治:6eb1a1fa5431545a",
+    "kfch:思想政治:73221d2eb3012a67",
+    "kfch:思想政治:7e3f0e45362b72b5",
+    "kfch:思想政治:9069b39c7e6d655e",
+    "kfch:思想政治:998dcd288088d559",
+    "kfch:思想政治:a7dec197581d4ab9",
+    "kfch:思想政治:a8f5ac1a6ad6772f",
+    "kfch:思想政治:aabf47f2ebe77853",
+    "kfch:思想政治:acaff4b4a6f03046",
+    "kfch:思想政治:acd60d76455f1a08",
+    "kfch:思想政治:b7ae2861aecb74c4",
+    "kfch:思想政治:bdc56e2f852aaf0d",
+    "kfch:思想政治:be4f470fb2456333",
+    "kfch:思想政治:d7f6e694800a94a8",
+    "kfch:思想政治:d9f8fe81da0dc096",
+    "kfch:思想政治:dce7b7b4721d24ce",
+    "kfch:思想政治:f1fae8c952c06d19"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:576164705cdef436",
+      "canonical_name": "正向思维",
+      "node_type": "concept",
+      "definition": "正向思维也称顺向思维，指按照常规思路、遵照事物发展的自然过程来思考问题，以寻求解决问题的方法。",
+      "scope": "它是创新思维中的常规思维方法，与逆向思维相对照；适用于需要沿事物自然进程和既有常规寻求解决路径的情境。",
+      "aliases": [
+        "顺向思维"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:5e13a2d414d3d97a",
+      "canonical_name": "迁移",
+      "node_type": "concept",
+      "definition": "联想思维中的迁移，是将不同认识对象的性质、作用等进行位置变迁与功能移植，以寻求解决问题的新思路。",
+      "scope": "它属于联想思维的具体方式；包括正迁移与负迁移、同化性迁移与顺应性迁移，区别于一般记忆中的简单再现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6156285b28a6db76",
+      "canonical_name": "想象",
+      "node_type": "concept",
+      "definition": "想象是在头脑中对已有的事物表象进行加工、改造，通过重新组合而产生新的事物形象的思维过程。",
+      "scope": "它以感知形成的表象为基本材料，但不是表象的简单再现；属于非逻辑思维活动，可与逻辑思维活动共同服务于创新思维。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:67851fc39bdc4819",
+      "canonical_name": "创新思维",
+      "node_type": "concept",
+      "definition": "创新思维特指人们在实践中破除迷信、超越陈规，有所发现、有所发明的思维活动。",
+      "scope": "它以实践为基础，并须继承前人和他人已有成果；本质是用新角度、新方法解决现有问题，区别于常规重复性思维。",
+      "aliases": [
+        "创造性思维"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:686a2d1a3f08d73b",
+      "canonical_name": "调查研究",
+      "node_type": "method",
+      "definition": "调查研究是调查与研究的统一：调查是有计划、有目的地了解事物真实情况，研究是对调查材料进行分析、综合，以认识事物本质和规律。",
+      "scope": "它是作出正确判断和预测的必要途径，强调在实践基础上获取真实情况并加工提炼，不等同于单纯收集材料或主观推测。",
+      "aliases": [
+        "调研"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6eb1a1fa5431545a",
+      "canonical_name": "信息交合法",
+      "node_type": "concept",
+      "definition": "信息交合法是利用已有或引进的事物信息，通过列举的方法将不同信息有目的地组合，以产生新思路的技法。",
+      "scope": "它属于强制思维发散技法，适合个体思维发散；与检核表法都运用列举方法，但侧重信息组合而非逐项检查。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:73221d2eb3012a67",
+      "canonical_name": "强制思维发散技法",
+      "node_type": "concept",
+      "definition": "强制思维发散技法是为促使思维发散而采用的技法统称，包括检核表法、信息交合法和头脑风暴法等。",
+      "scope": "其中检核表法和信息交合法适合个体思维发散，头脑风暴法适合群体思维发散；它统摄具体技法，不等同于任一具体方法。",
+      "aliases": [
+        "强制思维发散的方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:7e3f0e45362b72b5",
+      "canonical_name": "增强辩证思维能力",
+      "node_type": "application",
+      "definition": "增强辩证思维能力是运用分析与综合等辩证思维科学方法，把握事物发展的渐进性与飞跃性、坚持适度原则，并在辩证否定的扬弃中推动认识发展。",
+      "scope": "它面向中国特色社会主义事业建设者和接班人的能力要求，服务于驾驭复杂局面、处理复杂问题；不是某一具体思维技法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:9069b39c7e6d655e",
+      "canonical_name": "正逆互补",
+      "node_type": "concept",
+      "definition": "正逆互补指正向思维与逆向思维辩证互补、携手共进，有意识地将两个或多个对立面联系起来思考，以打破单方面限制、避免思维僵化和极端化。",
+      "scope": "逆向思维须合客观规律，正向思维是逆向思维的基础；二者相辅相成，但正逆互补不等于简单反向或否定正向思维。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:998dcd288088d559",
+      "canonical_name": "不确定性",
+      "node_type": "property",
+      "definition": "不确定性是超前思维结果的一种属性，指由于人们对规律把握程度不同且事物发展受不可预料因素影响，事物具体状况不一定完全按事先预测展开。",
+      "scope": "它要求提高超前思维预测推断的科学性和准确性，立足实践、认识和把握规律并创造有利条件；与探索性同为超前思维特征但侧重点不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:a7dec197581d4ab9",
+      "canonical_name": "提纯",
+      "node_type": "method",
+      "definition": "提纯是在思想中排除那些干扰人们认识的因素，以便在某种单一状态下研究事物某一方面的性质和规律。",
+      "scope": "它是科学思维抽象的关键环节，服务于从感性具体到思维抽象的加工，不等同于对事物整体的具体再现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a8f5ac1a6ad6772f",
+      "canonical_name": "推理和想象的方法",
+      "node_type": "method",
+      "definition": "推理和想象的方法是把握事物发展因果关系和未来趋势的思维方法，其中推理用于把握因果关系，想象用于弥补未来趋势难以由过去和现在必然推知的前提条件不足。",
+      "scope": "它服务于超前思维；推理侧重逻辑推导，想象侧重非逻辑构想，二者互补而非相互替代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:aabf47f2ebe77853",
+      "canonical_name": "超前思维的意义",
+      "node_type": "concept",
+      "definition": "超前思维的意义包括哲学层面有助于人们能动认识世界、趋利避害、防患于未然和正确决策，现实层面有利于个人、企业、社会、国家和民族进行规划与顶层设计。",
+      "scope": "它说明超前思维的价值功能，不等同于超前思维的特征或方法；其实现仍须立足实践并尊重客观规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:acaff4b4a6f03046",
+      "canonical_name": "创新思维的方式",
+      "node_type": "concept",
+      "definition": "创新思维的方式指创新思维既包含概念、判断、推理等逻辑思维活动，也包含想象等非逻辑思维活动，既运用正向思维等常规方法，也运用逆向思维等非常规方法。",
+      "scope": "它描述创新思维活动的构成与路径，区别于创新思维的本质定义和具体发散技法；强调逻辑与非逻辑、常规与非常规并用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:acd60d76455f1a08",
+      "canonical_name": "探索性",
+      "node_type": "property",
+      "definition": "探索性是超前思维的特征之一，表现为构想事物发展的可能的趋势。",
+      "scope": "这种构想建立在对事物发展的历史和现实的把握之上；它侧重面向未来可能趋势，与不确定性所强调的预测结果不完全确定相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:b7ae2861aecb74c4",
+      "canonical_name": "发散思维与聚合思维的联系",
+      "node_type": "concept",
+      "definition": "发散思维与聚合思维的联系在于二者以事物既相互区别又相互联系为客观基础，是认识对象个性与共性关系在思维活动中的体现。",
+      "scope": "解决复杂问题常需反复进行发散—聚合—发散—聚合，二者是创新思维的两翼；该对象说明二者关系，不替代对发散思维或聚合思维各自的定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:bdc56e2f852aaf0d",
+      "canonical_name": "认识发展历程",
+      "node_type": "process",
+      "definition": "认识发展历程表现为从感性具体到思维抽象，再从思维抽象到思维具体。",
+      "scope": "这两个阶段相互依赖、不可分割，是同一思维过程中的两个不同阶段，而非两个思维过程；它说明认识上升的路径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:be4f470fb2456333",
+      "canonical_name": "联想思维的特征",
+      "node_type": "concept",
+      "definition": "联想思维的特征包括跨越的联结性和非逻辑制约的畅想性，能够把对看似不相关事物的认识联结起来。",
+      "scope": "跨越的联结性强调建立新关联和非连续跨越，畅想性包含构想、想象甚至幻想；该对象说明特征，不等同于联想思维的定义或迁移、想象等具体方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d7f6e694800a94a8",
+      "canonical_name": "发散思维",
+      "node_type": "concept",
+      "definition": "发散思维又称辐射思维、放射思维、扩散思维或求异思维，是根据已知事物信息从不同角度、不同方向思考，以寻求解决问题多样性答案的思维方式。",
+      "scope": "它在思维方向上从一个出发点向四面八方想，向新奇独特之处扩散辐射；与聚合思维相对，二者共同构成创新思维的两翼。",
+      "aliases": [
+        "辐射思维",
+        "放射思维",
+        "扩散思维",
+        "求异思维"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d9f8fe81da0dc096",
+      "canonical_name": "逆向思维的方法",
+      "node_type": "concept",
+      "definition": "逆向思维的方法包括对事物结构顺序、存在状态、功能以及因果关系的已有认识进行反向或转换性思考。",
+      "scope": "可概括为结构反转、状态反转、功能反转和因果反转；运用时须合客观规律，不能盲目反向。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:dce7b7b4721d24ce",
+      "canonical_name": "联想思维",
+      "node_type": "concept",
+      "definition": "联想思维是将记忆中对不同事物的认识进行联结与思考的思维活动。",
+      "scope": "它是事物之间普遍联系的反映；离开事物之间的客观联系，思维中的联想只能是臆想。与迁移、想象等具体联想方式相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:f1fae8c952c06d19",
+      "canonical_name": "检核表法",
+      "node_type": "concept",
+      "definition": "检核表法是通过对所设想问题的几个方面进行详细检查，从看似毫无问题的事物中找到思维创新突破口，以求产生创新思路的技法。",
+      "scope": "它属于强制思维发散技法，适合个体思维发散；与信息交合法都运用列举方法，但侧重逐项检查而非信息组合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "22/22"
+}

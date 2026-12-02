@@ -1,0 +1,423 @@
+{
+  "subject": "化学",
+  "batch": 20,
+  "request_ids": [
+    "kfch:化学:cfc6c04cca79e5af",
+    "kfch:化学:d28b2c8d096877ea",
+    "kfch:化学:d7d7730d169cdc7b",
+    "kfch:化学:dcab24851975a526",
+    "kfch:化学:df630ac9210e9b6c",
+    "kfch:化学:e7e2d8244562fe73",
+    "kfch:化学:f11b326fc40d3901",
+    "kfch:化学:f13810ef7b20e0ad",
+    "kfch:化学:f15ef902bc77824a",
+    "kfch:化学:f97f7b295fbf5b8b",
+    "kfch:化学:fa812033f3c49c60",
+    "kfch:化学:003698835b4c75bc",
+    "kfch:化学:0336f8036fb53623",
+    "kfch:化学:135ef9a7fb2c13f6",
+    "kfch:化学:2c1f401b271aafc9",
+    "kfch:化学:309810abc452623c",
+    "kfch:化学:33d1448942eba2f2",
+    "kfch:化学:4705ad67a586bf13",
+    "kfch:化学:4da315631d77874c",
+    "kfch:化学:82a21d9ec07bc7ab",
+    "kfch:化学:8d8b1547d5ce3794",
+    "kfch:化学:9242a2c5e3ee3428",
+    "kfch:化学:9590c985dcd82148",
+    "kfch:化学:b274d3e46c90143f",
+    "kfch:化学:b9d0527da1f16b8d",
+    "kfch:化学:bd220a7854bc2ec1",
+    "kfch:化学:cae9d2069ae80a7d",
+    "kfch:化学:d248e17d6dd436f9",
+    "kfch:化学:d506ae7719cf7242",
+    "kfch:化学:dcc81d0e16d5d939"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:cfc6c04cca79e5af",
+      "canonical_name": "烷烃的系统命名法",
+      "node_type": "concept",
+      "definition": "烷烃的系统命名法是一套按主链选择、碳链编号和取代基次序确定烷烃名称的规则。",
+      "scope": "适用于开链饱和烷烃及含简单取代基的烷烃命名；不用于含双键、三键或需按官能团优先规则命名的衍生物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:d28b2c8d096877ea",
+      "canonical_name": "烃燃烧计算",
+      "node_type": "principle",
+      "definition": "烃燃烧计算是依据完全燃烧耗氧量和燃烧前后气体体积变化规律进行定量判断的方法。",
+      "scope": "适用于气态烃或可视为气体的烃在足量氧气中完全燃烧的计算；体积变化判断需区分温度以及水是否为气态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d7d7730d169cdc7b",
+      "canonical_name": "烯烃和炔烃的命名",
+      "node_type": "concept",
+      "definition": "烯烃和炔烃的命名是选取含重键的最长碳链为主链并从靠近重键一端编号的命名规则。",
+      "scope": "适用于含碳碳双键或三键的链烃；命名时重键位次优先于取代基位次。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:dcab24851975a526",
+      "canonical_name": "1,3-丁二烯的加成",
+      "node_type": "reaction",
+      "definition": "1,3-丁二烯的加成是共轭二烯与溴等试剂按1比1加成时可发生1,2-加成和1,4-加成的反应。",
+      "scope": "特指1,3-丁二烯与Br2等按1比1加成的情况；两种加成产物何者占优势受温度、溶剂等反应条件影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:df630ac9210e9b6c",
+      "canonical_name": "苯的同系物",
+      "node_type": "concept",
+      "definition": "苯的同系物是苯环上的氢被一个或多个烷基取代后形成、通式符合CnH2n-6的芳香烃。",
+      "scope": "仅指苯环侧链为烷基的化合物；不含苯环被破坏或侧链含其他官能团的芳香族衍生物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e7e2d8244562fe73",
+      "canonical_name": "乙炔的实验室制法",
+      "node_type": "experiment",
+      "definition": "乙炔的实验室制法是以电石与水反应生成乙炔并进行除杂、收集的实验方法。",
+      "scope": "适用于实验室少量制取乙炔；需用饱和食盐水控制反应速率，并用硫酸铜溶液除去H2S和PH3等杂质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:f11b326fc40d3901",
+      "canonical_name": "炔烃的化学性质",
+      "node_type": "property",
+      "definition": "炔烃的化学性质主要包括碳碳三键的氧化、加成和加聚反应。",
+      "scope": "以乙炔等炔烃为对象，重点讨论三键的不饱和性；不包括炔烃命名和工业制法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f13810ef7b20e0ad",
+      "canonical_name": "稠环芳香烃",
+      "node_type": "concept",
+      "definition": "稠环芳香烃是两个或两个以上苯环共用相邻碳原子形成的芳香烃。",
+      "scope": "适用于萘、蒽等共用苯环边界的芳香烃；不包含联苯等苯环间以单键相连的多环芳香烃。",
+      "aliases": [
+        "稠环芳烃"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f15ef902bc77824a",
+      "canonical_name": "二烯烃",
+      "node_type": "concept",
+      "definition": "二烯烃是分子中含两个碳碳双键的链烃，通式可表示为CnH2n-2。",
+      "scope": "适用于开链二烯烃，n一般不小于4；1,3-丁二烯是共轭二烯烃的代表。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f97f7b295fbf5b8b",
+      "canonical_name": "马氏规则",
+      "node_type": "principle",
+      "definition": "马氏规则是烯烃与氢卤酸等加成时氢主要加到含氢较多的双键碳上的经验规则。",
+      "scope": "用于不对称烯烃与HX的离子型加成判断；过氧化物存在等自由基条件下可能发生反马氏加成。",
+      "aliases": [
+        "马尔科夫尼科夫规则",
+        "马尔科夫尼科夫规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:fa812033f3c49c60",
+      "canonical_name": "炔烃",
+      "node_type": "concept",
+      "definition": "炔烃是分子中含碳碳三键的脂肪烃，单炔烃通式为CnH2n-2。",
+      "scope": "研究对象为开链不饱和烃，官能团为碳碳三键；不包括含三键的环状或芳香族化合物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:003698835b4c75bc",
+      "canonical_name": "卤代烃水解反应",
+      "node_type": "reaction",
+      "definition": "卤代烃水解反应是卤代烃在NaOH水溶液加热条件下卤素原子被羟基取代生成醇的反应。",
+      "scope": "适用于含可离去卤素原子的卤代烃；碱性水溶液促进取代，醇溶液加热则倾向消去。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0336f8036fb53623",
+      "canonical_name": "酰胺",
+      "node_type": "concept",
+      "definition": "酰胺是羧酸中羟基被氨基替代形成的含酰胺基化合物，一般可表示为R—CO—NH2。",
+      "scope": "讨论对象为含酰胺基的有机化合物；其水解在酸性和碱性条件下均可发生。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:135ef9a7fb2c13f6",
+      "canonical_name": "逆合成分析法",
+      "node_type": "method",
+      "definition": "逆合成分析法是从目标产物结构出发逆向寻找中间体并追溯至易得原料的合成设计方法。",
+      "scope": "用于有机合成路线设计；强调逆向思维，不同于从原料正向逐步反应的合成分析。",
+      "aliases": [
+        "逆合成分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2c1f401b271aafc9",
+      "canonical_name": "酮",
+      "node_type": "concept",
+      "definition": "酮是羰基与两个烃基相连的化合物，丙酮是最简单的酮。",
+      "scope": "与醛以羰基是否连氢相区分；酮不能被银氨溶液等弱氧化剂氧化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:309810abc452623c",
+      "canonical_name": "羧酸",
+      "node_type": "concept",
+      "definition": "羧酸是由烃基或氢原子与羧基相连构成的有机化合物，官能团为—COOH。",
+      "scope": "适用于含羧基的有机化合物；一元饱和羧酸通式为CnH2nO2。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:33d1448942eba2f2",
+      "canonical_name": "有机合成",
+      "node_type": "concept",
+      "definition": "有机合成是以简单易得原料通过有机反应构建碳骨架和引入官能团制取目标分子的过程。",
+      "scope": "研究对象为设计并实施有机合成路线；与有机物的分离提纯和结构测定相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:4705ad67a586bf13",
+      "canonical_name": "溴乙烷",
+      "node_type": "concept",
+      "definition": "溴乙烷是分子式为C2H5Br、结构简式为CH3CH2Br的卤代烃。",
+      "scope": "作为卤代烃代表物讨论其物理性质、水解和消去反应；不等于所有卤代烃。",
+      "aliases": [
+        "一溴乙烷",
+        "乙基溴"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:4da315631d77874c",
+      "canonical_name": "酚",
+      "node_type": "concept",
+      "definition": "酚是羟基与苯环直接相连形成的化合物，苯酚是最简单的一元酚。",
+      "scope": "与醇以羟基是否连在苯环上相区分；酚类可具有弱酸性及显色反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:82a21d9ec07bc7ab",
+      "canonical_name": "苯酚",
+      "node_type": "concept",
+      "definition": "苯酚是分子式为C6H6O、羟基直接连在苯环上的最简单一元酚。",
+      "scope": "讨论其弱酸性、与FeCl3显色和与饱和溴水取代等性质；注意其酸性弱于碳酸。",
+      "aliases": [
+        "石炭酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:8d8b1547d5ce3794",
+      "canonical_name": "卤代烃中卤素原子的检验",
+      "node_type": "method",
+      "definition": "卤代烃中卤素原子的检验是先将卤素原子水解为X−再用硝酸银溶液沉淀检验的方法。",
+      "scope": "适用于不能直接电离出卤离子的卤代烃；检验前须用稀硝酸中和过量碱，避免生成干扰沉淀。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:9242a2c5e3ee3428",
+      "canonical_name": "卤代烃",
+      "node_type": "concept",
+      "definition": "卤代烃是烃分子中氢原子被卤素原子取代形成的化合物，官能团为碳卤键。",
+      "scope": "研究对象为含卤素原子的有机化合物；按卤素种类、数目和烃基结构等分类，可发生水解和消去反应。",
+      "aliases": [
+        "烃的卤代物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:9590c985dcd82148",
+      "canonical_name": "碳骨架构建",
+      "node_type": "concept",
+      "definition": "碳骨架构建是有机合成中通过碳链增长、碳链缩短和成环等方式形成目标分子骨架的过程。",
+      "scope": "属于有机合成路线设计的一部分；与官能团引入和转化相并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b274d3e46c90143f",
+      "canonical_name": "丙酮",
+      "node_type": "concept",
+      "definition": "丙酮是分子式为C3H6O、羰基两端均连甲基的最简单酮。",
+      "scope": "讨论其易挥发、与水互溶及催化加氢等性质；它不能被银氨溶液等弱氧化剂氧化。",
+      "aliases": [
+        "二甲基酮"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:b9d0527da1f16b8d",
+      "canonical_name": "官能团保护",
+      "node_type": "method",
+      "definition": "官能团保护是在多官能团有机物反应中先将非目标官能团转化为稳定形式、反应后再复原的方法。",
+      "scope": "用于避免非目标官能团被反应破坏；常见保护对象包括醇羟基、酚羟基和氨基。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:bd220a7854bc2ec1",
+      "canonical_name": "限定条件同分异构体书写",
+      "node_type": "method",
+      "definition": "限定条件同分异构体书写是依据给定分子式或官能团条件按类别、碳架、官能团位置和氢饱和逐步写出结构的方法。",
+      "scope": "用于有机同分异构体数目判断和结构列举；需满足价键规则及题目限定条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:cae9d2069ae80a7d",
+      "canonical_name": "格氏试剂",
+      "node_type": "concept",
+      "definition": "格氏试剂是卤代烃与镁在醚溶剂中生成的烃基卤化镁RMgX。",
+      "scope": "用于碳链增长及制备烃、醇、羧酸、酮等；使用时需无水无氧，避免质子性溶剂。",
+      "aliases": [
+        "格林尼亚试剂",
+        "RMgX"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:d248e17d6dd436f9",
+      "canonical_name": "乙醛",
+      "node_type": "concept",
+      "definition": "乙醛是分子式为C2H4O、结构简式为CH3CHO的醛。",
+      "scope": "讨论其物理性质、催化加氢和氧化反应；乙醛含醛基，可被银氨溶液等氧化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:d506ae7719cf7242",
+      "canonical_name": "醛类",
+      "node_type": "concept",
+      "definition": "醛类是烃基或氢原子与醛基相连构成的化合物，可简写为RCHO。",
+      "scope": "官能团为醛基；饱和一元醛通式为CnH2nO，醛类可发生氧化和加成反应。",
+      "aliases": [
+        "醛"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:dcc81d0e16d5d939",
+      "canonical_name": "胺",
+      "node_type": "concept",
+      "definition": "胺是氨分子中氢原子被烃基取代形成的化合物，也可看作烃基取代氨的产物，一般表示为R—NH2。",
+      "scope": "讨论氨基的碱性及与酸成盐等性质；与酰胺以是否含羰基相连的氮相区分。",
+      "aliases": [
+        "胺类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,426 @@
+{
+  "subject": "生物",
+  "batch": 2,
+  "request_ids": [
+    "kfch:生物:60f43865604278e1",
+    "kfch:生物:648c6337e499429f",
+    "kfch:生物:7438a9e064041ac7",
+    "kfch:生物:761a5d582b3369cc",
+    "kfch:生物:782b89139f54bce8",
+    "kfch:生物:7cc0e51f0fe64d8d",
+    "kfch:生物:888ab077f12f6e71",
+    "kfch:生物:8f1d2d706d9527ca",
+    "kfch:生物:a1689672ae480fcf",
+    "kfch:生物:aeaf91de26ef1742",
+    "kfch:生物:aef4dfdf9d3413cb",
+    "kfch:生物:b2729a08f0ff06e6",
+    "kfch:生物:bdc40fb6b911a54f",
+    "kfch:生物:c0d48caeeddbe58f",
+    "kfch:生物:cc1861a2f580d3d6",
+    "kfch:生物:d5706a4752e6c0f8",
+    "kfch:生物:ea90bdb1f744c5c1",
+    "kfch:生物:ef38c47e357816f8",
+    "kfch:生物:f2a98fd48f368476",
+    "kfch:生物:f5585fc5d4af19fb",
+    "kfch:生物:fe6adfde7e6f0494",
+    "kfch:生物:febc7b441d9adf4c",
+    "kfch:生物:000cd7e741e1f6c1",
+    "kfch:生物:12d3b9d2a823334e",
+    "kfch:生物:2bcb8c5079a9f92e",
+    "kfch:生物:33bdec681c5d9b77",
+    "kfch:生物:36ea12c9d23719ca",
+    "kfch:生物:436006dff2e2c492",
+    "kfch:生物:45bcb6e1dc449eb1",
+    "kfch:生物:4ba8b85e437e0d4f"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:60f43865604278e1",
+      "canonical_name": "分泌蛋白",
+      "node_type": "concept",
+      "definition": "分泌蛋白是指在细胞内合成后，经膜泡运输分泌到细胞外发挥作用的蛋白质。",
+      "scope": "研究对象是经经典分泌途径运出细胞的蛋白质，如消化酶、抗体和部分激素；不包含留在细胞内起作用的蛋白质。",
+      "aliases": [
+        "分泌性蛋白"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:648c6337e499429f",
+      "canonical_name": "核糖体",
+      "node_type": "concept",
+      "definition": "核糖体是无膜结构的细胞器，主要由rRNA和蛋白质构成，是蛋白质合成的场所。",
+      "scope": "普遍存在于原核细胞和真核细胞中，可游离于细胞质或附着于粗面内质网；其功能边界是合成肽链，不负责蛋白质的进一步加工和分选。",
+      "aliases": [
+        "核糖核蛋白体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7438a9e064041ac7",
+      "canonical_name": "内质网",
+      "node_type": "concept",
+      "definition": "内质网是由单层膜围成的细胞器，分为粗面内质网和光面内质网，参与蛋白质、脂质和糖类的合成加工与运输。",
+      "scope": "存在于真核细胞中，是膜面积最大的细胞器；粗面内质网主要参与分泌蛋白等的合成加工，光面内质网主要参与脂质和糖类代谢。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:761a5d582b3369cc",
+      "canonical_name": "细胞核的功能",
+      "node_type": "concept",
+      "definition": "细胞核的功能是储存遗传信息，并作为细胞代谢和遗传的控制中心调控细胞生命活动。",
+      "scope": "用于概括细胞核在遗传信息保存与表达调控中的作用；不涵盖核膜、核仁等具体结构的形态描述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:782b89139f54bce8",
+      "canonical_name": "生物膜系统",
+      "node_type": "concept",
+      "definition": "生物膜系统是真核细胞内由细胞膜、细胞器膜和核膜等膜结构共同组成的统一体系。",
+      "scope": "以真核细胞为适用范围，强调各膜结构在组成上的联系和功能上的分工合作；原核细胞没有由核膜包被的细胞核，通常不按此系统描述。",
+      "aliases": [
+        "细胞生物膜系统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7cc0e51f0fe64d8d",
+      "canonical_name": "哺乳动物成熟红细胞",
+      "node_type": "concept",
+      "definition": "哺乳动物成熟红细胞是高度特化、没有细胞核和众多细胞器的红细胞，是制备细胞膜的常用材料。",
+      "scope": "特指哺乳动物发育成熟后的红细胞；不能推广到鸟类、两栖类等非哺乳动物红细胞，也不包括哺乳动物未成熟红细胞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:888ab077f12f6e71",
+      "canonical_name": "细胞膜成分和结构的探索历程",
+      "node_type": "concept",
+      "definition": "细胞膜成分和结构的探索历程是科学史中通过实验逐步认识细胞膜由脂质、蛋白质等组成并具有流动性的过程。",
+      "scope": "用于梳理相关经典实验和模型演变，如罗伯特森的三层静态模型和流动镶嵌模型；不等同于细胞膜成分或结构的结论本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:8f1d2d706d9527ca",
+      "canonical_name": "细胞质",
+      "node_type": "concept",
+      "definition": "细胞质是细胞膜以内、细胞核以外的部分，包括细胞质基质和其中分布的各种细胞器。",
+      "scope": "在真核细胞中与细胞核相区分，是多种代谢反应发生的场所；其组成边界包含细胞质基质，但不等同于单独的细胞质基质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a1689672ae480fcf",
+      "canonical_name": "脂质体",
+      "node_type": "application",
+      "definition": "脂质体是由磷脂分子在水中自发形成的、具有磷脂双分子层结构的球形囊泡。",
+      "scope": "可作为药物载体或转基因实验中的运载工具，其应用依赖与细胞膜的融合或胞吞进入细胞；不等同于天然细胞膜。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:aeaf91de26ef1742",
+      "canonical_name": "内共生起源学说",
+      "node_type": "concept",
+      "definition": "内共生起源学说是解释线粒体和叶绿体起源的假说，认为它们分别起源于被原始真核细胞吞噬后共生的需氧细菌和蓝细菌。",
+      "scope": "主要适用于线粒体和叶绿体这两种半自主性细胞器的起源解释，证据包括环状DNA、独立蛋白质合成系统和缢裂增殖等。",
+      "aliases": [
+        "内共生学说",
+        "内共生假说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:aef4dfdf9d3413cb",
+      "canonical_name": "细胞核",
+      "node_type": "concept",
+      "definition": "细胞核是真核细胞中由核膜包被的细胞结构，内含遗传物质，是遗传信息库和细胞代谢、遗传的控制中心。",
+      "scope": "通常真核细胞具有细胞核，但哺乳动物成熟红细胞和高等植物成熟筛管细胞等无细胞核，草履虫和人的骨骼肌细胞等可有多核；原核细胞无核膜包被的细胞核。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:b2729a08f0ff06e6",
+      "canonical_name": "细胞器",
+      "node_type": "concept",
+      "definition": "细胞器是细胞质中具有特定形态结构和功能的亚细胞结构，可用差速离心法分离。",
+      "scope": "按膜结构、分布和功能等分类；包括线粒体、叶绿体、内质网、高尔基体、溶酶体、核糖体等，不含细胞质基质本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:bdc40fb6b911a54f",
+      "canonical_name": "观察叶绿体和细胞质流动实验",
+      "node_type": "experiment",
+      "definition": "观察叶绿体和细胞质流动实验是利用高倍显微镜观察植物细胞中叶绿体形态分布及叶绿体随细胞质流动的实验。",
+      "scope": "常用藓类小叶或菠菜叶下表皮稍带叶肉制作临时装片，观察细胞质流动时常用光照室温培养的黑藻幼嫩小叶；属于显微观察实验，不用于定量测定光合作用速率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:c0d48caeeddbe58f",
+      "canonical_name": "叶绿体",
+      "node_type": "concept",
+      "definition": "叶绿体是绿色植物和藻类细胞中进行光合作用的双层膜细胞器，内含类囊体、基质和少量DNA、RNA及核糖体。",
+      "scope": "存在于能进行光合作用的真核细胞中，是植物细胞的养料制造车间和能量转换站；不等同于所有质体或原核光合结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:cc1861a2f580d3d6",
+      "canonical_name": "高尔基体",
+      "node_type": "concept",
+      "definition": "高尔基体是由单层膜围成的扁平囊叠加而成的细胞器，主要对来自内质网的蛋白质进行加工、分类和包装。",
+      "scope": "在植物细胞中与细胞壁形成有关，在动物细胞中与分泌物和溶酶体形成有关；其功能不同于内质网中蛋白质的初步加工。",
+      "aliases": [
+        "高尔基复合体",
+        "高尔基器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:d5706a4752e6c0f8",
+      "canonical_name": "溶酶体",
+      "node_type": "concept",
+      "definition": "溶酶体是单层膜包被、含多种水解酶的细胞器，是细胞内的消化车间。",
+      "scope": "主要功能是分解衰老损伤的细胞器和吞噬杀灭侵入细胞的病原体；其水解酶在酸性环境中发挥作用，不等同于过氧化物酶体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ea90bdb1f744c5c1",
+      "canonical_name": "差速离心法",
+      "node_type": "method",
+      "definition": "差速离心法是逐渐提高离心速率，使不同大小和密度的颗粒分批沉降，从而分离细胞组分的方法。",
+      "scope": "常用于分离细胞器和亚细胞结构；起始低速沉降较大颗粒，再提高速率离心上清液沉降较小颗粒，不等同于密度梯度离心。",
+      "aliases": [
+        "差速离心"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:ef38c47e357816f8",
+      "canonical_name": "细胞质基质",
+      "node_type": "concept",
+      "definition": "细胞质基质是细胞质中除细胞器以外的胶状部分，呈溶胶状并分布有细胞器。",
+      "scope": "是细胞代谢的重要场所，参与物质运输和多种化学反应；它是细胞质的组成部分，不能等同于包含细胞器的整个细胞质。",
+      "aliases": [
+        "胞质溶胶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:f2a98fd48f368476",
+      "canonical_name": "线粒体",
+      "node_type": "concept",
+      "definition": "线粒体是双层膜细胞器，内膜向内折叠形成嵴，是细胞进行有氧呼吸的主要场所和动力车间。",
+      "scope": "存在于真核细胞中，基质含少量DNA、RNA和核糖体；细胞生命活动所需能量大部分来自线粒体，但并非所有能量都来自线粒体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:f5585fc5d4af19fb",
+      "canonical_name": "核仁",
+      "node_type": "concept",
+      "definition": "核仁是细胞核内与rRNA合成、加工及核糖体亚单位组装有关的无膜结构。",
+      "scope": "其大小和数目随细胞类型和代谢状态变化，在有丝分裂前期消失、末期重新出现；不等同于核膜或染色质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:fe6adfde7e6f0494",
+      "canonical_name": "同位素标记法",
+      "node_type": "method",
+      "definition": "同位素标记法是利用物理性质特殊的同位素标记化学反应中原子的去向，以追踪物质运行和变化规律的方法。",
+      "scope": "适用于示踪分泌蛋白合成运输等动态过程；需要选择合适同位素并检测放射性或稳定性同位素信号，不等同于所有化学染色法。",
+      "aliases": [
+        "同位素示踪法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:febc7b441d9adf4c",
+      "canonical_name": "细胞膜的成分",
+      "node_type": "concept",
+      "definition": "细胞膜的成分指构成细胞膜的脂质、蛋白质和少量糖类等物质，其中脂质以磷脂含量最多。",
+      "scope": "描述细胞膜的化学组成；动物细胞膜还含胆固醇，胆固醇对磷脂分子活动有调节作用，不等同于细胞膜的结构模型。",
+      "aliases": [
+        "细胞膜组成成分"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:000cd7e741e1f6c1",
+      "canonical_name": "物质跨膜运输速率的影响因素",
+      "node_type": "principle",
+      "definition": "物质跨膜运输速率的影响因素是指物质浓度差、氧气浓度和温度等条件对跨膜运输速度的作用。",
+      "scope": "用于分析自由扩散、协助扩散和主动运输的速率变化；浓度差主要影响扩散动力，氧气浓度通过细胞呼吸供能影响主动运输，温度可影响膜流动性和转运蛋白活性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:12d3b9d2a823334e",
+      "canonical_name": "转运蛋白",
+      "node_type": "concept",
+      "definition": "转运蛋白是参与物质跨膜运输的膜蛋白，包括载体蛋白和通道蛋白两类。",
+      "scope": "介导协助扩散或主动运输，具有特异性并可重复使用；不等同于受体蛋白或酶，尽管有些膜蛋白可兼具多种功能。",
+      "aliases": [
+        "膜转运蛋白"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:2bcb8c5079a9f92e",
+      "canonical_name": "质壁分离复原",
+      "node_type": "concept",
+      "definition": "质壁分离复原是已发生质壁分离的植物细胞在细胞液浓度高于外界溶液浓度时吸水，使原生质层恢复与细胞壁紧贴的现象。",
+      "scope": "适用于具有大液泡的成熟植物细胞，可在清水中或溶质能透过原生质层的溶液中发生；与质壁分离是相反过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:33bdec681c5d9b77",
+      "canonical_name": "半透膜",
+      "node_type": "concept",
+      "definition": "半透膜是允许某些物质透过而不允许另一些物质透过的薄膜，物质能否透过常取决于分子大小。",
+      "scope": "在渗透装置中水分子可通过而蔗糖分子不能通过；生物膜具有选择透过性，不等同于一般物理半透膜。",
+      "aliases": [
+        "半透性膜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:36ea12c9d23719ca",
+      "canonical_name": "探究植物细胞的吸水和失水",
+      "node_type": "experiment",
+      "definition": "探究植物细胞的吸水和失水是通过观察成熟植物细胞在蔗糖溶液和清水中的质壁分离及复原，探究水进出细胞条件的实验。",
+      "scope": "实验依据是原生质层相当于半透膜且伸缩性大于细胞壁，细胞液与外界溶液存在浓度差；通常用紫色洋葱鳞片叶外表皮作材料，属于观察与探究实验。",
+      "aliases": [
+        "植物细胞吸水和失水实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:436006dff2e2c492",
+      "canonical_name": "质壁分离",
+      "node_type": "concept",
+      "definition": "质壁分离是外界溶液浓度大于细胞液浓度时，植物细胞失水使原生质层与细胞壁分离的现象。",
+      "scope": "发生在具有大液泡和细胞壁的成熟植物细胞中；其中质指原生质层，壁指细胞壁，不等同于细胞壁的破裂。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:45bcb6e1dc449eb1",
+      "canonical_name": "渗透压",
+      "node_type": "concept",
+      "definition": "渗透压是溶液吸引水分子通过半透膜的能力，取决于单位体积溶液中溶质微粒的数目。",
+      "scope": "用于比较溶液浓度和吸水能力，溶质微粒越多渗透压越大；1 mol/L NaCl溶液渗透压大于1 mol/L蔗糖溶液，不等同于质量浓度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:4ba8b85e437e0d4f",
+      "canonical_name": "通道蛋白",
+      "node_type": "concept",
+      "definition": "通道蛋白是转运蛋白的一类，能在膜上形成亲水通道，供与其通道直径、形状和电荷相适应的分子或离子通过。",
+      "scope": "介导被动运输中的协助扩散，转运时通常不与运输物结合且无饱和性；不等同于载体蛋白。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,444 @@
+{
+  "subject": "历史",
+  "batch": 12,
+  "request_ids": [
+    "kfch:历史:b3fbb52e2d0a833b",
+    "kfch:历史:b58f6c86a9ac1bd6",
+    "kfch:历史:b78746fb96bad5f7",
+    "kfch:历史:b861fcbcd1286a29",
+    "kfch:历史:bb20656cba25c464",
+    "kfch:历史:c00bee7e2f01bec5",
+    "kfch:历史:c215c204a3c1b076",
+    "kfch:历史:c55ce19caf9cda35",
+    "kfch:历史:c6d60c581326ea5c",
+    "kfch:历史:c88d6e82285d6cf8",
+    "kfch:历史:caca67c4c0ff0c79",
+    "kfch:历史:d1aecbe75e72fa4c",
+    "kfch:历史:d2c9e8467e848131",
+    "kfch:历史:d329c03d39d87400",
+    "kfch:历史:d4e3307a1cd761bc",
+    "kfch:历史:d6640685d2594369",
+    "kfch:历史:d87becd070f4add9",
+    "kfch:历史:e2f2bc3c906f36a8",
+    "kfch:历史:e60b71eb2675439b",
+    "kfch:历史:e8426859de8d95d3",
+    "kfch:历史:e9f838926c1d9321",
+    "kfch:历史:ef4ec0441a2c9aab",
+    "kfch:历史:f435f2ec5bca1b56",
+    "kfch:历史:f65975ea89559f9b",
+    "kfch:历史:f6e3fc2665f9deee",
+    "kfch:历史:f718da44c8554e98",
+    "kfch:历史:fcee215c6b998844",
+    "kfch:历史:fe2d254c864e15ff",
+    "kfch2:历史:05816e7e13770bf2",
+    "kfch2:历史:0949686785b99182"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:b3fbb52e2d0a833b",
+      "canonical_name": "慰安妇制度",
+      "node_type": "institution",
+      "definition": "慰安妇制度是二战期间日本军队强制征召和奴役随军性奴隶的制度性暴行，中国是主要受害国之一。",
+      "scope": "研究对象为日军在侵华战争及亚洲其他占领区实施的性奴隶制度；不等同于一般战时性暴力个案。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b58f6c86a9ac1bd6",
+      "canonical_name": "一·二八事变",
+      "node_type": "event",
+      "definition": "一·二八事变是1932年1月28日日军在上海挑起侵略战争、驻守上海的十九路军奋起抵抗的事件。",
+      "scope": "属于九一八事变后日本扩大侵华的局部战争；与1937年八一三事变相区别。",
+      "aliases": [
+        "一·二八淞沪抗战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b78746fb96bad5f7",
+      "canonical_name": "西安事变",
+      "node_type": "event",
+      "definition": "西安事变是1936年12月12日张学良、杨虎城为逼迫蒋介石停止内战、联共抗日而发动兵谏并扣留蒋介石的事件。",
+      "scope": "事件以和平解决告终；其研究重点在事变经过、和平解决及其对抗日民族统一战线形成的影响。",
+      "aliases": [
+        "双十二事变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b861fcbcd1286a29",
+      "canonical_name": "北平和谈",
+      "node_type": "event",
+      "definition": "北平和谈是1949年4月中共代表团与国民党南京政府代表团在北平举行的和平谈判。",
+      "scope": "谈判围绕《国内和平协定》进行，因国民党拒绝签字而破裂；与重庆谈判相区别。",
+      "aliases": [
+        "北平和平谈判"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:bb20656cba25c464",
+      "canonical_name": "平型关大捷",
+      "node_type": "event",
+      "definition": "平型关大捷是全民族抗战爆发后中国军队主动对日作战取得的第一个重大胜利，打破了日军不可战胜的神话。",
+      "scope": "发生在太原会战期间，由八路军第115师取得；不同于台儿庄大捷等正面战场胜利。",
+      "aliases": [
+        "平型关战斗"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c00bee7e2f01bec5",
+      "canonical_name": "太原会战",
+      "node_type": "event",
+      "definition": "太原会战是1937年9月至11月初中国军队在华北太原地区抗击日军的会战，期间八路军取得平型关大捷，最终太原失守。",
+      "scope": "包括平型关战斗、忻口会战等作战；忻口会战是抗战初期华北战场规模最大、战斗最激烈的一次战役。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c215c204a3c1b076",
+      "canonical_name": "南京大屠杀",
+      "node_type": "concept",
+      "definition": "南京大屠杀是1937年12月13日日军攻陷南京后持续六周的大规模烧杀劫掠暴行。",
+      "scope": "指日军在南京及附近地区实施的屠杀、强奸、纵火和抢劫等战争暴行；是侵华日军暴行的代表性事件。",
+      "aliases": [
+        "南京大屠杀惨案"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c55ce19caf9cda35",
+      "canonical_name": "国共两党关系演变",
+      "node_type": "concept",
+      "definition": "国共两党关系演变指新民主主义革命时期国共两党由合作到对抗、再合作等关系变化。",
+      "scope": "用于概括两党关系的历史阶段与影响，核心认识是合则两利、分则两伤；不单指某一次合作或冲突。",
+      "aliases": [
+        "国共关系演变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c6d60c581326ea5c",
+      "canonical_name": "战略进攻",
+      "node_type": "event",
+      "definition": "战略进攻指解放战争时期人民解放军由战略防御转入主动进攻的作战阶段，1947年6月刘邓大军千里跃进大别山揭开序幕。",
+      "scope": "特指1947年夏以后人民解放军在全国范围的战略进攻；与战略防御、战略决战相区分。",
+      "aliases": [
+        "解放战争战略进攻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c88d6e82285d6cf8",
+      "canonical_name": "敌后抗日根据地",
+      "node_type": "concept",
+      "definition": "敌后抗日根据地是抗日战争时期八路军、新四军在日军占领区后方建立的抗日游击战争基地和政权区域。",
+      "scope": "以上海、太原失守后华北、华中等地建立的多块根据地为主要对象；与陕甘宁边区这一总后方相区分。",
+      "aliases": [
+        "敌后根据地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:caca67c4c0ff0c79",
+      "canonical_name": "东北抗日联军",
+      "node_type": "concept",
+      "definition": "东北抗日联军是中国共产党领导的东北抗日武装，长期在东北地区牵制大量日军。",
+      "scope": "活动于东北沦陷区，属于敌后抗日力量；与八路军、新四军等关内抗日武装相区分。",
+      "aliases": [
+        "东北抗联"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d1aecbe75e72fa4c",
+      "canonical_name": "华北事变",
+      "node_type": "event",
+      "definition": "华北事变是日本侵占东北后把侵略矛头指向华北、逼迫国民政府签署一系列协定并策动所谓华北自治运动的事变。",
+      "scope": "发生在1935年前后，日本实际控制热河、河北、察哈尔等省部分主权；与九一八事变相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d2c9e8467e848131",
+      "canonical_name": "陕甘宁边区",
+      "node_type": "concept",
+      "definition": "陕甘宁边区是抗日战争时期中共中央所在地和全国抗日根据地的指挥中枢与总后方。",
+      "scope": "边区政府是中共设立的抗日民主政权机关，实行民主集中制；与各敌后抗日根据地相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d329c03d39d87400",
+      "canonical_name": "新四军",
+      "node_type": "concept",
+      "definition": "新四军是抗日战争时期由南方八省红军游击队改编成的国民革命军新编第四军。",
+      "scope": "主要活动于华中敌后地区，受中国共产党领导；与八路军相区分。",
+      "aliases": [
+        "国民革命军新编第四军"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d4e3307a1cd761bc",
+      "canonical_name": "敌后战场",
+      "node_type": "concept",
+      "definition": "敌后战场是抗日战争时期中国共产党领导开辟的、在日军占领区后方开展游击战争并战略配合正面战场的战场。",
+      "scope": "牵制在华日军一半以上兵力，百团大战后逐渐成为全国抗战主战场；与国民党指挥的正面战场相区分。",
+      "aliases": [
+        "敌后抗日战场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d6640685d2594369",
+      "canonical_name": "平津战役",
+      "node_type": "event",
+      "definition": "平津战役是1948年11月下旬至1949年1月东北野战军和华北军区第二、三兵团在平津地区进行的战略决战。",
+      "scope": "战役基本解放华北全境；与辽沈战役、淮海战役并列为三大战役。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d87becd070f4add9",
+      "canonical_name": "台儿庄大捷",
+      "node_type": "event",
+      "definition": "台儿庄大捷是1938年徐州会战期间中国军队在台儿庄取得的胜利。",
+      "scope": "是抗战以来中国军队在正面战场取得的最大胜利；与平型关大捷分属正面战场和敌后配合作战。",
+      "aliases": [
+        "台儿庄战役"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e2f2bc3c906f36a8",
+      "canonical_name": "淮海战役",
+      "node_type": "event",
+      "definition": "淮海战役是1948年11月初至1949年1月华东野战军和中原野战军在淮海地区进行的战略决战。",
+      "scope": "战役使长江中下游以北广大地区获得解放；与平津战役、辽沈战役并列为三大战役。",
+      "aliases": [
+        "徐蚌会战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e60b71eb2675439b",
+      "canonical_name": "伪满洲国",
+      "node_type": "concept",
+      "definition": "伪满洲国是1932年3月日本扶植清废帝溥仪在中国东北建立的傀儡政权。",
+      "scope": "日本通过该政权对东北实行殖民统治；国际社会未普遍承认，不等同于清朝或中华民国政权。",
+      "aliases": [
+        "满洲国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:e8426859de8d95d3",
+      "canonical_name": "东方主战场",
+      "node_type": "concept",
+      "definition": "东方主战场指中国战场在世界反法西斯战争中承担东方主要作战任务、配合盟军并参与战争谋划和指挥的地位。",
+      "scope": "强调中国战场对盟军的战略、资源和情报支持；不是地理上的单一战场名称，而是对世界反法西斯战争格局的定位。",
+      "aliases": [
+        "世界反法西斯战争东方主战场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:e9f838926c1d9321",
+      "canonical_name": "渡江战役",
+      "node_type": "event",
+      "definition": "渡江战役是1949年4月人民解放军突破长江防线、占领南京的战役。",
+      "scope": "战役导致国民党蒋介石集团反动统治覆灭、中华民国时期结束；与北平和谈破裂后的军事行动相衔接。",
+      "aliases": [
+        "京沪杭战役"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ef4ec0441a2c9aab",
+      "canonical_name": "武汉会战",
+      "node_type": "event",
+      "definition": "武汉会战是1938年6月中旬至10月下旬中国军队在武汉地区抗击日军的会战，最终武汉失守。",
+      "scope": "是抗战以来规模最大的一次战役；武汉、广州陷落后抗战进入战略相持阶段。",
+      "aliases": [
+        "武汉保卫战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f435f2ec5bca1b56",
+      "canonical_name": "中国共产党中流砥柱",
+      "node_type": "concept",
+      "definition": "中国共产党中流砥柱指中国共产党在抗日战争中发挥政治领导、战略指引和凝聚全民族抗战力量的核心作用。",
+      "scope": "用于评价中共在抗战中的历史地位，强调其推动抗战、团结、进步并开辟敌后战场；不是指某一具体组织或事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:f65975ea89559f9b",
+      "canonical_name": "中共七届二中全会",
+      "node_type": "concept",
+      "definition": "中共七届二中全会是1949年春在河北平山西柏坡召开的中共中央全会。",
+      "scope": "会议提出促进革命取得全国胜利的基本方针，决定党的工作重心由乡村转移到城市，并提出两个务必；与中共七大相区分。",
+      "aliases": [
+        "七届二中全会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f6e3fc2665f9deee",
+      "canonical_name": "《开罗宣言》",
+      "node_type": "concept",
+      "definition": "《开罗宣言》是1943年11月中、美、英三国政府首脑在开罗会议后发表的宣言，规定对日作战及战后处置日本的基本策略。",
+      "scope": "宣言明确日本所窃取的中国领土如东北、台湾及附属岛屿、澎湖列岛等应归还中华民国；是战后处置日本的重要国际文件。",
+      "aliases": [
+        "开罗宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f718da44c8554e98",
+      "canonical_name": "抗日战争胜利的原因",
+      "node_type": "concept",
+      "definition": "抗日战争胜利的原因指中国取得抗战胜利的多方面因素，根本原因是抗日民族统一战线建立并实现全民族抗战。",
+      "scope": "分析框架包括抗战正义性、爱国华侨和国际进步力量支持、反法西斯同盟配合等；不是单一事件。",
+      "aliases": [
+        "抗战胜利原因"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:fcee215c6b998844",
+      "canonical_name": "抗日民族统一战线的意义",
+      "node_type": "concept",
+      "definition": "抗日民族统一战线的意义指以国共合作为基础的抗日民族统一战线对凝聚全民族抗战力量、保证抗战胜利和壮大人民力量的作用。",
+      "scope": "评价对象是统一战线本身的历史作用；与抗日民族统一战线的形成过程、方针政策相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:fe2d254c864e15ff",
+      "canonical_name": "第三次长沙会战",
+      "node_type": "event",
+      "definition": "第三次长沙会战是1941年12月开始中国军队在长沙地区重兵防御、拼死抵抗并最终取得胜利的会战。",
+      "scope": "会战胜利在国内外产生积极影响；与第一次、第二次长沙会战相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:05816e7e13770bf2",
+      "canonical_name": "三大外交方针",
+      "node_type": "principle",
+      "definition": "三大外交方针是新中国成立初期实行的另起炉灶、打扫干净屋子再请客和一边倒三项外交方针。",
+      "scope": "用于指导新中国废除旧的不平等外交关系、建立新的对外关系并站在社会主义和世界和平民主阵营一边；一边倒不等于依附苏联。",
+      "aliases": [
+        "新中国三大外交方针"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:0949686785b99182",
+      "canonical_name": "中华人民共和国成立",
+      "node_type": "event",
+      "definition": "中华人民共和国成立是1949年10月1日开国大典宣告新中国诞生的历史事件。",
+      "scope": "它结束帝国主义、封建主义和官僚资本主义长期压迫，人民成为国家主人，中国历史进入新纪元；与中央人民政府成立、政协会议等相区分。",
+      "aliases": [
+        "新中国成立"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

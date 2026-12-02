@@ -1,0 +1,425 @@
+{
+  "subject": "地理",
+  "batch": 13,
+  "request_ids": [
+    "kfch:地理:31b99d3e52633237",
+    "kfch:地理:342e483409c4a4fa",
+    "kfch:地理:4c2d0d554c2eb397",
+    "kfch:地理:51fc35ecc10e8d93",
+    "kfch:地理:53762dd9d4dc51ec",
+    "kfch:地理:686e4110a4b7e321",
+    "kfch:地理:6a9b66530af28d7f",
+    "kfch:地理:6b155ddf2cf54e2e",
+    "kfch:地理:6ba855595cc5097f",
+    "kfch:地理:6bf578ffb58e9ca5",
+    "kfch:地理:6e261aa7c51275cb",
+    "kfch:地理:713ccff5bbe0bcc1",
+    "kfch:地理:72f511d23a97838e",
+    "kfch:地理:73425aa01b4c5c4a",
+    "kfch:地理:7555ee1e7c6ea142",
+    "kfch:地理:76fdd9d586fa82d4",
+    "kfch:地理:826d82807c30236f",
+    "kfch:地理:8cb3951fb21620c7",
+    "kfch:地理:90799ba873023e1f",
+    "kfch:地理:97a2d4e7278f7f4c",
+    "kfch:地理:aa1c4ac8e9dfd0b5",
+    "kfch:地理:b744da6ac6f91fe3",
+    "kfch:地理:bd17f5f84e6cee95",
+    "kfch:地理:cb739160bc88f0ef",
+    "kfch:地理:cc3d2b2b2a93fe7d",
+    "kfch:地理:cd228deb59572ded",
+    "kfch:地理:d2a389a7e3a70086",
+    "kfch:地理:d5c471cd66dc5645",
+    "kfch:地理:d8da5f513a335789",
+    "kfch:地理:d9975cf4cafb733d"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:31b99d3e52633237",
+      "canonical_name": "极地高压带",
+      "node_type": "concept",
+      "definition": "极地高压带是极地附近空气冷却收缩下沉后在近地面形成的高压带，属于三圈环流中的气压带之一。",
+      "scope": "主要分布在极地及其附近地区，是极地东风的气流源地；与副热带高压带同属高压带但成因和纬度不同。",
+      "aliases": [
+        "极地高压"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:342e483409c4a4fa",
+      "canonical_name": "气候类型判断方法",
+      "node_type": "method",
+      "definition": "气候类型判断方法是依据气温和降水资料，按以温定带、以水定型的原则判定气候类型的分析方法。",
+      "scope": "适用于给定时段气温和降水资料的气候归类；需先判断热量带，再依据降水季节分配确定具体类型，不等同于气候成因分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:地理:4c2d0d554c2eb397",
+      "canonical_name": "热带雨林气候",
+      "node_type": "concept",
+      "definition": "热带雨林气候是分布于南北纬10°之间、全年受赤道低压带控制、终年高温多雨的气候类型。",
+      "scope": "主要分布在赤道附近低地，典型对应热带雨林景观；与热带季风气候相比，降水季节分配更均匀、无明显旱季。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:51fc35ecc10e8d93",
+      "canonical_name": "大气环流",
+      "node_type": "concept",
+      "definition": "大气环流是地球上全球性、有规律的大气运动的总称。",
+      "scope": "研究空间尺度为全球，涵盖三圈环流、气压带风带及季风等大范围大气运动；与局地环流、天气系统有尺度差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:53762dd9d4dc51ec",
+      "canonical_name": "锋面雨",
+      "node_type": "concept",
+      "definition": "锋面雨是暖湿空气沿锋面爬升或被抬升、在锋线附近及冷气团一侧形成的降水。",
+      "scope": "发生在冷暖气团交界的锋面附近，降水分布与锋面类型和移动方向有关；不同于对流雨、地形雨和台风雨。",
+      "aliases": [
+        "锋面降水"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:686e4110a4b7e321",
+      "canonical_name": "苔原气候",
+      "node_type": "concept",
+      "definition": "苔原气候是纬度高、太阳辐射弱、受极地气团或冰洋气团控制而全年严寒的气候类型。",
+      "scope": "主要分布在北极沿岸及附近岛屿等高纬地区，典型植被为苔原；与冰原气候相比，夏季气温可略高并发育苔藓地衣。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:6a9b66530af28d7f",
+      "canonical_name": "极地东风",
+      "node_type": "concept",
+      "definition": "极地东风是从极地高压带流向副极地低压带的气流受地转偏向力作用形成的偏东风带，北半球表现为东北风。",
+      "scope": "出现在极地高压带与副极地低压带之间，南半球为东南风；与盛行西风带、东北信风带相邻但纬度和风向不同。",
+      "aliases": [
+        "极地东风带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:6b155ddf2cf54e2e",
+      "canonical_name": "反气旋",
+      "node_type": "concept",
+      "definition": "反气旋是高气压系统，水平气流辐散、中心气流下沉，受其控制多晴朗天气。",
+      "scope": "属于天气系统尺度，按所在半球和热力性质可分为冷高压、暖高压等；与气旋的水平气流方向和天气表现相反。",
+      "aliases": [
+        "高压",
+        "高气压"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:6ba855595cc5097f",
+      "canonical_name": "锢囚锋",
+      "node_type": "concept",
+      "definition": "锢囚锋是锋面气旋中冷锋追上暖锋，冷锋与暖锋相叠并将地面暖空气全部抬升至空中形成的锋。",
+      "scope": "出现在锋面气旋发展后期，按冷锋与暖锋势力差异可分为冷式锢囚锋和暖式锢囚锋；与单一冷锋或暖锋不同。",
+      "aliases": [
+        "镧囚锋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:6bf578ffb58e9ca5",
+      "canonical_name": "亚寒带针叶林气候",
+      "node_type": "concept",
+      "definition": "亚寒带针叶林气候是全年受极地气团控制、冬季长而严寒、夏季短而温暖的气候类型。",
+      "scope": "主要分布在北半球中高纬大陆内部和东部，典型植被为亚寒带针叶林；与温带大陆性气候相比冬季更长更冷。",
+      "aliases": [
+        "亚寒带大陆性气候"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:6e261aa7c51275cb",
+      "canonical_name": "气候类型",
+      "node_type": "concept",
+      "definition": "气候类型是根据气温和降水等气候要素特征划分的气候类别，本章涉及热带、亚热带、温带、亚寒带和寒带气候。",
+      "scope": "用于概括一定地区长期天气特征的平均状态；与具体气候类型是总类与个例的关系，不等同于天气。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:713ccff5bbe0bcc1",
+      "canonical_name": "气团",
+      "node_type": "concept",
+      "definition": "气团是水平方向上温度、湿度等物理性质比较均匀，垂直方向上物理性质也很相似的大范围空气。",
+      "scope": "空间范围可达数百至数千千米，是锋面形成和天气变化的基础；按热力性质可分为冷气团和暖气团。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:72f511d23a97838e",
+      "canonical_name": "准静止锋",
+      "node_type": "concept",
+      "definition": "准静止锋是冷、暖气团势均力敌或遇地形阻挡而移动缓慢或很少移动的锋。",
+      "scope": "其控制地区常出现长时间降水，如江淮准静止锋、昆明准静止锋等；与冷锋、暖锋相比移动性弱。",
+      "aliases": [
+        "静止锋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:73425aa01b4c5c4a",
+      "canonical_name": "地中海气候",
+      "node_type": "concept",
+      "definition": "地中海气候是分布于南北纬30°至40°大陆西部、夏季受副热带高压带控制、冬季受盛行西风带控制，夏季炎热干燥、冬季温和多雨的气候类型。",
+      "scope": "典型分布在地中海沿岸，也见于其他大陆同纬度西岸；与温带海洋性气候相比降水集中于冬季。",
+      "aliases": [
+        "地中海式气候"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7555ee1e7c6ea142",
+      "canonical_name": "东北信风",
+      "node_type": "concept",
+      "definition": "东北信风是由副热带高压带流向赤道低压带的气流在地转偏向力作用下偏转形成的东北风。",
+      "scope": "出现在北半球低纬地区，与南半球东南信风共同构成信风带；与极地东风相比纬度和风向不同。",
+      "aliases": [
+        "东北信风带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:76fdd9d586fa82d4",
+      "canonical_name": "常见天气系统",
+      "node_type": "concept",
+      "definition": "常见天气系统是教材本章第一节的主题条目，统括锋面系统、气旋与反气旋及锋面气旋等内容。",
+      "scope": "作为章节主题用于组织天气系统知识，不是单一可判定的天气系统实体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为章节主题，涵盖锋面、气旋与反气旋、锋面气旋等多个独立知识对象。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:826d82807c30236f",
+      "canonical_name": "南亚季风",
+      "node_type": "concept",
+      "definition": "南亚季风是典型分布于南亚地区的季风系统，冬季盛行东北风、夏季盛行西南风。",
+      "scope": "冬季风温暖干燥、夏季风高温高湿，成因与海陆热力差异和气压带风带季节移动有关；与东亚季风在风向和成因侧重上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:8cb3951fb21620c7",
+      "canonical_name": "热带季风气候",
+      "node_type": "concept",
+      "definition": "热带季风气候是受海陆热力差异和气压带、风带季节移动影响，全年高温并分旱雨两季的气候类型。",
+      "scope": "主要分布在南亚、东南亚等热带季风区，降水集中且季节变化大；与热带雨林气候相比有明显旱季。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:90799ba873023e1f",
+      "canonical_name": "台风",
+      "node_type": "concept",
+      "definition": "台风是强烈发展的热带气旋，是气旋的特殊类型。",
+      "scope": "主要发生在热带洋面，夏秋季节常影响我国东南沿海；与一般温带气旋在源地、结构和天气影响上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:97a2d4e7278f7f4c",
+      "canonical_name": "特殊地区气候",
+      "node_type": "concept",
+      "definition": "特殊地区气候是因地形、洋流、海陆分布等因素形成、偏离一般纬度地带性规律的气候现象或分布。",
+      "scope": "用于解释远离赤道却出现热带雨林气候等非地带性分布；与一般气候类型划分是补充关系，不等同于某一具体气候类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:地理:aa1c4ac8e9dfd0b5",
+      "canonical_name": "温带季风气候",
+      "node_type": "concept",
+      "definition": "温带季风气候是主要由海陆热力差异形成、夏季高温多雨、冬季寒冷干燥的气候类型。",
+      "scope": "主要分布在温带大陆东岸，如东亚；与亚热带季风气候相比冬季更冷、雨季更短。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:b744da6ac6f91fe3",
+      "canonical_name": "锋",
+      "node_type": "concept",
+      "definition": "锋是冷、暖气团之间的交界面即锋面与地面相交的锋线的统称。",
+      "scope": "锋面之下为冷气团、之上为暖气团，锋面附近温度、湿度、气压差别大且天气变化剧烈；与单一气团内部天气不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:bd17f5f84e6cee95",
+      "canonical_name": "赤道低压带",
+      "node_type": "concept",
+      "definition": "赤道低压带是赤道附近空气受热膨胀上升后在近地面形成的低压带。",
+      "scope": "位于赤道附近，是信风带的辐合带和热带雨林气候的主要控制气压带；与副热带高压带的气流方向和成因不同。",
+      "aliases": [
+        "赤道低气压带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:cb739160bc88f0ef",
+      "canonical_name": "季风",
+      "node_type": "concept",
+      "definition": "季风是海陆上气压中心的季节变化引起一年中盛行风向随季节有规律变换的现象。",
+      "scope": "以风向季节变化为主要判据，东亚、南亚为典型区；与局地山谷风、海陆风在尺度和成因上有别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:cc3d2b2b2a93fe7d",
+      "canonical_name": "寒潮",
+      "node_type": "concept",
+      "definition": "寒潮是冬季我国大陆冷高压即反气旋东移南下形成的强烈降温天气过程。",
+      "scope": "常伴随大风、降温、雨雪和霜冻，主要影响我国大部分地区；与一般冷空气活动相比降温幅度和范围更大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:cd228deb59572ded",
+      "canonical_name": "暖锋",
+      "node_type": "concept",
+      "definition": "暖锋是暖气团主动向冷气团移动的锋，过境时易出现连续性降水。",
+      "scope": "过境后气温升高、气压降低、天气转晴；与冷锋在移动方向、降水位置和过境后天气变化上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d2a389a7e3a70086",
+      "canonical_name": "露点锋",
+      "node_type": "concept",
+      "definition": "露点锋是两个温度相近的干、湿气团相遇，湿气团抬升至干气团上空形成的锋面，也称干线。",
+      "scope": "主要依据湿度差异而非温度差异识别，常见于北美大平原等地区；与冷锋、暖锋的温度差异锋面不同。",
+      "aliases": [
+        "干线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:d5c471cd66dc5645",
+      "canonical_name": "倒暖锋",
+      "node_type": "concept",
+      "definition": "倒暖锋是北半球由北向偏南、南半球由南向偏北逆行的暖锋，我国主要出现在东北地区。",
+      "scope": "移动方向自较高纬度向较低纬度，降水区域和锋后范围反常；与常规暖锋由较低纬度向较高纬度移动不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:d8da5f513a335789",
+      "canonical_name": "副热带高压带",
+      "node_type": "concept",
+      "definition": "副热带高压带是副热带地区高空气流堆积下沉后在近地面形成的高压带，北半球约在30°N附近。",
+      "scope": "位于副热带地区，是信风和盛行西风的气流源地之一；与极地高压带成因和纬度不同。",
+      "aliases": [
+        "副热带高压"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d9975cf4cafb733d",
+      "canonical_name": "天气",
+      "node_type": "concept",
+      "definition": "天气是某地短时间内大气物理状态及其变化，与天气系统的活动密切相关。",
+      "scope": "关注短时段阴晴、风雨、冷热等状况；与气候相比时间尺度短、稳定性弱。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

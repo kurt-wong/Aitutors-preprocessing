@@ -1,0 +1,447 @@
+{
+  "subject": "数学",
+  "batch": 10,
+  "request_ids": [
+    "kfch2:数学:74ac31c9931b2125",
+    "kfch2:数学:7516fe0dc58b7d36",
+    "kfch2:数学:7b8b4400c20f173e",
+    "kfch2:数学:7c4296a427d51254",
+    "kfch2:数学:7d81dbdb9800ce77",
+    "kfch2:数学:7e32fbe4510d0e5c",
+    "kfch2:数学:7e4d5becd4fca90c",
+    "kfch2:数学:86a5bbd5c4f2e143",
+    "kfch2:数学:918721edfe22f532",
+    "kfch2:数学:9aca895eb0d358c3",
+    "kfch2:数学:9c36b4c7b1a53f2b",
+    "kfch2:数学:9ed24097247598fa",
+    "kfch2:数学:a402731fa96a75e3",
+    "kfch2:数学:aaea566e12fe14e6",
+    "kfch2:数学:ae6d00b95c92d8cd",
+    "kfch2:数学:af178c6880049aeb",
+    "kfch2:数学:b4511725dc49e6c7",
+    "kfch2:数学:b46e0009d71c3b6c",
+    "kfch2:数学:b7a19bec0a59f8f5",
+    "kfch2:数学:b91e27a670a701c9",
+    "kfch2:数学:bac29bfbf54e8e65",
+    "kfch2:数学:c332f2637b23c54c",
+    "kfch2:数学:d0066c785f323c6e",
+    "kfch2:数学:d46624ba93a36e2e",
+    "kfch2:数学:d66550b451accb11",
+    "kfch2:数学:d854f629d4bbc305",
+    "kfch2:数学:d85d8cf4495837e3",
+    "kfch2:数学:da72df0de5db632f",
+    "kfch2:数学:dcc3a87e01b89cd0",
+    "kfch2:数学:e098ae68db5a91cc"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:74ac31c9931b2125",
+      "canonical_name": "空间中三种垂直关系的相互转化",
+      "node_type": "model",
+      "definition": "指线线垂直、线面垂直、面面垂直这三类垂直关系可依据判定定理和性质定理相互转化。",
+      "scope": "用于立体几何中垂直关系的证明与求解，转化方向包括线线到线面、线面到面面及其逆向。",
+      "aliases": [
+        "垂直关系的相互转化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:7516fe0dc58b7d36",
+      "canonical_name": "圆台",
+      "node_type": "concept",
+      "definition": "用平行于圆锥底面的平面截圆锥，底面与截面之间的旋转体叫做圆台。",
+      "scope": "研究圆台的轴、底面、侧面及表面积和体积，其两底面为平行圆。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:7b8b4400c20f173e",
+      "canonical_name": "翻折问题",
+      "node_type": "method",
+      "definition": "将平面图形沿某条直线翻折成立体图形，并研究翻折前后位置与数量关系的问题。",
+      "scope": "解题时需比较翻折前后图形，区分变化量与不变量，通常同一平面内的位置和数量关系保持不变。",
+      "aliases": [
+        "平面图形翻折"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:7c4296a427d51254",
+      "canonical_name": "墙角模型",
+      "node_type": "model",
+      "definition": "三条棱两两垂直或三个平面两两垂直的几何体模型，可补成长方体或正方体。",
+      "scope": "常用于求外接球等问题，外接球直径等于补成长方体的体对角线长。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:7d81dbdb9800ce77",
+      "canonical_name": "点在平面内的射影位置的确定",
+      "node_type": "law",
+      "definition": "依据点到角两边距离相等、斜线与角两边夹角相等等条件，判定点在平面内射影位置的规律。",
+      "scope": "适用于三棱锥等几何体中确定顶点在底面内射影，常与外心、内心、垂心等结论配合使用。",
+      "aliases": [
+        "射影位置判定"
+      ],
+      "duplicate_of": null,
+      "split_note": "包含角平分线射影及三棱锥外心、内心、垂心等射影判定结论。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:7e32fbe4510d0e5c",
+      "canonical_name": "正棱台",
+      "node_type": "concept",
+      "definition": "由正棱锥截得的棱台叫做正棱台。",
+      "scope": "其上、下底面是相似正多边形，侧面是全等等腰梯形；与一般棱台相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:7e4d5becd4fca90c",
+      "canonical_name": "直观图面积关系",
+      "node_type": "formula",
+      "definition": "斜二测画法所得平面图形直观图的面积是原平面图形面积的四分之根号二倍。",
+      "scope": "适用于斜二测画法得到的直观图与原图面积换算，不适用于任意投影或非斜二测画法。",
+      "aliases": [
+        "斜二测直观图面积公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:86a5bbd5c4f2e143",
+      "canonical_name": "异面直线所成角",
+      "node_type": "concept",
+      "definition": "过空间任一点分别作两条异面直线的平行线，这两条相交直线所成的锐角或直角叫做异面直线所成角。",
+      "scope": "求角步骤为平移作角、证明、计算，常用中位线或平行四边形平移，角的范围是零到九十度。",
+      "aliases": [
+        "异面直线的夹角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:918721edfe22f532",
+      "canonical_name": "直线到平面的距离",
+      "node_type": "concept",
+      "definition": "一条直线与一个平面平行时，这条直线上任意一点到这个平面的距离叫做这条直线到平面的距离。",
+      "scope": "只在线面平行时定义；若直线与平面相交或直线在平面内，则无此距离。",
+      "aliases": [
+        "线面距离"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:9aca895eb0d358c3",
+      "canonical_name": "线面距离与面面距离的求法",
+      "node_type": "method",
+      "definition": "求线面距离与面面距离时，通常转化为点面距离来计算。",
+      "scope": "适用于直线与平面平行、两个平面平行且距离处处相等的情形。",
+      "aliases": [
+        "线面距与面面距的求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:9c36b4c7b1a53f2b",
+      "canonical_name": "简单几何体的表面积公式",
+      "node_type": "formula",
+      "definition": "柱、锥、台、球的表面积等于其侧面积与底面积之和，并分别有对应计算公式。",
+      "scope": "用于棱柱、棱锥、棱台、圆柱、圆锥、圆台和球等简单几何体的表面积计算。",
+      "aliases": [
+        "柱锥台球的表面积公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "包含棱柱、棱锥、棱台、圆柱、圆锥、圆台和球的表面积公式。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:9ed24097247598fa",
+      "canonical_name": "正棱锥",
+      "node_type": "concept",
+      "definition": "底面是正多边形，且顶点与底面中心的连线垂直于底面的棱锥叫做正棱锥。",
+      "scope": "其侧面是全等等腰三角形，斜高相等；与一般棱锥相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:a402731fa96a75e3",
+      "canonical_name": "基本事实2",
+      "node_type": "theorem",
+      "definition": "如果一条直线上的两个点在一个平面内，那么这条直线在这个平面内。",
+      "scope": "用于判定直线是否在平面内，是立体几何中确定直线与平面位置关系的基本依据。",
+      "aliases": [
+        "公理2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:aaea566e12fe14e6",
+      "canonical_name": "面面平行判定定理",
+      "node_type": "theorem",
+      "definition": "如果一个平面内的两条相交直线都与另一个平面平行，那么这两个平面平行。",
+      "scope": "用于由线面平行判定面面平行，条件中两条直线必须相交。",
+      "aliases": [
+        "平面与平面平行的判定定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:ae6d00b95c92d8cd",
+      "canonical_name": "补形法",
+      "node_type": "method",
+      "definition": "把不规则或不熟悉的几何体补成规则或熟悉的几何体，以便计算体积的方法。",
+      "scope": "常用于求不规则几何体体积，补形后需保证原几何体与补成几何体的体积关系明确。",
+      "aliases": [
+        "补形法求体积"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:af178c6880049aeb",
+      "canonical_name": "求二面角的方法",
+      "node_type": "method",
+      "definition": "求二面角平面角的方法，通常按作角、证角、求角三步进行。",
+      "scope": "常用定义法、垂面法、垂线法即三垂线定理法、射影面积法和空间向量法；需先作出并证明所求平面角。",
+      "aliases": [
+        "二面角的求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "包含定义法、垂面法、垂线法、射影面积法和空间向量法等多种求法。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:b4511725dc49e6c7",
+      "canonical_name": "球面",
+      "node_type": "concept",
+      "definition": "半圆以它的直径所在直线为旋转轴旋转一周所形成的曲面叫做球面。",
+      "scope": "球面是曲面，球体是球面所围成的几何体；研究其半径、表面积及截面圆等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:b46e0009d71c3b6c",
+      "canonical_name": "基本事实4",
+      "node_type": "theorem",
+      "definition": "平行于同一条直线的两条直线平行。",
+      "scope": "用于空间平行直线的传递性判定，是证明线线平行和构造平行线的基本依据。",
+      "aliases": [
+        "公理4"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:b7a19bec0a59f8f5",
+      "canonical_name": "正四面体",
+      "node_type": "concept",
+      "definition": "所有棱长都相等的三棱锥叫做正四面体。",
+      "scope": "正四面体每个面都是全等的正三角形，是正三棱锥的特殊情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:b91e27a670a701c9",
+      "canonical_name": "面面垂直判定定理",
+      "node_type": "theorem",
+      "definition": "如果一个平面经过另一个平面的一条垂线，那么这两个平面垂直。",
+      "scope": "用于由线面垂直判定面面垂直，关键是找到或构造其中一个平面的垂线。",
+      "aliases": [
+        "平面与平面垂直的判定定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:bac29bfbf54e8e65",
+      "canonical_name": "三垂线定理及其逆定理",
+      "node_type": "theorem",
+      "definition": "三垂线定理指平面内一条直线若与平面的斜线在该平面上的射影垂直，则也与斜线垂直；其逆定理也成立。",
+      "scope": "用于空间中线线垂直的判定和二面角平面角的构造，需明确平面、斜线及其射影。",
+      "aliases": [
+        "三垂线定理与逆定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称包含三垂线定理及其逆定理两个互逆结论。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c332f2637b23c54c",
+      "canonical_name": "线面垂直性质定理",
+      "node_type": "theorem",
+      "definition": "垂直于同一个平面的两条直线平行。",
+      "scope": "用于由线面垂直关系判定线线平行，注意条件是两条直线都垂直于同一平面。",
+      "aliases": [
+        "直线与平面垂直的性质定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d0066c785f323c6e",
+      "canonical_name": "平行平面间的距离",
+      "node_type": "concept",
+      "definition": "两个平行平面中，一个平面内任意一点到另一个平面的距离叫做这两个平行平面间的距离。",
+      "scope": "只对两个平行平面定义；该距离在其中一个平面内处处相等。",
+      "aliases": [
+        "面面距离"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d46624ba93a36e2e",
+      "canonical_name": "线面平行性质定理",
+      "node_type": "theorem",
+      "definition": "一条直线与一个平面平行，如果过该直线的平面与此平面相交，那么该直线与交线平行。",
+      "scope": "用于由线面平行推出线线平行，使用时必须存在过已知直线的平面与已知平面相交。",
+      "aliases": [
+        "直线与平面平行的性质定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d66550b451accb11",
+      "canonical_name": "面面垂直性质定理",
+      "node_type": "theorem",
+      "definition": "两个平面垂直，如果一个平面内有一条直线垂直于这两个平面的交线，那么这条直线与另一个平面垂直。",
+      "scope": "用于将面面垂直转化为线面垂直，关键是所作直线在其中一个平面内且垂直于交线。",
+      "aliases": [
+        "平面与平面垂直的性质定理",
+        "面面垂直的性质定理"
+      ],
+      "duplicate_of": "kfch2:数学:dcc3a87e01b89cd0",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d854f629d4bbc305",
+      "canonical_name": "线线垂直的证明方法",
+      "node_type": "method",
+      "definition": "证明两条直线垂直的常用方法，包括利用定义、线面垂直定义、平行转化和平面几何性质。",
+      "scope": "适用于相交直线与异面直线的垂直证明，需根据图形选择定义法、转化法或勾股定理逆定理等。",
+      "aliases": [
+        "线线垂直的判定方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "包含定义法、线面垂直定义法、平行转化法和平面几何性质法等多种证明方法。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:d85d8cf4495837e3",
+      "canonical_name": "最小角定理",
+      "node_type": "theorem",
+      "definition": "斜线与它在平面内的射影所成的角，是斜线与该平面内所有直线所成角中最小的角。",
+      "scope": "用于比较斜线与平面内直线所成角的大小，适用范围为斜线与平面，不包括直线在平面内或垂直于平面的情形。",
+      "aliases": [
+        "最小角原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:da72df0de5db632f",
+      "canonical_name": "正多面体",
+      "node_type": "concept",
+      "definition": "每个面都是有相同边数的正多边形，且以每个顶点为端点都有相同棱数的凸多面体叫做正多面体。",
+      "scope": "只讨论凸多面体，共有正四面体、正六面体、正八面体、正十二面体和正二十面体五种。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:dcc3a87e01b89cd0",
+      "canonical_name": "平面与平面垂直的性质定理",
+      "node_type": "theorem",
+      "definition": "两个平面垂直，如果一个平面内有一条直线垂直于这两个平面的交线，那么这条直线与另一个平面垂直。",
+      "scope": "用于将面面垂直转化为线面垂直，进而转化线线垂直；使用时应垂直于交线且直线在其中一个平面内。",
+      "aliases": [
+        "面面垂直的性质定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:e098ae68db5a91cc",
+      "canonical_name": "与垂直有关的探索性问题",
+      "node_type": "method",
+      "definition": "在立体几何中，探索是否存在某点或某线使线面垂直、面面垂直成立的一类问题。",
+      "scope": "常采用倒推法，把待探索的结论当作条件，利用垂直关系转化求解；答案需说明存在性并给出位置。",
+      "aliases": [
+        "垂直探索性问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,445 @@
+{
+  "subject": "化学",
+  "batch": 3,
+  "request_ids": [
+    "kfch:化学:2f0921467182fb0d",
+    "kfch:化学:337ecc7fd7fe6076",
+    "kfch:化学:54300e78d9a064ff",
+    "kfch:化学:569815689a2f873d",
+    "kfch:化学:6f62ca40848dc6bb",
+    "kfch:化学:7743f963ce34343e",
+    "kfch:化学:852f2f2bb034040c",
+    "kfch:化学:8d778b9d2de263d4",
+    "kfch:化学:a4e9c883604ade7b",
+    "kfch:化学:b94817f6b1c3998c",
+    "kfch:化学:d6c160dbef694a62",
+    "kfch:化学:df55fecce86935f5",
+    "kfch:化学:e0ab90cdff8c2c15",
+    "kfch:化学:e66e2079be171bb5",
+    "kfch:化学:f63e846b9afda4e8",
+    "kfch:化学:021987f7d5eff6e4",
+    "kfch:化学:02fa533e8da3414f",
+    "kfch:化学:0a28c443f1bc6030",
+    "kfch:化学:0fe6e31c23c03261",
+    "kfch:化学:15cf94156160ccc7",
+    "kfch:化学:27ac9f9566069f8d",
+    "kfch:化学:29823b48af488397",
+    "kfch:化学:2a28d7312773ab90",
+    "kfch:化学:2a355d4b76964939",
+    "kfch:化学:339b92266d982b89",
+    "kfch:化学:353db9a25e7629f8",
+    "kfch:化学:409199f8a3c7f531",
+    "kfch:化学:41ff2e928ade77ad",
+    "kfch:化学:465c0be4e8170771",
+    "kfch:化学:4c23de94a4dbccfc"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:2f0921467182fb0d",
+      "canonical_name": "铝和铝合金",
+      "node_type": "concept",
+      "definition": "铝和铝合金是以铝为基体或主要成分的金属材料，包括纯铝及以铝为主并加入其他元素形成的合金。",
+      "scope": "研究对象包括铝单质的物理性质、表面氧化膜、与酸和强碱的反应，以及Al2O3、Al(OH)3的两性和硬铝等铝合金；不涉及其他金属材料。",
+      "aliases": [
+        "铝及铝合金"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:337ecc7fd7fe6076",
+      "canonical_name": "铝与酸、强碱反应生成H2量关系",
+      "node_type": "principle",
+      "definition": "该对象研究铝分别与稀盐酸和NaOH溶液反应时，生成H2的体积或物质的量与铝、酸、碱相对量之间的定量关系。",
+      "scope": "适用于铝足量或酸、碱足量等不同情形下判断H2体积比，边界是只讨论铝与稀盐酸和氢氧化钠溶液的反应，不涉及其他金属或氧化还原综合计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:54300e78d9a064ff",
+      "canonical_name": "铁的氧化物",
+      "node_type": "concept",
+      "definition": "铁的氧化物是铁与氧形成的化合物，常见有FeO、Fe2O3和Fe3O4，分别具有不同颜色、铁价态和俗名。",
+      "scope": "研究对象包括FeO、Fe2O3、Fe3O4的颜色、价态、与酸反应及与CO的高温反应；不包括铁的氢氧化物和铁盐。",
+      "aliases": [
+        "铁氧化物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:569815689a2f873d",
+      "canonical_name": "钒、铬、锰",
+      "node_type": "concept",
+      "definition": "钒、铬、锰是过渡金属元素，其常见价态及重要化合物在酸碱介质中的存在形式和氧化还原性构成该知识对象。",
+      "scope": "重点涉及钒和铬的价态、介质依赖的存在形式及氧化还原性，并涵盖锰的常见价态和重要化合物；不与其他金属材料性质合并。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含钒、铬、锰三个元素及其化合物的性质，可分列为三个独立知识对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:6f62ca40848dc6bb",
+      "canonical_name": "合金",
+      "node_type": "concept",
+      "definition": "合金是由两种或两种以上金属与金属或非金属熔合而成的具有金属特性的物质。",
+      "scope": "研究对象是合金的组成和性能特点，如硬度一般大于成分金属、熔点多数低于成分金属；不包括具体铁合金或铝合金的分类。",
+      "aliases": [
+        "合金材料"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7743f963ce34343e",
+      "canonical_name": "铁合金",
+      "node_type": "concept",
+      "definition": "铁合金是生铁和钢的总称，是以铁为基体并含碳及其他元素形成的合金。",
+      "scope": "包括生铁、碳素钢和合金钢，按含碳量和合金元素种类区分性能；不涵盖非铁基合金。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:852f2f2bb034040c",
+      "canonical_name": "Fe(OH)2的制备",
+      "node_type": "experiment",
+      "definition": "Fe(OH)2的制备是通过亚铁盐溶液与碱反应生成白色Fe(OH)2沉淀的实验操作。",
+      "scope": "核心适用条件是防止Fe2+和Fe(OH)2被氧化，需新制亚铁盐溶液、加铁粉、除氧、滴管插入液面下或液封或通保护气；不包括Fe(OH)3的制备。",
+      "aliases": [
+        "氢氧化亚铁的制备"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:8d778b9d2de263d4",
+      "canonical_name": "补铁剂中的铁元素",
+      "node_type": "application",
+      "definition": "补铁剂中的铁元素通常以+2价存在，具有还原性，可被氧化为+3价。",
+      "scope": "研究对象是补铁剂中Fe2+的保存、与维生素C同服及用KSCN和氯水等检验其是否被氧化；不讨论其他药物成分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a4e9c883604ade7b",
+      "canonical_name": "铁盐和亚铁盐",
+      "node_type": "concept",
+      "definition": "铁盐和亚铁盐分别指含Fe3+和Fe2+的盐类，Fe3+具有氧化性，Fe2+具有还原性。",
+      "scope": "内容包括Fe2+与Fe3+在一定条件下相互转化及用KSCN、氯水等观察转化；不涵盖铁的氧化物和氢氧化物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b94817f6b1c3998c",
+      "canonical_name": "铜及其化合物",
+      "node_type": "concept",
+      "definition": "铜及其化合物是以铜单质及CuO、Cu2O、Cu(OH)2、铜盐等为对象的物质群。",
+      "scope": "研究铜的物理性质以及CuO、Cu2O、Cu(OH)2、铜盐的性质和用途，重点包括Cu2O在酸性条件下的歧化；不涉及铁、铝等金属。",
+      "aliases": [
+        "铜及铜的化合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d6c160dbef694a62",
+      "canonical_name": "铁及其化合物价类二维图",
+      "node_type": "model",
+      "definition": "铁及其化合物价类二维图是以物质类别为横轴、铁元素价态为纵轴构建的含铁物质转化关系模型。",
+      "scope": "用于梳理同价态含铁化合物之间的转化及0、+2、+3价之间的氧化还原转化；不替代具体实验现象和检验方法。",
+      "aliases": [
+        "铁价类二维图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:df55fecce86935f5",
+      "canonical_name": "Fe2+与Fe3+的检验",
+      "node_type": "method",
+      "definition": "Fe2+与Fe3+的检验是利用KSCN溶液、氯水、NaOH溶液或K3[Fe(CN)6]溶液等试剂产生特征现象来鉴别两种离子的方法。",
+      "scope": "适用于溶液中Fe2+、Fe3+的鉴别及判断Fe2+是否被氧化，需注意Fe2+与K3[Fe(CN)6]生成蓝色沉淀、Fe3+与KSCN显红色等边界现象。",
+      "aliases": [
+        "亚铁离子与铁离子的检验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e0ab90cdff8c2c15",
+      "canonical_name": "高铁酸钾",
+      "node_type": "concept",
+      "definition": "高铁酸钾是化学式为K2FeO4的暗紫色粉末，铁为+6价，具有强氧化性。",
+      "scope": "研究对象包括K2FeO4的稳定性、酸性或中性溶液中产生O2、碱性溶液中较稳定，以及由NaClO氧化Fe(NO3)3或高温熔融法制备；不涵盖其他铁盐。",
+      "aliases": [
+        "K2FeO4"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e66e2079be171bb5",
+      "canonical_name": "铁",
+      "node_type": "concept",
+      "definition": "铁是银白色金属单质，具有导热性、导电性、延展性和铁磁性，化学性质较活泼，主要显+2、+3价。",
+      "scope": "研究对象是铁单质的物理性质和与非金属单质、酸、盐溶液及水蒸气的反应；不包括铁的氧化物、氢氧化物和铁盐。",
+      "aliases": [
+        "Fe",
+        "铁单质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f63e846b9afda4e8",
+      "canonical_name": "铁的氢氧化物",
+      "node_type": "concept",
+      "definition": "铁的氢氧化物主要包括Fe(OH)2和Fe(OH)3，分别是白色和红褐色难溶固体。",
+      "scope": "研究二者的颜色、溶解性、稳定性、与酸反应及Fe(OH)2被氧化为Fe(OH)3的转化；制备操作作为相邻对象另行讨论。",
+      "aliases": [
+        "Fe(OH)2和Fe(OH)3",
+        "氢氧化亚铁和氢氧化铁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:021987f7d5eff6e4",
+      "canonical_name": "同素异形体",
+      "node_type": "concept",
+      "definition": "同素异形体是由同一种元素形成的几种性质不同的单质。",
+      "scope": "研究对象是同种元素的不同单质，强调结构不同导致物理性质差异、化学性质相似，不包括同位素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:02fa533e8da3414f",
+      "canonical_name": "同周期主族元素性质递变规律",
+      "node_type": "principle",
+      "definition": "同周期主族元素性质递变规律指同一周期从左到右，主族元素金属性逐渐减弱、非金属性逐渐增强的规律。",
+      "scope": "适用于比较同一周期主族元素的原子半径、得失电子能力及金属性、非金属性；不用于不同周期或不同主族元素之间的直接比较。",
+      "aliases": [
+        "同周期元素性质递变规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0a28c443f1bc6030",
+      "canonical_name": "同主族元素性质递变规律",
+      "node_type": "principle",
+      "definition": "同主族元素性质递变规律指同主族元素从上到下，原子半径增大、得电子能力减弱、失电子能力增强的规律。",
+      "scope": "适用于比较同一主族元素原子半径和金属性、非金属性的变化趋势；不直接用于同周期元素间的比较。",
+      "aliases": [
+        "同主族元素递变规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0fe6e31c23c03261",
+      "canonical_name": "共价键",
+      "node_type": "concept",
+      "definition": "共价键是原子间通过共用电子对所形成的相互作用。",
+      "scope": "成键粒子为原子，常见于同种或不同种非金属元素之间；与离子键的成键粒子为阴、阳离子相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:15cf94156160ccc7",
+      "canonical_name": "陌生元素性质推断",
+      "node_type": "method",
+      "definition": "陌生元素性质推断是依据元素在周期表中的位置，与同周期、同主族相邻元素比较或借助三角规律推测其性质的方法。",
+      "scope": "适用于未直接学习过的短周期或主族元素的性质判断，前提是已知其周期和族的位置；不用于过渡元素复杂性质的系统推断。",
+      "aliases": [
+        "陌生元素推断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:27ac9f9566069f8d",
+      "canonical_name": "还原性",
+      "node_type": "concept",
+      "definition": "还原性是物质失电子能力的性质，其实质是原子或离子失电子，表现为元素化合价升高。",
+      "scope": "用于判断物质在氧化还原反应中能否作还原剂及还原性强弱；与氧化性相对，不直接等同于金属活动性。",
+      "aliases": [
+        "还原能力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:29823b48af488397",
+      "canonical_name": "金属活动性",
+      "node_type": "concept",
+      "definition": "金属活动性指金属原子在水溶液中失去电子形成水合离子能力大小的性质。",
+      "scope": "其强弱顺序与金属性大致相同但有个别反常，如钠的金属性强于钙而金属活动性弱于钙；适用于水溶液中的置换反应判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2a28d7312773ab90",
+      "canonical_name": "0族",
+      "node_type": "concept",
+      "definition": "0族是元素周期表中稀有气体元素所在的族。",
+      "scope": "包括氦、氖、氩、氪、氙、氡等稀有气体元素；在周期表中通常列在第18纵列，不与其他主族混同。",
+      "aliases": [
+        "稀有气体族",
+        "零族"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2a355d4b76964939",
+      "canonical_name": "族",
+      "node_type": "concept",
+      "definition": "族是元素周期表中的纵列划分，元素周期表18个纵列共组成16个族。",
+      "scope": "包括主族、副族、第Ⅷ族和0族等；第8、9、10三个纵列共同组成第Ⅷ族，与周期划分相区别。",
+      "aliases": [
+        "元素周期表的族"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:339b92266d982b89",
+      "canonical_name": "核外电子排布",
+      "node_type": "principle",
+      "definition": "核外电子排布是核外电子按能量最低原理分层排布，并遵循每层最多容纳2n²个电子及最外层、次外层电子数限制的规律。",
+      "scope": "用于书写和判断原子或离子的电子层排布；研究对象是基态原子的电子排布，不涉及复杂多电子原子的精细轨道能级。",
+      "aliases": [
+        "核外电子分层排布"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:353db9a25e7629f8",
+      "canonical_name": "影响微粒半径大小的因素",
+      "node_type": "principle",
+      "definition": "影响微粒半径大小的因素主要包括电子层数、核电荷数和核外电子数。",
+      "scope": "比较时先看电子层数，电子层数相同看核电荷数，核电荷数相同看核外电子数；适用于原子和简单离子的半径比较，不用于复杂分子内原子间距。",
+      "aliases": [
+        "微粒半径比较规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:409199f8a3c7f531",
+      "canonical_name": "离子键强弱",
+      "node_type": "property",
+      "definition": "离子键强弱是指离子化合物中阴、阳离子之间静电作用的强弱，主要受离子半径和离子所带电荷数影响。",
+      "scope": "用于解释离子化合物的熔点、沸点等性质；比较时电荷数越大、离子半径越小，离子键一般越强，不涉及共价键强弱。",
+      "aliases": [
+        "离子键强度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:41ff2e928ade77ad",
+      "canonical_name": "离子键",
+      "node_type": "concept",
+      "definition": "离子键是带相反电荷离子之间的相互作用。",
+      "scope": "成键粒子为阴、阳离子，常见于活泼金属与活泼非金属形成的离子化合物；如NaCl中Na+与Cl−通过静电作用结合，与共价键相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:465c0be4e8170771",
+      "canonical_name": "原子结构示意图",
+      "node_type": "model",
+      "definition": "原子结构示意图是表示原子核内质子数和核外电子分层排布情况的示意图。",
+      "scope": "用于表示原子或离子中质子数与各电子层电子数；原子中质子数等于核外电子数，离子中二者不相等。",
+      "aliases": [
+        "原子结构图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:4c23de94a4dbccfc",
+      "canonical_name": "8电子稳定结构判断方法",
+      "node_type": "method",
+      "definition": "8电子稳定结构判断方法是判断原子或离子最外层是否达到8电子稳定结构的规则集合。",
+      "scope": "可通过原子序数、电子总数奇偶和化合价法判断，如原子序数不大于5的原子一般不能达到8电子结构、电子总数为奇数时不可能都达到8电子结构；适用于短周期主族元素相关微粒。",
+      "aliases": [
+        "八电子稳定结构判断方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

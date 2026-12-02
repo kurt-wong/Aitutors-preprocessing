@@ -1,0 +1,452 @@
+{
+  "subject": "数学",
+  "batch": 4,
+  "request_ids": [
+    "kfch2:数学:8560202b7227e160",
+    "kfch2:数学:9786134e5ecaa646",
+    "kfch2:数学:9998d2b77ec3fe2d",
+    "kfch2:数学:9e3c0c48382b6e6e",
+    "kfch2:数学:a075aaa0a8c58785",
+    "kfch2:数学:a907a8064077f12f",
+    "kfch2:数学:aaeb7f6982e8bff1",
+    "kfch2:数学:b30a53c1e3fec825",
+    "kfch2:数学:ba9cddad968b68a4",
+    "kfch2:数学:badc2b5e85f45e37",
+    "kfch2:数学:c728dd0d61fe43a5",
+    "kfch2:数学:d1f955d7f8ebcc8e",
+    "kfch2:数学:da821a67f999c0ca",
+    "kfch2:数学:dd8c1d5bcb4cc9b5",
+    "kfch2:数学:df8b9a7d930d3b84",
+    "kfch2:数学:e2208320f45ab363",
+    "kfch2:数学:e62f6e262fe9f426",
+    "kfch2:数学:e7b587d140f3bc86",
+    "kfch2:数学:edf9907814d9a13f",
+    "kfch2:数学:f25a3d43282823b0",
+    "kfch2:数学:f376434e16be32a3",
+    "kfch2:数学:f85ad5d8bf2bd4b4",
+    "kfch2:数学:008a5dd2eda3a8d9",
+    "kfch2:数学:013430e40e336f14",
+    "kfch2:数学:03d49c16d3dc9fed",
+    "kfch2:数学:05c0a4b7dbeae0f0",
+    "kfch2:数学:068a2b701fc9db59",
+    "kfch2:数学:0824be1c1cedbc7f",
+    "kfch2:数学:08a69d7eaada53f7",
+    "kfch2:数学:08ae105ece7546b5"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:8560202b7227e160",
+      "canonical_name": "指数函数图象与性质",
+      "node_type": "property",
+      "definition": "指数函数 y=a^x（a>0且a≠1）的图象恒过点(0,1)，定义域为R，值域为(0,+∞)；其单调性由底数a决定。",
+      "scope": "研究底数a>0且a≠1的指数函数整体图象特征与单调性；不涉及由图象平移翻折得到的其他函数。",
+      "aliases": [
+        "指数函数的图象和性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:9786134e5ecaa646",
+      "canonical_name": "反函数",
+      "node_type": "concept",
+      "definition": "若函数y=f(x)的定义域与值域分别和y=g(x)的值域与定义域对应，并且两者的复合作用能还原自变量，则称g为f的反函数。本章特指指数函数y=a^x与对数函数y=log_a x互为反函数。",
+      "scope": "用于说明指数函数与对数函数的定义域值域互换及图象关于直线y=x对称；不是所有函数都存在反函数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:9998d2b77ec3fe2d",
+      "canonical_name": "散点图数学模型",
+      "node_type": "method",
+      "definition": "根据散点图中相邻点的距离变化、升降趋势和分布形态选择一次、二次、指数或对数等函数模型的方法。",
+      "scope": "用于由离散数据拟合函数模型时的模型类型选择；不负责参数精确求解和模型检验。",
+      "aliases": [
+        "散点图模型选择"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:9e3c0c48382b6e6e",
+      "canonical_name": "根式的性质",
+      "node_type": "property",
+      "definition": "n次根式满足(n次根号a)^n=a；当n为奇数时n次根号a^n=a，当n为偶数时n次根号a^n=|a|。",
+      "scope": "在根式有意义且相应方根存在时使用；偶次根号下需被开方数非负。",
+      "aliases": [
+        "根式的运算性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:a075aaa0a8c58785",
+      "canonical_name": "指数方程求解",
+      "node_type": "method",
+      "definition": "解形如a^{f(x)}=a^{g(x)}或F(a^x)=0的方程的方法；前者化同底后令指数相等，后者常用换元t=a^x(t>0)。",
+      "scope": "适用于可化为同底指数式或可换元为一元方程的指数方程；换元后需注意t>0并检验所得解。",
+      "aliases": [
+        "指数方程的解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:a907a8064077f12f",
+      "canonical_name": "对数实际应用",
+      "node_type": "application",
+      "definition": "把实际问题中的数量关系建立为对数式或指数函数模型，并通过取对数、求值或预测解决问题。",
+      "scope": "用于增长率、衰减、声音强度、pH等可对数化或指数化的实际情境；不等同于纯对数运算规则。",
+      "aliases": [
+        "对数的实际应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:aaeb7f6982e8bff1",
+      "canonical_name": "对数",
+      "node_type": "concept",
+      "definition": "若a^x=N（a>0且a≠1，N>0），则x叫做以a为底N的对数，记作x=log_a N，其中a为底数，N为真数。",
+      "scope": "仅当a>0且a≠1且N>0时有意义；研究对数记号以及指数式与对数式的互化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:数学:b30a53c1e3fec825",
+      "canonical_name": "指数幂化简求值",
+      "node_type": "method",
+      "definition": "利用根式化分数指数幂、小数化分数、负指数化倒数等规则对指数幂进行化简和求值的方法。",
+      "scope": "适用于有理指数幂与根式的混合运算；结果需规范，避免同时含根式和分数指数或分母与负指数。",
+      "aliases": [
+        "指数幂的化简与求值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:ba9cddad968b68a4",
+      "canonical_name": "指数不等式",
+      "node_type": "method",
+      "definition": "解含指数式的不等式的方法；同底时利用指数函数单调性，底数不确定时分类讨论，含a^x时可换元t=a^x(t>0)。",
+      "scope": "适用于可化为同底指数式或可换元的不等式；换元后需注意t>0并保持不等号方向。",
+      "aliases": [
+        "指数不等式的解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:badc2b5e85f45e37",
+      "canonical_name": "对数方程",
+      "node_type": "method",
+      "definition": "解含对数式的方程的方法；通过化同底、换元或转化为指数式求解。",
+      "scope": "解后必须检验所有对数真数大于0且底数合法；产生的增根需舍去。",
+      "aliases": [
+        "对数方程的解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:c728dd0d61fe43a5",
+      "canonical_name": "比较幂值大小",
+      "node_type": "method",
+      "definition": "比较两个幂值大小的方法；同底用指数函数单调性，同指数借助图象或底数对图象的影响，不同底不同指数常找中间量1。",
+      "scope": "适用于形如a^m与b^n的幂值比较；不能直接套用单调性时用中间量或图象判断。",
+      "aliases": [
+        "幂值大小比较"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:d1f955d7f8ebcc8e",
+      "canonical_name": "零点所在区间判断",
+      "node_type": "method",
+      "definition": "判断函数零点位于某区间的方法，可用解方程法、函数零点存在定理或数形结合法。",
+      "scope": "零点存在定理需函数在闭区间上连续且端点函数值异号；该定理只能判定存在，不保证唯一。",
+      "aliases": [
+        "零点区间判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:da821a67f999c0ca",
+      "canonical_name": "指数幂连等式解题策略",
+      "node_type": "method",
+      "definition": "处理多个指数幂连等的策略；有常数时拆成与常数相等的等式，无常数时可引入参数t，把连等式拆成与t相等的等式分别求解。",
+      "scope": "适用于形如a^m=b^n=c^k的连等式求值或求关系；引入参数后需结合指数幂运算消元。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:dd8c1d5bcb4cc9b5",
+      "canonical_name": "根式",
+      "node_type": "concept",
+      "definition": "形如n次根号a的式子叫做根式，n为根指数，a为被开方数；负数没有偶次方根，0的任何次方根都是0。",
+      "scope": "讨论n次方根与根式记号；偶次根式要求被开方数非负，奇次根式对被开方数无此限制。",
+      "aliases": [
+        "n次根式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:df8b9a7d930d3b84",
+      "canonical_name": "指数函数图象变换",
+      "node_type": "method",
+      "definition": "利用平移、关于坐标轴对称、绝对值翻折等变换，由y=a^x的图象作出相关函数图象的方法。",
+      "scope": "适用于与指数函数有关的复合函数图象；作图和判断时需关注关键点、渐近线和定义域。",
+      "aliases": [
+        "指数函数图象的变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:e2208320f45ab363",
+      "canonical_name": "函数零点与方程解关系",
+      "node_type": "concept",
+      "definition": "方程f(x)=0有实数解等价于函数y=f(x)有零点，也等价于其图象与x轴有公共点。",
+      "scope": "用于把方程解的问题转化为函数零点或图象交点问题；零点指实数x值，不是点坐标。",
+      "aliases": [
+        "零点与方程解的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:e62f6e262fe9f426",
+      "canonical_name": "底数对对数函数图象的影响",
+      "node_type": "property",
+      "definition": "对数函数y=log_a x在a>1时图象从左到右上升，在0<a<1时下降；直线x=1右侧图象越低底数越大，即底大图低。",
+      "scope": "研究底数a>0且a≠1变化时对数函数图象位置与升降趋势；与比较对数值大小时的中间量法相关但不同。",
+      "aliases": [
+        "底数对对数函数图象的影响规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:e7b587d140f3bc86",
+      "canonical_name": "对数的性质",
+      "node_type": "property",
+      "definition": "负数和0没有对数；log_a1=0，log_a a=1，log_a a^x=x（a>0且a≠1）。",
+      "scope": "讨论对数基本恒等式与定义域限制；不包含积商幂的对数运算法则。",
+      "aliases": [
+        "对数基本性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:edf9907814d9a13f",
+      "canonical_name": "比较对数值大小",
+      "node_type": "method",
+      "definition": "比较两个对数值大小的方法；同底用对数函数单调性，同真数可化同底或利用图象，底数真数都不同常找中间量0或1。",
+      "scope": "适用于形如log_a m与log_b n的大小比较；需先保证真数为正且底数合法。",
+      "aliases": [
+        "对数值大小比较"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:f25a3d43282823b0",
+      "canonical_name": "对数型复合函数单调性",
+      "node_type": "property",
+      "definition": "对数型复合函数y=log_a f(x)的单调性由定义域、内层函数f(x)的单调性和外层对数函数的单调性共同决定，遵循同增异减。",
+      "scope": "先求定义域再讨论单调区间；底数a>1与0<a<1时外层单调性相反。",
+      "aliases": [
+        "对数型复合函数的单调性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:f376434e16be32a3",
+      "canonical_name": "增长函数模型选择",
+      "node_type": "method",
+      "definition": "比较一次、指数、对数等增函数的增长速度，并据此选择合适函数模型的方法。",
+      "scope": "可用解析法、表格法、图象法分析数据或图象；用于模型类型选择而非精确拟合全部参数。",
+      "aliases": [
+        "增长函数模型的选择"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:f85ad5d8bf2bd4b4",
+      "canonical_name": "不同函数增长差异",
+      "node_type": "law",
+      "definition": "当x足够大时，指数函数y=a^x(a>1)增长最快，一次函数y=kx(k>0)匀速增长，对数函数y=log_a x(a>1)增长最慢；存在x0使x>x0时a^x>kx>log_a x。",
+      "scope": "描述长期增长趋势的比较；结论在x足够大时成立，不表示所有区间内大小关系固定。",
+      "aliases": [
+        "不同函数增长的差异"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:008a5dd2eda3a8d9",
+      "canonical_name": "由部分图象确定解析式的方法",
+      "node_type": "method",
+      "definition": "由y=A sin(ωx+φ)+B的部分图象确定A、B、ω、φ，从而写出解析式的方法，包括最值点法和五点对应法。",
+      "scope": "适用于已知正弦型函数部分图象求解析式；需注意A>0、ω>0及φ的取值范围。",
+      "aliases": [
+        "由图象求正弦型函数解析式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:013430e40e336f14",
+      "canonical_name": "简谐运动的物理量",
+      "node_type": "property",
+      "definition": "在简谐运动y=A sin(ωx+φ)（A>0，ω>0）中，A为振幅，T=2π/ω为周期，f=1/T为频率，ωx+φ为相位，x=0时的φ为初相。",
+      "scope": "描述简谐运动模型中的振幅、周期、频率、相位和初相；不涉及振动能量等物理量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:03d49c16d3dc9fed",
+      "canonical_name": "终边相同的角的表示方法",
+      "node_type": "method",
+      "definition": "将已知角表示成α+k·360°（k∈Z，0°≤α<360°）的形式，再通过赋值或解不等式确定k，写出符合条件的角。",
+      "scope": "用于表示与已知角终边相同的角或某范围内的角；角度制下周期为360°，弧度制下可写为α+2kπ。",
+      "aliases": [
+        "终边相同角的表示"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:05c0a4b7dbeae0f0",
+      "canonical_name": "函数 y=sin(x+φ) 的图象左右平移变换",
+      "node_type": "property",
+      "definition": "y=sin(x+φ)（φ≠0）的图象可由y=sin x的图象上所有点向左（φ>0）或向右（φ<0）平移|φ|个单位长度得到，简记为左加右减。",
+      "scope": "描述相位φ引起的水平平移；平移量是|φ|，不是|φ|/ω，因为x的系数为1。",
+      "aliases": [
+        "正弦型函数左右平移"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:068a2b701fc9db59",
+      "canonical_name": "由 y=sin x 得到 y=A sin(ωx+φ) 的图象变换两种途径",
+      "node_type": "process",
+      "definition": "由y=sin x的图象得到y=A sin(ωx+φ)的图象有先平移后伸缩和先伸缩后平移两种途径，平移量分别为|φ|和|φ|/ω。",
+      "scope": "用于正弦型函数图象变换的步骤设计；两种途径中横向伸缩与平移的顺序不能混淆。",
+      "aliases": [
+        "正弦型函数图象变换的两种途径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:0824be1c1cedbc7f",
+      "canonical_name": "正余弦函数单调性的应用",
+      "node_type": "method",
+      "definition": "利用正弦函数、余弦函数的单调性求单调区间、比较函数值大小或由单调性求参数范围的方法。",
+      "scope": "求y=A sin(ωx+φ)的单调区间常用整体代换；ω<0时先用诱导公式化正，A<0时单调性相反。",
+      "aliases": [
+        "正余弦函数单调性应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:08a69d7eaada53f7",
+      "canonical_name": "诱导公式二至六",
+      "node_type": "formula",
+      "definition": "诱导公式二至六给出π+α、-α、π-α、π/2-α、π/2+α的正弦、余弦、正切值与α的相应三角函数值之间的关系。",
+      "scope": "用于把任意角三角函数化归为锐角或较小范围角的三角函数；使用前需保证正切函数有意义。",
+      "aliases": [
+        "诱导公式二到六"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称涵盖公式二至公式六共五组公式，本条目按一组诱导公式整体规范化。",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:08ae105ece7546b5",
+      "canonical_name": "函数 y=A sin(ωx+φ) 的图象纵向伸缩变换",
+      "node_type": "property",
+      "definition": "y=A sin(ωx+φ)（A>0，A≠1）的图象可由y=sin(ωx+φ)的图象上所有点的纵坐标伸长（A>1）或缩短（0<A<1）到原来的A倍得到，值域为[-A,A]。",
+      "scope": "描述振幅A引起的纵向伸缩；横坐标不变，最大值A、最小值-A。",
+      "aliases": [
+        "正弦型函数纵向伸缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

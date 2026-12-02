@@ -1,0 +1,2486 @@
+{
+  "subject": "物理",
+  "counts": {
+    "same_strict": 354
+  },
+  "rows": [
+    {
+      "relation_id": "kfcr2:46a7f914564a4628",
+      "page": 20,
+      "quote": "$ \\Delta t $ 表示两时刻之间的时间间隔，则  $ \\Delta t = t_{2} - t_{1} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c2e0b7972787b117",
+      "page": 22,
+      "quote": "计数点是我们研究纸带的运动时选出的点",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a04e8160c0cf3f7d",
+      "page": 31,
+      "quote": "3) 分类：①匀加速直线运动（a、 $ v_{0} $ 同向）；②匀减速直线运动（a、 $ v_{0} $ 反向）。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:75e8c850038de819",
+      "page": 31,
+      "quote": "3) 分类：①匀加速直线运动（a、 $ v_{0} $ 同向）；②匀减速直线运动（a、 $ v_{0} $ 反向）。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4053ca76aec2cdbe",
+      "page": 31,
+      "quote": "由  $ a=\\frac{\\Delta v}{\\Delta t}=\\frac{v-v_{0}}{t} $ 可得  $ v=v_{0}+at $ 。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bc37684c7fbffa11",
+      "page": 32,
+      "quote": "联立匀变速直线运动的基本公式  $ v=v_{0}+at $、 $ x=v_{0}t+\\frac{1}{2}at^{2} $，消去时间 t 可得  $ v^{2}-v_{0}^{2}=2ax $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1be84b7e7fd5211c",
+      "page": 32,
+      "quote": "联立匀变速直线运动的基本公式  $ v=v_{0}+at $、 $ x=v_{0}t+\\frac{1}{2}at^{2} $，消去时间 t 可得  $ v^{2}-v_{0}^{2}=2ax $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:530beb0ba8524c49",
+      "page": 31,
+      "quote": "一般用“逐差法”求小车运动的加速度",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b5ab0b21a4fc7591",
+      "page": 34,
+      "quote": "刹车过程可看成匀减速直线运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:45283513625b7800",
+      "page": 34,
+      "quote": "当所给时间大于刹车时间时，可以将汽车减速到零的运动逆向看成是初速度为零的匀加速直线运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:fbe0ccb61752b783",
+      "page": 35,
+      "quote": "实质: 初速度为零的匀加速直线运动。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:77f1f7de6e986089",
+      "page": 36,
+      "quote": "初速度为零的匀加速直线运动的公式对自由落体运动都适用。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cd84eda75bfe82fb",
+      "page": 37,
+      "quote": "上升过程，初速度  $ v_{0} $ 竖直向上，加速度大小为 a=g，方向竖直向下，做末速度  $ v_{t}=0 $ 的匀减速直线运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7f0fa3e5859d3f10",
+      "page": 37,
+      "quote": "2. 公式（取竖直向上为正方向）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cf7b7de592057674",
+      "page": 37,
+      "quote": "由于竖直上抛运动的对称性,物体可能在不同时刻处于同一位置",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0261fbad584c5f63",
+      "page": 40,
+      "quote": "当两物体到达同一位置时两者速度相同，则恰能追上或恰追不上（也是二者避碰的临界条件",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:47ed297d5c2e9e21",
+      "page": 40,
+      "quote": "取两物体中的一个物体为参考系，研究另外一个物体的运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8f084ce7e47a45f5",
+      "page": 38,
+      "quote": "此类问题也是一种典型的自由落体运动的实例，下落的直杆有长度，不能看成质点",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:75c60936e0f5197d",
+      "page": 39,
+      "quote": "两小球在空中相遇，临界情况分别是小球A与小球B恰好同时落地、小球A落地的瞬间B球恰好抛出。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:46cd2848279042b3",
+      "page": 30,
+      "quote": "实验：探究小车速度随时间变化的规律",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:725f35bf41ed8b02",
+      "page": 32,
+      "quote": "如果不涉及时间 t，选用速度-位移公式  $ v^{2}-v_{0}^{2}=2ax $ 比较方便",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6e052b1c804694f3",
+      "page": 35,
+      "quote": "实质: 初速度为零的匀加速直线运动。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:40a3c5913609828e",
+      "page": 48,
+      "quote": "5. 作用力和反作用力与一对平衡力的比较",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:942c1b80b0158f8e",
+      "page": 49,
+      "quote": "利用砝码和弹簧测力计借助平衡法测量滑动摩擦力和动摩擦因数。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:87450765c6f3636b",
+      "page": 53,
+      "quote": "作平行四边形，这两个邻边之间的对角线就代表合力的大小和方向，这个规律叫作平行四边形定则",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:fc2205dc9f1079b7",
+      "page": 53,
+      "quote": "力的分解也遵循平行四边形定则，与力的合成互为逆运算。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2e220335801f7f28",
+      "page": 53,
+      "quote": "平行四边形的邻边平移后，两个共点力首尾相接，从一个力的始端指向另一个力的末端的有向线段就是合力。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ebba69a76ab3aca8",
+      "page": 53,
+      "quote": "多个共点力合成时，可以按照各个力的大小和方向依次首尾相连地把各个力画出来",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:477057bd0fc4b3a0",
+      "page": 54,
+      "quote": "正交分解法：将一个力沿着两个互相垂直的方向进行分解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:de3975e833217c37",
+      "page": 54,
+      "quote": "2)效果分解法：根据一个力产生的实际效果进行分解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0d3a954729ae0a25",
+      "page": 56,
+      "quote": "三力作用→任两力的合力与第三个力等大、反向、共线",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9c6eb0c7903cdbae",
+      "page": 59,
+      "quote": "在有关物体平衡的问题中，有一类涉及某过程多个状态的平衡即动态平衡。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5479f603735f9806",
+      "page": 59,
+      "quote": "下面就介绍几种动态平衡问题的解题方法。\n\n## 方法一 图解法（三角形定则",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f9cd6d4dd82ab60d",
+      "page": 59,
+      "quote": "方法二 解析法\n\n解析法适用于在物体所受力中,有两个力的方向始终保持垂直,有一个力的大小、方向均不变",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:457560e9f31c3492",
+      "page": 59,
+      "quote": "## 方法三 相似三角形法\n\n对受三力作用而平衡的物体,先正确分析物体的受力,画出受力分析图,再寻找与力的三角形相似的几何三角形",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:188eff050e4bb09f",
+      "page": 60,
+      "quote": "## 方法四 辅助圆法\n\n物体在三个力的作用下处于平衡状态，其中一个力恒定不变，另外两个力大小、方向都改变，但这两个力间的夹角不变",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:00d8f78717b8a3bb",
+      "page": 58,
+      "quote": "由“活结”分开的两段绳子上弹力的大小一定相等。两段绳子合力的方向一定沿这两段绳子夹角的角平分线。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f4a50d2081fa70af",
+      "page": 55,
+      "quote": "## 确定力的最小值的三角形定则法\n\n（规律方法）\n\n1) 已知合力 F 的大小、方向及一个分力  $ F_{1} $ 的方向时，另一个分力  $ F_{2} $ 最小的条件是： $ F_{1} $、 $ F_{2} $ 两个分力垂直，如图甲",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5575ce1da23481d8",
+      "page": 62,
+      "quote": "牛顿第一定律的实验基础就是伽利略的理想实验",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4a699abb5c1bc7f0",
+      "page": 62,
+      "quote": "牛顿第一定律也叫惯性定律",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7878fdba51f8ceaf",
+      "page": 63,
+      "quote": "质量是物体惯性大小的唯一量度",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:84508b69e6333694",
+      "page": 65,
+      "quote": "所以此时公式可以简写为 F=ma",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8429cbe5380a003f",
+      "page": 65,
+      "quote": "加速度的决定式:  $ a = \\frac{F}{m} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:33594fbc7b659c02",
+      "page": 68,
+      "quote": "根据物体的受力情况，确定物体的运动情况",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:580672a4c6167fd0",
+      "page": 68,
+      "quote": "牛顿第二定律的正交分解形式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a16daa629c41eb90",
+      "page": 69,
+      "quote": "连接体问题的处理方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9b9a68a461ae6758",
+      "page": 69,
+      "quote": "滑块-木板问题（物理模型）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:669ea4124bb766c3",
+      "page": 71,
+      "quote": "物块在传送带上相对于传送带滑动时，加速度大小为  $ a=\\mu g=1\\ m/s^{2} $。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4c4c8d1efe300b32",
+      "page": 72,
+      "quote": "由  $ L = \\frac{1}{2} at^{2} $,  $ a = g \\sin \\theta $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3ab9e032f907eaef",
+      "page": 73,
+      "quote": "质点从竖直圆环上最高点沿不同的光滑弦由静止开始滑到下端所用时间相等。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0f48e781c037c6ca",
+      "page": 73,
+      "quote": "物体对支持物（或悬挂物）没有作用力的现象称为完全失重现象。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:58f3729c2027a537",
+      "page": 74,
+      "quote": "从加速度角度判断（上超下失）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1a53962b93b557ea",
+      "page": 75,
+      "quote": "系统中部分物体具有竖直方向上的加速度，也会引起整个系统的超重或失重。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:740d7f9f796ee558",
+      "page": 64,
+      "quote": "利用“逐差法”求加速度 a",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7595ae1c96feb189",
+      "page": 64,
+      "quote": "研究加速度 a 与力 F 的关系:作出 a-F 图像",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5844c76de6c31d1a",
+      "page": 67,
+      "quote": "物体在某一瞬间的加速度由这一瞬间的合力决定",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1275a3339985b5ef",
+      "page": 67,
+      "quote": "轻绳、轻杆和接触面的弹力可以突变",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b8af194670b71153",
+      "page": 77,
+      "quote": "速度方向：物体做曲线运动时，在某一时刻（或某一位置）的速度方向，沿曲线在这一点的切线方向。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ea18101e46f476dc",
+      "page": 77,
+      "quote": "当物体所受合力（加速度）的方向与它的速度方向不在同一直线上时，物体做曲线运动。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:33bab05685564c38",
+      "page": 77,
+      "quote": "做曲线运动的物体，运动轨迹一定在合力方向和速度方向之间，合力应指向轨迹曲线的凹侧。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:77932b30a8f4881c",
+      "page": 77,
+      "quote": "沿轨迹切线方向的分力改变瞬时速度的大小，垂直于轨迹切线方向的分力改变瞬时速度的方向",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d8c89b9b3770585b",
+      "page": 78,
+      "quote": "由分运动求合运动的过程，叫运动的合成。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d3339ed6e6ad8b80",
+      "page": 78,
+      "quote": "由合运动求分运动的过程，叫运动的分解。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:72ee26ab02977869",
+      "page": 78,
+      "quote": "分运动的位移、速度、加速度的合成都遵循平行四边形定则（矢量运算法则）。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:65e97241e9f6dc03",
+      "page": 79,
+      "quote": "运动的合成与分解遵循矢量运算法则，即平行四边形定则或三角形定则",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c9daf9b97a721098",
+      "page": 79,
+      "quote": "3. 合运动的性质和轨迹的判断",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f89d10fd51e4e7e7",
+      "page": 80,
+      "quote": "船的实际运动为合运动,速度为 $ v $（船实际速度）。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ac108bcd828d16da",
+      "page": 82,
+      "quote": "物体的合速度如果不沿绳(杆)，将此合速度分解到沿绳(杆)和与绳(杆)垂直的方向",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:24c3238e94133986",
+      "page": 84,
+      "quote": "平抛运动是加速度为 a=g 的匀变速曲线运动。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:68d18fec7da69213",
+      "page": 84,
+      "quote": "平抛运动的规律\n\n轨迹方程： $ y=\\frac{g}{2v_{0}^{2}}x^{2} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:481e0ada1170cc77",
+      "page": 84,
+      "quote": "飞行时间:  $ t = \\sqrt{\\frac{2h}{g}} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c9ffacf83a6ac218",
+      "page": 85,
+      "quote": "射程:  $ x = v_0 t = v_0 \\sqrt{\\frac{2h}{g}} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7a6d4c6e55ab9784",
+      "page": 85,
+      "quote": "落地速度:  $ v_{t} = \\sqrt{v_{x}^{2} + v_{y}^{2}} = \\sqrt{v_{0}^{2} + 2gh} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6436153e09f49d6e",
+      "page": 85,
+      "quote": "速度改变量:  $ \\Delta v = g \\Delta t $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8ef303807d00c786",
+      "page": 85,
+      "quote": "由平抛运动规律得  $ \\tan\\theta=\\frac{v_{y}}{v_{x}}=\\frac{gt}{v_{0}} $,  $ \\tan\\varphi=\\frac{y}{x}=\\frac{\\frac{1}{2}gt^{2}}{v_{0}t}=\\frac{gt}{2v_{0}} $, 所以  $ \\tan\\theta=2\\tan\\varphi $。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:258413e0709e6027",
+      "page": 85,
+      "quote": "由推论1可知 $ \\tan\\theta=2\\tan\\varphi $，故 $ x_{1}=\\frac{x_{0}}{2} $。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e594079e2b055947",
+      "page": 85,
+      "quote": "2. 斜抛运动的分解：如图所示，设  $ v_{0} $ 与水平方向夹角为  $ \\theta $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:410e75b9e1363437",
+      "page": 88,
+      "quote": "类平抛运动的特点和平抛运动相似",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1b6ddfa23e35d34d",
+      "page": 87,
+      "quote": "有界面约束的平抛运动问题（规律方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:994863f852152188",
+      "page": 90,
+      "quote": "求解平抛运动临界问题的一般思路",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b051629f747bd341",
+      "page": 83,
+      "quote": "实验：探究平抛运动的特点",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2e7d17f17d575017",
+      "page": 83,
+      "quote": "实验器材（以频闪照相法为例",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8669ccbc84ce2dda",
+      "page": 87,
+      "quote": "探究平抛运动的特点的数据处理",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4544aba183961572",
+      "page": 86,
+      "quote": "探究平抛运动的特点的其他实验方案",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cea5357372315867",
+      "page": 83,
+      "quote": "判断平抛运动的轨迹是否为抛物线的方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7c03951e2a73c9f5",
+      "page": 86,
+      "quote": "逆向思维在斜上抛 运动问题中的运用",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2235d3e83795c10a",
+      "page": 79,
+      "quote": "实验演示运动的合成与分解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:61efb2722103ed2c",
+      "page": 79,
+      "quote": "分析表明合运动的位移与分运动的位移遵循平行四边形定则。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b72bf51732f5e1bb",
+      "page": 92,
+      "quote": "①物理意义:描述物体沿圆周运动的快慢。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:be6eb05f9975f952",
+      "page": 92,
+      "quote": "①物理意义:描述做圆周运动的物体绕圆心转动的快慢。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8799825c11b7f40e",
+      "page": 92,
+      "quote": "①频率f：做圆周运动的物体在单位时间内沿圆周转过的圈数。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b5caab2eeb0bc721",
+      "page": 92,
+      "quote": "②周期 T: 做匀速圆周运动的物体, 运动一周所用的时间。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bfc18106488b14e0",
+      "page": 92,
+      "quote": "③转速 n: 物体转动的圈数与所用时间之比。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8d9a2196d744f16c",
+      "page": 92,
+      "quote": "线速度与角速度的关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f89c7a0fa409bd76",
+      "page": 92,
+      "quote": "线速度与角速度的关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:50b818e074bcf915",
+      "page": 93,
+      "quote": "定义：线速度大小处处相等的圆周运动。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e25720ca587c39de",
+      "page": 94,
+      "quote": "两轮边缘上各点的线速度大小相同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:69ad773977e8d632",
+      "page": 94,
+      "quote": "两边边缘上各点的线速度大小相同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c7e6e3fea18cb713",
+      "page": 94,
+      "quote": "接触处线速度大小相同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b2352e16a05fb983",
+      "page": 93,
+      "quote": "根据各物理量之间的关系确定其他物理量间的联系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0a14a54ea6ac47ff",
+      "page": 94,
+      "quote": "运用控制变量法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6e96faffae8fcd38",
+      "page": 95,
+      "quote": "向心加速度的几种表达式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e57a866b3b8be8c6",
+      "page": 95,
+      "quote": "做变速圆周运动的物体，加速度并不指向圆心，而是与半径有一个夹角",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:aba22f5ac36f2a57",
+      "page": 95,
+      "quote": "因匀速圆周运动具有周期性，使得前一个周期中发生的事件在后一个周期中同样可能发生",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:de86e8a226fb6277",
+      "page": 95,
+      "quote": "向心力公式实质上就是牛顿第二定律在圆周运动中的具体应用。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4c812dafafe346e7",
+      "page": 96,
+      "quote": "转盘对物体的静摩擦力提供向心力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0bb99c28dd46e874",
+      "page": 98,
+      "quote": "所以向心力由摩擦力提供",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:259e1a2cd1c42a81",
+      "page": 99,
+      "quote": "火车转弯处外轨略高于内轨，使得火车所受重力和支持力的合力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e69cbb440db91a67",
+      "page": 99,
+      "quote": "火车转弯时的规定速度",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:129062db0a6f43ce",
+      "page": 100,
+      "quote": "汽车对桥的压力小于汽车的重力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ea9e89d21cb980d3",
+      "page": 100,
+      "quote": "汽车对路面的压力大于汽车的重力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:56c8dc7984be524d",
+      "page": 100,
+      "quote": "航天员处于完全失重状态，对座椅压力为零。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:436af9227b147fb4",
+      "page": 101,
+      "quote": "2）“供不应需”： $ F_{合}<F_{向} $，物体做离心运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:fda8e4c25c90bee8",
+      "page": 101,
+      "quote": "应用：离心干燥器、洗衣机的脱水筒、离心制管技术等。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0baaf71d052dc663",
+      "page": 101,
+      "quote": "人在最低点时对座位的压力大于 mg",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6faf164e3933765f",
+      "page": 102,
+      "quote": "两球所受向心力大小相等",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c8cb52291a0838fe",
+      "page": 103,
+      "quote": "首先要分清是轻绳模型还是轻杆模型",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:61b840436866d6a8",
+      "page": 103,
+      "quote": "首先要分清是轻绳模型还是轻杆模型",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:824f6f311f849e73",
+      "page": 104,
+      "quote": "与竖直面内的圆周运动的轻绳模型类比",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:49afb2a99b47d250",
+      "page": 115,
+      "quote": "因此，第一宇宙速度是最小的发射速度",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e463f2d675c16bb6",
+      "page": 116,
+      "quote": "①确定的周期：和地球自转周期相同，即 $ T=24\\ h $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7d09ee456315c717",
+      "page": 117,
+      "quote": "让飞船合理地加速，使飞船沿椭圆轨道做离心运动，追上高轨道空间站完成对接",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:264869f3cce123c7",
+      "page": 118,
+      "quote": "根据开普勒第三定律有  $ \\frac{r_{行}^{3}}{r_{地}^{3}}=\\frac{T_{行}^{2}}{T_{地}^{2}} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a29ee001a771b339",
+      "page": 118,
+      "quote": "通常说的卫星，只受到地球的万有引力，轨道半径越小的转得越快，即线速度大、角速度大、向心加速度大、周期小。如果某卫星不满足这个条件",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:29a1b411d2540c4b",
+      "page": 125,
+      "quote": "表达式： $ E_{p}=mgh $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d423094f64b5d94c",
+      "page": 125,
+      "quote": "弹簧弹性势能的表达式： $ E_{p}=\\frac{1}{2}kx^{2} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:299004a7ef57b9d1",
+      "page": 125,
+      "quote": "$ W_{G}=-\\Delta E_{p} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:044a8603ca452bd9",
+      "page": 131,
+      "quote": "表达式： $ E_k = \\frac{1}{2}mv^2 $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2152818489054c6e",
+      "page": 131,
+      "quote": "表达式： $ W_{合}=\\Delta E_{k}=E_{k2}-E_{k1} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d0bacafc6ec8045a",
+      "page": 131,
+      "quote": "等于物体在这个过程中动能的变化",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1150e4b00190421a",
+      "page": 132,
+      "quote": "1. 定义：动能、重力势能、弹性势能统称为",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7dd0d5372ed23bed",
+      "page": 132,
+      "quote": "动能、重力势能、弹性势能统称为",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:349ef3ee8034167e",
+      "page": 132,
+      "quote": "动能、重力势能、弹性势能统称为",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b8d1dccf22182398",
+      "page": 132,
+      "quote": "而总的机械能保持不变",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ddd820d8a6b749d7",
+      "page": 133,
+      "quote": "实验：验证机械能守恒定律",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ea151e77b4088980",
+      "page": 134,
+      "quote": "用动能定理  $ W = \\Delta E_{k} $ 求功",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a4b07d8988369b8c",
+      "page": 134,
+      "quote": "利用动能定理求变力做的功",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:51aaeea585dba68d",
+      "page": 135,
+      "quote": "链条滑动只有重力做功，机械能守恒",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:daaa854553c963d4",
+      "page": 135,
+      "quote": "多个物体的机械能守恒问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ef48901fde3f791d",
+      "page": 136,
+      "quote": "验证机械能守恒定律的其他方案",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ae98d4de3ba7dddb",
+      "page": 137,
+      "quote": "合力对物体做的功等于物体动能的增量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:454dcedbd203fefa",
+      "page": 137,
+      "quote": "重力做正功，重力势能减少；重力做负功，重力势能增加。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:06aa18d2bd92c8b3",
+      "page": 132,
+      "quote": "机械能守恒定律与动能定理的对比",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cf031c87ee763c26",
+      "page": 140,
+      "quote": "所有带电体的电荷量都是元电荷e的整数倍。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1e07d6258238a25b",
+      "page": 141,
+      "quote": "两个完全相同的金属球接触后平分总电荷量。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8937a4870310d884",
+      "page": 152,
+      "quote": "用这个方法可算出一些特殊的带电体所产生的电场强度",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:738f3cf63b100491",
+      "page": 152,
+      "quote": "这时就可以利用场的叠加及对称性来解题。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b1e1cb964a98ac17",
+      "page": 152,
+      "quote": "进而利用场的叠加及对称性解题。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b2272573d741fc8a",
+      "page": 147,
+      "quote": "点电荷、元电荷、试探电荷是同一种物理模型吗？它们的区别在哪里？\n\n不是同一种物理模型。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f15a49ad34209fe9",
+      "page": 172,
+      "quote": "$ R=\\rho\\frac{l}{S} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:20a0e6872548f9c0",
+      "page": 173,
+      "quote": "$ I=\\frac{U}{R} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:81a8e76aee6d365a",
+      "page": 173,
+      "quote": "非线性元件：伏安特性曲线为曲线的电学元件。电流与电压不成正比，如图乙所示，图线上的点与坐标原点连线的斜率表示电阻的倒数。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:96c38490c4b464a3",
+      "page": 174,
+      "quote": "用螺旋测微器在被测金属丝上的三个不同位置各测一次直径，结果取平均值；",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ad0a05d4fa4bed73",
+      "page": 174,
+      "quote": "测量小电阻，即  $ R_{x} \\ll R_{v} $ 情况下，使用外接法误差较小。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ccdc00b5d6306d48",
+      "page": 174,
+      "quote": "测量大电阻，即  $ R_{x} \\gg R_{A} $ 情况下，使用内接法误差较小。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1a5c3f8550c2287e",
+      "page": 174,
+      "quote": "分压式接法：优点是电压或电流能从0开始调节，调节范围大。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:50a52e209b9a331a",
+      "page": 174,
+      "quote": "限流式接法：优点是电路结构简单、操作方便、耗能少。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a6c3e9ee13eee905",
+      "page": 175,
+      "quote": "运用  $ I=\\frac{q}{t} $ 计算时，q 应是同一时间内正、负两种离子通过某一横截面的电荷量的绝对值之和。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:408ed987b42d5022",
+      "page": 175,
+      "quote": "则等效电流  $ I=\\frac{q}{T} $。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:79b4a9aedf6a5106",
+      "page": 176,
+      "quote": "内阻已知的电流表可改装成电压表使用",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bcdc6e0bd2b3f368",
+      "page": 177,
+      "quote": "常把内阻已知的电压表与一个定值电阻并联改装成电流表使用",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:697b07efe0abe492",
+      "page": 178,
+      "quote": "它是通过改变水管内水道的长度和横截面积，使水的电阻增大，减小漏电时通过人体的电流，从而达到保护人体的目的。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5e23f755e35e94d5",
+      "page": 180,
+      "quote": "电表改装问题实际上是串、并联电路中电流、电压的计算问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a7524274ac439883",
+      "page": 180,
+      "quote": "电表改装问题实际上是串、并联电路中电流、电压的计算问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e727d91b9c90cb28",
+      "page": 180,
+      "quote": "对改装好的电流表进行校准应串联一个标准电流表，对改装好的电压表进行校准应并联一个标准电压表。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8a7a240c3788e7da",
+      "page": 170,
+      "quote": "测电阻时，多用电表内部有电源，原理为闭合电路欧姆定律",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:da3b7c02ae82ee7c",
+      "page": 183,
+      "quote": "判断电路故障常用多用电表的电压挡",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:785a3afa8824b2f8",
+      "page": 185,
+      "quote": "由于 I 和  $ R_{x} $ 是非线性关系，所以刻度不均匀",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3b7115e28885e20a",
+      "page": 186,
+      "quote": "电功率：电流做功的快慢",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:82690633344eafbf",
+      "page": 187,
+      "quote": "通常称为热功率，由焦耳定律可得热功率",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0d03257e4cfba580",
+      "page": 190,
+      "quote": "图像的函数表达式 U = E - Ir。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:42247079028c714a",
+      "page": 191,
+      "quote": "$ P_{总}=EI=P_{出}+P_{内} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:af3afb4753d5371a",
+      "page": 191,
+      "quote": "$ P_{内}=I^{2}r=P_{总}-P_{出} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:37375aa2b9ecc723",
+      "page": 191,
+      "quote": "r 时，电源的输出功率最大，为  $ P_{m} = \\frac{E^{2}}{4r} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bb7ad23a70b3ef4c",
+      "page": 198,
+      "quote": "这两个电路图的测量原理相同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:43ee92b9b9357752",
+      "page": 199,
+      "quote": "这两个电路图的测量原理相同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d334305d18b36e8c",
+      "page": 199,
+      "quote": "在用伏安法测定电源电动势和内阻的实验中有两种电路连接方式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5c46598adaa89446",
+      "page": 186,
+      "quote": "电功率：电流做功的快慢",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a9400f619256424a",
+      "page": 206,
+      "quote": "结论：当穿过闭合导体回路的磁通量发生变化时，闭合导体回路中就产生感应电流。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c393502816567dbc",
+      "page": 209,
+      "quote": "炼钢工人可以根据钢水辐射的光的颜色,判断钢水的温度。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:63d67a908d61b6f5",
+      "page": 209,
+      "quote": "有无感应电流产生，从根本上取决于穿过闭合回路的磁通量是否发生变化。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:003798b3dbe0bb66",
+      "page": 208,
+      "quote": "黑体虽然不反射外来的电磁波，但是可以向外辐射自身的电磁波（包含可见光）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:175570e8fffbe832",
+      "page": 211,
+      "quote": "示例 如图所示，p 为初动量， $ p' $ 为末动量， $ \\Delta p $ 为动量变化量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7fae4cabab211b05",
+      "page": 212,
+      "quote": "动量变化量等于合力的冲量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3ae8b2638d046875",
+      "page": 215,
+      "quote": "应用动量定理按照流程图求解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:849b9e0fdcfea53d",
+      "page": 216,
+      "quote": "系统中物体间的作用力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f2048916e6647561",
+      "page": 216,
+      "quote": "系统以外的物体施加给系统内物体的力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:666a5bbf0d08ed47",
+      "page": 218,
+      "quote": "可分为弹性碰撞和非弹性碰撞",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:46c13d06a353f48d",
+      "page": 218,
+      "quote": "可分为弹性碰撞和非弹性碰撞",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bfdbc84b205dc691",
+      "page": 219,
+      "quote": "特例：碰撞后两个物体黏合在一起以相同的速度运动，属于完全非弹性碰撞",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8bbcd77c348b0d14",
+      "page": 219,
+      "quote": "弹性碰撞和非弹性碰撞",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:84893352f278d6bf",
+      "page": 219,
+      "quote": "弹性碰撞中的“一动碰一静”模型",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f1e0d5cee504c38c",
+      "page": 220,
+      "quote": "火箭的飞行应用了反冲的原理",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:021a0294dec0de6a",
+      "page": 221,
+      "quote": "为了提高火箭的速度，需要应用多级火箭",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cefe1bd81c660965",
+      "page": 224,
+      "quote": "由于水平面光滑，则木板与滑块组成的系统动量守恒",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e56d041926c7b127",
+      "page": 223,
+      "quote": "判断碰撞的可能性问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ce3a8e83aceb3dfb",
+      "page": 225,
+      "quote": "多物体、多过程动量守恒问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f562c6d04b42448f",
+      "page": 229,
+      "quote": "$ f=\\frac{1}{T} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4f71fa6aaf21bd23",
+      "page": 229,
+      "quote": "$ \\omega=\\frac{2\\pi}{T} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:650bf85248589573",
+      "page": 229,
+      "quote": "两个振动物体同频率条件下  $ \\Delta\\varphi=\\varphi_{2}-\\varphi_{1} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:54be560efbba2527",
+      "page": 229,
+      "quote": "做简谐运动的物体完成一次全振动 $ ^{®} $所需要的时间",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:83043966dc101c19",
+      "page": 232,
+      "quote": "由单摆周期公式  $ T = 2\\pi \\sqrt{\\frac{l}{g}} $ 可得",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5fa105273775b2da",
+      "page": 239,
+      "quote": "$ v = \\frac{\\lambda}{T} = \\lambda f_{0} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0c9f963433ef9a36",
+      "page": 239,
+      "quote": "波长、周期（或频率）与波速的关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:25fa57d5fcb431c0",
+      "page": 240,
+      "quote": "振动图像描述的是介质中“某一质点”在“各个时刻”离开平衡位置的位移",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:00b68951d97e06a5",
+      "page": 240,
+      "quote": "波动图像描述的是介质中的“各个质点”在“某一时刻”离开平衡位置的位移",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2acae6dcde8e2b9c",
+      "page": 241,
+      "quote": "频率相同、相位差恒定、振动方向相同的两列波叠加时",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:edb25b8ffb969d9a",
+      "page": 241,
+      "quote": "波的叠加原理是波具有独立传播性的必然结果",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a8ac65b23e60eb74",
+      "page": 242,
+      "quote": "耳机能产生与噪声振幅、频率相同，相位相反的声波来抵消噪声",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:76b0bc4bd1abef2a",
+      "page": 243,
+      "quote": "已知质点的振动方向可判断波的传播方向",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:956b65346c000517",
+      "page": 244,
+      "quote": "画出t=0.5s时的波形图像",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3d6c360570aba78e",
+      "page": 245,
+      "quote": "波的多解问题形成原因",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0c48055ec0a5c52d",
+      "page": 247,
+      "quote": "某点的振动是加强还是减弱",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0d182927e9c67376",
+      "page": 236,
+      "quote": "其周期 $ T=2\\pi\\sqrt{\\frac{l \\sin \\alpha}{g}} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:eb62f06555b1b3df",
+      "page": 237,
+      "quote": "由单摆振动的周期公式  $ T = 2\\pi \\sqrt{\\frac{l}{g}} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:663f2a3875c37e0f",
+      "page": 250,
+      "quote": "反射定律",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7140a9f5151d5c08",
+      "page": 250,
+      "quote": "折射定律",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7f730caeec3b2f93",
+      "page": 250,
+      "quote": "光从介质1射入介质2时，入射角$\\theta_{1}$的正弦与折射角$\\theta_{2}$的正弦之比叫作介质2对介质1的相对折射率，通常用$n_{12}$表示",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3f5debb76570debf",
+      "page": 250,
+      "quote": "若介质1是真空，则介质2相对真空的折射率叫作该介质的绝对折射率",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:36feb3ad64d7e842",
+      "page": 252,
+      "quote": "光从光密介质射入光疏介质时",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4814fb0f1cb6d04d",
+      "page": 252,
+      "quote": "光从光密介质射入光疏介质时",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f287510ac09326a5",
+      "page": 253,
+      "quote": "入射角大于或等于临界角",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1143a353622e2a46",
+      "page": 253,
+      "quote": "全反射棱镜的反射率比平面镜高，几乎可达到100%",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2228b81df3fe21a4",
+      "page": 253,
+      "quote": "原理：全反射。内芯的折射率比外套的大",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:765f08aab84af2fc",
+      "page": 254,
+      "quote": "可以利用折射率结合视深与视高的结论式确定鸟看鱼的视深和鱼看鸟的视高",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b531b646f9de5b64",
+      "page": 254,
+      "quote": "视高比实高大",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:359f8a6a45bde923",
+      "page": 260,
+      "quote": "在光学元件的表面镀一层特定厚度的膜增加光的透射或反射",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7ba3455d77fd5bbf",
+      "page": 260,
+      "quote": "增反膜两个表面的反射光因产生干涉而相互加强",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a8b4f3f123a1f295",
+      "page": 260,
+      "quote": "实验：用双缝干涉测量光的波长",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:682004b27b9586e3",
+      "page": 262,
+      "quote": "透过偏振片的光成为偏振光",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bb64362277bc3099",
+      "page": 262,
+      "quote": "自然光、偏振光与激光的比较",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8c1ce4c7fb5ab034",
+      "page": 262,
+      "quote": "通过人工控制，激光通常是偏振光",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:086276272fbabc1a",
+      "page": 251,
+      "quote": "同种介质对频率大的光折射率也大",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7086b87013f28d20",
+      "page": 263,
+      "quote": "洛埃利用单面镜得到了与杨氏干涉相似的结果",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9fdf47d0aa40260f",
+      "page": 264,
+      "quote": "基本原理：空气膜上下表面的反射光发生干涉",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8c49b64818c98e12",
+      "page": 269,
+      "quote": "安培力是洛伦兹力的宏观表现",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dfd6807534b2e223",
+      "page": 269,
+      "quote": "洛伦兹力是安培力的微观本质",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:879bdd2e9bed716a",
+      "page": 268,
+      "quote": "由左手定则可知，左侧导线受到的安培力水平向右",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e73b211471614e93",
+      "page": 284,
+      "quote": "带电粒子在电场和磁场的组合场中运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:71d4cbf66c184220",
+      "page": 285,
+      "quote": "受到重力、电场力、洛伦兹力的带电粒子做直线运动时",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ab79b3eaecb48b46",
+      "page": 287,
+      "quote": "临界状态不唯一形成多解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b6f9f23f52d2b4ab",
+      "page": 271,
+      "quote": "安培力作用下力学问题的处理方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4c821818753158cd",
+      "page": 272,
+      "quote": "涉及洛伦兹力的动力学问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:199405e8c62173b2",
+      "page": 292,
+      "quote": "式中 l 是导体的有效长度",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:de530a3a8c12d79c",
+      "page": 301,
+      "quote": "由感生电场产生的电动势叫感生电动势。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6f7faa3761591cba",
+      "page": 301,
+      "quote": "公式:  $ E = n \\frac{\\Delta B}{\\Delta t} S_{\\circ} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:baa98e25d60a3c88",
+      "page": 302,
+      "quote": "当导体在磁场中运动时，感应电流会使导体受到安培力",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e396aaf7d8ae37c1",
+      "page": 302,
+      "quote": "都是电磁感应现象，都是安培力阻碍相对运动",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6b92b94668ddbfc2",
+      "page": 303,
+      "quote": "互感现象中产生的电动势称为互感电动势",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9de24a8a0934cb25",
+      "page": 303,
+      "quote": "在自感现象中产生的感应电动势",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b63d8daa9c75d6f5",
+      "page": 297,
+      "quote": "电磁感应中的动力学问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:12c964c3f309e79e",
+      "page": 306,
+      "quote": "磁力刹车是依靠电磁阻尼来实现刹车的",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cb07d6ff53b8d41c",
+      "page": 303,
+      "quote": "延时继电器应用了互感原理",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f4165a0c72cf3771",
+      "page": 309,
+      "quote": "二者互为“余函数”，仅仅是系数不同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4f2ec961483ee107",
+      "page": 312,
+      "quote": "最大值（峰值",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5b93842041c84c54",
+      "page": 311,
+      "quote": "交变电流的有效值是根据电流的热效应来规定的",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e56980c6663d2235",
+      "page": 312,
+      "quote": "5 交变电流平均值的计算方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f456a7fe8f38b72a",
+      "page": 309,
+      "quote": "3. 角速度与周期、频率的关系:  $ \\omega=\\frac{2\\pi}{T}=2\\pi f $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:fbfa42df420da658",
+      "page": 309,
+      "quote": "3. 角速度与周期、频率的关系:  $ \\omega=\\frac{2\\pi}{T}=2\\pi f $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:51a0b471fc87d35d",
+      "page": 311,
+      "quote": "图与式是指图与瞬时值表达式间可相互确定",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:07dfb479cabf4996",
+      "page": 314,
+      "quote": "原、副线圈的电流之比与匝数之比互为倒数，只适用于有一个副线圈的理想变压器",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8e76ec3cdc1a26ec",
+      "page": 317,
+      "quote": "处理变压器的动态变化问题，首先应明确“不变量”和“变化量”，对变化量要把握它们之间的制约关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:87852c79b1258a82",
+      "page": 315,
+      "quote": "调压变压器\n\n属于自耦变压器，电压连续可调",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c41c3a4dee39804c",
+      "page": 316,
+      "quote": "3. 互感器",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bb26fb4d2e648a1e",
+      "page": 316,
+      "quote": "3. 互感器",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d83eb02a2b9625f9",
+      "page": 315,
+      "quote": "采用高压输电, 即提高输电电压",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c3f86c8e99a01388",
+      "page": 315,
+      "quote": "输电线路始端电压与末端电压的差值称为输电线路上的电压损失",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e72b3aea638c02a9",
+      "page": 319,
+      "quote": "以变压器为界将输电电路划分为三个独立的回路，每个回路都可以用欧姆定律、串并联电路的特点、电功和电功率的公式等计算。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f0250919c2987e2c",
+      "page": 318,
+      "quote": "由于二极管具有单向导电性，会使交变电流只有一半时间导通，经过二极管后输出电压的有效值与副线圈两端交流电压的正常有效值不相等。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5bb53711d4006f60",
+      "page": 317,
+      "quote": "根据理想变压器原、副线圈电流的关系求得原线圈的电流。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:16b7c2ab7415e8bf",
+      "page": 320,
+      "quote": "无线充电的原理是互感现象。与变压器的工作原理相同。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f3c7115f45b8014c",
+      "page": 322,
+      "quote": "产生振荡电流的电路叫作振荡电路。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:65ca8d1df0b4df4d",
+      "page": 322,
+      "quote": "由线圈 L 和电容器 C 组成的电路是最简单的振荡电路，称为 LC 振荡电路。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9b8fb965d3e51e52",
+      "page": 322,
+      "quote": "① 无阻尼振荡和阻尼振荡",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5355b549d26832de",
+      "page": 323,
+      "quote": "LC 电路的周期  $ T = 2\\pi \\sqrt{LC} $ 。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c372cd259f92db59",
+      "page": 323,
+      "quote": "有 $ f=\\frac{1}{2\\pi\\sqrt{LC}} $。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3135298f6c83d0f8",
+      "page": 324,
+      "quote": "在电磁波发射技术中，使载波（用来携带信号的高频电磁波）随各种信号而改变的技术。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0328474ff9462b33",
+      "page": 324,
+      "quote": "调幅 (AM): 使高频电磁波的振幅随信号的强弱而变的调制方法。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e14e8ad406a61573",
+      "page": 324,
+      "quote": "调频(FM): 使高频电磁波的频率随信号的强弱而变的调制方法。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9055e2f74dcf166b",
+      "page": 324,
+      "quote": "当接收电路的固有频率跟收到的电磁波的频率相同时，接收电路中产生的振荡电流最强，这种现象叫作电谐振。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0f62b63d40a68ce8",
+      "page": 325,
+      "quote": "使接收电路产生电谐振的过程叫作调谐。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c48f6f33aa980530",
+      "page": 325,
+      "quote": "把声音或图像信号从接收到的高频电流中还原出来，这个过程是调制的逆过程，叫作解调。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:339cfc466e3aee13",
+      "page": 330,
+      "quote": "## 5 金属热电阻和热敏电阻",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c030165f83c3d77b",
+      "page": 328,
+      "quote": "LC振荡电路充、放电过程的判断方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3253fedc06354219",
+      "page": 327,
+      "quote": "LC 回路电磁振荡的分析方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9a48fc91280b6f28",
+      "page": 332,
+      "quote": "常见电容式传感器原理及分析",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6f48de6681617007",
+      "page": 337,
+      "quote": "1. 物体由大量分子组成：",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:df8846ff040eda1f",
+      "page": 337,
+      "quote": "2. 分子在做永不停息的无规则运动；",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8372fd36d94ea2c3",
+      "page": 337,
+      "quote": "3. 分子之间存在着相互作用力。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1c698e45d46e7806",
+      "page": 337,
+      "quote": "估测油酸分子大小时，把油酸分子简化为球形处理，并认为它们紧密排布，建构单分子油膜模型",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:89f353ad16f4eb67",
+      "page": 338,
+      "quote": "气体分子间的空隙很大，把气体分成若干个小立方体，气体分子位于每个小立方体的中心",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:06b6d3213b36cc6c",
+      "page": 336,
+      "quote": "布朗运动虽不是分子的运动, 但反映了液体 (或气体) 分子运动的情况",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6dd2e85ba94ad4e7",
+      "page": 341,
+      "quote": "气体对容器的压强是大量气体分子不断撞击器壁的结果。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:21d8441acc5a91c9",
+      "page": 342,
+      "quote": "温度是分子热运动的平均动能的标志。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f12186d6fc1d4b12",
+      "page": 342,
+      "quote": "分子间存在着相互作用力，具有与分子间相对位置有关的能量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2015992c1296b310",
+      "page": 343,
+      "quote": "类比弹簧处于原长时，分子处于平衡位置，分子间的引力等于斥力，分子势能最小",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3a1687b18acc55d7",
+      "page": 340,
+      "quote": "PM2.5 做布朗运动。空气中悬浮的颗粒物尺寸越小布朗运动越显著",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:661bca5d57d9c5bb",
+      "page": 346,
+      "quote": "热力学系统中的状态参量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:71373b037e2473b7",
+      "page": 346,
+      "quote": "平衡态是对一个系统来说的，它是指一个系统的状态参量不再改变；热平衡是对两个系统的关系描述，它是指两个系统具有相同的温度。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2128d5aa5720dec0",
+      "page": 351,
+      "quote": "气体的三个实验定律是理想气体状态方程的特例。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9c01a987a9a2fc75",
+      "page": 351,
+      "quote": "气体的三个实验定律是理想气体状态方程的特例。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:86f994ae01739977",
+      "page": 351,
+      "quote": "气体的三个实验定律是理想气体状态方程的特例。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0a022de372ccbba6",
+      "page": 347,
+      "quote": "实验结论：一定质量的某种气体，在温度不变时，压强 p 和体积 V 成反比。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d02287640c8a6533",
+      "page": 351,
+      "quote": "理想气体状态方程的分态式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ac28286f128ed5d6",
+      "page": 353,
+      "quote": "一类是热学研究对象（一定质量的理想气体）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:db8ad35838623d2a",
+      "page": 356,
+      "quote": "根据理想气体状态方程知，可将电路接触点 A、B 上移来升高所设定的最高温度。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0c76a1812eefa8b5",
+      "page": 356,
+      "quote": "固体可分为晶体和非晶体",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d135713b8196a13c",
+      "page": 356,
+      "quote": "晶体又可分为单晶体和多晶体",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ab024daed9648198",
+      "page": 356,
+      "quote": "晶体又可分为单晶体和多晶体",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b852ae52fa33e241",
+      "page": 356,
+      "quote": "具有各向异性的物质是晶体，且为单晶体。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f3017f9aaf3cdec7",
+      "page": 356,
+      "quote": "非晶体沿各个方向的物理性质都是一样的，这叫作各向同性。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3e6e91563021e394",
+      "page": 357,
+      "quote": "在各种晶体中，原子（或分子、离子）都是按照一定的规则排列的，具有空间上的周期性。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c5541eb4cadbcfa1",
+      "page": 358,
+      "quote": "液体表面张力形成向上的拉力，这个力使管中液体向上运动。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5096c67c5b289622",
+      "page": 358,
+      "quote": "浸润液体在细管中上升的现象, 以及不浸润液体在细管中下降的现象。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:830fe26513e32027",
+      "page": 358,
+      "quote": "分子取向排列的液晶具有光学各向异性",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2bf2de87e9d7bf78",
+      "page": 351,
+      "quote": "知识拓展 气体克拉伯龙方程  $ pV=nRT $，其中 n 为气体的物质的量，R 为普适气体常量，R=8.31 J/(mol·K",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:856abbbd7e3e7056",
+      "page": 350,
+      "quote": "绝对零度（T=0 K）是低温的极限，只能无限接近，不能达到",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b843465f421040f6",
+      "page": 361,
+      "quote": "绝热过程中， $ \\uwave{\\text{内能的变化量等于外界对系统所做的功}} $。 $ \\Delta U=W $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:49c7cd6dbd51c9da",
+      "page": 361,
+      "quote": "做功和传热都能引起系统内能的改变",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bee57e106a67eee0",
+      "page": 361,
+      "quote": "两种方式是等效的，但本质不同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a329b2d0686a62b0",
+      "page": 366,
+      "quote": "两种表述是等价的，可以从一种表述推出另一种表述",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:048ec927b7a48a7b",
+      "page": 366,
+      "quote": "即热机的效率不可能达到100%",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c267450e6d1a82bf",
+      "page": 367,
+      "quote": "系统总是自发地向无序方向发展",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9a7c34ec5d633139",
+      "page": 366,
+      "quote": "热力学过程方向的实例",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b71b926ad222f6d4",
+      "page": 369,
+      "quote": "黑体虽然不反射电磁波, 却可以向外辐射电磁波, 这样的辐射叫作黑体辐射。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2110d9fc695d689f",
+      "page": 375,
+      "quote": "精确地测定了电子的电荷量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b93c185b5c637b2f",
+      "page": 376,
+      "quote": "氢原子在可见光区的四条谱线的波长满足公式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:31fb153939e333a1",
+      "page": 376,
+      "quote": "式中  $ R_{\\infty} $ 叫里德伯常量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8db2c1cae8276e5f",
+      "page": 377,
+      "quote": "大量的氢原子处于量子数为 n 的激发态，当这些氢原子向低能级跃迁时，辐射光的频率有  $ N=C_{n}^{2}=\\frac{n(n-1)}{2} $ 种。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c2129857a6c5ddb5",
+      "page": 378,
+      "quote": "对光适用的关系也适用于实物粒子, 即  $ \\nu = \\frac{\\varepsilon}{h} $,  $ \\lambda = \\frac{h}{p} $。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:47125a9e33bcfdab",
+      "page": 378,
+      "quote": "电子束的衍射实验证实了实物粒子具有波动性。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:141e949192a21a60",
+      "page": 377,
+      "quote": "在量子力学中，核外电子并没有确定的轨道",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f321542bce875a5a",
+      "page": 382,
+      "quote": "物质发出射线的性质称为放射性。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:df274037ffbdf036",
+      "page": 383,
+      "quote": "质子、中子都是原子核的组成成分, 它们统称为核子",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a0fe7eb123f45259",
+      "page": 383,
+      "quote": "质子、中子都是原子核的组成成分, 它们统称为核子",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:03b1645fafbf6ff9",
+      "page": 383,
+      "quote": "质子、中子都是原子核的组成成分",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8316c878556a7433",
+      "page": 383,
+      "quote": "质子、中子都是原子核的组成成分",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5ef4185b92fa35b1",
+      "page": 383,
+      "quote": "具有相同质子数而中子数不同的原子核组成的元素",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a3a7a632ef2ed0fe",
+      "page": 383,
+      "quote": "放射性元素的原子核有半数发生衰变所需的时间",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:02102fd48d809eec",
+      "page": 384,
+      "quote": "在核反应中，质量数守恒、电荷数守恒。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4d95aaa3ee90c153",
+      "page": 383,
+      "quote": "电荷数守恒、质量数守恒",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:aa33008190d7dc82",
+      "page": 385,
+      "quote": "原子核的结合能与核子数之比，叫作比结合能。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dfc6d282f38f635f",
+      "page": 388,
+      "quote": "由重核裂变产生的中子使核裂变反应一代接一代继续下去的过程。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d3cfdefcd5e4deac",
+      "page": 388,
+      "quote": "人工控制链式反应的装置",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b7a9eb6d26b0cb71",
+      "page": 389,
+      "quote": "因此,核聚变又叫热核反应",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d38359f9259718f6",
+      "page": 390,
+      "quote": "利用磁场来约束参加反应的物质",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c8aff844ea41e257",
+      "page": 390,
+      "quote": "使它们“挤”在一起发生反应",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:447e0dc52beeb2bc",
+      "page": 389,
+      "quote": "参与强相互作用的粒子",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ffe66e7ccbdff758",
+      "page": 390,
+      "quote": "传递各种相互作用的粒子",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8fae343c5b9bdfc9",
+      "page": 390,
+      "quote": "不能只依据质量数守恒、电荷数守恒凭空杜撰出生成物来写核反应方程",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7487a20091ecce39",
+      "page": 336,
+      "quote": "5) 意义: 布朗运动虽不是分子的运动, 但反映了液体 (或气体) 分子运动的情况, 是分子无规则运动的间接证明",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6e6221a619cb1ebe",
+      "page": 351,
+      "quote": "### 2. 理想气体状态方程的两个推论",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ba26e546f4235d5d",
+      "page": 352,
+      "quote": "1. 先假设液柱或活塞不发生移动，两部分气体均做等容变化。\n\n2. 对两部分气体分别应用查理定律的变形式  $ \\Delta p = \\frac{\\Delta T}{T} p $，求出每部分气体压强的变化量  $ \\Delta p $，并加以比较",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e2ea8c63a13e1cf7",
+      "page": 353,
+      "quote": "p_{0}+p_{h}=(75+5) $ cmHg=80 cmHg，体积  $ V_{B2}=l_{B}S_{B} $\n\n对B管内的气体，由玻意耳定律得\n\n $ p_{B1}V_{B1}=p_{B2}V_{B2} $\n\n代入数据解得  $ l_{B}=30 $ cm\n\nB管内水银柱的高度\n\n $ h_{B}=l_{2}-l_{B}=(32-30) $ cm=2 cm",
+      "status": "same_strict",
+      "hits": []
+    }
+  ]
+}

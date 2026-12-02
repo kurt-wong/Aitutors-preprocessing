@@ -1,0 +1,426 @@
+{
+  "subject": "地理",
+  "batch": 3,
+  "request_ids": [
+    "kfch:地理:ec500f29c3312615",
+    "kfch:地理:f76adbfa938c2a71",
+    "kfch:地理:fb54d0e5ecdd91f4",
+    "kfch:地理:fff218ec7b9ea752",
+    "kfch:地理:16dddc8a360a4e4e",
+    "kfch:地理:2135925f06b65e95",
+    "kfch:地理:2639d3a99394ba1a",
+    "kfch:地理:3893fd6a586cc798",
+    "kfch:地理:3f83a468c662ba85",
+    "kfch:地理:555b7cffabc463bf",
+    "kfch:地理:59b856ab0b94b3b4",
+    "kfch:地理:6191a90581d1fb8d",
+    "kfch:地理:627bb953a68e4e59",
+    "kfch:地理:83036b1f0984895b",
+    "kfch:地理:930d78f41dcc268e",
+    "kfch:地理:a6e8f914f9fa402a",
+    "kfch:地理:fd1e9586757d5041",
+    "kfch:地理:06f541dd408c8e74",
+    "kfch:地理:07d9415e1e662601",
+    "kfch:地理:0c897ff15daad5e4",
+    "kfch:地理:142b6ec55057b4d6",
+    "kfch:地理:2bc9bbdb4cdf6169",
+    "kfch:地理:431894e6417862a0",
+    "kfch:地理:43ec694590b37ec5",
+    "kfch:地理:51d0c5c70fc7fe2a",
+    "kfch:地理:51d93a4058181d81",
+    "kfch:地理:5248c2eb81d4e14a",
+    "kfch:地理:6bda90c01f7a221c",
+    "kfch:地理:802b03ea607659eb",
+    "kfch:地理:89a50592bc02aa7c"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:ec500f29c3312615",
+      "canonical_name": "大气的组成",
+      "node_type": "concept",
+      "definition": "低层大气由干洁空气、水汽和固体杂质组成，其中干洁空气主要含氮气、氧气、二氧化碳、臭氧等。",
+      "scope": "描述低层大气的物质构成，研究对象是大气成分，不是大气分层或大气运动。",
+      "aliases": [
+        "大气组成"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:f76adbfa938c2a71",
+      "canonical_name": "大气对太阳辐射的削弱作用",
+      "node_type": "process",
+      "definition": "太阳辐射穿过大气时被吸收、反射和散射，从而使到达地面的太阳辐射减弱。",
+      "scope": "针对太阳辐射进入大气后的削弱环节，不包括地面辐射和大气逆辐射。",
+      "aliases": [
+        "大气削弱作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:fb54d0e5ecdd91f4",
+      "canonical_name": "固体杂质",
+      "node_type": "concept",
+      "definition": "悬浮在大气中的固态微粒，可充当水汽凝结核，是成云致雨的重要条件。",
+      "scope": "属于低层大气组成成分，与干洁空气、水汽并列；不等同于所有大气污染物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:fff218ec7b9ea752",
+      "canonical_name": "大气垂直分层",
+      "node_type": "concept",
+      "definition": "根据温度、密度和运动状况等特征，将大气自下而上划分为对流层、平流层和高层大气。",
+      "scope": "描述大气在垂直方向上的结构差异，不涉及水平分布或具体天气系统。",
+      "aliases": [
+        "大气分层"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:16dddc8a360a4e4e",
+      "canonical_name": "海浪",
+      "node_type": "concept",
+      "definition": "海洋中由风等外力引起的波浪，常见海浪由风力形成，浪高越大能量越大。",
+      "scope": "研究海面波动现象，包括风浪等；海啸和风暴潮可引发灾害性海浪，但与常见风浪成因不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:2135925f06b65e95",
+      "canonical_name": "暖流",
+      "node_type": "concept",
+      "definition": "从水温较高海域流向水温较低海域的洋流。",
+      "scope": "按水温相对高低划分的洋流类型，与寒流相对；不等同于所有向高纬流动的洋流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:2639d3a99394ba1a",
+      "canonical_name": "海水温度",
+      "node_type": "concept",
+      "definition": "表示海水冷热程度的物理量，主要取决于太阳辐射收入与海水蒸发耗热等热量收支。",
+      "scope": "关注海水温度的水平、垂直和季节分布及影响因素，不包括海水盐度和密度。",
+      "aliases": [
+        "海温"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:3893fd6a586cc798",
+      "canonical_name": "水循环的地理意义",
+      "node_type": "concept",
+      "definition": "水循环联系四大圈层、维持全球水量动态平衡、促进水资源更新，并推动物质迁移和能量转换。",
+      "scope": "说明水循环对自然环境与人类活动的作用，不是水循环环节或类型本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:3f83a468c662ba85",
+      "canonical_name": "水循环",
+      "node_type": "concept",
+      "definition": "自然界的水在四大圈层中通过蒸发、蒸腾、水汽输送、降水、下渗和径流等环节连续运动的过程。",
+      "scope": "包括海陆间循环、陆地内循环和海上内循环；也可延伸讨论社会水循环，但核心是自然水循环。",
+      "aliases": [
+        "水文循环"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:555b7cffabc463bf",
+      "canonical_name": "洋流",
+      "node_type": "concept",
+      "definition": "海洋中的海水常年比较稳定地沿一定方向作大规模流动。",
+      "scope": "研究海水大规模定向运动，按水温性质分为暖流和寒流；不等同于潮汐或海浪。",
+      "aliases": [
+        "海流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:59b856ab0b94b3b4",
+      "canonical_name": "海陆间循环",
+      "node_type": "concept",
+      "definition": "发生在海洋与陆地之间，通过蒸发、水汽输送、降水、下渗和径流等环节实现水量交换的水循环类型。",
+      "scope": "是水循环三种类型之一，参与环节最多、与人类关系最密切；不涵盖只在海洋或只在陆地上的循环。",
+      "aliases": [
+        "海陆间水循环"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6191a90581d1fb8d",
+      "canonical_name": "潮汐",
+      "node_type": "concept",
+      "definition": "海水在月球和太阳引力作用下发生的周期性涨落现象。",
+      "scope": "关注海水周期性涨落，白天涨落称潮、夜晚称汐；与波浪、洋流的成因和运动形式不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:627bb953a68e4e59",
+      "canonical_name": "海上内循环",
+      "node_type": "concept",
+      "definition": "发生在海洋范围内，海水蒸发后水汽凝结降水又回到海洋的水循环类型。",
+      "scope": "是水循环三种类型之一，参与水量最大，不涉及陆地岩石圈。",
+      "aliases": [
+        "海上水循环"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:83036b1f0984895b",
+      "canonical_name": "寒流",
+      "node_type": "concept",
+      "definition": "从水温较低海域流向水温较高海域的洋流。",
+      "scope": "按水温相对高低划分的洋流类型，与暖流相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:930d78f41dcc268e",
+      "canonical_name": "海水盐度",
+      "node_type": "concept",
+      "definition": "表示海水中盐类物质多少的物理量，通常用千分比表示，世界大洋平均盐度约为35‰。",
+      "scope": "关注海水盐类含量及其分布规律，受温度、降水与蒸发、径流和洋流等影响；不等同于海水密度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:a6e8f914f9fa402a",
+      "canonical_name": "陆地内循环",
+      "node_type": "concept",
+      "definition": "发生在陆地范围内，陆面蒸发或植物蒸腾的水汽凝结降水又回到陆地的水循环类型。",
+      "scope": "是水循环三种类型之一，参与水量最小，可出现在内流区也可出现在外流区。",
+      "aliases": [
+        "陆地水循环"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:fd1e9586757d5041",
+      "canonical_name": "海水密度",
+      "node_type": "concept",
+      "definition": "单位体积海水的质量，反映海水疏密程度，受温度、盐度和深度等因素影响。",
+      "scope": "关注海水密度分布及其对海水运动的影响，可出现海中断崖；不等同于海水温度或盐度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:06f541dd408c8e74",
+      "canonical_name": "风蚀柱",
+      "node_type": "concept",
+      "definition": "垂直裂隙发育的岩石或土体经风蚀作用后形成的孤立石柱或土柱。",
+      "scope": "属于风蚀地貌，常见于干旱地区；与海蚀柱的成因和发育环境不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:07d9415e1e662601",
+      "canonical_name": "丹霞地貌",
+      "node_type": "concept",
+      "definition": "以陡崖坡为特征的红层地貌，主要由流水侵蚀和重力崩塌作用形成。",
+      "scope": "属于流水侵蚀和重力地貌组合，以红色岩层和陡崖坡为识别特征；不等同于所有红层地貌。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:0c897ff15daad5e4",
+      "canonical_name": "地貌与交通",
+      "node_type": "concept",
+      "definition": "地貌条件对交通运输方式选择、线路布局和线路延伸方向产生影响，交通建设也需适应地貌。",
+      "scope": "讨论地貌与交通线路的关系，重点在山岳等地貌对公路铁路选线和坡度的制约。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:142b6ec55057b4d6",
+      "canonical_name": "河曲",
+      "node_type": "concept",
+      "definition": "地势平缓地区河流侧蚀作用增强，使河道呈S形弯曲的河段地貌。",
+      "scope": "属于河流地貌，关注河道弯曲形态；与V形谷的下蚀成因不同。",
+      "aliases": [
+        "曲流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2bc9bbdb4cdf6169",
+      "canonical_name": "地貌观察",
+      "node_type": "concept",
+      "definition": "选择视野广阔处，按从宏观到微观、从面到点的顺序观察地貌形态、规模、高度、坡度和坡向等。",
+      "scope": "属于地貌研究方法，强调观察顺序和辅助工具；不涉及具体地貌成因分类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:431894e6417862a0",
+      "canonical_name": "冰斗",
+      "node_type": "concept",
+      "definition": "山岳冰川上源集聚冰雪的围椅状凹地，三面岩壁陡峭、底部较平缓。",
+      "scope": "属于冰川侵蚀地貌，常与角峰、刃脊等共生；不等同于一般的山坡凹地。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:43ec694590b37ec5",
+      "canonical_name": "风沙地貌",
+      "node_type": "concept",
+      "definition": "干旱地区以风力作用为主形成的各种地貌的统称。",
+      "scope": "包括风蚀地貌和风积地貌，主要分布于我国西北等干旱半干旱地区；不等同于所有风力现象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:51d0c5c70fc7fe2a",
+      "canonical_name": "喀斯特地貌",
+      "node_type": "concept",
+      "definition": "可溶性岩石在流水溶蚀及伴随的机械侵蚀作用下，在地表和地下形成形态各异的地貌统称。",
+      "scope": "发育取决于岩石可溶性、透水性和水的溶蚀力、流动性；不等同于所有流水侵蚀地貌。",
+      "aliases": [
+        "岩溶地貌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:51d93a4058181d81",
+      "canonical_name": "雅丹地貌",
+      "node_type": "concept",
+      "definition": "干旱地区由不规则的沟槽和垄脊相间构成、垄脊走向与主风向一致的风力侵蚀地貌。",
+      "scope": "属于风蚀地貌，沟槽内常有沙子堆积；与丹霞地貌的岩性和成因不同。",
+      "aliases": [
+        "雅丹"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:5248c2eb81d4e14a",
+      "canonical_name": "坡度",
+      "node_type": "concept",
+      "definition": "地表倾斜程度，常用坡度角或垂直距离与水平距离的比值表示。",
+      "scope": "是划分坡和评价耕作、交通等人类活动条件的重要指标；不等同于坡向。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6bda90c01f7a221c",
+      "canonical_name": "角峰",
+      "node_type": "concept",
+      "definition": "金字塔形的尖峰，周围有冰斗发育，孤立而尖锐。",
+      "scope": "属于冰川侵蚀地貌，常由多个冰斗侵蚀山体残留形成；与风蚀柱形态和成因不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:802b03ea607659eb",
+      "canonical_name": "V形谷",
+      "node_type": "concept",
+      "definition": "山区河流下蚀作用形成的河谷，深度大、岸壁较陡、谷底狭窄，横剖面呈V字形。",
+      "scope": "属于河流侵蚀地貌，主要见于河流上游；与河曲的侧蚀成因不同。",
+      "aliases": [
+        "V形河谷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:89a50592bc02aa7c",
+      "canonical_name": "海蚀柱",
+      "node_type": "concept",
+      "definition": "海蚀拱桥继续扩大导致拱顶塌落后，残留的柱状岩石或孤峰。",
+      "scope": "属于海蚀地貌，发育在海岸带；与风蚀柱的成因和分布环境不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

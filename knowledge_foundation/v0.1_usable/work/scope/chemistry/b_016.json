@@ -1,0 +1,437 @@
+{
+  "subject": "化学",
+  "batch": 16,
+  "request_ids": [
+    "kfch2:化学:11c6c6fd8074300c",
+    "kfch2:化学:123473da4b72afe4",
+    "kfch2:化学:1a9cef99c8435717",
+    "kfch2:化学:271567f13e7b111f",
+    "kfch2:化学:2aeb0cf66bedab49",
+    "kfch2:化学:2c43a79c7ec6650b",
+    "kfch2:化学:33fb564bc4296cb2",
+    "kfch2:化学:353712bcec086052",
+    "kfch2:化学:35e98df4b1af4c86",
+    "kfch2:化学:3a4596a364a17f77",
+    "kfch2:化学:3f69aa4358fb9284",
+    "kfch2:化学:41d6788be5356baa",
+    "kfch2:化学:4a83e897958fc014",
+    "kfch2:化学:4d2532fd1b5cfe66",
+    "kfch2:化学:5139b1e964e4db92",
+    "kfch2:化学:541c9679ce13dda5",
+    "kfch2:化学:55991c76876ab040",
+    "kfch2:化学:5822b8c52b52fd20",
+    "kfch2:化学:5e1b356599f459de",
+    "kfch2:化学:64481fbb2335bc72",
+    "kfch2:化学:6a457580561054e8",
+    "kfch2:化学:6ea1fb5b1afdecd4",
+    "kfch2:化学:6f3db6358b48c0cd",
+    "kfch2:化学:715f6c47571a6f99",
+    "kfch2:化学:734e67c40891c4d1",
+    "kfch2:化学:75eeca45b896cc6e",
+    "kfch2:化学:7646151af36da476",
+    "kfch2:化学:779a65239483a0dc",
+    "kfch2:化学:7a018fdc78561bc1",
+    "kfch2:化学:7af373cf6e16705c"
+  ],
+  "items": [
+    {
+      "id": "kfch2:化学:11c6c6fd8074300c",
+      "canonical_name": "配合物",
+      "node_type": "concept",
+      "definition": "配合物是由中心原子或离子与配体通过配位键结合形成的具有一定组成和结构的化合物。",
+      "scope": "研究对象为含配位键的配位化合物，通常包括内界和外界；与普通离子化合物的区别在于存在配位键。",
+      "aliases": [
+        "配位化合物",
+        "络合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:123473da4b72afe4",
+      "canonical_name": "分子晶体",
+      "node_type": "concept",
+      "definition": "分子晶体是构成粒子为分子、相邻分子间主要靠分子间作用力结合的晶体。",
+      "scope": "适用于只含分子或可视为分子的晶体，其性质主要由分子间作用力决定；与共价晶体的区别在于不存在连续的共价键网络。",
+      "aliases": [
+        "分子型晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:1a9cef99c8435717",
+      "canonical_name": "中心原子",
+      "node_type": "concept",
+      "definition": "中心原子是配合物中提供空轨道以接受配体孤电子对的原子或离子。",
+      "scope": "在配位单元中与配体形成配位键，常为过渡金属离子或原子；与配体相对。",
+      "aliases": [
+        "中心离子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:271567f13e7b111f",
+      "canonical_name": "金属晶体的常见堆积方式",
+      "node_type": "model",
+      "definition": "金属晶体的常见堆积方式是指金属晶体中金属原子或离子在空间排列的几种典型周期重复方式，包括面心立方最密堆积、体心立方堆积、六方最密堆积和简单立方堆积。",
+      "scope": "用于描述金属晶体及部分合金中粒子的堆积与配位数；不同堆积方式对应不同配位数和空间利用率。",
+      "aliases": [
+        "金属原子堆积方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "该对象实际包含面心立方最密堆积、体心立方堆积、六方最密堆积和简单立方堆积等多个并列模型。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:2aeb0cf66bedab49",
+      "canonical_name": "分子密堆积",
+      "node_type": "model",
+      "definition": "分子密堆积是分子晶体中分子间仅靠范德华力时，分子按最紧密方式排列的结构模型，每个分子周围常有12个紧邻分子。",
+      "scope": "适用于分子间作用力无方向性和饱和性、分子形状接近球形的分子晶体；与含氢键或分子形状显著影响排列的晶体不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:2c43a79c7ec6650b",
+      "canonical_name": "晶胞参数关系",
+      "node_type": "formula",
+      "definition": "晶胞参数关系是指立方晶胞中棱长a、密度ρ、阿伏加德罗常数N_A、晶胞中基本粒子物质的量n和摩尔质量M之间满足a^3×ρ×N_A=n×M的关系。",
+      "scope": "用于立方晶胞的密度、棱长、粒子数或摩尔质量互算，前提是晶胞中粒子数n和密度ρ对应同一晶胞。",
+      "aliases": [
+        "晶胞密度公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:33fb564bc4296cb2",
+      "canonical_name": "各向异性",
+      "node_type": "property",
+      "definition": "各向异性是晶体在某些物理性质上随方向不同而表现出差异的性质。",
+      "scope": "常用于鉴别晶体与非晶体，主要涉及强度、光学性质、导电性、导热性等；非晶体通常表现各向同性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:353712bcec086052",
+      "canonical_name": "体心立方晶胞",
+      "node_type": "model",
+      "definition": "体心立方晶胞是除8个顶角各有一个粒子外、平行六面体体心还有一个粒子的晶胞模型。",
+      "scope": "用于描述体心立方堆积，晶胞中粒子数按均摊法为2，配位数为8；与面心立方、简单立方晶胞相区别。",
+      "aliases": [
+        "体心立方晶胞模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:35e98df4b1af4c86",
+      "canonical_name": "血红蛋白载氧与配位键",
+      "node_type": "application",
+      "definition": "血红蛋白载氧与配位键是指血红蛋白中的Fe2+通过配位键与卟啉环氮及蛋白质咪唑环氮相连，并可逆地以配位键结合O2或CO的现象。",
+      "scope": "说明配位键在生物载氧过程中的应用；CO与Fe2+配位能力较强，可竞争性占据O2结合位点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:3a4596a364a17f77",
+      "canonical_name": "碳化硅",
+      "node_type": "concept",
+      "definition": "碳化硅是化学式为SiC的共价晶体，由碳原子和硅原子以共价键形成空间网状结构。",
+      "scope": "具有硬度大、耐热、耐氧化和耐腐蚀等性质，属于共价晶体；与分子晶体或金属晶体在构成粒子和作用力上不同。",
+      "aliases": [
+        "金刚砂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:3f69aa4358fb9284",
+      "canonical_name": "CaF2晶体结构",
+      "node_type": "model",
+      "definition": "CaF2晶体结构是氟化钙晶体的晶胞结构模型，其中每个Ca2+周围紧邻8个F-，每个F-周围紧邻4个Ca2+，每个晶胞含4个Ca2+和8个F-。",
+      "scope": "用于说明离子晶体的配位数、离子数目均摊及化学式与晶胞组成的关系；属AB2型离子晶体结构。",
+      "aliases": [
+        "氟化钙晶体结构",
+        "CaF2晶胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:41d6788be5356baa",
+      "canonical_name": "晶体与非晶体的鉴别",
+      "node_type": "method",
+      "definition": "晶体与非晶体的鉴别是指依据有无固定熔点或各向异性等现象判断固体是否为晶体的方法，最可靠的方法是X射线衍射实验。",
+      "scope": "适用于区分晶体和非晶体；固定熔点、各向异性为间接判据，X射线衍射可提供周期性结构证据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:4a83e897958fc014",
+      "canonical_name": "混合型晶体",
+      "node_type": "concept",
+      "definition": "混合型晶体是同时存在若干种不同作用力和键型的晶体，如石墨中兼有共价键、金属键和范德华力。",
+      "scope": "用于说明不能简单归入离子晶体、共价晶体、分子晶体或金属晶体的晶体；其性质由多种作用力共同决定。",
+      "aliases": [
+        "混合晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:4d2532fd1b5cfe66",
+      "canonical_name": "离子晶体判断方法",
+      "node_type": "method",
+      "definition": "离子晶体判断方法是指依据物质分类、元素电负性差以及熔点、硬度、导电性等性质判断晶体是否由离子键形成的离子晶体的方法。",
+      "scope": "适用于常见离子化合物与共价化合物的区分；电负性差和性质仅为辅助判据，结构证据更可靠。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:5139b1e964e4db92",
+      "canonical_name": "配体",
+      "node_type": "concept",
+      "definition": "配体是配合物中提供孤电子对并与中心原子或离子形成配位键的分子或阴离子。",
+      "scope": "在配位单元中与中心原子相对；可以是单齿或多齿配体，如NH3、H2O、Cl-等。",
+      "aliases": [
+        "配位体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:541c9679ce13dda5",
+      "canonical_name": "晶胞",
+      "node_type": "concept",
+      "definition": "晶胞是描述晶体结构的基本重复单元，常规晶胞为平行六面体，整块晶体可看作晶胞无隙并置而成。",
+      "scope": "用于通过均摊法计算晶胞中粒子数目和研究晶体结构；晶胞选取需能反映晶体的周期性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:化学:55991c76876ab040",
+      "canonical_name": "金属晶体",
+      "node_type": "concept",
+      "definition": "金属晶体是通过金属键形成的晶体，其构成粒子可看作金属阳离子和自由电子。",
+      "scope": "可用电子气理论解释导电、导热和延展性；与离子晶体、共价晶体、分子晶体在构成粒子和作用力上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:化学:5822b8c52b52fd20",
+      "canonical_name": "干冰",
+      "node_type": "concept",
+      "definition": "干冰是固态CO2，属于分子晶体，分子间只有范德华力并采取密堆积，晶胞中含4个CO2分子。",
+      "scope": "用于说明分子晶体的密堆积和晶胞均摊；每个CO2分子周围等距离紧邻的CO2分子数为12。",
+      "aliases": [
+        "固态二氧化碳",
+        "二氧化碳晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:5e1b356599f459de",
+      "canonical_name": "分子晶体判断方法",
+      "node_type": "method",
+      "definition": "分子晶体判断方法是指依据物质类别、构成粒子及作用力、熔沸点和导电性等性质判断晶体是否为分子晶体的方法。",
+      "scope": "常见非金属单质、非金属氢化物、非金属氧化物、酸和多数有机物晶体多为分子晶体；需与共价晶体等区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:64481fbb2335bc72",
+      "canonical_name": "等离子体",
+      "node_type": "concept",
+      "definition": "等离子体是由电子、阳离子和电中性粒子组成、整体上呈电中性的物质聚集体。",
+      "scope": "是物质存在的一种状态，常含自由电子和离子，具有导电性等特征；与普通气体在组成和性质上不同。",
+      "aliases": [
+        "等离子态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:6a457580561054e8",
+      "canonical_name": "影响离子晶体晶胞结构的因素",
+      "node_type": "principle",
+      "definition": "影响离子晶体晶胞结构的因素是指几何因素、电荷因素和键性因素等对离子晶体的晶胞类型及配位数产生影响。",
+      "scope": "几何因素主要涉及离子半径比，电荷因素涉及离子电荷，键性因素涉及离子键的共价成分；用于解释不同离子晶体的配位数差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:6ea1fb5b1afdecd4",
+      "canonical_name": "天然气水合物",
+      "node_type": "concept",
+      "definition": "天然气水合物是天然气与水在高压低温条件下形成的类冰状结晶物质，俗称可燃冰，化学式可表示为CH4·nH2O。",
+      "scope": "属于分子晶体或笼形包合物类物质；其形成需要高压低温条件，与普通冰和天然气不同。",
+      "aliases": [
+        "可燃冰"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:6f3db6358b48c0cd",
+      "canonical_name": "塑晶态",
+      "node_type": "concept",
+      "definition": "塑晶态是具有塑性的固态晶体状态，介于晶态与非晶态之间。",
+      "scope": "其分子可保持一定有序性而部分取向无序，因而表现出塑性；与普通晶体和液晶不同。",
+      "aliases": [
+        "塑性晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:715f6c47571a6f99",
+      "canonical_name": "晶体类型判断方法",
+      "node_type": "method",
+      "definition": "晶体类型判断方法是指依据构成粒子与作用力、物质分类、熔点、导电性、硬度和机械性能等判断晶体属于离子晶体、共价晶体、分子晶体或金属晶体的方法。",
+      "scope": "适用于常见晶体的归类；需综合多种性质，不能仅凭单一性质判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:734e67c40891c4d1",
+      "canonical_name": "正三棱柱晶体结构",
+      "node_type": "model",
+      "definition": "正三棱柱晶体结构是以正三棱柱为晶胞的模型，用于按顶角、面上、侧棱、底面棱和内部位置对粒子进行均摊计算。",
+      "scope": "适用于具有正三棱柱晶胞的晶体结构分析；各位置均摊比例分别为顶角十二分之一、面上二分之一、侧棱六分之一、上下底面棱四分之一、内部一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:化学:75eeca45b896cc6e",
+      "canonical_name": "液晶",
+      "node_type": "concept",
+      "definition": "液晶是介于液态和晶态之间的物质状态，既具有液体的流动性，又具有晶体的某些各向异性。",
+      "scope": "常见于棒状或盘状分子体系；与塑晶态、普通液体和普通晶体在有序性和流动性上不同。",
+      "aliases": [
+        "液晶态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:7646151af36da476",
+      "canonical_name": "配位键",
+      "node_type": "concept",
+      "definition": "配位键是成键原子一方提供孤电子对、另一方提供空轨道而形成的电子对给予—接受键。",
+      "scope": "广泛存在于配合物、水合离子和生物分子中；与普通共价键的区别在于成键电子对来源单一。",
+      "aliases": [
+        "配位共价键"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:化学:779a65239483a0dc",
+      "canonical_name": "过渡晶体",
+      "node_type": "concept",
+      "definition": "过渡晶体是介于典型晶体之间的晶体，其化学键常介于离子键、共价键等典型键型之间。",
+      "scope": "用于描述离子键与共价键之间连续过渡的晶体，如Na2O、MgO、Al2O3、SiO2中离子键成分逐渐减小；不同于混合型晶体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:7a018fdc78561bc1",
+      "canonical_name": "共价晶体熔沸点比较规律",
+      "node_type": "law",
+      "definition": "共价晶体熔沸点比较规律是指共价晶体的熔沸点主要取决于共价键的键长和键能，键长越短、键能越大，熔沸点通常越高。",
+      "scope": "适用于结构相似的共价晶体比较；原子半径越小，键长越短，键能越大，熔沸点越高。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:7af373cf6e16705c",
+      "canonical_name": "离子晶体",
+      "node_type": "concept",
+      "definition": "离子晶体是由阳离子和阴离子通过离子键相互作用形成的晶体。",
+      "scope": "一般硬度较大、难压缩、熔沸点较高，固态不导电，熔融状态或水溶液能导电；与分子晶体、共价晶体等相区别。",
+      "aliases": [
+        "离子型晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

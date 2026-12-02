@@ -1,0 +1,445 @@
+{
+  "subject": "化学",
+  "batch": 5,
+  "request_ids": [
+    "kfch:化学:abe230be6dc73d9e",
+    "kfch:化学:b6fe09dc0e22f851",
+    "kfch:化学:b74c0bd0efe3d51a",
+    "kfch:化学:b95460a0cba2f7dd",
+    "kfch:化学:be28460f60994863",
+    "kfch:化学:bee2dc182390250b",
+    "kfch:化学:beebab25b18c9d11",
+    "kfch:化学:bf50265a93fdb36b",
+    "kfch:化学:c70738b0c02b31c4",
+    "kfch:化学:cdb61f31b0282d00",
+    "kfch:化学:d0643374ed6eb468",
+    "kfch:化学:d763a86560888673",
+    "kfch:化学:d8324c1fc0b1e6a9",
+    "kfch:化学:de9de135cf32062d",
+    "kfch:化学:dea5c2c93d861f1e",
+    "kfch:化学:e0e6b292107cca57",
+    "kfch:化学:e1ffe2a0da3e8a49",
+    "kfch:化学:e29a071226249b37",
+    "kfch:化学:e3692e3109b74c07",
+    "kfch:化学:e60d19b4e4564d57",
+    "kfch:化学:e685f9ddcb9833cc",
+    "kfch:化学:e8cf9cbc710d7461",
+    "kfch:化学:ef17ca3ef7b39e31",
+    "kfch:化学:ef6d9bae2090aa08",
+    "kfch:化学:f688ce75538c499e",
+    "kfch:化学:fad61412f62e4772",
+    "kfch:化学:fc70e6850f58f623",
+    "kfch:化学:ff669640825c4318",
+    "kfch:化学:005f7c46751b23b9",
+    "kfch:化学:08c6f8f02b4b56fa"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:abe230be6dc73d9e",
+      "canonical_name": "金属元素与非金属元素的分区",
+      "node_type": "concept",
+      "definition": "元素周期表中按金属性和非金属性划分的区域，金属元素主要位于左侧和中部，非金属元素主要位于右上方，分界线附近元素性质介于两者之间。",
+      "scope": "适用于主族元素尤其短周期元素性质的递变和半导体材料判断，分界线附近并非严格界线。",
+      "aliases": [
+        "金属与非金属分界线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:b6fe09dc0e22f851",
+      "canonical_name": "原子结构",
+      "node_type": "concept",
+      "definition": "原子由原子核和核外电子构成，原子核由质子和中子构成；原子中一定含质子，可能不含中子。",
+      "scope": "用于说明原子的组成、质子数和中子数关系，讨论核素和同位素时以具体原子为准。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b74c0bd0efe3d51a",
+      "canonical_name": "Si、P、S、Cl非金属性的递变规律",
+      "node_type": "principle",
+      "definition": "同周期元素Si、P、S、Cl随核电荷数增大，单质与氢气反应由难到易，最高价氧化物对应水化物酸性逐渐增强，非金属性依次增强。",
+      "scope": "适用于第三周期主族元素非金属性强弱的比较，判断依据包括与氢气反应难易和最高价含氧酸酸性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b95460a0cba2f7dd",
+      "canonical_name": "主族",
+      "node_type": "concept",
+      "definition": "元素周期表中由短周期和长周期元素共同构成的族，用A表示，主族序数等于最外层电子数。",
+      "scope": "用于主族元素位置、结构与性质推断；不包括副族、第Ⅷ族和0族。",
+      "aliases": [
+        "A族"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:be28460f60994863",
+      "canonical_name": "元素推断的题眼",
+      "node_type": "method",
+      "definition": "元素推断题中能直接锁定元素身份或位置的关键特征信息，包括单质和化合物特性、原子结构特征及周期表位置关系。",
+      "scope": "适用于短周期元素推断题，需结合多个题眼交叉验证，不能仅凭单一特征下结论。",
+      "aliases": [
+        "元素推断突破口"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:化学:bee2dc182390250b",
+      "canonical_name": "原子半径的周期性变化",
+      "node_type": "principle",
+      "definition": "随原子序数递增，元素原子半径呈周期性变化；同周期主族元素从左到右原子半径逐渐减小。",
+      "scope": "比较主族元素原子半径时使用，稀有气体原子半径测定依据不同，通常不与相邻非金属元素直接比较。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:beebab25b18c9d11",
+      "canonical_name": "周期",
+      "node_type": "concept",
+      "definition": "元素周期表中的横行，每个横行各为一个周期，共7个周期。",
+      "scope": "用于描述元素在周期表中的周期位置，周期序数等于该周期主族元素原子的电子层数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:bf50265a93fdb36b",
+      "canonical_name": "氢氧化铝",
+      "node_type": "concept",
+      "definition": "化学式为Al(OH)3的白色难溶氢氧化物，具有两性，既能与强酸反应，也能与强碱反应。",
+      "scope": "讨论铝盐与碱反应、铝的化合物的两性及金属性比较时使用；与弱碱如氨水通常不发生溶解反应。",
+      "aliases": [
+        "Al(OH)3"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c70738b0c02b31c4",
+      "canonical_name": "卤素单质",
+      "node_type": "concept",
+      "definition": "卤族元素形成的单质，包括F2、Cl2、Br2、I2等，物理性质递变，化学性质相似且从上到下反应活性减弱。",
+      "scope": "用于比较卤素单质的颜色、状态、氧化性及与氢气反应等递变规律，不等同于卤族元素本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:cdb61f31b0282d00",
+      "canonical_name": "钠、镁、铝最高价氧化物对应水化物的碱性",
+      "node_type": "concept",
+      "definition": "Na、Mg、Al的最高价氧化物对应水化物分别为NaOH、Mg(OH)2、Al(OH)3，碱性依次减弱，其中Al(OH)3为两性氢氧化物。",
+      "scope": "作为比较Na、Mg、Al金属性强弱的依据，适用于同周期主族元素金属性递变判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d0643374ed6eb468",
+      "canonical_name": "元素周期表",
+      "node_type": "concept",
+      "definition": "按原子序数递增排列元素、反映元素性质周期性变化和元素间联系的表格。",
+      "scope": "用于元素位置、结构和性质推断；其结构包括7个周期、18个纵列和16个族。",
+      "aliases": [
+        "周期表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:d763a86560888673",
+      "canonical_name": "元素周期律",
+      "node_type": "principle",
+      "definition": "元素的性质随原子序数递增呈周期性变化的规律，主要表现在原子半径、化合价、金属性和非金属性等方面。",
+      "scope": "用于同周期和同主族元素性质递变分析，讨论对象主要是主族元素，不简单套用于所有过渡元素。",
+      "aliases": [
+        "周期律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d8324c1fc0b1e6a9",
+      "canonical_name": "碳-14断代法",
+      "node_type": "method",
+      "definition": "利用生物遗体中碳-14不断衰变、其与碳-12比值随时间降低来推算生物死亡年代的方法。",
+      "scope": "适用于含碳生物遗存的年代测定，测定范围有限，不能用于无机物或无碳样品。",
+      "aliases": [
+        "放射性碳定年法",
+        "碳十四断代法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:de9de135cf32062d",
+      "canonical_name": "同位素",
+      "node_type": "concept",
+      "definition": "质子数相同而中子数不同的同一元素的不同原子互称同位素。",
+      "scope": "用于描述同一元素的不同核素，同位素化学性质几乎相同而物理性质略有差异；同位素是原子间的相互关系，不是单质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:dea5c2c93d861f1e",
+      "canonical_name": "电子式书写规范",
+      "node_type": "method",
+      "definition": "用元素符号周围的小点或叉表示最外层电子，并按规定书写原子、离子和共价分子电子式的规则。",
+      "scope": "适用于中学常见原子、简单离子、共价分子和离子化合物的电子式表示，不用于表示内层电子。",
+      "aliases": [
+        "电子式书写规则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:e0e6b292107cca57",
+      "canonical_name": "非极性共价键",
+      "node_type": "concept",
+      "definition": "同种元素原子形成共价键时，共用电子对不偏向任一原子而形成的共价键。",
+      "scope": "常见于非金属单质如O2、N2、Cl2中，也可见于某些同种原子组成的结构单元；与极性共价键相对。",
+      "aliases": [
+        "非极性键"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e1ffe2a0da3e8a49",
+      "canonical_name": "电子式",
+      "node_type": "concept",
+      "definition": "在元素符号周围用点或叉表示原子最外层电子的式子，用于表示原子、离子或分子中的价电子和成键情况。",
+      "scope": "中学化学中用于表示简单粒子及化学键，不能完整表示空间结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e29a071226249b37",
+      "canonical_name": "核外电子排布的周期性变化",
+      "node_type": "principle",
+      "definition": "随原子序数递增，元素原子核外电子层数和最外层电子数呈周期性重复变化的现象。",
+      "scope": "以1至18号元素等短周期元素为例说明，是元素周期律的结构基础之一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:e3692e3109b74c07",
+      "canonical_name": "AlCl3的结构与性质",
+      "node_type": "concept",
+      "definition": "AlCl3是熔沸点较低、易升华、熔融态不导电的共价化合物，其蒸气或熔融态常以二聚分子Al2Cl6存在。",
+      "scope": "用于说明氯化铝的共价化合物特征及配位键、分子晶体判断；涉及二聚结构和缺电子结构。",
+      "aliases": [
+        "氯化铝的结构与性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:e60d19b4e4564d57",
+      "canonical_name": "中子数",
+      "node_type": "concept",
+      "definition": "原子核内中子的数目，数值上等于质量数减去质子数。",
+      "scope": "用于核素组成、同位素和中子数计算；对具体核素而言由质量数和质子数确定。",
+      "aliases": [
+        "中子个数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:e685f9ddcb9833cc",
+      "canonical_name": "极性共价键",
+      "node_type": "concept",
+      "definition": "不同元素原子形成共价键时，共用电子对偏向吸引电子能力较强的原子而形成的共价键。",
+      "scope": "常见于HCl、H2O、NH3等化合物中；与同种原子形成的非极性共价键相对。",
+      "aliases": [
+        "极性键"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e8cf9cbc710d7461",
+      "canonical_name": "核聚变能",
+      "node_type": "concept",
+      "definition": "轻原子核融合成较重原子核的核聚变反应所释放的能量。",
+      "scope": "讨论核能来源和能源问题时使用，与核裂变能不同，其单位质量释放能量通常更大。",
+      "aliases": [
+        "聚变能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:ef17ca3ef7b39e31",
+      "canonical_name": "元素化合价的周期性变化",
+      "node_type": "principle",
+      "definition": "随原子序数递增，主族元素的主要化合价呈周期性变化，最高正价与最外层电子数相关。",
+      "scope": "适用于主族元素化合价规律判断，短周期非金属元素最高正价与最低负价绝对值之和常为8，氢、氧、氟例外。",
+      "aliases": [
+        "化合价的周期性变化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:ef6d9bae2090aa08",
+      "canonical_name": "离子化合物与共价化合物的判断方法",
+      "node_type": "method",
+      "definition": "根据化合物中化学键类型、熔融状态下是否导电以及组成粒子等判断其属于离子化合物还是共价化合物的方法。",
+      "scope": "适用于中学常见化合物的类别判断；含离子键的化合物一定是离子化合物，只含共价键的化合物是共价化合物。",
+      "aliases": [
+        "离子化合物和共价化合物的判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:f688ce75538c499e",
+      "canonical_name": "元素位—构—性关系",
+      "node_type": "method",
+      "definition": "元素在周期表中的位置、原子结构及元素性质之间可相互推断的关系。",
+      "scope": "用于元素推断及性质比较，核心对应包括电子层数等于周期序数、最外层电子数等于主族序数等。",
+      "aliases": [
+        "位构性关系",
+        "位置结构性质关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:fad61412f62e4772",
+      "canonical_name": "原子序数",
+      "node_type": "concept",
+      "definition": "按元素在周期表中的顺序给元素编号所得的数值，等于核电荷数、质子数和核外电子数。",
+      "scope": "用于元素周期表定位和原子组成计算，适用于中性原子；离子中核外电子数不等于原子序数。",
+      "aliases": [
+        "Z"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:fc70e6850f58f623",
+      "canonical_name": "元素金属性",
+      "node_type": "property",
+      "definition": "元素原子失电子能力的强弱，是元素的重要性质。",
+      "scope": "可通过单质与水或酸反应剧烈程度、最高价氧化物对应水化物碱性及单质还原性等判断，比较对象通常为同周期或同主族元素。",
+      "aliases": [
+        "金属性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:ff669640825c4318",
+      "canonical_name": "卤族元素",
+      "node_type": "concept",
+      "definition": "元素周期表第ⅦA族元素，包括F、Cl、Br、I等，最外层都有7个电子。",
+      "scope": "用于同主族元素性质递变分析；卤族元素不等同于卤素单质，后者指其形成的单质。",
+      "aliases": [
+        "第ⅦA族元素",
+        "卤素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:005f7c46751b23b9",
+      "canonical_name": "硅酸钠",
+      "node_type": "concept",
+      "definition": "化学式为Na2SiO3的硅酸盐，其水溶液俗称水玻璃，显碱性。",
+      "scope": "用于说明硅酸盐性质及试剂保存，其溶液能与酸或二氧化碳反应生成硅酸，盛放时试剂瓶不能配磨口玻璃塞。",
+      "aliases": [
+        "Na2SiO3"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:08c6f8f02b4b56fa",
+      "canonical_name": "氨气实验室制法",
+      "node_type": "concept",
+      "definition": "实验室中通过加热氯化铵和氢氧化钙固体混合物制取氨气，并用向下排空气法收集、碱石灰干燥的方法。",
+      "scope": "适用于中学实验室制备干燥氨气；需注意尾气吸收和防倒吸，不能直接用氯化铵单独加热制取。",
+      "aliases": [
+        "氨气的实验室制法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

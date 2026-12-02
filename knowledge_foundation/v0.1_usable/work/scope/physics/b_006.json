@@ -1,0 +1,443 @@
+{
+  "subject": "物理",
+  "batch": 6,
+  "request_ids": [
+    "kfch2:物理:170a7d7048c44e91",
+    "kfch2:物理:245203b6842121b1",
+    "kfch2:物理:28b9da6995edba7e",
+    "kfch2:物理:32aa9952fb16051c",
+    "kfch2:物理:386f43fdf72f1462",
+    "kfch2:物理:3c10777ccee127e4",
+    "kfch2:物理:3f7dc30b78aa1206",
+    "kfch2:物理:41a7686610d43b2c",
+    "kfch2:物理:44fe3c1ece45434f",
+    "kfch2:物理:46781ce847d18ac4",
+    "kfch2:物理:4c601f7f38708226",
+    "kfch2:物理:534dab1bdebcf5dc",
+    "kfch2:物理:5a11a3c361fec08f",
+    "kfch2:物理:5e7b9877cf38fa23",
+    "kfch2:物理:5f3307fa4f572f7a",
+    "kfch2:物理:5f676a1b050a7f53",
+    "kfch2:物理:611c9c97ece90eab",
+    "kfch2:物理:664c7bb820af795f",
+    "kfch2:物理:6c051ea35b701eb6",
+    "kfch2:物理:7293a265a7787e7b",
+    "kfch2:物理:85af9ada312f8a47",
+    "kfch2:物理:8a813b40792cc1a2",
+    "kfch2:物理:8c1e4575448dcb74",
+    "kfch2:物理:8fa3072a981a8909",
+    "kfch2:物理:969cdef34cad199e",
+    "kfch2:物理:a068cd173090a873",
+    "kfch2:物理:a671b4ed6b893e69",
+    "kfch2:物理:abff5e39e28a2bb8",
+    "kfch2:物理:b21a5050b0cd2eb4",
+    "kfch2:物理:b3e4e07c72411dbe"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:170a7d7048c44e91",
+      "canonical_name": "探究向心力大小的表达式",
+      "node_type": "experiment",
+      "definition": "用向心力演示仪等装置，通过控制变量法分别改变质量、角速度和半径，测量或比较向心力，从而归纳向心力大小与质量、角速度、半径的关系。",
+      "scope": "适用于匀速圆周运动条件下探究向心力大小的决定因素；需保持其他变量不变，分别研究每一对关系。",
+      "aliases": [
+        "探究向心力与质量、角速度、半径的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:245203b6842121b1",
+      "canonical_name": "悬挂椅模型",
+      "node_type": "model",
+      "definition": "悬挂椅模型指圆形架边缘的座椅随架绕竖直轴匀速转动时，把椅和人视为质点，在倾斜平面内建立坐标分析受力和圆周运动的问题模型。",
+      "scope": "适用于椅子随圆形架做匀速圆周运动的情形；需考虑悬绳方向、转动半径和最低点夹角β等几何条件。",
+      "aliases": [
+        "旋转飞椅模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:28b9da6995edba7e",
+      "canonical_name": "周期",
+      "node_type": "concept",
+      "definition": "周期是做周期性运动的物体完成一次完整变化所需的时间；在匀速圆周运动中为运动一周所用时间，符号为T，是标量。",
+      "scope": "适用于匀速圆周运动和简谐运动等周期性过程；与频率互为倒数，区别于某段时间内转过的圈数。",
+      "aliases": [
+        "T"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:32aa9952fb16051c",
+      "canonical_name": "同轴转动",
+      "node_type": "model",
+      "definition": "同轴转动指两个或两个以上物体绕同一转轴转动，各点具有相同的角速度和周期。",
+      "scope": "适用于固定轴转动且各点随轴同步转动的情形；各点线速度随半径不同而不同。",
+      "aliases": [
+        "共轴转动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:386f43fdf72f1462",
+      "canonical_name": "传动问题处理思路",
+      "node_type": "method",
+      "definition": "处理传动问题的思路是先明确是皮带、齿轮还是同轴等传动方式，再判断接触点或同轴点中哪些物理量相同，最后利用v=ωr、T=2π/ω等关系推求其他物理量。",
+      "scope": "适用于圆周运动中的皮带传动、齿轮传动和同轴转动等问题；不同传动方式下相同的物理量不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3c10777ccee127e4",
+      "canonical_name": "控制变量法",
+      "node_type": "method",
+      "definition": "控制变量法是在研究一个物理量与多个因素的关系时，保持其他因素不变，只改变一个因素并观察该物理量变化的研究方法。",
+      "scope": "适用于多因素影响某一物理量的实验探究；每次只能改变一个自变量，其余变量需控制相同。",
+      "aliases": [
+        "控制变量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3f7dc30b78aa1206",
+      "canonical_name": "向心力演示仪",
+      "node_type": "experiment",
+      "definition": "向心力演示仪是一种通过变速塔轮带动长槽和短槽转动，使槽内小球做匀速圆周运动，并用弹簧测力套筒等粗略显示向心力比值的实验装置。",
+      "scope": "用于定性或半定量探究向心力与质量、角速度、半径的关系；不是精确测量仪器。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:41a7686610d43b2c",
+      "canonical_name": "应用向心力公式解答圆周运动问题",
+      "node_type": "method",
+      "definition": "应用向心力公式解答圆周运动问题，是把向心力公式F=ma向视为牛顿第二定律在圆周运动中的具体形式，先分析受力并确定向心力来源，再列方程求解。",
+      "scope": "适用于可确定圆周轨道和向心力来源的圆周运动问题；变速圆周运动需同时考虑切向和法向分量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:44fe3c1ece45434f",
+      "canonical_name": "轻绳模型",
+      "node_type": "model",
+      "definition": "轻绳模型是竖直平面内用不可伸长的轻绳连接小球做圆周运动的模型，绳只能提供拉力，最高点最小速度由重力提供向心力决定，v临=√gR。",
+      "scope": "适用于无支撑、绳只能拉不能推的竖直面圆周运动；最高点速度小于√gR时小球不能维持完整圆周运动。",
+      "aliases": [
+        "绳模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:46781ce847d18ac4",
+      "canonical_name": "汽车过拱形桥",
+      "node_type": "model",
+      "definition": "汽车过拱形桥是汽车在竖直平面内沿拱形桥面做圆周运动的模型，向心力由重力与桥面支持力的合力提供，满足mg-FN=mv²/r。",
+      "scope": "适用于汽车以一定速度通过拱形桥最高点附近的情形；速度越大，桥面支持力和对桥压力越小。",
+      "aliases": [
+        "汽车过拱桥",
+        "拱形桥模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:4c601f7f38708226",
+      "canonical_name": "常见匀速圆周运动模型",
+      "node_type": "model",
+      "definition": "常见匀速圆周运动模型是对水平转盘、圆锥摆、圆筒壁、碗或漏斗、升力、细线拉力等典型匀速圆周运动情境的归纳，逐一给出向心力来源、受力分析和动力学方程。",
+      "scope": "用于识别不同具体情境中谁提供向心力并建立相应方程；是模型汇总，不等同于某一个具体模型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象是多个具体匀速圆周运动模型的汇总，包含转盘、圆锥摆、圆筒壁、碗或漏斗、升力、细线拉力等子模型。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:534dab1bdebcf5dc",
+      "canonical_name": "转速",
+      "node_type": "concept",
+      "definition": "转速是物体单位时间内转过的圈数，常用符号n表示，描述圆周运动的快慢。",
+      "scope": "适用于圆周运动和旋转机械；与角速度、频率相关但定义不同，转速单位常用r/s或r/min。",
+      "aliases": [
+        "n"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:5a11a3c361fec08f",
+      "canonical_name": "圆周运动连接体问题",
+      "node_type": "model",
+      "definition": "圆周运动连接体问题是指用轻杆、轻绳、叠放接触或穿杆轻线等方式连接的两个或多个物体一起做圆周运动的问题，需要利用约束关系、共同角速度或线速度以及临界条件分析。",
+      "scope": "适用于连接体各部分运动状态相互制约的圆周运动；解题时需先判断各物体的运动半径、共同物理量和临界顺序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象是连接体圆周运动问题的汇总类别，包含轻杆固定小球、转盘绳连物块、叠放物块、穿杆轻线相连小球等子情形。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:5e7b9877cf38fa23",
+      "canonical_name": "水平转盘上的静摩擦力提供向心力",
+      "node_type": "model",
+      "definition": "水平转盘上的静摩擦力提供向心力是指物体随水平转盘一起做匀速圆周运动时，转盘对物体的静摩擦力充当向心力，满足f=mω²r。",
+      "scope": "适用于物体与转盘无相对滑动、静摩擦力未达到最大值的匀速圆周运动；最大角速度由ωm=√(μg/L)给出。",
+      "aliases": [
+        "水平转盘模型",
+        "转盘模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:5f3307fa4f572f7a",
+      "canonical_name": "频率",
+      "node_type": "concept",
+      "definition": "频率是物体在单位时间内完成周期性变化的次数，在圆周运动中等于单位时间内转过的圈数，符号为f，且f=1/T。",
+      "scope": "适用于匀速圆周运动和简谐运动等周期性过程；与周期互为倒数，与转速在圆周运动中数值对应。",
+      "aliases": [
+        "f"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:5f676a1b050a7f53",
+      "canonical_name": "航天器中的失重现象",
+      "node_type": "concept",
+      "definition": "航天器中的失重现象是指航天器绕地球运行时，航天器及其中物体所受地球引力主要提供向心力，物体对支持物的压力或对悬绳的拉力为零，处于完全失重状态。",
+      "scope": "适用于在轨绕地球做圆周运动或近圆轨道运动的航天器内部；与在地面附近受支持力的情况不同。",
+      "aliases": [
+        "航天器完全失重"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:611c9c97ece90eab",
+      "canonical_name": "齿轮传动",
+      "node_type": "model",
+      "definition": "齿轮传动是两齿轮相互啮合传递运动的传动方式，啮合处两轮边缘的线速度大小相同。",
+      "scope": "适用于齿轮无滑动啮合传动；两齿轮角速度与半径成反比，周期与半径成正比。",
+      "aliases": [
+        "齿轮传动模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:664c7bb820af795f",
+      "canonical_name": "匀速圆周运动",
+      "node_type": "concept",
+      "definition": "匀速圆周运动是线速度大小处处相等而方向不断改变的圆周运动，速率不变，但速度是变速的，具有指向圆心的加速度。",
+      "scope": "适用于轨迹为圆周且速率恒定的运动；与变速圆周运动的区别在于切向加速度是否为零。",
+      "aliases": [
+        "匀速率圆周运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6c051ea35b701eb6",
+      "canonical_name": "向心力",
+      "node_type": "concept",
+      "definition": "向心力是做匀速圆周运动的物体所受合力中指向圆心的力，其效果是改变速度方向，方向始终指向圆心，因方向时刻改变而是变力。",
+      "scope": "适用于匀速圆周运动的合力分析；在变速圆周运动中，向心力是合力沿半径指向圆心的分力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:7293a265a7787e7b",
+      "canonical_name": "斜面上圆周运动临界问题",
+      "node_type": "method",
+      "definition": "斜面上圆周运动临界问题是用类比法把斜面上的圆周运动与竖直面圆周运动类比，以等效重力加速度gsinα寻找等效最高点和临界速度的方法。",
+      "scope": "适用于物体在光滑斜面上沿圆弧轨道或由轻绳、轻杆约束做圆周运动的情形；需根据约束类型判断临界条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:85af9ada312f8a47",
+      "canonical_name": "向心力供需关系",
+      "node_type": "principle",
+      "definition": "向心力供需关系是比较外界能提供的合外力与物体做圆周运动所需向心力的关系：F合=F向时做匀速圆周运动，F合<F向时做离心运动，F合>F向时做近心运动。",
+      "scope": "用于判断圆周运动、离心运动和近心运动的趋势；分析时需明确合外力沿半径方向的分量与所需向心力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8a813b40792cc1a2",
+      "canonical_name": "火车转弯",
+      "node_type": "model",
+      "definition": "火车转弯是火车在弯道上做水平面内圆周运动的模型；当外轨略高于内轨时，在规定速度下向心力几乎完全由重力与支持力的合力提供。",
+      "scope": "适用于铁路弯道内外轨有高度差的正常转弯情形；速度偏离规定速度时，轮缘与轨道间会产生侧向挤压。",
+      "aliases": [
+        "火车转弯模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8c1e4575448dcb74",
+      "canonical_name": "线速度与角速度的关系",
+      "node_type": "formula",
+      "definition": "线速度与角速度的关系为v=ωr，即做圆周运动的物体其线速度大小等于角速度与轨道半径的乘积。",
+      "scope": "适用于圆周运动且r为轨迹半径的情形；线速度方向沿轨迹切线，角速度描述绕轴转动的快慢。",
+      "aliases": [
+        "v=ωr"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:8fa3072a981a8909",
+      "canonical_name": "轻杆模型",
+      "node_type": "model",
+      "definition": "轻杆模型是竖直平面内用轻杆连接小球做圆周运动的模型，杆既能提供拉力也能提供支持力，小球能到达最高点的临界速度为零。",
+      "scope": "适用于有支撑、杆可推可拉的竖直面圆周运动；最高点弹力方向随速度大小改变，v=√gR时杆的作用力为零。",
+      "aliases": [
+        "杆模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:969cdef34cad199e",
+      "canonical_name": "水平面内圆周运动临界问题",
+      "node_type": "method",
+      "definition": "水平面内圆周运动临界问题是通过刚好、恰好、最大、最小、至少等关键词确定临界点，找出向心力来源并应用圆周运动动力学规律求解的问题类型。",
+      "scope": "适用于水平面内由静摩擦力、绳拉力、杆作用力等提供向心力的圆周运动；需判断临界状态对应的受力条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a068cd173090a873",
+      "canonical_name": "圆锥摆模型",
+      "node_type": "model",
+      "definition": "圆锥摆模型是质量可视为质点的小球用轻绳悬挂，在水平面内做匀速圆周运动的模型；向心力由重力和绳拉力的合力提供。",
+      "scope": "适用于悬点固定、绳长不变且小球在水平面内稳定转动的圆锥摆；竖直方向受力平衡，水平方向提供向心力。",
+      "aliases": [
+        "圆锥摆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a671b4ed6b893e69",
+      "canonical_name": "过山车圆周运动",
+      "node_type": "application",
+      "definition": "过山车圆周运动是过山车在竖直平面内沿轨道做圆周运动的应用情境；最低点支持力大于重力，最高点速度足够大时即使无保险带人也不会掉下。",
+      "scope": "适用于分析过山车在竖直圆轨道上的失重、超重和临界速度问题；实际轨道还受摩擦和能量变化影响。",
+      "aliases": [
+        "过山车模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:abff5e39e28a2bb8",
+      "canonical_name": "汽车过凹形路面",
+      "node_type": "model",
+      "definition": "汽车过凹形路面是汽车在竖直平面内沿凹形路面做圆周运动的模型，向心力由路面支持力与重力的合力提供，满足FN-mg=mv²/r。",
+      "scope": "适用于汽车通过凹形路面最低点附近的情形；速度越大，路面支持力和对路面压力越大。",
+      "aliases": [
+        "汽车过凹形桥",
+        "凹形路面模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b21a5050b0cd2eb4",
+      "canonical_name": "皮带传动",
+      "node_type": "model",
+      "definition": "皮带传动是用皮带连接两个轮子传递运动的传动方式，两轮边缘上各点的线速度大小相同。",
+      "scope": "适用于皮带不打滑的传动情形；两轮角速度与半径成反比，周期与半径成正比。",
+      "aliases": [
+        "皮带传动模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b3e4e07c72411dbe",
+      "canonical_name": "变速圆周运动的加速度",
+      "node_type": "property",
+      "definition": "变速圆周运动的加速度一般不指向圆心，可分解为改变速度方向的向心加速度和改变速度大小的切向加速度。",
+      "scope": "适用于速率变化的圆周运动；匀速圆周运动是其切向加速度为零的特例。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

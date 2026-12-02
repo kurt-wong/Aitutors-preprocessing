@@ -1,0 +1,434 @@
+{
+  "subject": "物理",
+  "batch": 0,
+  "request_ids": [
+    "kfch2:物理:0fc27a062b97a2f3",
+    "kfch2:物理:127f7daba3ea770b",
+    "kfch2:物理:1db87ea657eef948",
+    "kfch2:物理:27f45fa6f8eec3ac",
+    "kfch2:物理:28a68aeb5ceea86d",
+    "kfch2:物理:2d10bd9cfcb69b30",
+    "kfch2:物理:484092f425ec30c9",
+    "kfch2:物理:488b99cd9cff7626",
+    "kfch2:物理:568afc44485e8408",
+    "kfch2:物理:5714d98d7a7d1aa6",
+    "kfch2:物理:58434234d32dddb5",
+    "kfch2:物理:5a8fc53b1856e673",
+    "kfch2:物理:688224dbd6be978b",
+    "kfch2:物理:6a3930e052027386",
+    "kfch2:物理:6bb15715a3265376",
+    "kfch2:物理:6bdd788ab5a8709f",
+    "kfch2:物理:717286a428d5add0",
+    "kfch2:物理:7c3f5ac359f12eee",
+    "kfch2:物理:7c4079e909e9b107",
+    "kfch2:物理:7e94052c1f73fbec",
+    "kfch2:物理:9c066f85042ef9da",
+    "kfch2:物理:9c7cc051bfad6e77",
+    "kfch2:物理:a76cd87b02440e0e",
+    "kfch2:物理:a8fc50b563eeeeb9",
+    "kfch2:物理:a9852b3e58877374",
+    "kfch2:物理:d070dbf4a5040577",
+    "kfch2:物理:d1950418ac9441b4",
+    "kfch2:物理:d950d83e8f41b329",
+    "kfch2:物理:f4d0ff05dc434a77",
+    "kfch2:物理:fcc8bed742cc12d7"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:0fc27a062b97a2f3",
+      "canonical_name": "图像斜率",
+      "node_type": "property",
+      "definition": "在运动图像中，图线斜率表示相应物理量对时间的变化率；x-t图像斜率表示速度，v-t图像斜率表示加速度，曲线取切线斜率。",
+      "scope": "适用于直线运动的x-t、v-t等图像；斜率的正负和大小分别反映方向与变化快慢。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:127f7daba3ea770b",
+      "canonical_name": "纸带数据处理",
+      "node_type": "method",
+      "definition": "利用打点计时器纸带上点迹的间距和时间间隔，计算平均速度、瞬时速度并绘制v-t图像的处理方法。",
+      "scope": "适用于从纸带获取运动信息；需已知打点周期并合理选取计数点。",
+      "aliases": [
+        "纸带分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:1db87ea657eef948",
+      "canonical_name": "标量",
+      "node_type": "concept",
+      "definition": "只有大小没有方向、遵循代数运算的物理量。其正负通常表示大小或性质，不表示方向。",
+      "scope": "与矢量相对；质量、温度、路程、速率等属于标量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:27f45fa6f8eec3ac",
+      "canonical_name": "时间间隔",
+      "node_type": "concept",
+      "definition": "在时间轴上用一段线段表示的过程量，等于末时刻减初时刻。",
+      "scope": "对应一段运动过程，有长短无先后；与时刻这一状态量相区别。",
+      "aliases": [
+        "Δt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:28a68aeb5ceea86d",
+      "canonical_name": "电磁打点计时器",
+      "node_type": "concept",
+      "definition": "使用约8 V交流电源、通过振针和复写纸在纸带上打点的计时仪器，打点周期通常为0.02 s。",
+      "scope": "用于记录运动物体在相等时间间隔的位置；因纸带与振针等摩擦，阻力较大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:2d10bd9cfcb69b30",
+      "canonical_name": "计时点",
+      "node_type": "concept",
+      "definition": "打点计时器在纸带上实际打出的点。",
+      "scope": "相邻计时点的时间间隔等于打点周期；与按需要选定的计数点相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:484092f425ec30c9",
+      "canonical_name": "匀速直线运动",
+      "node_type": "concept",
+      "definition": "速度大小和方向均保持不变的直线运动，加速度为零。",
+      "scope": "其位移与时间成正比，v-t图像为水平线；纸带上点间距相等。",
+      "aliases": [
+        "匀速运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:488b99cd9cff7626",
+      "canonical_name": "时间间隔公式",
+      "node_type": "formula",
+      "definition": "Δt=t2-t1，表示两个时刻之间的时间间隔等于末时刻减初时刻。",
+      "scope": "当t2晚于t1时Δt为正；用于由时刻求过程持续时间。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:568afc44485e8408",
+      "canonical_name": "图像面积",
+      "node_type": "property",
+      "definition": "在v-t图像中，图线与横轴所围的面积表示该时间段内的位移。",
+      "scope": "横轴上方面积为正位移，下方面积为负位移；适用于直线运动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:5714d98d7a7d1aa6",
+      "canonical_name": "速度变化率",
+      "node_type": "concept",
+      "definition": "速度变化量与发生这一变化所用时间的比值，即Δv/Δt，它等于加速度。",
+      "scope": "描述速度变化的快慢；与速度大小及速度变化量大小均不等同。",
+      "aliases": [
+        "加速度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:58434234d32dddb5",
+      "canonical_name": "直线运动位移公式",
+      "node_type": "formula",
+      "definition": "在一维直线运动中，位移等于末位置坐标减初位置坐标，即Δx=x2-x1。",
+      "scope": "适用于选定坐标轴后的一维运动；位移与坐标原点选取无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:5a8fc53b1856e673",
+      "canonical_name": "相对速度公式",
+      "node_type": "formula",
+      "definition": "描述三个参考系间速度关系的矢量式，A相对于C的速度等于A相对于B的速度与B相对于C的速度的矢量和。",
+      "scope": "适用于经典力学低速运动；各速度须按矢量合成。",
+      "aliases": [
+        "vAC=vAB+vBC"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:688224dbd6be978b",
+      "canonical_name": "光电门测速",
+      "node_type": "method",
+      "definition": "用遮光片宽度与遮光时间之比求物体通过光电门时的平均速度，在遮光片很窄时近似为瞬时速度。",
+      "scope": "适用于测量运动物体经过某位置的瞬时速度；要求遮光片宽度足够小。",
+      "aliases": [
+        "光电门测速法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6a3930e052027386",
+      "canonical_name": "速度变化量",
+      "node_type": "concept",
+      "definition": "末速度与初速度的矢量差，即Δv=vt-v0，表示速度改变的大小和方向。",
+      "scope": "用于分析速度变化；其方向不一定与初速度或末速度方向相同。",
+      "aliases": [
+        "Δv"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:6bb15715a3265376",
+      "canonical_name": "计数点",
+      "node_type": "concept",
+      "definition": "研究纸带运动时按需要从计时点中选出的点，可连续选取也可每隔若干计时点选取。",
+      "scope": "相邻计数点的时间间隔为打点周期乘以间隔数；与计时点相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:6bdd788ab5a8709f",
+      "canonical_name": "矢量",
+      "node_type": "concept",
+      "definition": "既有大小又有方向、运算遵循平行四边形定则的物理量。其正负通常表示方向，比较大小看绝对值。",
+      "scope": "与标量相对；力、速度、加速度、位移等是矢量。",
+      "aliases": [
+        "向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:717286a428d5add0",
+      "canonical_name": "参考系选取原则",
+      "node_type": "principle",
+      "definition": "选择参考系的原则包括原则上任意、研究地面运动一般选地面、不能选研究对象本身、比较物体运动须选同一参考系。",
+      "scope": "用于描述物体运动和分析相对运动；参考系不同，对同一运动的描述可能不同。",
+      "aliases": [
+        "参考系选择原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:7c3f5ac359f12eee",
+      "canonical_name": "加速度方向与速度方向关系",
+      "node_type": "law",
+      "definition": "加速度方向与初速度方向相同时物体加速，相反时物体减速。",
+      "scope": "用于判断直线运动速度增减；不能仅由加速度正负判断加速或减速。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:7c4079e909e9b107",
+      "canonical_name": "匀加速直线运动",
+      "node_type": "concept",
+      "definition": "加速度恒定且与初速度同向的直线运动，速度随时间均匀增大。",
+      "scope": "v-t图像为向上倾斜的直线；加速度与速度同向。",
+      "aliases": [
+        "匀加速运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:7e94052c1f73fbec",
+      "canonical_name": "质点视为条件",
+      "node_type": "principle",
+      "definition": "判断物体能否视为质点的条件，是物体的大小和形状对所研究问题的影响可以忽略。",
+      "scope": "取决于所研究的问题而非物体本身；同一物体在不同问题中可视为质点或不视为质点。",
+      "aliases": [
+        "视为质点的条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:9c066f85042ef9da",
+      "canonical_name": "频闪照相",
+      "node_type": "method",
+      "definition": "用等时间间隔的闪光拍摄运动物体位置，从而测量位移、时间并求速度的方法。",
+      "scope": "与打点计时器类似，可求平均速度和瞬时速度；需已知频闪周期。",
+      "aliases": [
+        "频闪摄影"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:9c7cc051bfad6e77",
+      "canonical_name": "瞬时速率",
+      "node_type": "concept",
+      "definition": "瞬时速度的大小，简称速率，是标量。",
+      "scope": "描述物体在某一时刻或某一位置运动的快慢；不等于平均速率。",
+      "aliases": [
+        "速率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a76cd87b02440e0e",
+      "canonical_name": "平均速率",
+      "node_type": "concept",
+      "definition": "路程与所用时间的比值，是标量。",
+      "scope": "描述一段过程运动快慢的平均效果；一般不等于平均速度的大小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:a8fc50b563eeeeb9",
+      "canonical_name": "电火花计时器",
+      "node_type": "concept",
+      "definition": "使用220 V交流电源、通过电火花和墨粉在纸带上打点的计时仪器，打点周期通常为0.02 s。",
+      "scope": "用于记录运动物体在相等时间间隔的位置；纸带运动阻力较小，误差较小。",
+      "aliases": [
+        "电火花打点计时器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:a9852b3e58877374",
+      "canonical_name": "理想化模型",
+      "node_type": "concept",
+      "definition": "为研究问题方便而突出主要因素、忽略次要因素建立的科学抽象，实际并不存在。",
+      "scope": "用于简化物理问题；质点、点电荷等是理想化模型。",
+      "aliases": [
+        "理想模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d070dbf4a5040577",
+      "canonical_name": "速度公式",
+      "node_type": "formula",
+      "definition": "速度等于位移与发生该位移所用时间之比，即v=Δx/Δt。",
+      "scope": "该式定义平均速度；当Δt趋近于零时得到瞬时速度。",
+      "aliases": [
+        "v=Δx/Δt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d1950418ac9441b4",
+      "canonical_name": "变加速直线运动",
+      "node_type": "concept",
+      "definition": "加速度随时间变化的直线运动，速度不随时间均匀变化。",
+      "scope": "v-t图像为曲线，曲线斜率变化反映加速度变化；与匀变速直线运动相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d950d83e8f41b329",
+      "canonical_name": "加速度公式",
+      "node_type": "formula",
+      "definition": "加速度等于速度变化量与发生这一变化所用时间之比，即a=Δv/Δt=(vt-v0)/t。",
+      "scope": "用于计算匀变速直线运动的加速度或平均加速度；加速度方向与Δv方向一致。",
+      "aliases": [
+        "a=Δv/Δt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:f4d0ff05dc434a77",
+      "canonical_name": "时刻",
+      "node_type": "concept",
+      "definition": "在时间轴上用一点表示的状态量，对应运动过程中的某一位置或某一瞬间。",
+      "scope": "有先后之分而无长短；与时间间隔这一过程量相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:fcc8bed742cc12d7",
+      "canonical_name": "位移的绝对性",
+      "node_type": "property",
+      "definition": "位置坐标随坐标原点选取而改变，但位移只由初末位置决定，与坐标原点选取无关。",
+      "scope": "适用于同一参考系下的直线运动；位移是矢量，具有绝对性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

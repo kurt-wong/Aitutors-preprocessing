@@ -1,0 +1,420 @@
+{
+  "subject": "英语",
+  "batch": 5,
+  "request_ids": [
+    "kfch:英语:2d344baad3a447b5",
+    "kfch:英语:319d829f28fb9574",
+    "kfch:英语:31bc93ec923184e7",
+    "kfch:英语:31ef3178555da0b2",
+    "kfch:英语:34f4ec150b68631b",
+    "kfch:英语:35aa7406d8cd5390",
+    "kfch:英语:381764d87032fdf2",
+    "kfch:英语:3908062ef39a23fe",
+    "kfch:英语:3ae72f74cc1ea801",
+    "kfch:英语:3d9cb6a17648a327",
+    "kfch:英语:3dd12636f4a73032",
+    "kfch:英语:3e5c1064f67317cf",
+    "kfch:英语:41116e095bb91e66",
+    "kfch:英语:41222340c182a81c",
+    "kfch:英语:47f8e37cf0c815d3",
+    "kfch:英语:47f8ef87f6815a64",
+    "kfch:英语:4964de0b16f494a5",
+    "kfch:英语:4993acfd8f7b6278",
+    "kfch:英语:49f13897afff8f38",
+    "kfch:英语:4aa4fb5b6c5beb00",
+    "kfch:英语:4c1fd22f536ec4cd",
+    "kfch:英语:4ce3a8c7f86ffd57",
+    "kfch:英语:4cf6dd9a53a407cc",
+    "kfch:英语:50171968102f956a",
+    "kfch:英语:5159743102370fe8",
+    "kfch:英语:529f58e8127fb583",
+    "kfch:英语:5321760cae20c758",
+    "kfch:英语:5a6686a5305f89e1",
+    "kfch:英语:5c0e81386678d78b",
+    "kfch:英语:631aaa6dcb4f90db"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:2d344baad3a447b5",
+      "canonical_name": "表语从句和同位语从句中的虚拟语气",
+      "node_type": "concept",
+      "definition": "在表示建议、命令、要求等意义的名词后的表语从句和同位语从句中，谓语使用(should+)动词原形的虚拟语气规则。",
+      "scope": "适用于advice、suggestion、order、demand等名词后接表语从句或同位语从句的情形；不适用于其他名词后的从句或一般条件虚拟。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:319d829f28fb9574",
+      "canonical_name": "so/such...that...部分倒装",
+      "node_type": "concept",
+      "definition": "so或such连同所修饰成分置于句首表示强调且主句不是主系表结构时，主句用部分倒装而that从句不倒装的规则。",
+      "scope": "适用于so/such...that...句型中主句的倒装；区别于so+主语+助动词表示赞同的结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:31bc93ec923184e7",
+      "canonical_name": "语法一致原则",
+      "node_type": "principle",
+      "definition": "主谓一致的基本原则：主语为单数形式时谓语动词用单数形式，主语为复数形式时谓语动词用复数形式。",
+      "scope": "关注主语语法形式与谓语数的一致；不涵盖意义一致和就近一致原则。",
+      "aliases": [
+        "语法一致"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:31ef3178555da0b2",
+      "canonical_name": "动名词",
+      "node_type": "concept",
+      "definition": "动词-ing形式中兼有动词和名词特征的非谓语形式，可在句中作主语、宾语、表语和定语。",
+      "scope": "研究动名词的句法功能及作主语时的主谓一致；与现在分词在功能和特征上相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:34f4ec150b68631b",
+      "canonical_name": "连接代词引导主语从句",
+      "node_type": "concept",
+      "definition": "由who、whom、whose、what、which等连接代词引导的主语从句；部分情况可用it作形式主语。",
+      "scope": "讨论连接代词引导主语从句及形式主语it的可用性；whoever等引导的主语从句不能用it作形式主语。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:35aa7406d8cd5390",
+      "canonical_name": "修饰语+名词作主语时的主谓一致",
+      "node_type": "concept",
+      "definition": "特定数量或修饰结构修饰名词作主语时，根据中心名词或结构意义决定谓语单复数的规则。",
+      "scope": "适用于the number of、a number of、分数百分数、most of、majority、more than one、many a、kind of、series of等结构；不适用于普通单复数主语。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称涵盖多类数量修饰语作主语的规则，可拆分为the number of、a number of、分数百分数、most of等子规则。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:381764d87032fdf2",
+      "canonical_name": "不定式的省略",
+      "node_type": "principle",
+      "definition": "为避免重复或受特定动词、结构影响，省略不定式符号to或省略与前文重复的动词及宾语而保留to的用法。",
+      "scope": "适用于保留to的省略、并列不定式中to的省略以及感官动词和使役动词后to的省略；区别于整个不定式短语的句法省略。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:3908062ef39a23fe",
+      "canonical_name": "时间状语从句",
+      "node_type": "concept",
+      "definition": "由when、while、as、until、before、after、since等引导，表示主句动作发生时间背景的状语从句。",
+      "scope": "研究时间状语从句引导词选择、谓语动词延续性及主从句时态关系；区别于地点、原因、条件等状语从句。",
+      "aliases": [
+        "时间从句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:3ae72f74cc1ea801",
+      "canonical_name": "现在分词",
+      "node_type": "concept",
+      "definition": "动词-ing形式中具有动词特征以及形容词、副词特征的非谓语形式，可作表语、定语、状语和补足语。",
+      "scope": "侧重现在分词的句法功能及作表语时表主语性质特征；与动名词的名词性功能相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:3d9cb6a17648a327",
+      "canonical_name": "宾语从句的时态",
+      "node_type": "principle",
+      "definition": "宾语从句谓语动词时态受主句谓语时态制约，通常与主句时态保持一致，客观真理和自然规律除外。",
+      "scope": "适用于名词性宾语从句的时态呼应；不适用于定语从句、状语从句以及客观事实表达。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:3dd12636f4a73032",
+      "canonical_name": "地点状语从句",
+      "node_type": "concept",
+      "definition": "由where或wherever引导、表示具体或抽象地点方位的状语从句，可置于句首、句中或句尾。",
+      "scope": "表示地点背景；与定语从句中关系副词where及名词性从句中连接副词where相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:3e5c1064f67317cf",
+      "canonical_name": "as if/as though引导的表语从句虚拟语气",
+      "node_type": "concept",
+      "definition": "as if或as though引导表语从句时，用虚拟语气表示与事实相反，并按现在、过去、将来采用相应谓语形式。",
+      "scope": "限定在表语从句中的虚拟用法；与as if/as though引导方式状语从句的用法边界不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:41116e095bb91e66",
+      "canonical_name": "省略",
+      "node_type": "concept",
+      "definition": "为避免重复或根据语法要求，在不引起歧义的前提下省略句中功能词或成分的语法现象。",
+      "scope": "包括词法省略、句法省略和习惯省略；与替代、重复及完全删除信息相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "省略下含词法省略、句法省略和习惯省略三个子类，可分别成点。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:41222340c182a81c",
+      "canonical_name": "if only句型",
+      "node_type": "concept",
+      "definition": "if only表示要是……就好了的虚拟愿望句型，按与现在、过去、将来事实相反采用不同谓语形式。",
+      "scope": "用于表达虚拟愿望；与only if引导的条件从句在意义和结构上相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:47f8e37cf0c815d3",
+      "canonical_name": "虚拟条件句的三种时间假设",
+      "node_type": "concept",
+      "definition": "虚拟条件句按与现在事实、过去事实、将来事实相反分为三种时间假设，主句和条件从句各用固定谓语形式。",
+      "scope": "适用于含显性if条件从句的虚拟句；与含蓄条件句、混合虚拟条件句相区别。",
+      "aliases": [
+        "虚拟条件句三种时间假设"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:47f8ef87f6815a64",
+      "canonical_name": "time后面的定语从句",
+      "node_type": "concept",
+      "definition": "先行词time在定语从句中作状语、主语或宾语时关系词的选择规则，以及This is the first time that等固定句型的时态规则。",
+      "scope": "适用于time表次数或一段时间时的定语从句及固定句型；区别于time引导的时间状语从句。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象同时包含time作状语、主语、宾语时关系词选择及It is the first time that句型，可拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:4964de0b16f494a5",
+      "canonical_name": "if型省略结构",
+      "node_type": "concept",
+      "definition": "if ever、if any、if so、if not、if necessary/possible、if anything等省略条件从句的固定结构。",
+      "scope": "用于条件状语省略表达；不等同于一般条件句省略主语和谓语。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象列举if ever、if any、if so、if not等多个固定省略结构，可分别成点。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:4993acfd8f7b6278",
+      "canonical_name": "倒装",
+      "node_type": "concept",
+      "definition": "英语中谓语或谓语的一部分位于主语之前的语序，与自然语序相对，主要分为部分倒装和全部倒装。",
+      "scope": "研究倒装语序的类型和触发条件；不把so+主语+助动词等非倒装赞同结构纳入倒装。",
+      "aliases": [
+        "倒装语序"
+      ],
+      "duplicate_of": null,
+      "split_note": "倒装下含部分倒装、全部倒装及形式倒装等子类，可分别成点。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:49f13897afff8f38",
+      "canonical_name": "介词的省略",
+      "node_type": "language_rule",
+      "definition": "在for加时间段、时间名词前、of与age或size等连用、near to、in...way以及固定搭配等结构中省略介词的规则。",
+      "scope": "限于可省略介词的特定结构；否定句中或位于句首时for加时间段中的for不可省略。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称涵盖for、时间名词前、of、near to、in...way及固定搭配等多类介词省略规则，可分别成点。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:4aa4fb5b6c5beb00",
+      "canonical_name": "not...until...部分倒装",
+      "node_type": "concept",
+      "definition": "not...until...作状语或引导状语从句置于句首时，句子或主句用部分倒装，表示直到……才……。",
+      "scope": "适用于not until位于句首的倒装；与普通not...until强调句及自然语序相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4c1fd22f536ec4cd",
+      "canonical_name": "强调",
+      "node_type": "concept",
+      "definition": "第3章句法下第十三节的主题标题，指强调这一语法专题，本身不是具体规则。",
+      "scope": "作为章节标题覆盖强调相关知识点；不宜当作单一知识实体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4ce3a8c7f86ffd57",
+      "canonical_name": "neither...nor...连接分句的部分倒装",
+      "node_type": "concept",
+      "definition": "neither...nor...连接两个分句时，两个分句都使用部分倒装的规则。",
+      "scope": "限于连接分句且带否定意义的neither...nor...结构；与连接名词或短语时的主谓一致问题相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4cf6dd9a53a407cc",
+      "canonical_name": "成分分析法",
+      "node_type": "method",
+      "definition": "分析从句时，先根据整个从句在句中所作成分判断从句类型，再根据引导词在从句中所作成分和意义确定引导词的方法。",
+      "scope": "用于名词性从句、定语从句和状语从句的识别与引导词选择；是一种解题分析方法。",
+      "aliases": [
+        "从句成分分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:50171968102f956a",
+      "canonical_name": "含蓄条件句",
+      "node_type": "concept",
+      "definition": "不含条件从句、虚拟条件通过or、otherwise、but for、without或上下文暗示等方式表达的句子。",
+      "scope": "属于虚拟语气的条件表达；与显性if条件句和混合虚拟条件句相区别。",
+      "aliases": [
+        "隐含条件句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:5159743102370fe8",
+      "canonical_name": "就近一致原则",
+      "node_type": "principle",
+      "definition": "谓语动词形式与最邻近的主语保持一致的主谓一致原则。",
+      "scope": "常用于or、either...or、neither...nor、there be等结构；与语法一致和意义一致相区别。",
+      "aliases": [
+        "就近原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:529f58e8127fb583",
+      "canonical_name": "that和which的用法辨析",
+      "node_type": "concept",
+      "definition": "先行词指物时关系代词that与which在定语从句中的选用规则及各自优先条件。",
+      "scope": "适用于限制性定语从句中关系代词选择；非限制性定语从句通常不用that。",
+      "aliases": [
+        "that与which辨析"
+      ],
+      "duplicate_of": null,
+      "split_note": "该对象包含宜用that和宜用which两类条件，可拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:5321760cae20c758",
+      "canonical_name": "目的状语从句",
+      "node_type": "concept",
+      "definition": "由so that、in order that、for fear that、in case、lest等引导、表示目的的状语从句，谓语常含情态动词。",
+      "scope": "研究目的状语从句引导词及主从句转换；与so...that等结果状语从句相区别。",
+      "aliases": [
+        "目的从句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:5a6686a5305f89e1",
+      "canonical_name": "主语从句中it作形式主语",
+      "node_type": "concept",
+      "definition": "that从句作主语时，常用it作形式主语并将that引导的主语从句后置。",
+      "scope": "限定在主语从句中使用形式主语it的情形；与it作形式宾语或其他从句的it用法相区别。",
+      "aliases": [
+        "主语从句形式主语it"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:5c0e81386678d78b",
+      "canonical_name": "so+主语+助动词表赞同",
+      "node_type": "concept",
+      "definition": "so后接主语，再接be、助动词或情态动词，表示赞同上文内容，意为的确如此，且不使用倒装。",
+      "scope": "用于回应前句并表赞同；与so加助动词加主语的部分倒装结构相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:631aaa6dcb4f90db",
+      "canonical_name": "冠词的省略",
+      "node_type": "language_rule",
+      "definition": "在并列名词、副词最高级、as或though让步状语从句、独一无二职位、独立主格结构等情形中省略冠词的规则。",
+      "scope": "限于可省略冠词且不引起歧义的特定结构；并列名词省略第二冠词时以不误解为同一人或物为条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称涵盖并列名词、最高级、让步状语从句、职位、独立主格等多类冠词省略规则，可分别成点。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

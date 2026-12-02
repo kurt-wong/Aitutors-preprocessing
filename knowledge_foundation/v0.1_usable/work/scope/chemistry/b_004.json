@@ -1,0 +1,419 @@
+{
+  "subject": "化学",
+  "batch": 4,
+  "request_ids": [
+    "kfch:化学:4f3271cfa7f4778a",
+    "kfch:化学:5016cafb329c362a",
+    "kfch:化学:52ef016e4e064cc6",
+    "kfch:化学:54919be37e631ee0",
+    "kfch:化学:56bea8868953184f",
+    "kfch:化学:5c6cb2c58213f2c4",
+    "kfch:化学:5dfe94359ce0cac2",
+    "kfch:化学:651afa0d8f95c906",
+    "kfch:化学:66f27f032167c257",
+    "kfch:化学:6775d928e7e04d3d",
+    "kfch:化学:679492428d17d60a",
+    "kfch:化学:6b380ec318915275",
+    "kfch:化学:6ce9c596ebcb9397",
+    "kfch:化学:7401dc4ffb7b5c62",
+    "kfch:化学:7a337b3a9473daf6",
+    "kfch:化学:7ef43201b9245f2c",
+    "kfch:化学:827fad7527c3c67c",
+    "kfch:化学:82e3e2e7c09f6f29",
+    "kfch:化学:8378f595f822d34b",
+    "kfch:化学:88650ab8d1d66d04",
+    "kfch:化学:8cd76422a3cb3b76",
+    "kfch:化学:909c858296e40ccf",
+    "kfch:化学:90e88d2ce429a59c",
+    "kfch:化学:961fac4c5c64b721",
+    "kfch:化学:995fe2b0032cb2be",
+    "kfch:化学:9f8acbbe81762bbb",
+    "kfch:化学:a1a792502fecfc27",
+    "kfch:化学:a6ecab2db6e39c00",
+    "kfch:化学:a7aab592fb6e39af",
+    "kfch:化学:ab52a2c69751fc51"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:4f3271cfa7f4778a",
+      "canonical_name": "原子结构与元素性质关系",
+      "node_type": "principle",
+      "definition": "元素的金属性、非金属性等性质主要由原子核外电子排布，特别是最外层电子排布决定。",
+      "scope": "用于解释和比较主族元素得失电子倾向及其还原性、氧化性，不涉及原子核内部结构的变化。",
+      "aliases": [
+        "原子结构与元素性质的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:5016cafb329c362a",
+      "canonical_name": "质量数",
+      "node_type": "concept",
+      "definition": "原子核内所有质子和中子的相对质量取近似整数值相加所得的数值；质量数(A)=质子数(Z)+中子数(N)。",
+      "scope": "用于表示核素组成和进行核素符号书写，不能等同于元素的相对原子质量。",
+      "aliases": [
+        "A"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:52ef016e4e064cc6",
+      "canonical_name": "离子化合物",
+      "node_type": "concept",
+      "definition": "由阴、阳离子通过离子键结合形成的化合物，熔融态或水溶液可导电。",
+      "scope": "含离子键的化合物一定是离子化合物，铵盐属于离子化合物；共价化合物中不含离子键。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:54919be37e631ee0",
+      "canonical_name": "副族",
+      "node_type": "concept",
+      "definition": "元素周期表中完全由长周期元素构成的族，用B表示。",
+      "scope": "区别于主族和0族；副族元素只由长周期元素构成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:56bea8868953184f",
+      "canonical_name": "两性氢氧化物",
+      "node_type": "concept",
+      "definition": "既能与酸反应又能与碱溶液反应，且均生成盐和水的氢氧化物。",
+      "scope": "判断时要求与酸、碱均发生反应并生成盐和水；不等同于一般碱性氢氧化物或两性氧化物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:5c6cb2c58213f2c4",
+      "canonical_name": "物质变化过程中化学键的变化",
+      "node_type": "principle",
+      "definition": "描述溶解、熔化、化学反应等过程中化学键断裂或形成的情况，并据此判断变化类型。",
+      "scope": "用于区分物理变化和化学变化：仅有旧键断裂而无新键形成通常不是化学变化；化学反应伴随旧键断裂和新键形成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:5dfe94359ce0cac2",
+      "canonical_name": "质子数",
+      "node_type": "concept",
+      "definition": "原子核内质子的数目；对中性原子，质子数等于核电荷数、原子序数和核外电子数。",
+      "scope": "用于确定元素种类和核素组成；元素种类由质子数决定。",
+      "aliases": [
+        "Z"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:651afa0d8f95c906",
+      "canonical_name": "结构式",
+      "node_type": "concept",
+      "definition": "用一根短线“—”表示一对共用电子，以表示分子中原子的连接方式的式子。",
+      "scope": "常用于表示共价分子中原子的成键关系，不表示空间构型，也不等同于电子式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:66f27f032167c257",
+      "canonical_name": "电子层",
+      "node_type": "concept",
+      "definition": "为描述核外电子运动能量差异而假想出的不连续壳层模型。",
+      "scope": "用于表示核外电子排布和能量高低，是结构模型而非真实存在的固定壳层。",
+      "aliases": [
+        "能层"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6775d928e7e04d3d",
+      "canonical_name": "共价化合物",
+      "node_type": "concept",
+      "definition": "由原子通过共价键形成的化合物，其中所有化学键均为共价键，不含离子键。",
+      "scope": "包括分子型共价化合物和共价网络型化合物；本身一般不导电，部分水溶液能导电。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:679492428d17d60a",
+      "canonical_name": "元素金属性和非金属性强弱判断",
+      "node_type": "method",
+      "definition": "根据元素原子在化学反应中得失电子的难易程度判断其金属性或非金属性强弱的方法。",
+      "scope": "判断依据是得失电子的难易而非数目；非金属性不能依据氢化物水溶液酸性强弱判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6b380ec318915275",
+      "canonical_name": "元素“位—构—性”关系推断题解题流程",
+      "node_type": "method",
+      "definition": "根据元素在周期表中的位置、原子结构及元素性质之间的相互关系推断未知元素的解题方法。",
+      "scope": "常用于主族元素推断，需综合原子半径、化合价、得失电子能力、最高价氧化物对应水化物及单质氧化还原性等角度。",
+      "aliases": [
+        "位—构—性推断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:6ce9c596ebcb9397",
+      "canonical_name": "静电作用",
+      "node_type": "concept",
+      "definition": "离子键中阴、阳离子之间的吸引以及原子核与核外电子、核与核、电子与电子之间的排斥等综合作用。",
+      "scope": "是离子键的成键本质；不等同于单纯的静电吸引，需包括吸引和排斥。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:7401dc4ffb7b5c62",
+      "canonical_name": "元素周期表和元素周期律的应用",
+      "node_type": "application",
+      "definition": "利用元素在周期表中的位置、原子结构和元素性质之间的递变规律来预测、解释元素性质并指导寻找新材料。",
+      "scope": "用于科学预测新元素及其性质、比较元素性质；不直接决定具体化工生产条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7a337b3a9473daf6",
+      "canonical_name": "化学键",
+      "node_type": "concept",
+      "definition": "相邻原子（包括原子与阴、阳离子）之间强烈的相互作用。",
+      "scope": "包括离子键、共价键、金属键等；只讨论相邻微粒间的强相互作用，不包括分子间作用力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:7ef43201b9245f2c",
+      "canonical_name": "微粒半径大小的比较",
+      "node_type": "method",
+      "definition": "在数据来源一致的前提下，依据共价半径、金属半径或范德华半径等定义比较不同微粒半径大小的方法。",
+      "scope": "比较不同原子或离子半径时必须采用同一定义和数据来源；不同定义得到的半径数值不可直接混比。",
+      "aliases": [
+        "微粒半径比较"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:827fad7527c3c67c",
+      "canonical_name": "碱金属元素",
+      "node_type": "concept",
+      "definition": "元素周期表第ⅠA族中除氢之外的元素，原子最外层电子数均为1。",
+      "scope": "研究其原子结构相似性和性质递变；碱金属元素不等同于碱金属单质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:82e3e2e7c09f6f29",
+      "canonical_name": "钠、镁与水的反应",
+      "node_type": "experiment",
+      "definition": "通过钠、镁与水反应的现象和产物比较两者金属性强弱的实验。",
+      "scope": "钠与冷水剧烈反应，镁与冷水反应缓慢、加热后反应较明显；由反应条件与剧烈程度可得出金属性Na>Mg。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:8378f595f822d34b",
+      "canonical_name": "碱金属单质",
+      "node_type": "concept",
+      "definition": "由碱金属元素形成的单质，化学性质活泼，并随原子序数增大活泼性增强。",
+      "scope": "与氧气等反应可表现递变规律，如K比Na更活泼；不等同于碱金属元素这一概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:88650ab8d1d66d04",
+      "canonical_name": "元素非金属性",
+      "node_type": "property",
+      "definition": "元素原子得电子能力的强弱，是元素的一种性质。",
+      "scope": "可由与氢气化合难易、气态氢化物稳定性、最高价氧化物对应水化物酸性、单质氧化性等判断；不能由氢化物水溶液酸性强弱判断。",
+      "aliases": [
+        "非金属性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:8cd76422a3cb3b76",
+      "canonical_name": "化学反应本质",
+      "node_type": "principle",
+      "definition": "化学反应过程中反应物分子内旧化学键断裂、产物分子内新化学键形成的过程。",
+      "scope": "用于从化学键角度认识化学反应；仅有旧键断裂而无新键形成的过程通常不视为化学变化。",
+      "aliases": [
+        "化学反应的实质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:909c858296e40ccf",
+      "canonical_name": "用电子式表示离子化合物形成过程",
+      "node_type": "method",
+      "definition": "用电子式表示原子形成离子化合物时电子转移和离子生成过程的书写方法。",
+      "scope": "左端写原子的电子式，右端写离子化合物的电子式，中间用箭头连接，并用弧线箭头表示电子转移。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:90e88d2ce429a59c",
+      "canonical_name": "核反应式推断元素",
+      "node_type": "method",
+      "definition": "利用核反应中质量数守恒和质子数守恒推断未知元素或微粒的方法。",
+      "scope": "适用于核反应方程中未知核素或微粒的确定；涉及核内质子数和中子数变化，不同于化学变化中的原子守恒。",
+      "aliases": [
+        "核反应推断元素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:961fac4c5c64b721",
+      "canonical_name": "化学键与物质性质",
+      "node_type": "principle",
+      "definition": "通过物质中化学键的类型和强弱解释物质熔点、导电性、热稳定性等性质。",
+      "scope": "用于解释如NaCl熔化破坏离子键、N2中共价键强、HX热稳定性递变等；需结合晶体类型和分子间作用力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:995fe2b0032cb2be",
+      "canonical_name": "元素性质的周期性变化",
+      "node_type": "concept",
+      "definition": "随原子序数递增，元素核外电子排布、原子半径、最高或最低化合价等性质呈现周期性变化。",
+      "scope": "是元素周期律的具体表现，适用于周期表中元素性质递变规律的解释和比较。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:9f8acbbe81762bbb",
+      "canonical_name": "第三周期元素性质的递变",
+      "node_type": "principle",
+      "definition": "以第三周期钠、镁、铝、硅、磷、硫、氯等为例说明元素性质随原子序数递增的递变规律。",
+      "scope": "主要比较金属性、非金属性、最高价氧化物对应水化物酸碱性及氢化物稳定性等；不涵盖全部周期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a1a792502fecfc27",
+      "canonical_name": "主族元素性质的变化规律",
+      "node_type": "principle",
+      "definition": "主族元素在同周期从左到右和同主族从上到下原子结构及元素性质的递变规律。",
+      "scope": "包括原子半径、最高正价和最低负价、金属性与非金属性等；O、F等特殊元素不适用最高正价规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:a6ecab2db6e39c00",
+      "canonical_name": "元素",
+      "node_type": "concept",
+      "definition": "具有相同质子数（核电荷数）的一类原子的总称。",
+      "scope": "用于描述物质的元素组成；同种元素可包含不同核素，元素不等同于单个原子。",
+      "aliases": [
+        "化学元素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:a7aab592fb6e39af",
+      "canonical_name": "核素",
+      "node_type": "concept",
+      "definition": "具有一定数目的质子和一定数目的中子的一种原子。",
+      "scope": "用于区分同种元素的不同原子；如12C、13C、14C是碳元素的三种核素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:ab52a2c69751fc51",
+      "canonical_name": "用电子式表示共价分子形成过程",
+      "node_type": "method",
+      "definition": "用电子式表示原子通过共用电子对形成共价分子过程的书写方法。",
+      "scope": "反应物写原子形式，生成物写分子电子式；过程中无电子得失，不出现弧线箭头、方括号和离子电荷。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,438 @@
+{
+  "subject": "生物",
+  "batch": 21,
+  "request_ids": [
+    "kfch2:生物:14b2328456eb411b",
+    "kfch2:生物:21a3bcea91cdf99e",
+    "kfch2:生物:237c6d10d54819e2",
+    "kfch2:生物:23d38bd258ecf180",
+    "kfch2:生物:364432c2bc390890",
+    "kfch2:生物:3d4e6a0d2e1045a9",
+    "kfch2:生物:4cf200bd65128217",
+    "kfch2:生物:4dbbc596cd9d8cde",
+    "kfch2:生物:4e08c1c1115b6671",
+    "kfch2:生物:4eb98f0df4be6fe2",
+    "kfch2:生物:561660ff03693f21",
+    "kfch2:生物:57e5cda5c1e34dd3",
+    "kfch2:生物:6798319a1172c58b",
+    "kfch2:生物:7c542a320d287d2c",
+    "kfch2:生物:83c6644e72893fd6",
+    "kfch2:生物:8e06c7b1c3961ded",
+    "kfch2:生物:8f0a43a0080678df",
+    "kfch2:生物:8f9a0b4ede26ce8e",
+    "kfch2:生物:927da2f3d3786338",
+    "kfch2:生物:989366c342a78e56",
+    "kfch2:生物:995c990fcd9cbba4",
+    "kfch2:生物:99c23af7ff90fb47",
+    "kfch2:生物:9c467e70c383346a",
+    "kfch2:生物:afbc5b10fc774a6c",
+    "kfch2:生物:b03e3e69b4ec038e",
+    "kfch2:生物:b85576d38a2fc63a",
+    "kfch2:生物:bb52a36f278331fd",
+    "kfch2:生物:bb5b4e79691aaee3",
+    "kfch2:生物:d09915bc28cc770c",
+    "kfch2:生物:d7c27528b6278dd4"
+  ],
+  "items": [
+    {
+      "id": "kfch2:生物:14b2328456eb411b",
+      "canonical_name": "发酵工程的应用",
+      "node_type": "application",
+      "definition": "发酵工程在食品工业、医药工业、农牧业及能源物质和极端微生物利用等方面的应用。",
+      "scope": "关注发酵工程产品的工业化和产业化用途，不涉及具体发酵工艺原理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:21a3bcea91cdf99e",
+      "canonical_name": "土壤中分解尿素的细菌的分离与计数",
+      "node_type": "experiment",
+      "definition": "用以尿素为唯一氮源的选择培养基从土壤中分离能分解尿素的细菌，并采用适当方法计数的实验。",
+      "scope": "适用于筛选和计数具有脲酶、能利用尿素作为氮源的微生物；需与通用培养基分离其他细菌相区分。",
+      "aliases": [
+        "尿素分解菌的分离与计数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:237c6d10d54819e2",
+      "canonical_name": "显微镜直接计数法",
+      "node_type": "method",
+      "definition": "借助细菌计数板或血细胞计数板，在显微镜下直接观察并统计一定体积样品中微生物数量的方法。",
+      "scope": "计数快速但无法区分死菌与活菌，结果通常反映总菌数。",
+      "aliases": [
+        "显微镜计数法",
+        "直接计数法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:23d38bd258ecf180",
+      "canonical_name": "酚红指示剂鉴定尿素分解菌",
+      "node_type": "method",
+      "definition": "在尿素为唯一氮源的选择培养基中加入酚红指示剂，若细菌分解尿素产氨使pH升高，指示剂变红并可在菌落周围形成红色环带，从而鉴定尿素分解菌。",
+      "scope": "用于鉴定能产生脲酶并分解尿素的细菌；颜色变化依赖培养基碱化和指示剂反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:364432c2bc390890",
+      "canonical_name": "单菌落",
+      "node_type": "concept",
+      "definition": "一般由单个微生物繁殖形成的纯培养物，在固体培养基上表现为一个独立的菌落群体。",
+      "scope": "用于纯培养、分离和计数；与由多个细胞聚集形成的菌落相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:3d4e6a0d2e1045a9",
+      "canonical_name": "平板划线法",
+      "node_type": "method",
+      "definition": "用接种环在固体培养基表面连续划线，使聚集菌种逐步稀释分散，经培养后获得单菌落的分离方法。",
+      "scope": "适用于微生物的分离纯化；操作中灼烧接种环后需冷却，避免高温杀死菌种。",
+      "aliases": [
+        "划线法",
+        "平板划线分离法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:4cf200bd65128217",
+      "canonical_name": "发酵工程",
+      "node_type": "concept",
+      "definition": "利用微生物的特定功能，通过现代工程技术规模化生产对人类有用产品的工程。",
+      "scope": "强调工程化、规模化生产；与家庭或作坊式的传统发酵技术相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:4dbbc596cd9d8cde",
+      "canonical_name": "单细胞蛋白",
+      "node_type": "concept",
+      "definition": "以淀粉或纤维素水解液、制糖工业废液等为原料，通过发酵获得的大量微生物菌体，含蛋白质、糖类、脂质和维生素等。",
+      "scope": "指微生物菌体本身作为蛋白来源；不等同于从微生物中提取的单一蛋白质。",
+      "aliases": [
+        "微生物蛋白"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:4e08c1c1115b6671",
+      "canonical_name": "次级代谢产物",
+      "node_type": "concept",
+      "definition": "抗生素、生物碱、色素等与微生物生长和繁殖无直接关系的物质。",
+      "scope": "通常在稳定期大量合成，工艺控制中可延长稳定期以提高产量；与初级代谢产物相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:4eb98f0df4be6fe2",
+      "canonical_name": "果酒制作",
+      "node_type": "process",
+      "definition": "利用酵母菌在有氧时繁殖、无氧时进行无氧呼吸产生酒精和二氧化碳，从而制作果酒的过程。",
+      "scope": "关键条件包括适宜温度约18至30摄氏度、无氧发酵和控制杂菌；与果醋制作相区别。",
+      "aliases": [
+        "果酒发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:561660ff03693f21",
+      "canonical_name": "醋酸菌",
+      "node_type": "concept",
+      "definition": "制作果醋所用的异养需氧型细菌，可从变酸的酒表面菌膜获得，发酵温度约为30至35摄氏度。",
+      "scope": "在氧气充足时可将葡萄糖或乙醇转化为醋酸；与严格厌氧的乳酸菌相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:57e5cda5c1e34dd3",
+      "canonical_name": "果醋制作",
+      "node_type": "process",
+      "definition": "利用醋酸菌在氧气充足条件下将葡萄糖或乙醇转化为醋酸，制作果醋的过程。",
+      "scope": "需适时充气保证氧气；糖源充足时可由葡萄糖产醋酸，缺糖源时可由乙醇产醋酸。",
+      "aliases": [
+        "果醋发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:6798319a1172c58b",
+      "canonical_name": "乳酸菌",
+      "node_type": "concept",
+      "definition": "在无氧条件下能将葡萄糖分解为乳酸的一类细菌的总称，包括乳酸链球菌和乳酸杆菌等。",
+      "scope": "为严格厌氧微生物，常用于乳制品发酵和泡菜腌制；与需氧的醋酸菌相区别。",
+      "aliases": [
+        "乳酸细菌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:7c542a320d287d2c",
+      "canonical_name": "微生物肥料",
+      "node_type": "application",
+      "definition": "利用微生物代谢产生的有机酸、生物活性物质等增进土壤肥力、改良土壤结构、促进植株生长，有的还能抑制病原微生物。",
+      "scope": "属于发酵工程在农牧业中的应用；与微生物农药的防治虫害功能相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:83c6644e72893fd6",
+      "canonical_name": "消毒",
+      "node_type": "concept",
+      "definition": "使用较为温和的物理、化学或生物等方法杀死物体表面或内部一部分微生物。",
+      "scope": "不要求杀死所有微生物及芽孢、孢子；与灭菌的强烈处理相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:8e06c7b1c3961ded",
+      "canonical_name": "活菌计数法",
+      "node_type": "method",
+      "definition": "通过统计稀释涂布平板上长出的菌落数，推测样品中活菌数量的方法。",
+      "scope": "样品稀释度需足够高，使一个单菌落来源于一个活菌；连在一起的两个或多个细胞可能只形成一个菌落，结果可能偏小。",
+      "aliases": [
+        "稀释涂布平板法",
+        "平板菌落计数法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:8f0a43a0080678df",
+      "canonical_name": "鉴别培养基",
+      "node_type": "concept",
+      "definition": "用于鉴别不同类型微生物的培养基，常加入某种特殊化学物质，与特定微生物代谢物反应产生明显特征性变化。",
+      "scope": "依据特征性变化区分目标微生物与其他微生物；与选择培养基的选择性抑制或允许生长相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:8f9a0b4ede26ce8e",
+      "canonical_name": "微生物农药",
+      "node_type": "application",
+      "definition": "利用微生物防治农林虫害的应用，例如利用苏云金杆菌防治农林虫害。",
+      "scope": "属于发酵工程在农牧业中的应用；与微生物肥料增进土壤肥力的功能相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:927da2f3d3786338",
+      "canonical_name": "发酵工程的基本环节",
+      "node_type": "process",
+      "definition": "发酵工程从菌种选育、培养基配制与灭菌、接种发酵到产品分离提纯等的基本流程环节。",
+      "scope": "概括工业化发酵生产的流程框架；具体产品可有不同工艺参数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:生物:989366c342a78e56",
+      "canonical_name": "传统发酵技术",
+      "node_type": "concept",
+      "definition": "直接利用原材料中天然存在的微生物，或利用前一次发酵保存下来的发酵物中的微生物来制作食品的技术。",
+      "scope": "以混合菌种的固体发酵及半固体发酵为主，通常是家庭式或作坊式；与现代发酵工程相区别。",
+      "aliases": [
+        "传统发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:995c990fcd9cbba4",
+      "canonical_name": "馒头",
+      "node_type": "process",
+      "definition": "使用面肥或干酵母发酵面粉制作馒头的食品发酵过程；面肥发酵常混有乳酸菌产酸，蒸制前需用碱中和。",
+      "scope": "属于传统发酵技术在面食制作中的应用；与面包的活性干酵母发酵烤制过程相区别。",
+      "aliases": [
+        "馒头制作"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:生物:99c23af7ff90fb47",
+      "canonical_name": "菌落",
+      "node_type": "concept",
+      "definition": "分散的微生物在适宜的固体培养基表面或内部繁殖形成的肉眼可见、有一定形态结构的子细胞群体。",
+      "scope": "可用于微生物分离、纯化、计数和菌种鉴定；单菌落是其中由单个微生物繁殖形成的纯培养物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:9c467e70c383346a",
+      "canonical_name": "温度、pH、溶解氧对发酵的影响",
+      "node_type": "principle",
+      "definition": "温度、pH和溶解氧等条件会影响微生物的代谢途径和方向，从而影响发酵产物种类与生成效率。",
+      "scope": "发酵过程中需调控这些条件；如谷氨酸发酵在中性和弱碱性条件下积累谷氨酸，酸性条件下易形成谷氨酰胺和N-乙酰谷氨酰胺。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:afbc5b10fc774a6c",
+      "canonical_name": "无菌技术",
+      "node_type": "concept",
+      "definition": "包括消毒和灭菌等操作，用于杀死或去除物体表面及内部微生物、防止杂菌污染的技术。",
+      "scope": "目的是保证纯培养和发酵生产正常进行；消毒与灭菌在处理强度和微生物杀灭范围上不同。",
+      "aliases": [
+        "无菌操作技术",
+        "无菌操作"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:b03e3e69b4ec038e",
+      "canonical_name": "酸奶",
+      "node_type": "process",
+      "definition": "牛奶在无氧条件下经乳酸菌发酵，将乳糖分解并进一步产生乳酸、其他有机酸及芳香物质和维生素等，同时蛋白质部分水解的过程。",
+      "scope": "属于乳酸菌发酵在乳制品中的应用；与泡菜制作同样依赖无氧乳酸发酵但原料不同。",
+      "aliases": [
+        "酸奶制作",
+        "酸奶发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:生物:b85576d38a2fc63a",
+      "canonical_name": "发酵",
+      "node_type": "concept",
+      "definition": "人们利用微生物，在适宜条件下将原料通过微生物代谢转化为人类所需产物的过程。",
+      "scope": "不同微生物产生不同代谢物，可生产多种产物；与工程化规模化的发酵工程相区别。",
+      "aliases": [
+        "微生物发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:bb52a36f278331fd",
+      "canonical_name": "面包",
+      "node_type": "process",
+      "definition": "利用活性干酵母经活化后与面粉混合发酵，再加入添加剂并经烤制生产面包的过程。",
+      "scope": "属于酵母菌发酵在面食制作中的应用；与馒头的面肥或干酵母蒸制过程相区别。",
+      "aliases": [
+        "面包制作",
+        "面包发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:生物:bb5b4e79691aaee3",
+      "canonical_name": "泡菜制作",
+      "node_type": "process",
+      "definition": "利用乳酸菌在无氧条件下将葡萄糖分解为乳酸，从而发酵蔬菜制作泡菜的过程。",
+      "scope": "需要无氧条件并依靠乳酸菌发酵；与酸奶制作同为乳酸发酵但原料和产品不同。",
+      "aliases": [
+        "泡菜发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:d09915bc28cc770c",
+      "canonical_name": "灭菌",
+      "node_type": "concept",
+      "definition": "使用强烈的理化方法杀死物体内所有微生物，包括芽孢和孢子。",
+      "scope": "处理强度高于消毒；常用于培养基、器具等需要彻底无菌的对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:d7c27528b6278dd4",
+      "canonical_name": "微生物数量测定",
+      "node_type": "method",
+      "definition": "测定样品中微生物数量的方法，包括显微镜直接计数法和活菌计数法等。",
+      "scope": "不同方法结果含义不同：显微镜直接计数不能区分死菌和活菌，活菌计数通过菌落数推测活菌数。",
+      "aliases": [
+        "微生物计数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

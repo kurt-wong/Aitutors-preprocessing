@@ -1,0 +1,459 @@
+{
+  "subject": "地理",
+  "batch": 17,
+  "request_ids": [
+    "kfch:地理:2b3806c5d5db8da8",
+    "kfch:地理:2e9e3ce03c53b7a6",
+    "kfch:地理:2ea83f470b4068d5",
+    "kfch:地理:3499784699d7230d",
+    "kfch:地理:3c0d28989f71b0b8",
+    "kfch:地理:5556ad1ab5082b5e",
+    "kfch:地理:929b60627b7f2ae2",
+    "kfch:地理:9d8a9133849003b5",
+    "kfch:地理:a01d04dee7071b03",
+    "kfch:地理:a73062bd00e7c485",
+    "kfch:地理:abc2af1cacd02515",
+    "kfch:地理:afa5578be2309cba",
+    "kfch:地理:b5ed5450e74e3cdd",
+    "kfch:地理:c31631c77dff872a",
+    "kfch:地理:d8caa6ccdca8bd0d",
+    "kfch:地理:e48b0bef92c53dd1",
+    "kfch:地理:f87755976261850d",
+    "kfch:地理:02b07e918c5ad61c",
+    "kfch:地理:188bbfdb44e410cf",
+    "kfch:地理:1bf9858ea74e44a7",
+    "kfch:地理:21353d0245f57870",
+    "kfch:地理:2b94184f761ecdab",
+    "kfch:地理:35582c18a4e43184",
+    "kfch:地理:3774d3342aa65d22",
+    "kfch:地理:47c155e360868c0e",
+    "kfch:地理:535e19cb79b5aeb0",
+    "kfch:地理:569eb1813460d604",
+    "kfch:地理:5faa4d279ba50621",
+    "kfch:地理:6b1829fa22bbd786",
+    "kfch:地理:6c2ca4bc75a4dcc4"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:2b3806c5d5db8da8",
+      "canonical_name": "波士华城市带",
+      "node_type": "concept",
+      "definition": "波士华城市带是美国大西洋沿岸中部以纽约为核心、由波士顿至华盛顿一线多个大都市及中小城市、卫星城镇连绵发展形成的城市带。",
+      "scope": "适用于说明大城市规模扩大和功能增强带动区域城镇化，以及核心城市与城市带形成的关系；不等同于单个城市或城市体系概念。",
+      "aliases": [
+        "波士顿—华盛顿城市带",
+        "美国东北部大西洋沿岸城市带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:2e9e3ce03c53b7a6",
+      "canonical_name": "城市与区域的关系",
+      "node_type": "concept",
+      "definition": "城市与区域的关系指城市作为区域政治、经济、文化中心，向区域提供工业产品和服务，同时区域以农产品、劳动力、市场、土地等支撑城市发展的相互作用。",
+      "scope": "用于分析城市与所在区域之间双向联系和相互依存；不同于城市辐射功能这一侧重城市对区域影响力的概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2ea83f470b4068d5",
+      "canonical_name": "上海大都市的辐射功能",
+      "node_type": "concept",
+      "definition": "上海大都市的辐射功能指上海作为长江入海口国际化大都市，通过产业带动、都市核心、交通枢纽、金融服务和科技研发创新等功能，对长三角及更大区域产生综合影响和带动作用。",
+      "scope": "以长江三角洲城市群为主要作用范围，并体现在一核五圈四带空间格局；属于具体城市案例，不是一般城市辐射功能定义。",
+      "aliases": [
+        "上海辐射功能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:3499784699d7230d",
+      "canonical_name": "城市辐射功能",
+      "node_type": "concept",
+      "definition": "城市辐射功能指城市各项功能对所在区域的综合影响力和发展带动力，通常以城市腹地范围表示，并通过产业、资本、科技、人才、信息等要素扩散实现。",
+      "scope": "适用于评价城市对区域的影响；强弱与城市规模等级、综合功能、腹地条件和交通信息网络有关，不等同于城市与区域的一般关系。",
+      "aliases": [
+        "城市辐射作用",
+        "城市辐射力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:3c0d28989f71b0b8",
+      "canonical_name": "上海产业结构的变化",
+      "node_type": "concept",
+      "definition": "上海产业结构的变化指上海由第二产业为主导向第三产业为主导转变，工业经历轻纺工业、综合性工业到高新技术产业的升级过程。",
+      "scope": "用于说明上海不同发展阶段的产业特点、区位优势和产业体系现代化方向；属于具体地区案例。",
+      "aliases": [
+        "上海产业结构的演变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:5556ad1ab5082b5e",
+      "canonical_name": "城市腹地",
+      "node_type": "concept",
+      "definition": "城市腹地指城市辐射功能所及、与城市存在密切经济联系和要素交流的地域范围，其大小可反映城市辐射能力。",
+      "scope": "用于衡量城市辐射范围并分析腹地经济特征对城市产业发展的影响；腹地范围不是行政边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:929b60627b7f2ae2",
+      "canonical_name": "地区产业结构",
+      "node_type": "concept",
+      "definition": "地区产业结构指一个国家或地区不同类型产业之间的比例关系，受资源禀赋、技术条件和分工深化等因素影响，并体现经济发展水平。",
+      "scope": "用于描述和比较区域产业构成及发展阶段；不同于产业结构升级这一动态变化过程。",
+      "aliases": [
+        "区域产业结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9d8a9133849003b5",
+      "canonical_name": "我国城市规模划分标准",
+      "node_type": "concept",
+      "definition": "我国城市规模划分标准是以城区常住人口为口径，将城市划分为超大城市、特大城市、大城市、中等城市和小城市的分类标准。",
+      "scope": "适用于中国城市规模等级判断；具体人口界限按现行标准执行，不等同于城市行政级别。",
+      "aliases": [
+        "城市规模划分标准"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:a01d04dee7071b03",
+      "canonical_name": "产业结构升级路径",
+      "node_type": "method",
+      "definition": "产业结构升级路径指区域推动产业转型时可选择的方式，包括依托原有产业的产业延伸、基本不依赖原有基础的产业更新以及多种模式综合发展。",
+      "scope": "用于分析资源型城市或区域产业转型战略；是方法性概括，不等同于产业结构升级的一般表现和原因。",
+      "aliases": [
+        "产业转型路径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:a73062bd00e7c485",
+      "canonical_name": "珠三角地区产业升级",
+      "node_type": "concept",
+      "definition": "珠三角地区产业升级指改革开放后珠三角先利用政策和劳动力优势发展出口加工劳动密集型产业，20世纪90年代后逐步以技术密集型产业取代劳动密集型产业并成为主导的过程。",
+      "scope": "以珠江三角洲为适用区域，说明劳动密集型向技术密集型转变的案例；不等同于一般产业结构升级理论。",
+      "aliases": [
+        "珠江三角洲产业升级"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:abc2af1cacd02515",
+      "canonical_name": "休斯敦产业转型",
+      "node_type": "concept",
+      "definition": "休斯敦产业转型指休斯敦由石油城市通过延伸石油工业产业链并新建航天工业，逐步由石油城转变为航天城的过程。",
+      "scope": "属于资源型城市产业转型的典型案例；强调产业延伸和产业更新，不适用于所有城市。",
+      "aliases": [
+        "休斯敦转型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:afa5578be2309cba",
+      "canonical_name": "纽约的辐射功能",
+      "node_type": "concept",
+      "definition": "纽约的辐射功能指纽约依托区位、交通和信息优势扩大腹地，并作为波士华城市带核心城市对周边地区、城市带、美国乃至世界产生综合影响和带动作用。",
+      "scope": "分析层面包括周边中小城市和卫星城市、城市带分工协作、全国要素流动及全球枢纽职能；属于具体城市案例。",
+      "aliases": [
+        "纽约辐射功能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:b5ed5450e74e3cdd",
+      "canonical_name": "我国三大产业划分",
+      "node_type": "concept",
+      "definition": "我国三大产业划分指按国家统计口径将国民经济行业分为第一产业、第二产业和第三产业，其中第三产业为除第一、第二产业以外的广义服务业。",
+      "scope": "适用于中国产业统计和产业结构分析；具体行业归属以现行分类为准，不等同于产业结构概念。",
+      "aliases": [
+        "三次产业划分",
+        "我国三次产业分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:c31631c77dff872a",
+      "canonical_name": "城市体系",
+      "node_type": "concept",
+      "definition": "城市体系指一定区域范围内不同规模等级城市所构成的具有特定功能和结构的系统，城市之间通过人流、物流、资本流和信息流形成分工明确、联系紧密的关联网络。",
+      "scope": "用于从空间组织角度分析区域城市等级、功能和联系；不等同于单个中心城市或城市带。",
+      "aliases": [
+        "区域城市体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:d8caa6ccdca8bd0d",
+      "canonical_name": "产业结构升级",
+      "node_type": "concept",
+      "definition": "产业结构升级指地区经济发展中产业结构不断变化升级，表现为劳动力从第一产业向第二、第三产业转移，国民经济重心由第一产业转向第二产业进而转向第三产业。",
+      "scope": "用于描述区域产业演进的长期趋势，原因包括比较优势变化、政策引导和技术创新；不同于具体升级路径和产业结构比例关系。",
+      "aliases": [
+        "产业升级"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:e48b0bef92c53dd1",
+      "canonical_name": "距离衰减规律",
+      "node_type": "concept",
+      "definition": "距离衰减规律指在其他条件相同时，地理要素之间的相互作用随距离增加而减弱，常表述为与距离平方成反比。",
+      "scope": "用于解释空间联系、辐射范围和区位选择中的距离影响；是抽象规律，不等同于城市腹地范围。",
+      "aliases": [
+        "距离衰减"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:f87755976261850d",
+      "canonical_name": "中心城市",
+      "node_type": "concept",
+      "definition": "中心城市指在区域城市体系中居于核心地位、经济集中程度高、规模大、实力强、综合服务能力强并对区域发展起主导作用的城市。",
+      "scope": "适用于识别区域经济网络核心和辐射源；不等同于城市体系中所有高等级城市，也不等同于城市规模划分中的某个等级。",
+      "aliases": [
+        "区域中心城市"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:02b07e918c5ad61c",
+      "canonical_name": "国际合作",
+      "node_type": "concept",
+      "definition": "国际合作指在全球生产网络形成背景下，世界各国和地区通过协调政策、贸易投资、技术和人员交流等方式加强联系，以推动世界经济可持续增长。",
+      "scope": "用于分析国际经济联系与区域协调发展的宏观背景；不等同于具体的区域合作组织或一带一路合作重点。",
+      "aliases": [
+        "国际经济合作"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:188bbfdb44e410cf",
+      "canonical_name": "水土保持",
+      "node_type": "concept",
+      "definition": "水土保持指为防治水土流失、减少入黄泥沙等目标，在小流域单元上因地制宜采取生物措施、耕作措施和工程措施相结合的综合治理活动。",
+      "scope": "以黄土高原等水土流失区的小流域治理为典型适用场景；不等同于一般水资源调配或流域协作开发。",
+      "aliases": [
+        "水土流失综合治理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:1bf9858ea74e44a7",
+      "canonical_name": "西电东送工程",
+      "node_type": "concept",
+      "definition": "西电东送工程指我国将西部水电和火电通过北部、中部、南部输电通道送往东部能源短缺地区的资源跨区域调配工程。",
+      "scope": "适用于分析能源生产与消费空间不匹配及跨区域调配影响；与南水北调同属资源跨区域调配但调配资源不同。",
+      "aliases": [
+        "西电东送"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:21353d0245f57870",
+      "canonical_name": "南水北调工程",
+      "node_type": "concept",
+      "definition": "南水北调工程指我国规划东线、中线、西线三条线路，调长江水缓解北方水资源短缺的跨区域水资源调配工程。",
+      "scope": "用于分析水资源空间分布不均和跨流域调水影响；东线利用京杭大运河提水北送，中线可基本自流到北京天津，西线调水入黄河上游。",
+      "aliases": [
+        "南水北调"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:2b94184f761ecdab",
+      "canonical_name": "黄河断流",
+      "node_type": "concept",
+      "definition": "黄河断流指黄河下游因流域水资源需求增加且缺少调控措施，自1972年起出现的河道水流中断现象。",
+      "scope": "用于说明流域水资源供需矛盾和统一调度必要性；不等同于黄河水量减少的一般现象。",
+      "aliases": [
+        "黄河下游断流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:35582c18a4e43184",
+      "canonical_name": "产业转移一般规律",
+      "node_type": "principle",
+      "definition": "产业转移一般规律指产业转移在方向、顺序和要素流动上呈现的规律性，如资源密集型产业趋向市场和交通优越地，污染工业由发达地区向欠发达地区转移，通常先转移劳动密集型产业和轻工业。",
+      "scope": "用于判断区域产业转移的可能方向和顺序；是总体规律，不等同于具体产业转移案例或产业结构升级路径。",
+      "aliases": [
+        "产业转移规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:3774d3342aa65d22",
+      "canonical_name": "资源跨区域调配影响分析思路",
+      "node_type": "method",
+      "definition": "资源跨区域调配影响分析思路指从资源调出区、资源调入区、沿线地区及区域协调发展等角度，分析跨区域调配的有利与不利影响的方法。",
+      "scope": "适用于评价调水、输电等资源调配工程的区域效应；分析原因时需结合调入区和调出区的经济社会条件与资源配置状况。",
+      "aliases": [
+        "资源跨区域调配影响分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:47c155e360868c0e",
+      "canonical_name": "长江黄金水道",
+      "node_type": "concept",
+      "definition": "长江黄金水道指长江干支流形成的通航里程长、港口众多、运输能力大的水运通道，是长江经济带突出的运输优势。",
+      "scope": "用于分析长江经济带交通条件和流域开发；建设方向包括深下游、畅中游、延上游，不等同于长江水系本身。",
+      "aliases": [
+        "长江水道"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:535e19cb79b5aeb0",
+      "canonical_name": "中欧班列",
+      "node_type": "concept",
+      "definition": "中欧班列指在共建一带一路背景下开行的中国与欧洲及沿线地区之间的国际货运铁路班列，用于促进贸易和产业联系。",
+      "scope": "适用于分析国际物流、贸易成本和沿线区域发展；具体线路和开行规模因地区和时期而异，不等同于一般铁路运输。",
+      "aliases": [
+        "中欧铁路班列"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:569eb1813460d604",
+      "canonical_name": "流域内水资源协作开发",
+      "node_type": "principle",
+      "definition": "流域内水资源协作开发指针对流域水资源开放共享性和不同利益主体需求差异，以流域为单元统筹管理、分担义务、分享权利并协调行为的开发方式。",
+      "scope": "适用于跨行政区流域的水资源综合利用和治理；需综合运用工程技术及行政、法律、市场等手段，不等同于单项水利工程。",
+      "aliases": [
+        "流域水资源协作开发"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:5faa4d279ba50621",
+      "canonical_name": "资源跨区域调配",
+      "node_type": "concept",
+      "definition": "资源跨区域调配指国家为解决国内资源及其产品生产和消费的空间不匹配问题，通过市场机制、行政指令和统筹规划实现资源及产品在区域间空间位移的活动。",
+      "scope": "适用于分析能源、水资源等大范围调配工程；不等同于一般商业贸易或产业转移。",
+      "aliases": [
+        "跨区域资源调配"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6b1829fa22bbd786",
+      "canonical_name": "水系",
+      "node_type": "concept",
+      "definition": "水系指河流的干流、各级支流以及与之连通的湖泊、沼泽等构成的水流系统。",
+      "scope": "用于描述流域内河流网络结构；不等同于流域，流域是河流集水的地域范围。",
+      "aliases": [
+        "河系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:6c2ca4bc75a4dcc4",
+      "canonical_name": "“一带一路”合作重点",
+      "node_type": "concept",
+      "definition": "一带一路合作重点指共建一带一路以政策沟通、设施联通、贸易畅通、资金融通、民心相通为主要内容的合作领域。",
+      "scope": "适用于说明一带一路国际合作的主要方向；不等同于国际合作的一般概念或具体中欧班列项目。",
+      "aliases": [
+        "五通"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

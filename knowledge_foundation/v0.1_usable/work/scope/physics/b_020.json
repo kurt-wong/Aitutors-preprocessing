@@ -1,0 +1,470 @@
+{
+  "subject": "物理",
+  "batch": 20,
+  "request_ids": [
+    "kfch2:物理:4e8dde7c32cce52a",
+    "kfch2:物理:527635ee3290bb7e",
+    "kfch2:物理:54c02388321f81c2",
+    "kfch2:物理:567fc76c2909613a",
+    "kfch2:物理:576725134b99f356",
+    "kfch2:物理:58767078292f31dd",
+    "kfch2:物理:5f225850d28f948a",
+    "kfch2:物理:69b745562b5fa556",
+    "kfch2:物理:6aee168d74255190",
+    "kfch2:物理:6b0c2e8423619723",
+    "kfch2:物理:8766f763b0844de7",
+    "kfch2:物理:8a0539db8d6e7234",
+    "kfch2:物理:8b1fb892c6e894f0",
+    "kfch2:物理:982b79debe41ad92",
+    "kfch2:物理:a701b456bb2c52d5",
+    "kfch2:物理:b05e5b232b9e1bf6",
+    "kfch2:物理:b26c4b38ffe9bb00",
+    "kfch2:物理:bd3359b4ab330eb9",
+    "kfch2:物理:c66297acb7540644",
+    "kfch2:物理:c9ed48f983c1249b",
+    "kfch2:物理:cfadcc3aae936c00",
+    "kfch2:物理:e0364a3fb2020c66",
+    "kfch2:物理:e56c91641be5dfaf",
+    "kfch2:物理:ecb6aef4d302addf",
+    "kfch2:物理:ff13dac7eaa15025",
+    "kfch2:物理:01e7e98b8c973c99",
+    "kfch2:物理:09055c874787fc59",
+    "kfch2:物理:0aa2b4efc7080e2d",
+    "kfch2:物理:0abe621aa82772fe",
+    "kfch2:物理:0df332556462a655"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:4e8dde7c32cce52a",
+      "canonical_name": "探究变压器原、副线圈电压与匝数的关系",
+      "node_type": "experiment",
+      "definition": "用交流电源、可拆变压器和电压表测量不同匝数比下原、副线圈的电压，从而探究理想变压器电压比与匝数比关系的实验。",
+      "scope": "适用于理想变压器且只有一个副线圈的情形，结论为U1/U2=n1/n2，只在误差允许范围内成立；不涉及电流关系和功率关系。",
+      "aliases": [
+        "变压器电压比实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:527635ee3290bb7e",
+      "canonical_name": "变压器功率关系",
+      "node_type": "law",
+      "definition": "对理想变压器，原线圈输入功率等于副线圈输出功率，即P入=P出。",
+      "scope": "只适用于无能量损耗的理想变压器；有多个副线圈时P入等于各副线圈输出功率之和。",
+      "aliases": [
+        "理想变压器功率关系",
+        "P入=P出"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:54c02388321f81c2",
+      "canonical_name": "中性面",
+      "node_type": "concept",
+      "definition": "在匀强磁场中绕垂直于磁场的轴转动的线圈平面与磁场方向垂直时所处的位置。",
+      "scope": "线圈位于中性面时磁通量最大而磁通量变化率为零，故感应电动势和感应电流均为零，且线圈每经过中性面一次电流方向改变一次。",
+      "aliases": [
+        "中性面位置"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:567fc76c2909613a",
+      "canonical_name": "交变电流平均值的计算",
+      "node_type": "method",
+      "definition": "用平均电动势E_bar=nΔΦ/Δt和平均电流I_bar=E_bar/(R+r)求一段时间内交变电流的平均值的方法。",
+      "scope": "适用于求一段时间内的平均电动势、平均电流及通过导线横截面的电荷量q=I_bar·t；平均值与有效值不同，不能用于计算热量。",
+      "aliases": [
+        "平均值计算",
+        "平均电动势与平均电流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:576725134b99f356",
+      "canonical_name": "有效值",
+      "node_type": "concept",
+      "definition": "让交变电流与恒定电流分别通过相同电阻，若在一个周期内产生热量相等，则该恒定电流的电流值、电压值称为该交变电流的有效值。",
+      "scope": "有效值由电流热效应定义，适用于计算电功、电热和电功率；正弦式交变电流的数值为峰值除以√2，非正弦式电流须按热效应另算。",
+      "aliases": [
+        "有效电流",
+        "有效电压",
+        "RMS值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:58767078292f31dd",
+      "canonical_name": "磁通量与感应电动势的相位关系",
+      "node_type": "property",
+      "definition": "线圈在匀强磁场中绕垂直于磁场方向的轴匀速转动时，磁通量按正弦（或余弦）规律变化，感应电动势按余弦（或正弦）规律变化，二者互为余函数。",
+      "scope": "限定于线圈绕垂直于匀强磁场的轴匀速转动的情形；两函数相位差为π/2，仅幅值系数不同，此时磁通量最大时电动势为零。",
+      "aliases": [
+        "Φ与e互余"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:5f225850d28f948a",
+      "canonical_name": "变压器动态变化问题的分析",
+      "node_type": "method",
+      "definition": "在匝数比不变或负载电阻变化时，通过确定不变量与变化量并按电压、电流、功率的制约关系逐步推理，分析各物理量变化的方法。",
+      "scope": "适用于理想变压器电路的定性分析，常分匝数比不变与负载不变两类情况；须以U1决定U2、I2决定I1、P出决定P入的顺序推理。",
+      "aliases": [
+        "变压器动态分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:69b745562b5fa556",
+      "canonical_name": "远距离输电的回路划分法",
+      "node_type": "method",
+      "definition": "以变压器为界把远距离输电电路划为若干独立回路，再分别用欧姆定律、串并联特点和功率公式进行计算的方法。",
+      "scope": "适用于含升压和降压变压器的远距离输电计算；划分后各回路中只有变压器联系两侧，功率关系须另计线路损耗。",
+      "aliases": [
+        "回路划分法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:物理:6aee168d74255190",
+      "canonical_name": "峰值",
+      "node_type": "concept",
+      "definition": "交变电流或电压在一个周期内所能达到的最大瞬时值，常用E_m、U_m、I_m表示。",
+      "scope": "峰值可用于确定电容器耐压（击穿电压）等瞬时限制问题；正弦式电流的峰值与有效值成√2倍关系，但峰值不用于计算热量和平均功率。",
+      "aliases": [
+        "最大值",
+        "峰值电动势",
+        "幅值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:6b0c2e8423619723",
+      "canonical_name": "变压器电压关系",
+      "node_type": "law",
+      "definition": "理想变压器原、副线圈两端电压之比等于两线圈匝数之比，即U1/U2=n1/n2。",
+      "scope": "只适用于理想变压器；有多个副线圈时各线圈电压与匝数之比相等，即U1/n1=U2/n2=U3/n3。",
+      "aliases": [
+        "电压比等于匝数比",
+        "U1/U2=n1/n2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8766f763b0844de7",
+      "canonical_name": "自耦变压器",
+      "node_type": "application",
+      "definition": "原、副线圈共用同一个线圈，通过抽头取出一部分或全部匝数作为副线圈的变压器。",
+      "scope": "因共用线圈，自耦变压器既可升压也可降压，但原、副线圈电路之间有电的直接联系，不能用于要求电气隔离的场合。",
+      "aliases": [
+        "自耦变",
+        "调压变压器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:8a0539db8d6e7234",
+      "canonical_name": "交变电流有效值的计算",
+      "node_type": "method",
+      "definition": "根据有效值定义，让交变电流与恒定电流在相同电阻、相同时间内产生相同热量，从而求交变电流有效值的方法。",
+      "scope": "正弦式电流可直接用峰值除以√2；非正弦式电流须按热效应三同原则（同电阻、同时间、同热量）在一个周期内计算，不能直接套用峰值关系。",
+      "aliases": [
+        "有效值计算",
+        "三同原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:8b1fb892c6e894f0",
+      "canonical_name": "变压器",
+      "node_type": "concept",
+      "definition": "由原线圈、副线圈和铁芯组成，利用互感现象改变交变电压的装置。",
+      "scope": "其变压作用基于电磁感应中的互感现象，只对交变电流有效，不能改变恒定电流的电压；理想变压器还须满足无漏磁、无铜损、无铁损的条件。",
+      "aliases": [
+        "互感变压器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:982b79debe41ad92",
+      "canonical_name": "角速度与周期、频率的关系",
+      "node_type": "formula",
+      "definition": "描述交变电流变化快慢的角速度与周期T、频率f之间的关系式为ω=2π/T=2πf。",
+      "scope": "适用于所有周期性变化过程，用于把转速（角速度）与交变电流的周期、频率互相换算。",
+      "aliases": [
+        "ω=2π/T=2πf"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a701b456bb2c52d5",
+      "canonical_name": "求解交变电流瞬时值表达式的一般流程",
+      "node_type": "method",
+      "definition": "由线圈转动的起始位置、角速度和峰值等已知条件，确定交变电流（电动势、电压、电流）瞬时值表达式的解题程序。",
+      "scope": "适用于正弦式交变电流；关键是确定峰值、角速度以及t=0时线圈所处的特殊位置，从而选定正弦或余弦形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.6
+    },
+    {
+      "id": "kfch2:物理:b05e5b232b9e1bf6",
+      "canonical_name": "变压器电流关系",
+      "node_type": "law",
+      "definition": "理想变压器只有一个副线圈时原、副线圈电流之比等于匝数的反比，即I1/I2=n2/n1。",
+      "scope": "只适用于理想变压器；有多个副线圈时须用I1n1=I2n2+I3n3+…，不能简单用反比关系。",
+      "aliases": [
+        "电流比等于匝数反比",
+        "I1/I2=n2/n1"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b26c4b38ffe9bb00",
+      "canonical_name": "变压器的制约关系",
+      "node_type": "property",
+      "definition": "变压器原、副线圈匝数比一定时，原线圈电压U1决定副线圈电压U2，副线圈电流I2决定原线圈电流I1，输出功率决定输入功率。",
+      "scope": "适用于理想变压器电路的因果分析；电压由原线圈和匝数比决定，电流和功率则由负载（副线圈回路）决定，方向不可颠倒。",
+      "aliases": [
+        "变压器因果制约关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:bd3359b4ab330eb9",
+      "canonical_name": "电能输送",
+      "node_type": "process",
+      "definition": "把发电站产生的电能经升压、远距离输电线路和降压变压器送到用户的过程。",
+      "scope": "其基本要求是可靠、保质（电压和频率稳定）、经济（线路建造运行费用低、电能损耗少）；讨论重点为输电线上的电压损失和功率损失。",
+      "aliases": [
+        "远距离输电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:c66297acb7540644",
+      "canonical_name": "二极管在交变电路中的单向导电性",
+      "node_type": "property",
+      "definition": "二极管只允许电流沿一个方向通过，接入交变电流回路时一个周期内只有半个周期有电流通过。",
+      "scope": "理想二极管反向电阻视为无穷大；因此含二极管的副线圈回路中输出电压的有效值不等于原交流电压的有效值，须按半周期导通的发热量重算。",
+      "aliases": [
+        "单向导电性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:c9ed48f983c1249b",
+      "canonical_name": "副线圈回路含二极管问题的计算",
+      "node_type": "method",
+      "definition": "当变压器副线圈回路中接有二极管时，根据电流热效应、按二极管导通与截止的分段过程重新计算输出电压有效值的方法。",
+      "scope": "适用于理想二极管情形；如只串一个二极管，与无二极管相比只有一个周期的一半时间产热，输出电压有效值为原来的√2/2。",
+      "aliases": [
+        "含二极管电路有效值计算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:物理:cfadcc3aae936c00",
+      "canonical_name": "理想变压器",
+      "node_type": "model",
+      "definition": "忽略漏磁、线圈电阻发热（铜损）和铁芯涡流发热（铁损）等能量损失的理想化变压器模型。",
+      "scope": "使用条件是无漏磁、无铜损、无铁损，因此输入功率等于输出功率；实际变压器只能近似看作理想变压器。",
+      "aliases": [
+        "理想变压器模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e0364a3fb2020c66",
+      "canonical_name": "无线充电技术",
+      "node_type": "application",
+      "definition": "利用发射线圈与接收线圈之间的互感现象，将能量以交变磁场形式传递并给设备电池充电的技术。",
+      "scope": "工作原理与变压器相同，发射线圈中必须通交变电流；接收线圈中电流频率与发射线圈相同，手机内部须有可与电池相连的线圈部件。",
+      "aliases": [
+        "无线充电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:e56c91641be5dfaf",
+      "canonical_name": "互感器",
+      "node_type": "application",
+      "definition": "利用互感原理把高电压或大电流按比例变换为可测量的低电压或小电流，以便用普通电表测量的装置。",
+      "scope": "分电压互感器和电流互感器两类，二者在原副线圈匝数比、副线圈所接电表及原线圈接线方式上不同；使用时副线圈一端须接地。",
+      "aliases": [
+        "电压互感器与电流互感器"
+      ],
+      "duplicate_of": null,
+      "split_note": "该对象实际含电压互感器和电流互感器两个相互独立的知识对象，宜分列。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:ecb6aef4d302addf",
+      "canonical_name": "直流",
+      "node_type": "concept",
+      "definition": "方向不随时间变化的电流称为直流，用字母DC或符号“-”表示。",
+      "scope": "直流只要求方向不变、大小可以变化；若方向与大小都不随时间变化则特称恒定电流，是直流的一个特例。",
+      "aliases": [
+        "DC",
+        "直流电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:ff13dac7eaa15025",
+      "canonical_name": "交变电流图像的分析",
+      "node_type": "method",
+      "definition": "通过e-t、u-t、i-t、Φ-t等图像读取峰值、周期等信息，并结合瞬时值表达式判断线圈转动位置和物理量变化的方法。",
+      "scope": "适用于正弦式交变电流的图像问题，基本思路为一读图像信息、二做图与式与物理量的变通、三结合公式判断；图像上不同时刻对应线圈不同的转动位置。",
+      "aliases": [
+        "交变电流图像问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:物理:01e7e98b8c973c99",
+      "canonical_name": "电磁波是横波",
+      "node_type": "property",
+      "definition": "电磁波中电场方向、磁场方向与波的传播方向三者相互垂直，故电磁波是横波。",
+      "scope": "该性质适用于所有电磁波，是电磁波区别于纵波的基本特征，也是其能产生偏振现象的原因。",
+      "aliases": [
+        "电磁波的横波性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:09055c874787fc59",
+      "canonical_name": "赫兹实验",
+      "node_type": "experiment",
+      "definition": "赫兹用感应圈在两金属球间产生电火花，使附近导线环两端小球的间隙中也跳过火花，从而证实电磁波存在的实验。",
+      "scope": "该实验验证了电磁波的存在并说明电磁波可以在空间传播，是电磁波理论获得实验支持的关键证据。",
+      "aliases": [
+        "赫兹验证电磁波实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:0aa2b4efc7080e2d",
+      "canonical_name": "紫外线",
+      "node_type": "concept",
+      "definition": "电磁波谱中位于紫光外侧、波长比紫光更短的电磁波，波长范围约为5~370 nm。",
+      "scope": "属于不可见光，具有荧光效应、杀菌消毒作用和较强的化学作用，适量照射可促进人体合成维生素D，过量则有害。",
+      "aliases": [
+        "UV",
+        "紫外光"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:0abe621aa82772fe",
+      "canonical_name": "无线电波",
+      "node_type": "concept",
+      "definition": "技术上把波长大于1 mm、频率低于300 GHz的电磁波称为无线电波。",
+      "scope": "是电磁波谱中波长最长、频率最低的波段，主要用于通信、广播和雷达等，如米波雷达发射波长在1~10 m范围的无线电波。",
+      "aliases": [
+        "射频电磁波"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:0df332556462a655",
+      "canonical_name": "门窗防盗报警装置",
+      "node_type": "application",
+      "definition": "以干簧管作为传感器和控制开关，配合发光二极管、继电器、晶体三极管和蜂鸣器构成的门窗防盗报警电路装置。",
+      "scope": "属于传感器应用的实例：门窗开合使磁铁远离或靠近干簧管，改变其通断状态从而触发报警，体现传感器将非电学量转换为电学量的作用。",
+      "aliases": [
+        "干簧管防盗报警器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

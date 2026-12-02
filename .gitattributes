@@ -8,3 +8,6 @@
 *.yml text eol=lf
 *.ini text eol=lf
 *.txt text eol=lf
+# V0.1-usable 已由 Owner/MIMO 接受；其 Manifest 与输出 SHA-256 按现存 CRLF 字节计算。
+# 该路径禁止任何行尾转换，确保提交/检出逐字节一致（-text 覆盖上面的 text=auto）。
+knowledge_foundation/v0.1_usable/** -text

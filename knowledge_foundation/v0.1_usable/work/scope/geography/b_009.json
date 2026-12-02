@@ -1,0 +1,457 @@
+{
+  "subject": "地理",
+  "batch": 9,
+  "request_ids": [
+    "kfch:地理:f60c995ef14a60f5",
+    "kfch:地理:f62d5b4e41884275",
+    "kfch:地理:04749ce03cc158fc",
+    "kfch:地理:1d99300b8cb9854e",
+    "kfch:地理:22c2841c34299aec",
+    "kfch:地理:26d09bca3eb4740f",
+    "kfch:地理:29baeae567e44603",
+    "kfch:地理:370e4e87e6b8e87d",
+    "kfch:地理:50f5cdea1ea980b4",
+    "kfch:地理:5cb6ce1b30e9381c",
+    "kfch:地理:5ee629fd692da74a",
+    "kfch:地理:600ea4d34bbb7f7f",
+    "kfch:地理:8354f45ca48ddd36",
+    "kfch:地理:9043f6c1837b2acf",
+    "kfch:地理:950ed59266c0b91c",
+    "kfch:地理:a253c08576f908b3",
+    "kfch:地理:af92c67679473bce",
+    "kfch:地理:c732caad2f0eb0ad",
+    "kfch:地理:cb0fd43b4245258a",
+    "kfch:地理:d57171295af5804d",
+    "kfch:地理:d8908fd1bfbab519",
+    "kfch:地理:fdb72b03a73413fd",
+    "kfch2:地理:12b31ddf25e197ef",
+    "kfch2:地理:17b0649f010dc180",
+    "kfch2:地理:220d12e6964f914f",
+    "kfch2:地理:2b94cb5fc263cf6b",
+    "kfch2:地理:344f157b3fb45157",
+    "kfch2:地理:35f4f5bedb614b7b",
+    "kfch2:地理:3b22f5a938ba8e80",
+    "kfch2:地理:41c068325135815c"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:f60c995ef14a60f5",
+      "canonical_name": "工业区位因素",
+      "node_type": "concept",
+      "definition": "工业区位因素是指影响工业选址、布局与生产成本收益的自然条件、自然资源、社会经济条件和科学技术等条件。",
+      "scope": "用于分析某工业部门或企业为何布局于特定区域，以及在市场、政策、环境规制变化下如何调整区位；不等同于具体工业地域类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:f62d5b4e41884275",
+      "canonical_name": "农业区位选择的分析方法",
+      "node_type": "method",
+      "definition": "农业区位选择的分析方法是一套从自然条件和社会经济条件评价农业布局合理性的思维方法，包括整体评价、关键因素分析、发展分析和比较分析。",
+      "scope": "适用于给定区域和农作物判断主导因素、限制性因素及布局方向；宏观分析需结合经纬度、等高线和作物习性，微观分析需结合地块条件。",
+      "aliases": [
+        "农业区位分析方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:04749ce03cc158fc",
+      "canonical_name": "交通运输布局",
+      "node_type": "concept",
+      "definition": "交通运输布局是指各种运输方式的线路、站点和枢纽在空间上的分布与组合，以及客货流的地理分布。",
+      "scope": "研究区域交通线网、场站的组成与客流货流分配，目标是实现运输合理化并取得经济和社会效益；与单一交通运输方式选择相区别。",
+      "aliases": [
+        "交通布局"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:1d99300b8cb9854e",
+      "canonical_name": "交通运输点选址",
+      "node_type": "method",
+      "definition": "交通运输点选址是港口、汽车站、航空港等交通场站为满足运行条件和服务需求而进行的位置选择与区位评价。",
+      "scope": "需综合考虑自然条件、社会经济条件、用地条件及与城市交通的衔接；不同场站类型的具体选址标准不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "可拆分为港口选址、汽车站选址和航空港选址等独立对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:22c2841c34299aec",
+      "canonical_name": "港口建设意义",
+      "node_type": "application",
+      "definition": "港口建设意义是评价港口工程对建设方、东道国及区域交通贸易格局产生的战略、经济和政治影响。",
+      "scope": "常用于结合具体港口案例如瓜达尔港分析能源运输安全、贸易通道、区域发展和国防等作用；不等同于港口选址条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:地理:26d09bca3eb4740f",
+      "canonical_name": "交通运输布局的影响因素",
+      "node_type": "concept",
+      "definition": "交通运输布局的影响因素是指制约交通线路、站点和枢纽空间分布的自然、社会经济和技术条件。",
+      "scope": "用于解释交通网密度、走向和场站规模差异；与自然因素、社会经济因素、技术因素等子类构成整体与部分关系。",
+      "aliases": [
+        "交通运输布局区位因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:29baeae567e44603",
+      "canonical_name": "交通运输需求",
+      "node_type": "concept",
+      "definition": "交通运输需求是指一定区域内客货运输在运量、运距、运时、运价和运向上的数量与结构要求。",
+      "scope": "是交通运输布局的依据，需求大小影响线路标准和场站规模，需求差异影响线路连接和运输方式分工；不等同于运输方式本身。",
+      "aliases": [
+        "交通需求",
+        "运输需求"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:370e4e87e6b8e87d",
+      "canonical_name": "交通运输方式选择",
+      "node_type": "method",
+      "definition": "交通运输方式选择是根据货物或旅客的运输数量、距离、费用、时效和性质，在铁路、公路、水运、航空和管道等方式间进行合理比选。",
+      "scope": "适用于具体运输任务确定主导运输方式及联运方案；与宏观交通运输布局相比更侧重单次或专项运输决策。",
+      "aliases": [
+        "运输方式选择"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:50f5cdea1ea980b4",
+      "canonical_name": "资金与交通运输布局",
+      "node_type": "concept",
+      "definition": "资金与交通运输布局研究区域资金来源和经济发展水平如何影响交通线、站点密度、质量及建设技术。",
+      "scope": "用于解释工业化初期与发达阶段交通建设能力差异，以及资金充裕地区通过技术投入减弱自然限制；属于交通运输布局的社会经济条件之一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:5cb6ce1b30e9381c",
+      "canonical_name": "交通运输方式演变对聚落形态和发展的影响",
+      "node_type": "concept",
+      "definition": "交通运输方式演变对聚落形态和发展的影响是指运输方式或线路变化引起客货集散方向改变，进而导致聚落形态、商业网点和城市兴衰变化。",
+      "scope": "适用于分析运河城市、铁路枢纽城市等兴衰案例；与一般交通运输布局影响聚落发展相比更强调方式或线路演变的时间过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:5ee629fd692da74a",
+      "canonical_name": "交通运输布局促进区域经济发展",
+      "node_type": "concept",
+      "definition": "交通运输布局促进区域经济发展是指交通建设通过促使资源、产品、设备和劳动力合理流动，扩大市场范围并带动相关产业，从而提升区域经济产出。",
+      "scope": "用于分析交通线、枢纽对要素配置、产业转移、产业结构和就业的作用；与交通运输对环境影响相并列。",
+      "aliases": [
+        "交通运输对区域经济发展的作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:600ea4d34bbb7f7f",
+      "canonical_name": "交通运输建设对区域环境的影响",
+      "node_type": "concept",
+      "definition": "交通运输建设对区域环境的影响是指交通线路和场站建设对自然环境和农业、工业、商业、旅游业及城市等社会经济环境产生的正负效应。",
+      "scope": "用于评价交通项目的环境后果，包括诱发洪涝、滑坡、泥石流等灾害以及促进沿线产业和城市发展；不等同于环境保护措施。",
+      "aliases": [
+        "交通运输建设的环境影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:8354f45ca48ddd36",
+      "canonical_name": "交通运输布局的社会经济因素",
+      "node_type": "concept",
+      "definition": "社会经济因素（交通运输布局）是指影响交通线路和场站布局的经济需求、社会需求和政策目标等条件。",
+      "scope": "包括促进沿线经济发展、巩固国防、加强民族团结、带动老区发展等；与技术因素、自然因素并列。",
+      "aliases": [
+        "社会经济因素（交通运输布局）",
+        "交通布局社会经济因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:9043f6c1837b2acf",
+      "canonical_name": "综合交通枢纽",
+      "node_type": "concept",
+      "definition": "综合交通枢纽是整合铁路、公路、航空、水运、港口和管道等多种运输方式，衔接客货转运并辐射一定区域的枢纽体系。",
+      "scope": "是综合交通运输体系的组成部分，强调多种方式衔接和转运效率；不等同于单一运输场站。",
+      "aliases": [
+        "综合交通运输枢纽"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:950ed59266c0b91c",
+      "canonical_name": "交通运输布局的技术因素",
+      "node_type": "concept",
+      "definition": "技术因素（交通运输布局）是指通过工程技术、装备和施工手段克服自然障碍并保障交通运行安全的条件。",
+      "scope": "用于解释交通网向复杂地形和气候区延伸的可能性，以及运输安全水平提升；与自然因素和社会经济因素并列。",
+      "aliases": [
+        "技术因素（交通运输布局）",
+        "交通布局技术因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:a253c08576f908b3",
+      "canonical_name": "交通运输发展趋势",
+      "node_type": "concept",
+      "definition": "交通运输发展趋势是指交通运输在空间组织和技术装备上表现出的集聚、完善优化以及专业化、大型化、高速化、环保化、智能化方向。",
+      "scope": "用于概括交通运输布局和运输方式的长期变化；不等同于具体交通规划原则。",
+      "aliases": [
+        "交通运输发展方向"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:af92c67679473bce",
+      "canonical_name": "交通运输布局的自然因素",
+      "node_type": "concept",
+      "definition": "自然因素（交通运输布局）是指地形、水文、地质和气候等自然条件对交通线路选线、工程设计和运行安全的影响。",
+      "scope": "用于分析平原、山地、沼泽、断层、暴雨冻土等条件下线路走向和工程措施；与技术因素、社会经济因素并列。",
+      "aliases": [
+        "自然因素（交通运输布局）",
+        "交通布局自然因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:c732caad2f0eb0ad",
+      "canonical_name": "河流对城市发展的影响",
+      "node_type": "concept",
+      "definition": "河流对城市发展的影响是指河流的供水、航运和防御功能以及河道变化对城市形成、分布、密度、规模和空间形态的作用。",
+      "scope": "适用于分析沿河城市选址、兴衰和形态类型，如团块状、组团状、条带状；与交通运输布局影响聚落发展有交叉但不完全等同。",
+      "aliases": [
+        "河流对城市的影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:cb0fd43b4245258a",
+      "canonical_name": "“一带一路”建设",
+      "node_type": "concept",
+      "definition": "“一带一路”建设是推动丝绸之路经济带和21世纪海上丝绸之路相关国家互联互通、经贸合作和共同发展的倡议。",
+      "scope": "优先推动公路、铁路、航空、水运、管道、电网和通信等基础设施互联互通；不等同于单一交通线路建设。",
+      "aliases": [
+        "一带一路倡议",
+        "丝绸之路经济带和21世纪海上丝绸之路建设"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d57171295af5804d",
+      "canonical_name": "交通运输线区位条件",
+      "node_type": "method",
+      "definition": "交通运输线区位条件是指影响交通线路走向和选线的自然条件与社会经济条件总和。",
+      "scope": "自然方面考虑地形、水文、地质、气候对工程量和安全的影响，社会经济方面考虑居民点联系、资源开发、里程、产业带动、生态保护和国防需求；与交通点选址相区别。",
+      "aliases": [
+        "交通线区位条件",
+        "交通运输线路区位条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:d8908fd1bfbab519",
+      "canonical_name": "交通运输布局影响聚落发展",
+      "node_type": "concept",
+      "definition": "交通运输布局影响聚落发展是指交通线路、枢纽和运输方式变化对聚落形成、规模、形态和商业网点分布的作用。",
+      "scope": "适用于分析交通枢纽促发城市成长、乡村聚落集中布局以及线路改线导致商业中心变化；与交通运输方式演变对聚落的影响相比更偏一般布局作用。",
+      "aliases": [
+        "交通运输对聚落发展的影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:fdb72b03a73413fd",
+      "canonical_name": "交通运输布局的一般原则",
+      "node_type": "concept",
+      "definition": "交通运输布局的一般原则是依据运输需求、适度超前、因地制宜、尽量少占土地和发挥综合运输优势等指导交通布局的基本准则。",
+      "scope": "用于评价交通线网和场站布局是否合理，目标是实现区域运输合理化并取得经济和社会效益；不等同于具体影响因素。",
+      "aliases": [
+        "交通运输布局原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:地理:12b31ddf25e197ef",
+      "canonical_name": "绿色经济",
+      "node_type": "concept",
+      "definition": "绿色经济是以经济发展、环境保护和社会包容三者平衡为目标，强调节能减排、资源高效利用和社会公平的经济形态。",
+      "scope": "属于可持续发展在经济发展领域的具体模式；与循环经济、低碳经济相关但侧重点不同。",
+      "aliases": [
+        "绿色经济模式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:地理:17b0649f010dc180",
+      "canonical_name": "可持续发展内涵",
+      "node_type": "concept",
+      "definition": "可持续发展内涵是指可持续发展包含生态持续发展、经济持续发展和社会持续发展三个相互联系的方面。",
+      "scope": "用于判断具体发展模式是否兼顾生态、经济与社会目标；不等同于可持续发展原则或具体实施途径。",
+      "aliases": [
+        "可持续发展的内涵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:地理:220d12e6964f914f",
+      "canonical_name": "京津冀协同发展",
+      "node_type": "concept",
+      "definition": "京津冀协同发展是以有序疏解北京非首都功能为核心，调整区域经济结构和空间结构，促进区域协调发展的国家战略。",
+      "scope": "适用于分析京津冀地区人口经济密集区的优化开发、功能疏解和区域合作；不等同于一般区域协调发展概念。",
+      "aliases": [
+        "京津冀协同发展战略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:地理:2b94cb5fc263cf6b",
+      "canonical_name": "消除贫困",
+      "node_type": "concept",
+      "definition": "消除贫困是指减少和消除贫困人口与贫困地区，使贫困者获得基本生活和发展能力，是实现可持续发展的重要目标。",
+      "scope": "主要针对发展中国家可持续发展障碍，涉及经济、社会和能力建设；不等同于单一扶贫项目。",
+      "aliases": [
+        "消除贫困目标",
+        "减贫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:地理:344f157b3fb45157",
+      "canonical_name": "环境问题防治措施",
+      "node_type": "method",
+      "definition": "环境问题防治措施是针对环境污染、生态破坏和自然资源枯竭等问题采取的减少污染、恢复生态和开源节流等干预手段。",
+      "scope": "环境污染侧重源头减量和净化处理，生态破坏侧重恢复植被与水域，资源枯竭侧重开发替代资源和提高利用效率；与具体环境问题分析思路相区别。",
+      "aliases": [
+        "环境问题治理措施"
+      ],
+      "duplicate_of": null,
+      "split_note": "可按环境污染、生态破坏和自然资源枯竭三类防治措施拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:地理:35f4f5bedb614b7b",
+      "canonical_name": "禁止开发区域",
+      "node_type": "concept",
+      "definition": "禁止开发区域是指依法设立、以保护自然生态和文化遗产为主要功能、禁止或严格限制工业化城镇化开发的空间单元。",
+      "scope": "包括国家级自然保护区、世界遗产、国家级风景名胜区、国家森林公园和国家地质公园等；散布于优化开发、重点开发和限制开发区域之中。",
+      "aliases": [
+        "禁止开发区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:地理:3b22f5a938ba8e80",
+      "canonical_name": "环境问题防治措施分析思路",
+      "node_type": "method",
+      "definition": "环境问题防治措施分析思路是针对具体环境问题，从污染源控制、工程处理、生态恢复、管理宣传和国际合作等角度提出对策的思维路径。",
+      "scope": "用于组织成因、危害和措施类问题的答题结构；其示例涉及农业面源污染治理，不等同于一般环境问题防治措施清单。",
+      "aliases": [
+        "环境问题防治措施的分析思路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.87
+    },
+    {
+      "id": "kfch2:地理:41c068325135815c",
+      "canonical_name": "共同性原则",
+      "node_type": "principle",
+      "definition": "共同性原则是可持续发展原则之一，指发展经济和保护环境是世界各国的共同任务，需要各国积极参与和合作。",
+      "scope": "用于说明全球环境问题与可持续发展需要国际协作；与公平性原则、持续性原则等并列。",
+      "aliases": [
+        "可持续发展的共同性原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

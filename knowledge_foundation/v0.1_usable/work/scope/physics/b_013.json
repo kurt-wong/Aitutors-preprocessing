@@ -1,0 +1,443 @@
+{
+  "subject": "物理",
+  "batch": 13,
+  "request_ids": [
+    "kfch2:物理:710e63f54f271b3b",
+    "kfch2:物理:76639d3fa0b2841f",
+    "kfch2:物理:972cf593cb0c7f3a",
+    "kfch2:物理:973d755e9649ad92",
+    "kfch2:物理:975e69d54d98a46f",
+    "kfch2:物理:9e769f28c1260ac5",
+    "kfch2:物理:a27d1d8e0a311dff",
+    "kfch2:物理:a6d28d2848e0a961",
+    "kfch2:物理:b2c1035b5fc86ccb",
+    "kfch2:物理:b8593170380382ef",
+    "kfch2:物理:bd2b7a61a25e5147",
+    "kfch2:物理:c296bd35db46b278",
+    "kfch2:物理:d59d5a793037699a",
+    "kfch2:物理:e1b09a9288bfa91b",
+    "kfch2:物理:00ee8825450c9eb3",
+    "kfch2:物理:07a2fbf1c2b37f9e",
+    "kfch2:物理:17b5667845e7a211",
+    "kfch2:物理:27de4dff00d48f6f",
+    "kfch2:物理:387c28192a74293f",
+    "kfch2:物理:3bed5ef425a32997",
+    "kfch2:物理:3ff335e1f590a3af",
+    "kfch2:物理:498ee359c1bc43a0",
+    "kfch2:物理:6d168ebe3af2c961",
+    "kfch2:物理:85b0919dc4d2aed5",
+    "kfch2:物理:97d0872981dfefcf",
+    "kfch2:物理:b53b76783bb4dad3",
+    "kfch2:物理:c7788d0f39ba4cd3",
+    "kfch2:物理:e065c6f694278bfb",
+    "kfch2:物理:edd299e830965934",
+    "kfch2:物理:fa3139dccacb133b"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:710e63f54f271b3b",
+      "canonical_name": "能量耗散",
+      "node_type": "concept",
+      "definition": "集中度高且有序度高的能量转化为周围环境内能后，难以收集起来重新利用的现象。",
+      "scope": "用于说明能量在转移和转化中品质降低，但能量总量仍守恒；不等同于能量消失。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:76639d3fa0b2841f",
+      "canonical_name": "安阻法",
+      "node_type": "experiment",
+      "definition": "通过改变外电阻并测量对应电流，用E=I(R+r)列方程或作1/I-R图像求电源电动势和内阻的实验方法。",
+      "scope": "适用于电源内阻恒定且能测量电流与外电阻的情形；与伏安法相比不需要电压表。",
+      "aliases": [
+        "安阻法测电源电动势和内阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:972cf593cb0c7f3a",
+      "canonical_name": "路端电压",
+      "node_type": "concept",
+      "definition": "电源外电路两端的电压，数值等于电源电动势减去内电压，即U外=E-Ir。",
+      "scope": "外电路为纯电阻时也可表示为U外=IR；应与电动势和内电压相区分。",
+      "aliases": [
+        "端电压",
+        "外电压"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:973d755e9649ad92",
+      "canonical_name": "能源分类",
+      "node_type": "concept",
+      "definition": "按能否从自然界持续补充把能源分为可再生能源和不可再生能源，按使用历史分为常规能源和新能源。",
+      "scope": "用于能源结构与利用方式的讨论；同一能源可同时属于不同分类维度，如太阳能属于可再生能源和新能源。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:975e69d54d98a46f",
+      "canonical_name": "能量转移转化方向性",
+      "node_type": "property",
+      "definition": "一切与热现象有关的宏观自然过程都是不可逆的，能量转化和转移具有方向性。",
+      "scope": "说明满足能量守恒的过程不一定能自发发生；用于判断热现象相关过程的方向。",
+      "aliases": [
+        "能量转化和转移的方向性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:9e769f28c1260ac5",
+      "canonical_name": "电动势",
+      "node_type": "concept",
+      "definition": "电源内部非静电力所做的功W非与所移动电荷量q的比值，E=W非/q，表征电源把其他形式能转化为电势能的本领。",
+      "scope": "单位是伏特；适用于各类电源，与路端电压不同，电动势由电源自身性质决定。",
+      "aliases": [
+        "电源电动势"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:a27d1d8e0a311dff",
+      "canonical_name": "伏安法测电源电动势和内阻",
+      "node_type": "experiment",
+      "definition": "用电压表测路端电压、电流表测电流，由多组U、I数据按U=E-Ir列方程或作U-I图像求电源电动势和内阻的实验。",
+      "scope": "U-I图线纵截距为E，斜率绝对值为r；电压表分流或电流表分压会带来系统误差。",
+      "aliases": [
+        "伏安法测电源电动势和内电阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:a6d28d2848e0a961",
+      "canonical_name": "最大输出功率条件",
+      "node_type": "law",
+      "definition": "当外电阻R等于电源内阻r时，电源输出功率达到最大，最大值Pm=E^2/(4r)。",
+      "scope": "针对内阻恒定的电源和纯电阻外电路；也可由U内=U外=E/2或I=E/(2r)判定。",
+      "aliases": [
+        "电源最大输出功率条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b2c1035b5fc86ccb",
+      "canonical_name": "电源输出功率",
+      "node_type": "concept",
+      "definition": "电源向外电路输出的功率，P出=UI=P总-P内；纯电阻电路中P出=I^2R=E^2R/(R+r)^2。",
+      "scope": "讨论其随外电阻变化时，R小于r阶段增大、R大于r阶段减小，R等于r时最大；应与电源总功率和效率区分。",
+      "aliases": [
+        "电源的输出功率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b8593170380382ef",
+      "canonical_name": "串反并同",
+      "node_type": "method",
+      "definition": "电路动态分析口诀：某元件阻值增大时，与其串联或间接串联的元件电流、电压、功率减小，与其并联或间接并联的元件相应量增大。",
+      "scope": "用于闭合电路中单一元件阻值变化引起其他量变化趋势的定性判断；使用前需明确串并联关系。",
+      "aliases": [
+        "串反并同法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:bd2b7a61a25e5147",
+      "canonical_name": "极限法",
+      "node_type": "method",
+      "definition": "把电路元件阻值增大到无穷大按断路处理，或减小到零按短路处理，以判断电路变化趋势的方法。",
+      "scope": "用于电路动态分析的定性判断；得到的是极限趋势，不能替代定量计算。",
+      "aliases": [
+        "极限分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:c296bd35db46b278",
+      "canonical_name": "电源效率",
+      "node_type": "concept",
+      "definition": "电源输出功率与总功率之比，η=P出/P总×100%=U/E×100%；纯电阻电路中可写成η=R/(R+r)×100%。",
+      "scope": "描述电源能量利用效率，不等于输出功率大小；在外电路为纯电阻时外电阻越大效率越高。",
+      "aliases": [
+        "电源的效率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:d59d5a793037699a",
+      "canonical_name": "电功率",
+      "node_type": "concept",
+      "definition": "电流在一段电路中所做的功与通电时间之比，P=W/t，表示电流做功的快慢。",
+      "scope": "适用于一切电路；纯电阻电路中还可结合I^2R和U^2/R等形式计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:e1b09a9288bfa91b",
+      "canonical_name": "电源总功率",
+      "node_type": "concept",
+      "definition": "电源提供的总功率，P总=EI=P出+P内；纯电阻电路中P总=I^2(R+r)=E^2/(R+r)。",
+      "scope": "包括输出功率和电源内部消耗功率，应与输出功率、电源效率相区分。",
+      "aliases": [
+        "电源的总功率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:00ee8825450c9eb3",
+      "canonical_name": "法拉第发现电磁感应现象",
+      "node_type": "event",
+      "definition": "1831年英国物理学家法拉第发现电磁感应现象，即磁通量变化可在回路中引起感应电流。",
+      "scope": "属于电磁感应发展史实；与奥斯特发现电流磁效应、赫兹证实电磁波存在相区分。",
+      "aliases": [
+        "法拉第发现电磁感应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:07a2fbf1c2b37f9e",
+      "canonical_name": "探究感应电流产生条件实验",
+      "node_type": "experiment",
+      "definition": "通过开关通断和移动滑动变阻器滑片改变线圈B处磁场，观察线圈B中有无感应电流的实验。",
+      "scope": "用于归纳产生感应电流的条件是穿过闭合回路的磁通量变化；不是直接测量感应电流大小。",
+      "aliases": [
+        "探究感应电流产生条件的实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:17b5667845e7a211",
+      "canonical_name": "光子",
+      "node_type": "concept",
+      "definition": "光由不可分割的能量子组成，这些能量子叫光子，光子能量ε=hν。",
+      "scope": "用于解释光的能量量子化；与经典连续电磁波图像互补，不等同于原子光谱中的谱线。",
+      "aliases": [
+        "光量子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:27de4dff00d48f6f",
+      "canonical_name": "原子光谱",
+      "node_type": "concept",
+      "definition": "原子发光形成分立的亮线所构成的光谱，表现为一些分立的谱线。",
+      "scope": "用于研究原子能级和元素特征；应与连续光谱、热辐射谱相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:387c28192a74293f",
+      "canonical_name": "导体切割磁感线判断",
+      "node_type": "method",
+      "definition": "判断导体是否真正割断磁感线以及闭合回路磁通量是否变化，从而判定有无感应电流的方法。",
+      "scope": "切割磁感线只是常见情形，导体真切割也不一定产生感应电流，还需回路闭合且磁通量变化。",
+      "aliases": [
+        "切割磁感线判断法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:3bed5ef425a32997",
+      "canonical_name": "电磁波的应用",
+      "node_type": "application",
+      "definition": "利用电磁波传递信息和能量，如光缆通信、电视、雷达、移动电话和因特网等。",
+      "scope": "电视和雷达分别体现信号调制发射、调谐解调与反射定位等应用；不等同于电磁波本身的性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:3ff335e1f590a3af",
+      "canonical_name": "热辐射的应用",
+      "node_type": "application",
+      "definition": "利用物体热辐射颜色或波长成分随温度变化的规律判断温度，如根据钢水颜色判断钢水温度、比较恒星表面温度。",
+      "scope": "适用于温度较高、热辐射显著的对象；需考虑材料种类和表面状况对辐射的影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:498ee359c1bc43a0",
+      "canonical_name": "用磁感线描述磁体磁场实验",
+      "node_type": "experiment",
+      "definition": "在有机玻璃板上撒铁屑并轻敲，利用铁屑排列和小磁针指向显示条形磁铁等磁体周围磁场分布与方向的实验。",
+      "scope": "用于定性描绘磁感线；铁屑显示磁场分布，小磁针显示各点磁场方向。",
+      "aliases": [
+        "磁感线描述磁场实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:6d168ebe3af2c961",
+      "canonical_name": "奥斯特发现电流磁效应",
+      "node_type": "event",
+      "definition": "1820年丹麦物理学家奥斯特发现电流周围存在磁场，即电流的磁效应。",
+      "scope": "属于电磁学发展史实；与法拉第发现电磁感应现象方向相反、内容不同。",
+      "aliases": [
+        "奥斯特发现电流的磁效应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:85b0919dc4d2aed5",
+      "canonical_name": "热辐射",
+      "node_type": "concept",
+      "definition": "一切物体都在辐射电磁波，这种与温度有关的辐射叫热辐射；温度越高，热辐射中波长较短的成分越强。",
+      "scope": "辐射情况不仅与温度有关，也与材料种类和表面状况有关；一般物体还会吸收和反射外界电磁波。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:97d0872981dfefcf",
+      "canonical_name": "电磁场",
+      "node_type": "concept",
+      "definition": "周期性变化的电场和磁场相互联系、交替产生所形成的不可分割的统一体。",
+      "scope": "变化的磁场产生电场、变化的电场产生磁场；是电磁波传播的物理基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b53b76783bb4dad3",
+      "canonical_name": "自制指南针实验",
+      "node_type": "experiment",
+      "definition": "用永磁体磁化缝衣针，使其穿过发泡塑料漂浮在水面上，静止后观察指向并用磁偏角修正南北方向的实验。",
+      "scope": "用于演示磁化与地磁场方向；自制指南针指示的是地磁方向，需修正磁偏角。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:c7788d0f39ba4cd3",
+      "canonical_name": "观察同向电流、反向电流间作用力实验",
+      "node_type": "experiment",
+      "definition": "给两平行导线通电并观察其相互作用力方向，得出同向电流相互吸引、反向电流相互排斥的实验。",
+      "scope": "用于说明电流周围磁场及电流间磁力作用；结论针对平行通电导线。",
+      "aliases": [
+        "同向电流和反向电流间作用力实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:e065c6f694278bfb",
+      "canonical_name": "赫兹证实电磁波存在",
+      "node_type": "event",
+      "definition": "赫兹用实验证实了电磁波的存在。",
+      "scope": "属于电磁波理论发展的关键史实；与麦克斯韦预言电磁波相区分。",
+      "aliases": [
+        "赫兹证实电磁波"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:edd299e830965934",
+      "canonical_name": "黑体",
+      "node_type": "concept",
+      "definition": "能够完全吸收入射的各种波长电磁波而不发生反射的物体；黑体不一定是黑色，也可向外辐射电磁波。",
+      "scope": "是研究热辐射的理想模型；实际物体只能近似黑体，其辐射还与材料和表面状况有关。",
+      "aliases": [
+        "绝对黑体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:fa3139dccacb133b",
+      "canonical_name": "感应电流产生条件",
+      "node_type": "law",
+      "definition": "当穿过闭合导体回路的磁通量发生变化时，闭合导体回路中产生感应电流。",
+      "scope": "必要条件是回路闭合且磁通量变化；导体切割磁感线仅是可能引起磁通量变化的情形之一。",
+      "aliases": [
+        "产生感应电流的条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

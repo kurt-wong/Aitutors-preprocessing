@@ -1,0 +1,418 @@
+{
+  "subject": "思想政治",
+  "batch": 26,
+  "request_ids": [
+    "kfch:思想政治:a6625524826db986",
+    "kfch:思想政治:ae85454926e01ee5",
+    "kfch:思想政治:b64df662111c12e9",
+    "kfch:思想政治:bfe9aa1ee153e1b8",
+    "kfch:思想政治:c4e043b58906fb96",
+    "kfch:思想政治:d207bd106665ac84",
+    "kfch:思想政治:d39aa0d19a95b93c",
+    "kfch:思想政治:d73e3e8739e6e305",
+    "kfch:思想政治:dc0f4f4686ffd233",
+    "kfch:思想政治:e0d8e1a71f63ccbd",
+    "kfch:思想政治:e48d3a5d358114a4",
+    "kfch:思想政治:e4cc789434f3a3d3",
+    "kfch:思想政治:eb109c71f6e569c0",
+    "kfch:思想政治:ede9feda1338b419",
+    "kfch:思想政治:f2af4ecf6f9777ef",
+    "kfch:思想政治:f4f584f93c5a9552",
+    "kfch:思想政治:029208bed9a2aac7",
+    "kfch:思想政治:07c1a3ee33dd6001",
+    "kfch:思想政治:0dae4b30786b4d96",
+    "kfch:思想政治:0ee017ba81c6b8d7",
+    "kfch:思想政治:0fa262d84c5ba874",
+    "kfch:思想政治:1938c093244e5978",
+    "kfch:思想政治:1c2d9cb0e4f45b51",
+    "kfch:思想政治:1d0c9697c8d6104f",
+    "kfch:思想政治:224069e18e6c8a7f",
+    "kfch:思想政治:22aa0f878fe4a41e",
+    "kfch:思想政治:2554c05c101e4fbf",
+    "kfch:思想政治:28fc6fb67316feda",
+    "kfch:思想政治:2d498886cbad76fb",
+    "kfch:思想政治:2dff31d269de36f9"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:a6625524826db986",
+      "canonical_name": "消费者权益保护",
+      "node_type": "concept",
+      "definition": "通过法律要求经营者依法、诚信经营，保护消费者合法权益的规范与制度总称。",
+      "scope": "适用于经营者与消费者之间的市场交易关系，重点针对消费者处于弱势地位、利益容易受损的情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ae85454926e01ee5",
+      "canonical_name": "个人所得税",
+      "node_type": "concept",
+      "definition": "针对居民个人境内外取得的收入或者非居民个人从境内取得的收入依法征收的一种税。",
+      "scope": "纳税人为居民个人和非居民个人，负税人为个人自己，与人民群众切身利益直接相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b64df662111c12e9",
+      "canonical_name": "公平竞争",
+      "node_type": "principle",
+      "definition": "我国法律确立的市场规则，要求经营者遵守竞争规则、以正当方式开展市场竞争。",
+      "scope": "约束市场经营者的竞争行为，与混淆、虚假宣传、商业诋毁等不正当竞争行为相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:bfe9aa1ee153e1b8",
+      "canonical_name": "诚信经营",
+      "node_type": "principle",
+      "definition": "要求经营者依法、诚实守信开展经营活动并保护消费者合法权益的原则。",
+      "scope": "适用于经营者与消费者之间的交易关系，同时关系到市场秩序和社会整体福祉。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:c4e043b58906fb96",
+      "canonical_name": "信息不对称",
+      "node_type": "concept",
+      "definition": "交易双方所掌握的关于商品品质等信息存在差异的状态，通常经营者掌握的信息多于消费者。",
+      "scope": "用于说明消费者在交易中处于弱势地位的原因，是法律保护消费者权益的重要依据。",
+      "aliases": [
+        "信息不对称状态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:d207bd106665ac84",
+      "canonical_name": "离婚自由限制情形",
+      "node_type": "concept",
+      "definition": "法律对特定情形下提出离婚请求所作的限制性规定。",
+      "scope": "适用于判决不准离婚或调解和好后六个月内无新情况新理由再次起诉、现役军人配偶要求离婚、女方怀孕期间及分娩后一年内或终止妊娠后六个月内男方提出离婚等情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:d39aa0d19a95b93c",
+      "canonical_name": "劳动者义务",
+      "node_type": "concept",
+      "definition": "劳动者在劳动关系中依法应当履行的责任，包括完成劳动任务、提高职业技能、执行劳动安全卫生规程、遵守劳动纪律和职业道德。",
+      "scope": "与劳动者权利相对应，劳动者严重违反规章制度或劳动纪律时，用人单位可以依法解除劳动合同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:d73e3e8739e6e305",
+      "canonical_name": "劳动合同",
+      "node_type": "institution",
+      "definition": "劳动者与用人单位确立劳动关系、明确双方权利和义务的协议。",
+      "scope": "建立劳动关系应当订立书面劳动合同，它是劳动者维权有据、构建和谐稳定劳动关系的重要依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:dc0f4f4686ffd233",
+      "canonical_name": "有效劳动合同",
+      "node_type": "concept",
+      "definition": "符合法律规定的条件、经双方签字或盖章后对双方产生法律约束力的劳动合同。",
+      "scope": "有效要件包括主体适格、意思表示真实、内容合法、形式合法、程序合法，与无效劳动合同相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:e0d8e1a71f63ccbd",
+      "canonical_name": "劳动者",
+      "node_type": "concept",
+      "definition": "具有劳动能力、以从事某种社会劳动获得收入为主要生活来源、在用人单位管理下从事劳动并获取劳动报酬的人。",
+      "scope": "劳动者应当达到法定就业年龄，除特殊情况外，禁止用人单位招用未满十六周岁的未成年人。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:e48d3a5d358114a4",
+      "canonical_name": "创业经营形式",
+      "node_type": "concept",
+      "definition": "创业者从事经营活动可以选择的市场主体组织形式。",
+      "scope": "包括个体工商户、个人独资企业、合伙企业、有限责任公司等，不同形式在设立条件和责任承担上存在差别。",
+      "aliases": [
+        "经营形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:e4cc789434f3a3d3",
+      "canonical_name": "劳动合同订立原则",
+      "node_type": "concept",
+      "definition": "订立劳动合同时应当遵循的基本准则，包括合法、公平、平等自愿、协商一致、诚实信用。",
+      "scope": "贯穿于劳动合同订立的全过程，是判断劳动合同是否合法有效的重要依据。",
+      "aliases": [
+        "订立劳动合同的原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:eb109c71f6e569c0",
+      "canonical_name": "加班",
+      "node_type": "institution",
+      "definition": "用人单位因生产经营需要，经与工会和劳动者协商后延长工作时间的行为。",
+      "scope": "须依法支付高于正常工资的加班工资；保证休息休假并不意味着一律不能加班，符合条件并经协商即可延长工作时间。",
+      "aliases": [
+        "延长工作时间"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:ede9feda1338b419",
+      "canonical_name": "可撤销婚姻",
+      "node_type": "concept",
+      "definition": "因法定情形存在，可以由当事人请求撤销的婚姻。",
+      "scope": "情形包括受胁迫结婚、一方患重大疾病婚前未如实告知、被非法限制人身自由；只有当事人可以申请，且必须在规定时间内提出。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:f2af4ecf6f9777ef",
+      "canonical_name": "离婚冷静期",
+      "node_type": "concept",
+      "definition": "在协议离婚登记程序中设置的、使当事人冷静考虑是否离婚的一定期限制度。",
+      "scope": "只适用于协议离婚，起诉离婚不适用离婚冷静期制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:f4f584f93c5a9552",
+      "canonical_name": "不正当竞争行为",
+      "node_type": "concept",
+      "definition": "经营者违反反不正当竞争法、扰乱市场竞争秩序、损害其他经营者或者消费者合法权益的行为。",
+      "scope": "包括混淆行为、虚假宣传、商业诋毁、不当有奖销售、商业贿赂、侵犯商业秘密、妨碍网络产品或服务正常运行等具体类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:029208bed9a2aac7",
+      "canonical_name": "诉讼程序",
+      "node_type": "concept",
+      "definition": "国家司法机关与诉讼参与人依法解决纠纷、推进案件所遵循的步骤和过程。",
+      "scope": "包括起诉、立案、应诉、开庭审理以及二审程序与审判监督程序，其中起诉是第一步，开庭审理是诉讼最重要的环节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:07c1a3ee33dd6001",
+      "canonical_name": "证据",
+      "node_type": "concept",
+      "definition": "证明的根据；诉讼证据是诉讼过程中用来证明案件事实的根据。",
+      "scope": "对司法机关是查明案件真实情况、作出正确裁判的依据；在民事和行政诉讼中是当事人主张权利的工具，在刑事诉讼中既是揭露犯罪的武器，也是保障无辜者不受错误追诉的盾牌。",
+      "aliases": [
+        "诉讼证据"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:0dae4b30786b4d96",
+      "canonical_name": "诉讼调解",
+      "node_type": "concept",
+      "definition": "在诉讼程序中由人民法院主持进行的调解。",
+      "scope": "主要适用于法院受理的民事案件和刑事自诉案件等；属于诉讼程序但不是诉讼的必经程序（离婚案件除外），调解协议与判决书具有同等的强制执行效力。",
+      "aliases": [
+        "法院调解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:0ee017ba81c6b8d7",
+      "canonical_name": "企业经营发展措施",
+      "node_type": "method",
+      "definition": "企业实现合法经营和持续发展应当采取的做法，包括公平竞争、诚信经营、依法诚信纳税、处理好与劳动者的关系等。",
+      "scope": "面向经营者，贯穿市场竞争、消费者权益保护、税收和劳动用工等环节。",
+      "aliases": [
+        "企业经营措施"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:0fa262d84c5ba874",
+      "canonical_name": "商事仲裁",
+      "node_type": "concept",
+      "definition": "平等主体当事人之间发生合同纠纷或者其他财产权益纠纷时，将争议提交仲裁机构裁决的争议解决方式。",
+      "scope": "实行或裁或审、协议仲裁、一般不公开审理、一裁终局等规则，与劳动争议仲裁相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:1938c093244e5978",
+      "canonical_name": "商业诋毁",
+      "node_type": "concept",
+      "definition": "经营者编造、传播虚假信息或者误导性信息，损害竞争对手商业信誉、商品声誉的行为。",
+      "scope": "属于不正当竞争行为，针对的是竞争对手的商业信誉和商品声誉。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:1c2d9cb0e4f45b51",
+      "canonical_name": "少年法庭",
+      "node_type": "institution",
+      "definition": "人民法院审理未成年人案件、对未成年被告人实行特殊保护的审判组织形式。",
+      "scope": "审判方式注重疏导、寓教于审、惩教结合；审判时被告人不满十八周岁的案件一般不公开审理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:1d0c9697c8d6104f",
+      "canonical_name": "调解",
+      "node_type": "concept",
+      "definition": "通过第三方的排解疏导、说服教育，促使发生纠纷的当事人自愿达成协议，从而解决纠纷的活动。",
+      "scope": "我国的调解制度包括人民调解、行政调解、仲裁调解、诉讼调解等，以当事人自愿为基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:224069e18e6c8a7f",
+      "canonical_name": "人民调解",
+      "node_type": "concept",
+      "definition": "在人民调解委员会组织下进行的调解，被誉为伟大的东方经验。",
+      "scope": "要尊重当事人权利，不得违背法律、法规和国家政策，不收取任何费用，区别于行政调解和诉讼调解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:22aa0f878fe4a41e",
+      "canonical_name": "上诉权",
+      "node_type": "concept",
+      "definition": "当事人不服一审裁判，在法定期限内请求上一级人民法院重新审理案件的权利。",
+      "scope": "是否上诉完全由当事人自主决定，他人不得限制或干涉；民事和行政诉讼中不服判决、裁定的上诉期限分别为十五日和十日，刑事诉讼中分别为十日和五日。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:2554c05c101e4fbf",
+      "canonical_name": "妨碍或者破坏其他经营者网络产品或者服务正常运行",
+      "node_type": "concept",
+      "definition": "经营者利用技术手段妨碍或者破坏其他经营者合法提供的网络产品或者服务正常运行的不正当竞争行为。",
+      "scope": "包括未经同意插入链接、强制目标跳转，误导欺骗强迫用户修改关闭卸载，恶意不兼容等具体情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:28fc6fb67316feda",
+      "canonical_name": "劳动争议仲裁",
+      "node_type": "concept",
+      "definition": "解决劳动者与用人单位之间劳动争议的仲裁制度。",
+      "scope": "除特定情形外，未经劳动仲裁程序，当事人不得直接向人民法院提起诉讼；一般不是一裁终局，也不需要事前订立仲裁协议。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:2d498886cbad76fb",
+      "canonical_name": "二审程序",
+      "node_type": "concept",
+      "definition": "人民法院审理当事人不服一审裁判提起上诉的案件的程序。",
+      "scope": "除法律规定的特殊情况外，当事人有权提起上诉启动二审；二审裁判是终审裁判。",
+      "aliases": [
+        "上诉审程序"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:2dff31d269de36f9",
+      "canonical_name": "诉讼法",
+      "node_type": "concept",
+      "definition": "调整诉讼法律关系、规范诉讼活动与程序的法律。",
+      "scope": "针对不同诉讼类型，我国分别颁布了民事诉讼法、行政诉讼法、刑事诉讼法，与规定权利义务的实体法相对。",
+      "aliases": [
+        "诉讼程序法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,463 @@
+{
+  "subject": "数学",
+  "batch": 6,
+  "request_ids": [
+    "kfch2:数学:7d8da2749a135ad6",
+    "kfch2:数学:8607400a16fd5468",
+    "kfch2:数学:8786899e67e1a347",
+    "kfch2:数学:8c9607a41a68b09e",
+    "kfch2:数学:93a30ab4aa45ac6e",
+    "kfch2:数学:95d50376fa1bb19a",
+    "kfch2:数学:9fcfd27f55222dde",
+    "kfch2:数学:a64be08531d31b0b",
+    "kfch2:数学:a673c472e7b21fce",
+    "kfch2:数学:c1ee9353ae4dbe66",
+    "kfch2:数学:c22285c640d55e6c",
+    "kfch2:数学:c712b800c39035ea",
+    "kfch2:数学:c7c40b6cc559debd",
+    "kfch2:数学:ca24fa5fe0e55a72",
+    "kfch2:数学:cb4795b7735537df",
+    "kfch2:数学:da054e0ec5cd81bb",
+    "kfch2:数学:dcbe34c873f4e1cb",
+    "kfch2:数学:e218c74387cd6354",
+    "kfch2:数学:e2d38019b6ff2619",
+    "kfch2:数学:e368ca1fd393ace7",
+    "kfch2:数学:e6b9e8c78e08dff7",
+    "kfch2:数学:efc0752386e01f0c",
+    "kfch2:数学:f1a9de58c99607b4",
+    "kfch2:数学:f225108ae0cae299",
+    "kfch2:数学:f43fc70e982ac5c9",
+    "kfch2:数学:f8aa2519e1d6ad8a",
+    "kfch2:数学:1dfae8020816a8af",
+    "kfch2:数学:206446f3f59c4743",
+    "kfch2:数学:21d831576c652516",
+    "kfch2:数学:23bae8d972fc07bb"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:7d8da2749a135ad6",
+      "canonical_name": "任意角三角函数的单位圆定义",
+      "node_type": "concept",
+      "definition": "在单位圆中，以原点为圆心，角α的终边与单位圆交于点P(x,y)，则sinα=y，cosα=x，tanα=y/x且x≠0。",
+      "scope": "适用于任意角α的正弦、余弦和正切定义；正切要求终边不与y轴重合，即x≠0。",
+      "aliases": [
+        "单位圆定义",
+        "单位圆法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:8607400a16fd5468",
+      "canonical_name": "任意角三角函数的终边定义",
+      "node_type": "concept",
+      "definition": "在角α终边上任取不与原点重合的点P(x,y)，令r=√(x²+y²)，则sinα=y/r，cosα=x/r，tanα=y/x且x≠0。",
+      "scope": "适用于任意角的三角函数定义，r>0且结果与终边上点的选取无关；当x=0时正切无定义。",
+      "aliases": [
+        "终边定义",
+        "终边上点定义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:8786899e67e1a347",
+      "canonical_name": "终边的对称与垂直关系",
+      "node_type": "property",
+      "definition": "描述两个角α与β的终边关于坐标轴、原点、直线y=x或y=-x对称，以及两终边共线或垂直时，α与β之间满足的弧度关系。",
+      "scope": "用于判断或转化具有特殊位置关系的角；关系式中含整数k以表示周期等价。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "包含终边关于x轴、y轴、原点、直线y=x、y=-x对称以及共线和垂直等多类角关系。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:8c9607a41a68b09e",
+      "canonical_name": "三角函数模型在物理中的应用",
+      "node_type": "application",
+      "definition": "把单摆、光波、电流、机械波等周期性物理现象抽象为三角函数模型，并用振幅、频率、周期等参数描述和求解。",
+      "scope": "适用于具有周期性且可近似用正弦型或余弦型函数刻画的物理问题。",
+      "aliases": [
+        "三角函数物理模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:93a30ab4aa45ac6e",
+      "canonical_name": "诱导公式的记忆口诀",
+      "node_type": "language_rule",
+      "definition": "记忆诱导公式的口诀，指kπ/2±α型角的函数名变化由k的奇偶决定，符号由把α视为锐角时原角所在象限决定。",
+      "scope": "用于kπ/2±α形式的诱导公式记忆与快速化简；不替代具体公式的推导和定义域判断。",
+      "aliases": [
+        "奇变偶不变，符号看象限"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:95d50376fa1bb19a",
+      "canonical_name": "给值求值法",
+      "node_type": "method",
+      "definition": "一类三角函数求值方法，先分析已知角与所求角之间的关系，把所求角表示为已知角的和、差或倍数，再选用公式求值。",
+      "scope": "适用于已知某些角或其三角函数值，要求相关角三角函数值的问题；核心是角的表示与函数名统一。",
+      "aliases": [
+        "给值求值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:9fcfd27f55222dde",
+      "canonical_name": "三角恒等式证明方法",
+      "node_type": "method",
+      "definition": "证明三角恒等式的常用方法总称，包括由因导果法、左右归一法、拼凑法、比较法和分析法，原则是化繁为简。",
+      "scope": "适用于三角恒等式的验证与证明；需保证每一步在定义域内等价或可逆。",
+      "aliases": [
+        "三角恒等式证明法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:a64be08531d31b0b",
+      "canonical_name": "弧长公式",
+      "node_type": "formula",
+      "definition": "计算圆弧长度l的公式，角度制下l=nπR/180，弧度制下l=αR，其中α为圆心角的弧度数。",
+      "scope": "适用于圆或扇形中的弧长计算；弧度制公式要求圆心角用弧度表示且半径与弧长单位一致。",
+      "aliases": [
+        "弧长计算式",
+        "l=αR"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:a673c472e7b21fce",
+      "canonical_name": "函数 y=A sin(ωx+φ) 与 y=A cos(ωx+φ) 的性质",
+      "node_type": "property",
+      "definition": "给出正弦型函数y=A sin(ωx+φ)与余弦型函数y=A cos(ωx+φ)在A≠0、ω≠0时的定义域、值域、单调性、奇偶性、周期性和对称性。",
+      "scope": "适用于研究此类函数的整体性质；处理单调区间、对称轴和对称中心时常把ωx+φ视为整体。",
+      "aliases": [
+        "正弦型与余弦型函数性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:c1ee9353ae4dbe66",
+      "canonical_name": "利用诱导公式化简与证明的方法",
+      "node_type": "method",
+      "definition": "利用诱导公式对三角式进行化简或证明恒等式的方法，化简遵循负化正、大化小、化到锐角的原则。",
+      "scope": "适用于含kπ/2±α等角的三角式化简与恒等式证明；证明可配合直推法、左右归一法、作差法或作商法。",
+      "aliases": [
+        "诱导公式化简法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c22285c640d55e6c",
+      "canonical_name": "弧度数公式",
+      "node_type": "formula",
+      "definition": "圆心角弧度数的计算公式，在半径为r的圆中，弧长为l的弧所对圆心角α满足|α|=l/r。",
+      "scope": "用于由弧长和半径求圆心角弧度数；l与r单位一致，α的符号由旋转方向确定。",
+      "aliases": [
+        "α=l/r",
+        "弧度公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:c712b800c39035ea",
+      "canonical_name": "利用三角函数解决实际问题的步骤",
+      "node_type": "process",
+      "definition": "用三角函数解决实际问题的一般流程，包括审题、建立三角函数模型、求解模型和作出结论。",
+      "scope": "适用于可抽象为三角函数关系的实际应用问题；建模时需明确变量、参数及其实际取值范围。",
+      "aliases": [
+        "三角函数应用步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:c7c40b6cc559debd",
+      "canonical_name": "函数 y=A sin(ωx+φ) 图象的对称问题",
+      "node_type": "property",
+      "definition": "研究正弦型函数y=A sin(ωx+φ)图象对称性的问题，其对称轴是过波峰或波谷且与x轴垂直的直线，对称中心是图象与x轴的交点。",
+      "scope": "适用于确定或利用正弦型曲线的对称轴、对称中心；需结合相位ωx+φ的整体取值求解。",
+      "aliases": [
+        "正弦型函数图象对称性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:ca24fa5fe0e55a72",
+      "canonical_name": "初相的确定方法",
+      "node_type": "method",
+      "definition": "确定y=A sin(ωx+φ)中初相φ的方法；若A<0或ω<0，应先用诱导公式把A或x的系数化为正数，再读出初相。",
+      "scope": "适用于由图象或解析式确定初相；初相概念以A>0且ω>0的标准形式为前提。",
+      "aliases": [
+        "初相求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:cb4795b7735537df",
+      "canonical_name": "任意角的概念",
+      "node_type": "concept",
+      "definition": "角可看成一条射线绕其端点旋转形成的图形；按旋转方向分为正角、负角和零角。",
+      "scope": "用于把角从0°到360°推广到任意角；旋转方向和旋转量共同确定角。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:da054e0ec5cd81bb",
+      "canonical_name": "函数周期性的判断方法",
+      "node_type": "method",
+      "definition": "判断函数周期性的方法，包括定义法、公式法和图象法；对正弦型或余弦型函数可用T=2π/|ω|，对正切型可用T=π/|ω|。",
+      "scope": "适用于求具体三角函数或抽象函数的周期；抽象函数需根据对称性、f(x+m)=-f(x)等条件推导。",
+      "aliases": [
+        "周期判断法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:dcbe34c873f4e1cb",
+      "canonical_name": "三角形中的诱导公式结论",
+      "node_type": "formula",
+      "definition": "在三角形ABC中，由A+B+C=π及诱导公式得到的常用关系，如sin(A+B)=sinC、cos(A+B)=-cosC、tan(A+B)=-tanC等。",
+      "scope": "适用于三角形内角相关的三角函数化简与求值；使用正切关系时需注意相关角使正切有意义。",
+      "aliases": [
+        "三角形内角诱导公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:e218c74387cd6354",
+      "canonical_name": "三角函数值域与最值的求法",
+      "node_type": "method",
+      "definition": "求三角函数值域或最值的方法集合，包括利用正弦余弦有界性、整体代换、分离常量、换元为二次函数等。",
+      "scope": "适用于形如y=a sinx+b、y=A sin(ωx+φ)+B、分式型及含sinx±cosx或sin²x的函数；换元后需注意新变量范围。",
+      "aliases": [
+        "三角函数最值求法",
+        "三角函数值域求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:e2d38019b6ff2619",
+      "canonical_name": "扇形弧长与面积公式的应用",
+      "node_type": "application",
+      "definition": "用扇形弧长公式l=αR和面积公式S=1/2 αR²=1/2 lR解决扇形周长、弧长、圆心角、面积及最值问题。",
+      "scope": "适用于扇形计算与实际最值问题；弧长l需满足0<l<2πR，并注意周长或面积固定的约束。",
+      "aliases": [
+        "扇形弧长面积应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:e368ca1fd393ace7",
+      "canonical_name": "五点法作三角函数图象",
+      "node_type": "method",
+      "definition": "用五个关键点作三角函数图象的方法，一般令ωx+φ取0、π/2、π、3π/2、2π，求出一个周期内的五个点。",
+      "scope": "适用于手工绘制正弦型或余弦型函数简图；若限定区间，应调整整体相位取值使对应x落在区间内。",
+      "aliases": [
+        "五点法",
+        "五点作图法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:e6b9e8c78e08dff7",
+      "canonical_name": "和差化积公式",
+      "node_type": "formula",
+      "definition": "把两个正弦或余弦的和差化为乘积的一组公式，如sinα+sinβ=2sin((α+β)/2)cos((α-β)/2)等。",
+      "scope": "适用于三角式的和差与乘积互化、化简与求值；使用时要匹配同名函数与相应符号。",
+      "aliases": [
+        "和差化积"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:efc0752386e01f0c",
+      "canonical_name": "利用正余弦函数图象解不等式的方法",
+      "node_type": "method",
+      "definition": "利用正弦或余弦函数图象求三角不等式解集的方法，先在一个周期内由图象交点确定区间，再加周期整数倍推广。",
+      "scope": "适用于sinx≥a、cosx≤a及可化为sin(ωx+φ)与常数比较的不等式；需注意边界点和周期。",
+      "aliases": [
+        "图象法解三角不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:f1a9de58c99607b4",
+      "canonical_name": "三角恒等变换的常用技巧",
+      "node_type": "method",
+      "definition": "三角恒等变换中常用的变形技巧，包括角的拆拼、公式逆用与变形用、升幂降幂以及数字1的代换等。",
+      "scope": "适用于化简、求值和证明中的恒等变形；选择技巧取决于角、函数名和次数之间的差异。",
+      "aliases": [
+        "三角变换技巧"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:f225108ae0cae299",
+      "canonical_name": "三角恒等式 sinα sinβ = sin²((α+β)/2)-sin²((α-β)/2)",
+      "node_type": "formula",
+      "definition": "一个正弦乘积恒等式，表示sinα sinβ等于sin²((α+β)/2)减去sin²((α-β)/2)。",
+      "scope": "适用于含正弦乘积的化简与证明；由和差化积或降幂关系可推出。",
+      "aliases": [
+        "正弦乘积的平方差恒等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:f43fc70e982ac5c9",
+      "canonical_name": "异名三角函数图象的变换方法",
+      "node_type": "method",
+      "definition": "把两个异名三角函数图象互相变换的方法，先用诱导公式或三角恒等变换化为同名函数，再按平移伸缩规则作图象变换。",
+      "scope": "适用于正弦与余弦等异名函数之间的图象变换；化同名时需保证变换前后解析式等价。",
+      "aliases": [
+        "异名三角函数图象变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:f8aa2519e1d6ad8a",
+      "canonical_name": "三角函数模型在实际生活中的应用",
+      "node_type": "application",
+      "definition": "把实际生活问题抽象为三角函数模型，通过建立函数解析式并求最值等解决问题。",
+      "scope": "适用于生活场景中的周期、角度或长度优化问题；建模后需检验变量的实际取值范围。",
+      "aliases": [
+        "三角函数生活应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:1dfae8020816a8af",
+      "canonical_name": "三点共线向量表示模型",
+      "node_type": "model",
+      "definition": "若M、P、N是平面上不同三点，A为任意一点，则M、P、N三点共线的充要条件是存在实数λ使AP=λAM+(1−λ)AN。",
+      "scope": "用于判断三点共线或把共线条件转化为向量线性表示；要求M、P、N不同且A可任取。",
+      "aliases": [
+        "爪子模型",
+        "三点共线向量式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:206446f3f59c4743",
+      "canonical_name": "向量加法的三角形法则",
+      "node_type": "method",
+      "definition": "向量加法的三角形法则：已知非零向量a、b，作AB=a，BC=b，则AC=a+b，即a+b=AB+BC。",
+      "scope": "适用于将两个向量首尾相接求和的几何作图；向量b的起点应放在向量a的终点。",
+      "aliases": [
+        "三角形法则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:21d831576c652516",
+      "canonical_name": "向量",
+      "node_type": "concept",
+      "definition": "向量是既有大小又有方向的量。",
+      "scope": "平面向量研究的基本对象；与只有大小的数量相区别，可用有向线段表示。",
+      "aliases": [
+        "矢量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:23bae8d972fc07bb",
+      "canonical_name": "三角形重心坐标公式",
+      "node_type": "formula",
+      "definition": "已知三角形ABC三顶点A(x1,y1)、B(x2,y2)、C(x3,y3)，其重心G的坐标为((x1+x2+x3)/3,(y1+y2+y3)/3)。",
+      "scope": "适用于平面三角形重心坐标计算；空间三点构成三角形时可推广为三个坐标分量分别取平均。",
+      "aliases": [
+        "重心坐标公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

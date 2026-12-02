@@ -1,0 +1,3840 @@
+[
+  {
+    "structure_id": "cs01:地理:5dd21a43c0f9",
+    "subject": "地理",
+    "name": "地理基础——地球和地图",
+    "canonical_name": "地理基础——地球和地图",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "本段正文所属的学科基础模块，含地球与地球仪、地图三要素、等高线地形图与地形剖面图三节。",
+    "source_refs": [
+      {
+        "page": 15,
+        "evidence_quote": "目录：地理基础——地球和地图"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 1,
+    "ocr_page": 15,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:819976a82dea",
+    "subject": "地理",
+    "name": "必修 第一册",
+    "canonical_name": "必修 第一册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中列出的高中必修模块，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 27,
+        "evidence_quote": "目录：必修 第一册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 13,
+    "ocr_page": 27,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b1856a757b1b",
+    "subject": "地理",
+    "name": "必修 第二册",
+    "canonical_name": "必修 第二册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中列出的高中必修模块，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "目录：必修 第二册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 93,
+    "ocr_page": 107,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2db47870f40e",
+    "subject": "地理",
+    "name": "选择性必修1 自然地理基础",
+    "canonical_name": "选择性必修1 自然地理基础",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中列出的选择性必修模块，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 185,
+        "evidence_quote": "目录：选择性必修1 自然地理基础"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 171,
+    "ocr_page": 185,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b0cf3e48bb59",
+    "subject": "地理",
+    "name": "选择性必修2 区域发展",
+    "canonical_name": "选择性必修2 区域发展",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中列出的选择性必修模块，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 269,
+        "evidence_quote": "目录：选择性必修2 区域发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 255,
+    "ocr_page": 269,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:aa15c8bfbafb",
+    "subject": "地理",
+    "name": "选择性必修3 资源、环境与国家安全",
+    "canonical_name": "选择性必修3 资源、环境与国家安全",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中列出的选择性必修模块，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 318,
+        "evidence_quote": "目录：选择性必修3 资源、环境与国家安全"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 304,
+    "ocr_page": 318,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9e4328a8a0c8",
+    "subject": "地理",
+    "name": "区域地理",
+    "canonical_name": "区域地理",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中列出的区域地理模块，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 372,
+        "evidence_quote": "目录：区域地理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 358,
+    "ocr_page": 372,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "subject": "地理",
+    "name": "地理基础——地球和地图",
+    "canonical_name": "地理基础——地球和地图",
+    "parent_id": "cs01:地理:5dd21a43c0f9",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 15,
+        "printed_page": 1,
+        "evidence_quote": "目录：地理基础——地球和地图"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 1,
+    "ocr_page_start": 15,
+    "ocr_page_end": 26,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5e968829e749",
+    "subject": "地理",
+    "name": "第一章 宇宙中的地球",
+    "canonical_name": "第一章 宇宙中的地球",
+    "parent_id": "cs01:地理:819976a82dea",
+    "structure_type": "chapter",
+    "description": "统摄第一节至第四节。",
+    "source_refs": [
+      {
+        "page": 27,
+        "printed_page": 13,
+        "evidence_quote": "目录：第一章 宇宙中的地球"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 13,
+    "ocr_page_start": 27,
+    "ocr_page_end": 40,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:aab46e5f2aa6",
+    "subject": "地理",
+    "name": "第二章 地球上的大气",
+    "canonical_name": "第二章 地球上的大气",
+    "parent_id": "cs01:地理:819976a82dea",
+    "structure_type": "chapter",
+    "description": "围绕大气组成、垂直分层、受热过程、热力环流和风等内容组织。",
+    "source_refs": [
+      {
+        "page": 41,
+        "printed_page": 27,
+        "evidence_quote": "目录：第二章 地球上的大气"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 27,
+    "ocr_page_start": 41,
+    "ocr_page_end": 52,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:d6f6a2b1c5fb",
+    "subject": "地理",
+    "name": "第三章 地球上的水",
+    "canonical_name": "第三章 地球上的水",
+    "parent_id": "cs01:地理:819976a82dea",
+    "structure_type": "chapter",
+    "description": "围绕水循环、海水的性质等组织。",
+    "source_refs": [
+      {
+        "page": 53,
+        "printed_page": 39,
+        "evidence_quote": "目录：第三章 地球上的水"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 39,
+    "ocr_page_start": 53,
+    "ocr_page_end": 65,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f26ba4a02ecd",
+    "subject": "地理",
+    "name": "第四章 地貌",
+    "canonical_name": "第四章 地貌",
+    "parent_id": "cs01:地理:819976a82dea",
+    "structure_type": "chapter",
+    "description": "章级组织，包含常见地貌类型和地貌的观察两节。",
+    "source_refs": [
+      {
+        "page": 66,
+        "printed_page": 52,
+        "evidence_quote": "目录：第四章 地貌"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 52,
+    "ocr_page_start": 66,
+    "ocr_page_end": 77,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:314d313f6f6f",
+    "subject": "地理",
+    "name": "第五章 植被与土壤",
+    "canonical_name": "第五章 植被与土壤",
+    "parent_id": "cs01:地理:819976a82dea",
+    "structure_type": "chapter",
+    "description": "章级组织，原文页码78出现，包含植被与土壤相关内容。",
+    "source_refs": [
+      {
+        "page": 78,
+        "printed_page": 64,
+        "evidence_quote": "目录：第五章 植被与土壤"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 64,
+    "ocr_page_start": 78,
+    "ocr_page_end": 88,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:fa6266a9817e",
+    "subject": "地理",
+    "name": "第六章 自然灾害",
+    "canonical_name": "第六章 自然灾害",
+    "parent_id": "cs01:地理:819976a82dea",
+    "structure_type": "chapter",
+    "description": "包含气象灾害、地质灾害、防灾减灾三节。",
+    "source_refs": [
+      {
+        "page": 89,
+        "printed_page": 75,
+        "evidence_quote": "目录：第六章 自然灾害"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 75,
+    "ocr_page_start": 89,
+    "ocr_page_end": 106,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2122fecd2891",
+    "subject": "地理",
+    "name": "第一章 人口",
+    "canonical_name": "第一章 人口",
+    "parent_id": "cs01:地理:b1856a757b1b",
+    "structure_type": "chapter",
+    "description": "必修第二册第一章，统领人口分布、人口迁移、人口容量。",
+    "source_refs": [
+      {
+        "page": 107,
+        "printed_page": 93,
+        "evidence_quote": "目录：第一章 人口"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 93,
+    "ocr_page_start": 107,
+    "ocr_page_end": 121,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:c:27a3f3e5e7b0ac3c",
+    "subject": "地理",
+    "name": "第二章 乡村和城镇",
+    "canonical_name": "第二章 乡村和城镇",
+    "parent_id": "cs01:地理:b1856a757b1b",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 122,
+        "printed_page": 108,
+        "evidence_quote": "目录：第二章 乡村和城镇"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 108,
+    "ocr_page_start": 122,
+    "ocr_page_end": 138,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:c:efee5694368af6f4",
+    "subject": "地理",
+    "name": "第三章 产业区位因素",
+    "canonical_name": "第三章 产业区位因素",
+    "parent_id": "cs01:地理:b1856a757b1b",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 139,
+        "printed_page": 125,
+        "evidence_quote": "目录：第三章 产业区位因素"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 125,
+    "ocr_page_start": 139,
+    "ocr_page_end": 158,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5fae60e9c085",
+    "subject": "地理",
+    "name": "第四章 交通运输布局与区域发展",
+    "canonical_name": "第四章 交通运输布局与区域发展",
+    "parent_id": "cs01:地理:b1856a757b1b",
+    "structure_type": "chapter",
+    "description": "原文明确标出的章级标题。",
+    "source_refs": [
+      {
+        "page": 159,
+        "printed_page": 145,
+        "evidence_quote": "目录：第四章 交通运输布局与区域发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 145,
+    "ocr_page_start": 159,
+    "ocr_page_end": 167,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:c:d01278119d1ad3b2",
+    "subject": "地理",
+    "name": "第五章 环境与发展",
+    "canonical_name": "第五章 环境与发展",
+    "parent_id": "cs01:地理:b1856a757b1b",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 168,
+        "printed_page": 154,
+        "evidence_quote": "目录：第五章 环境与发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 154,
+    "ocr_page_start": 168,
+    "ocr_page_end": 184,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:4873abdf5e5e",
+    "subject": "地理",
+    "name": "第一章 地球的运动",
+    "canonical_name": "第一章 地球的运动",
+    "parent_id": "cs01:地理:2db47870f40e",
+    "structure_type": "chapter",
+    "description": "组织地球自转、公转及其地理意义。",
+    "source_refs": [
+      {
+        "page": 185,
+        "printed_page": 171,
+        "evidence_quote": "目录：第一章 地球的运动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 171,
+    "ocr_page_start": 185,
+    "ocr_page_end": 200,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:c:0feb8c5906b2ecec",
+    "subject": "地理",
+    "name": "第二章 地表形态的塑造",
+    "canonical_name": "第二章 地表形态的塑造",
+    "parent_id": "cs01:地理:2db47870f40e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 201,
+        "printed_page": 187,
+        "evidence_quote": "目录：第二章 地表形态的塑造"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 187,
+    "ocr_page_start": 201,
+    "ocr_page_end": 219,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:c:c0991281ce1f45ee",
+    "subject": "地理",
+    "name": "第三章 大气的运动",
+    "canonical_name": "第三章 大气的运动",
+    "parent_id": "cs01:地理:2db47870f40e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 220,
+        "printed_page": 206,
+        "evidence_quote": "目录：第三章 大气的运动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 206,
+    "ocr_page_start": 220,
+    "ocr_page_end": 241,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:81552635cd72",
+    "subject": "地理",
+    "name": "第四章 水的运动",
+    "canonical_name": "第四章 水的运动",
+    "parent_id": "cs01:地理:2db47870f40e",
+    "structure_type": "chapter",
+    "description": "选择性必修1第四章，统领陆地水体、洋流和海—气相互作用三节。",
+    "source_refs": [
+      {
+        "page": 242,
+        "printed_page": 228,
+        "evidence_quote": "目录：第四章 水的运动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 228,
+    "ocr_page_start": 242,
+    "ocr_page_end": 255,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:838ce3898da6",
+    "subject": "地理",
+    "name": "第五章 自然环境的整体性与差异性",
+    "canonical_name": "第五章 自然环境的整体性与差异性",
+    "parent_id": "cs01:地理:2db47870f40e",
+    "structure_type": "chapter",
+    "description": "选择性必修1第五章，统领自然环境整体性和差异性；本段仅覆盖第一节自然环境的整体性。",
+    "source_refs": [
+      {
+        "page": 256,
+        "printed_page": 242,
+        "evidence_quote": "目录：第五章 自然环境的整体性与差异性"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 242,
+    "ocr_page_start": 256,
+    "ocr_page_end": 268,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7196423e3fe4",
+    "subject": "地理",
+    "name": "第一章 区域与区域发展",
+    "canonical_name": "第一章 区域与区域发展",
+    "parent_id": "cs01:地理:b0cf3e48bb59",
+    "structure_type": "chapter",
+    "description": "选择性必修2第一章，组织区域含义、区域类型、区域空间尺度、区域整体性和关联性、因地制宜与区域发展等内容。",
+    "source_refs": [
+      {
+        "page": 269,
+        "printed_page": 255,
+        "evidence_quote": "目录：第一章 区域与区域发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 255,
+    "ocr_page_start": 269,
+    "ocr_page_end": 276,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:88eaf5e7d07a",
+    "subject": "地理",
+    "name": "第二章 资源、环境与区域发展",
+    "canonical_name": "第二章 资源、环境与区域发展",
+    "parent_id": "cs01:地理:b0cf3e48bb59",
+    "structure_type": "chapter",
+    "description": "选择性必修2第二章，组织生态脆弱区、自然条件与区域发展、自然资源与区域发展、资源型城市转型等内容。",
+    "source_refs": [
+      {
+        "page": 277,
+        "printed_page": 263,
+        "evidence_quote": "目录：第二章 资源、环境与区域发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 263,
+    "ocr_page_start": 277,
+    "ocr_page_end": 288,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:22f58a9e7cdd",
+    "subject": "地理",
+    "name": "第三章 城市、产业与区域发展",
+    "canonical_name": "第三章 城市、产业与区域发展",
+    "parent_id": "cs01:地理:b0cf3e48bb59",
+    "structure_type": "chapter",
+    "description": "原文明确出现“选择性必修2 第三章 城市、产业与区域发展”。",
+    "source_refs": [
+      {
+        "page": 289,
+        "printed_page": 275,
+        "evidence_quote": "目录：第三章 城市、产业与区域发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 275,
+    "ocr_page_start": 289,
+    "ocr_page_end": 298,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:61ce41ac7a1f",
+    "subject": "地理",
+    "name": "第四章 区际联系与区域协调发展",
+    "canonical_name": "第四章 区际联系与区域协调发展",
+    "parent_id": "cs01:地理:b0cf3e48bb59",
+    "structure_type": "chapter",
+    "description": "原文明确出现“选择性必修2 第四章 区际联系与区域协调发展”。",
+    "source_refs": [
+      {
+        "page": 299,
+        "printed_page": 285,
+        "evidence_quote": "目录：第四章 区际联系与区域协调发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 285,
+    "ocr_page_start": 299,
+    "ocr_page_end": 317,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:531d42ed5e6c",
+    "subject": "地理",
+    "name": "第一章 自然环境与人类社会",
+    "canonical_name": "第一章 自然环境与人类社会",
+    "parent_id": "cs01:地理:aa15c8bfbafb",
+    "structure_type": "chapter",
+    "description": "选择性必修3第一章，内容涉及环境问题、自然资源利用和自然环境服务功能。",
+    "source_refs": [
+      {
+        "page": 318,
+        "printed_page": 304,
+        "evidence_quote": "目录：第一章 自然环境与人类社会"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 304,
+    "ocr_page_start": 318,
+    "ocr_page_end": 327,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ccd20dfba1f8",
+    "subject": "地理",
+    "name": "第二章 资源安全与国家安全",
+    "canonical_name": "第二章 资源安全与国家安全",
+    "parent_id": "cs01:地理:aa15c8bfbafb",
+    "structure_type": "chapter",
+    "description": "资源安全与国家安全章节，包含资源安全、中国能源安全、中国耕地资源与粮食安全等内容。",
+    "source_refs": [
+      {
+        "page": 328,
+        "printed_page": 314,
+        "evidence_quote": "目录：第二章 资源安全与国家安全"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 314,
+    "ocr_page_start": 328,
+    "ocr_page_end": 347,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a229a6ca6294",
+    "subject": "地理",
+    "name": "第三章 环境安全与国家安全",
+    "canonical_name": "第三章 环境安全与国家安全",
+    "parent_id": "cs01:地理:aa15c8bfbafb",
+    "structure_type": "chapter",
+    "description": "选择性必修3第三章，统领环境安全对国家安全的影响、环境污染与国家安全、生态保护与国家安全、全球气候变化与国家安全。",
+    "source_refs": [
+      {
+        "page": 348,
+        "printed_page": 334,
+        "evidence_quote": "目录：第三章 环境安全与国家安全"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 334,
+    "ocr_page_start": 348,
+    "ocr_page_end": 362,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:8996be5cd955",
+    "subject": "地理",
+    "name": "第四章 保障国家安全的资源、环境战略与行动",
+    "canonical_name": "第四章 保障国家安全的资源、环境战略与行动",
+    "parent_id": "cs01:地理:aa15c8bfbafb",
+    "structure_type": "chapter",
+    "description": "选择性必修3第四章，围绕资源、环境战略与行动展开。",
+    "source_refs": [
+      {
+        "page": 363,
+        "printed_page": 349,
+        "evidence_quote": "目录：第四章 保障国家安全的资源、环境战略与行动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 349,
+    "ocr_page_start": 363,
+    "ocr_page_end": 371,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:029800719e54",
+    "subject": "地理",
+    "name": "第一章 世界地理",
+    "canonical_name": "第一章 世界地理",
+    "parent_id": "cs01:地理:9e4328a8a0c8",
+    "structure_type": "chapter",
+    "description": "区域地理第一章，包含世界地理概况和亚洲。",
+    "source_refs": [
+      {
+        "page": 372,
+        "printed_page": 358,
+        "evidence_quote": "目录：第一章 世界地理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 358,
+    "ocr_page_start": 372,
+    "ocr_page_end": 400,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6aaa06c1d0fa",
+    "subject": "地理",
+    "name": "第二章 中国地理",
+    "canonical_name": "第二章 中国地理",
+    "parent_id": "cs01:地理:9e4328a8a0c8",
+    "structure_type": "chapter",
+    "description": "本段主体所属章，页脚出现章名。",
+    "source_refs": [
+      {
+        "page": 401,
+        "printed_page": 387,
+        "evidence_quote": "目录：第二章 中国地理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 387,
+    "ocr_page_start": 401,
+    "ocr_page_end": 435,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:b7772d461e1b8b5f",
+    "subject": "地理",
+    "name": "第一节 地球与地球仪",
+    "canonical_name": "第一节 地球与地球仪",
+    "parent_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 15,
+        "printed_page": 1,
+        "evidence_quote": "目录：第一节 地球与地球仪"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b6052b6be060",
+    "subject": "地理",
+    "name": "地球与地球仪",
+    "canonical_name": "地球与地球仪",
+    "parent_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "structure_type": "topic",
+    "description": "第一节，包含地球和地球仪、经纬线和经纬度、经纬网的应用。",
+    "source_refs": [
+      {
+        "page": 16,
+        "evidence_quote": "## 第一节 地球与地球仪"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:05003d4e5130a68e",
+    "subject": "地理",
+    "name": "第二节 地图三要素",
+    "canonical_name": "第二节 地图三要素",
+    "parent_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 18,
+        "printed_page": 4,
+        "evidence_quote": "目录：第二节 地图三要素"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:0864f8d0c053",
+    "subject": "地理",
+    "name": "地图三要素",
+    "canonical_name": "地图三要素",
+    "parent_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "structure_type": "topic",
+    "description": "第二节，包含比例尺、方向、图例。",
+    "source_refs": [
+      {
+        "page": 19,
+        "evidence_quote": "# 第二节 地图三要素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:93f2117d0f5442d0",
+    "subject": "地理",
+    "name": "第三节 等高线地形图与地形剖面图",
+    "canonical_name": "第三节 等高线地形图与地形剖面图",
+    "parent_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 19,
+        "printed_page": 5,
+        "evidence_quote": "目录：第三节 等高线地形图与地形剖面图"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:802ce02cccc0",
+    "subject": "地理",
+    "name": "等高线地形图与地形剖面图",
+    "canonical_name": "等高线地形图与地形剖面图",
+    "parent_id": "csf:地理:c:dd4e7e6c8695ac99",
+    "structure_type": "topic",
+    "description": "第三节，包含海拔与相对高度、等高线地形图、地形剖面图。",
+    "source_refs": [
+      {
+        "page": 20,
+        "evidence_quote": "## 第三节 等高线地形图与地形剖面图"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7285048930f6",
+    "subject": "地理",
+    "name": "第一节 地球的宇宙环境",
+    "canonical_name": "第一节 地球的宇宙环境",
+    "parent_id": "cs01:地理:5e968829e749",
+    "structure_type": "section",
+    "description": "包含地球在宇宙中的位置、行星地球、天文观测活动、星球存在生命分析思路、中国天眼选址等。",
+    "source_refs": [
+      {
+        "page": 28,
+        "evidence_quote": "第一节 地球的宇宙环境"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:32c5831854f5",
+    "subject": "地理",
+    "name": "第二节 太阳对地球的影响",
+    "canonical_name": "第二节 太阳对地球的影响",
+    "parent_id": "cs01:地理:5e968829e749",
+    "structure_type": "section",
+    "description": "包含太阳辐射对地球的影响、太阳活动对地球的影响及太阳辐射图判读。",
+    "source_refs": [
+      {
+        "page": 31,
+        "evidence_quote": "第二节 太阳对地球的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:da2749788327",
+    "subject": "地理",
+    "name": "第三节 地球的历史",
+    "canonical_name": "第三节 地球的历史",
+    "parent_id": "cs01:地理:5e968829e749",
+    "structure_type": "section",
+    "description": "包含化石和地质年代表、地球的演化历程、地质年代判断方法。",
+    "source_refs": [
+      {
+        "page": 36,
+        "evidence_quote": "第三节 地球的历史"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:458bf6d7f518",
+    "subject": "地理",
+    "name": "第四节 地球的圈层结构",
+    "canonical_name": "第四节 地球的圈层结构",
+    "parent_id": "cs01:地理:5e968829e749",
+    "structure_type": "section",
+    "description": "包含地球内部圈层结构、地球外部圈层结构及圈层结构图判读。",
+    "source_refs": [
+      {
+        "page": 39,
+        "evidence_quote": "第四节 地球的圈层结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6dfb39a30f3b",
+    "subject": "地理",
+    "name": "第一节 大气的组成和垂直分层",
+    "canonical_name": "第一节 大气的组成和垂直分层",
+    "parent_id": "cs01:地理:aab46e5f2aa6",
+    "structure_type": "section",
+    "description": "包含大气的组成、人类活动对大气的影响、大气的垂直分层及逆温现象等。",
+    "source_refs": [
+      {
+        "page": 42,
+        "evidence_quote": "第一节 大气的组成和垂直分层"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7d8dc89445fb",
+    "subject": "地理",
+    "name": "第二节 大气受热过程和大气运动",
+    "canonical_name": "第二节 大气受热过程和大气运动",
+    "parent_id": "cs01:地理:aab46e5f2aa6",
+    "structure_type": "section",
+    "description": "包含大气受热过程、大气对地面的保温作用、大气热力环流、风，以及农田覆盖、等压面图判读等应用与方法。",
+    "source_refs": [
+      {
+        "page": 45,
+        "evidence_quote": "第二节 大气受热过程和大气运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:db8900c23ecf",
+    "subject": "地理",
+    "name": "第一节 水循环",
+    "canonical_name": "第一节 水循环",
+    "parent_id": "cs01:地理:d6f6a2b1c5fb",
+    "structure_type": "section",
+    "description": "包含水循环过程及类型、人类活动对水循环的影响、水循环的地理意义及水循环原理应用。",
+    "source_refs": [
+      {
+        "page": 54,
+        "evidence_quote": "第一节 水循环"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f63e9ccedf1f",
+    "subject": "地理",
+    "name": "第二节 海水的性质",
+    "canonical_name": "第二节 海水的性质",
+    "parent_id": "cs01:地理:d6f6a2b1c5fb",
+    "structure_type": "section",
+    "description": "包含海水温度、盐度、密度及其分布规律、影响因素和应用。",
+    "source_refs": [
+      {
+        "page": 57,
+        "evidence_quote": "第二节 海水的性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2d6a20e0511c",
+    "subject": "地理",
+    "name": "第三节 海水的运动",
+    "canonical_name": "第三节 海水的运动",
+    "parent_id": "cs01:地理:d6f6a2b1c5fb",
+    "structure_type": "section",
+    "description": "原文页码61出现的节级标题，介绍海浪、潮汐、洋流；其所属章标题未在原文出现。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "## 第三节 海水的运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9f80241809b2",
+    "subject": "地理",
+    "name": "第一节 常见地貌类型",
+    "canonical_name": "第一节 常见地貌类型",
+    "parent_id": "cs01:地理:f26ba4a02ecd",
+    "structure_type": "section",
+    "description": "第四章下的节级主题，介绍喀斯特地貌、河流地貌、风沙地貌、海岸地貌等。",
+    "source_refs": [
+      {
+        "page": 67,
+        "evidence_quote": "## 第一节 常见地貌类型"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7e8690e48798",
+    "subject": "地理",
+    "name": "第二节 地貌的观察",
+    "canonical_name": "第二节 地貌的观察",
+    "parent_id": "cs01:地理:f26ba4a02ecd",
+    "structure_type": "section",
+    "description": "第四章下的节级主题，介绍地貌观察顺序与观察内容。",
+    "source_refs": [
+      {
+        "page": 75,
+        "evidence_quote": "## 第二节 地貌的观察"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ed146e435bce",
+    "subject": "地理",
+    "name": "第一节 植被",
+    "canonical_name": "第一节 植被",
+    "parent_id": "cs01:地理:314d313f6f6f",
+    "structure_type": "section",
+    "description": "第五章下的节级主题，介绍植被与环境、森林、草原与荒漠。",
+    "source_refs": [
+      {
+        "page": 79,
+        "evidence_quote": "## 第一节 植被"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c56498994f9c",
+    "subject": "地理",
+    "name": "植被",
+    "canonical_name": "植被",
+    "parent_id": "cs01:地理:314d313f6f6f",
+    "structure_type": "topic",
+    "description": "页码81-83植被相关内容；原文未出现所属章、节标题，暂作主题。",
+    "source_refs": [
+      {
+        "page": 81,
+        "evidence_quote": "植被。草原、荒漠植被的特点及分布区的环境特征如下："
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:62725ba41f3f",
+    "subject": "地理",
+    "name": "第二节 土壤",
+    "canonical_name": "第二节 土壤",
+    "parent_id": "cs01:地理:314d313f6f6f",
+    "structure_type": "section",
+    "description": "页码84起的土壤内容；原文未出现所属章标题，父级待确认。",
+    "source_refs": [
+      {
+        "page": 84,
+        "evidence_quote": "## 第二节 土壤"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2fb4873a54c8",
+    "subject": "地理",
+    "name": "第一节 气象灾害",
+    "canonical_name": "第一节 气象灾害",
+    "parent_id": "cs01:地理:fa6266a9817e",
+    "structure_type": "section",
+    "description": "洪涝、干旱、台风、寒潮等气象灾害。",
+    "source_refs": [
+      {
+        "page": 90,
+        "evidence_quote": "## 第一节 气象灾害"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7f30bc58f032",
+    "subject": "地理",
+    "name": "第二节 地质灾害",
+    "canonical_name": "第二节 地质灾害",
+    "parent_id": "cs01:地理:fa6266a9817e",
+    "structure_type": "section",
+    "description": "地震、滑坡、泥石流等地质灾害。",
+    "source_refs": [
+      {
+        "page": 94,
+        "evidence_quote": "## 第二节 地质灾害"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:d32a9e26f967",
+    "subject": "地理",
+    "name": "第三节 防灾减灾",
+    "canonical_name": "第三节 防灾减灾",
+    "parent_id": "cs01:地理:fa6266a9817e",
+    "structure_type": "section",
+    "description": "防灾减灾手段与自救互救。",
+    "source_refs": [
+      {
+        "page": 99,
+        "evidence_quote": "## 第三节 防灾减灾"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:002143607166",
+    "subject": "地理",
+    "name": "第四节 地理信息技术在防灾减灾中的应用",
+    "canonical_name": "第四节 地理信息技术在防灾减灾中的应用",
+    "parent_id": "cs01:地理:fa6266a9817e",
+    "structure_type": "section",
+    "description": "原文第103页出现的显性节标题；其上级章节标题未在本段给出。",
+    "source_refs": [
+      {
+        "page": 103,
+        "evidence_quote": "第四节 地理信息技术在防灾减灾中的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:e7a288596759",
+    "subject": "地理",
+    "name": "第一节 人口分布",
+    "canonical_name": "第一节 人口分布",
+    "parent_id": "cs01:地理:2122fecd2891",
+    "structure_type": "section",
+    "description": "第一章第一节，内容为世界人口分布、影响人口分布因素及人口分布特征分析。",
+    "source_refs": [
+      {
+        "page": 108,
+        "evidence_quote": "第一节 人口分布"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7277d1ee5312",
+    "subject": "地理",
+    "name": "第二节 人口迁移",
+    "canonical_name": "第二节 人口迁移",
+    "parent_id": "cs01:地理:2122fecd2891",
+    "structure_type": "section",
+    "description": "第一章第二节，内容为人口迁移概念、分类、影响因素、时空特点和影响。",
+    "source_refs": [
+      {
+        "page": 113,
+        "evidence_quote": "第二节 人口迁移"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:175a0288b8dd",
+    "subject": "地理",
+    "name": "第三节 人口容量",
+    "canonical_name": "第三节 人口容量",
+    "parent_id": "cs01:地理:2122fecd2891",
+    "structure_type": "section",
+    "description": "第一章第三节，内容为区域资源环境承载力和人口合理容量。",
+    "source_refs": [
+      {
+        "page": 118,
+        "evidence_quote": "第三节 人口容量"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:49a82f80181c",
+    "subject": "地理",
+    "name": "必修第二册 第二章 乡村和城镇",
+    "canonical_name": "必修第二册 第二章 乡村和城镇",
+    "parent_id": "csf:地理:c:27a3f3e5e7b0ac3c",
+    "structure_type": "topic",
+    "description": "乡村和城镇相关章节，包含乡村和城镇空间结构、城镇化、地域文化与城乡景观。",
+    "source_refs": [
+      {
+        "page": 122,
+        "evidence_quote": "必修第二册 第二章 乡村和城镇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:41fbc297456c",
+    "subject": "地理",
+    "name": "第一节 乡村和城镇空间结构",
+    "canonical_name": "第一节 乡村和城镇空间结构",
+    "parent_id": "csf:地理:c:27a3f3e5e7b0ac3c",
+    "structure_type": "section",
+    "description": "乡村土地利用、城镇内部空间结构及其形成变化。",
+    "source_refs": [
+      {
+        "page": 123,
+        "evidence_quote": "第一节 乡村和城镇空间结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ff6a491a63ab",
+    "subject": "地理",
+    "name": "第二节 城镇化",
+    "canonical_name": "第二节 城镇化",
+    "parent_id": "csf:地理:c:27a3f3e5e7b0ac3c",
+    "structure_type": "section",
+    "description": "城镇化概念、世界城镇化进程、城镇化问题及地理信息技术应用。",
+    "source_refs": [
+      {
+        "page": 129,
+        "evidence_quote": "第二节 城镇化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:13e45a4cd086",
+    "subject": "地理",
+    "name": "第三节 地域文化与城乡景观",
+    "canonical_name": "第三节 地域文化与城乡景观",
+    "parent_id": "csf:地理:c:27a3f3e5e7b0ac3c",
+    "structure_type": "section",
+    "description": "地域文化概念特点及其在乡村景观、城镇景观中的体现。",
+    "source_refs": [
+      {
+        "page": 134,
+        "evidence_quote": "第三节 地域文化与城乡景观"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f42a5a740c50",
+    "subject": "地理",
+    "name": "必修第二册 第三章 产业区位因素",
+    "canonical_name": "必修第二册 第三章 产业区位因素",
+    "parent_id": "csf:地理:c:efee5694368af6f4",
+    "structure_type": "topic",
+    "description": "产业区位因素章节，本段含农业、工业、服务业区位因素概览及农业区位因素详细内容。",
+    "source_refs": [
+      {
+        "page": 139,
+        "evidence_quote": "必修第二册 第三章 产业区位因素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:fbd14a60bab8",
+    "subject": "地理",
+    "name": "第一节 农业区位因素及其变化",
+    "canonical_name": "第一节 农业区位因素及其变化",
+    "parent_id": "csf:地理:c:efee5694368af6f4",
+    "structure_type": "section",
+    "description": "农业生产活动特点、农业区位因素及其变化。",
+    "source_refs": [
+      {
+        "page": 140,
+        "evidence_quote": "第一节 农业区位因素及其变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a478dca4ddd5",
+    "subject": "地理",
+    "name": "农业区位因素及其变化",
+    "canonical_name": "农业区位因素及其变化",
+    "parent_id": "csf:地理:c:efee5694368af6f4",
+    "structure_type": "topic",
+    "description": "原文以农业区位因素清单和“2 农业区位因素的变化”呈现，含农业区位分析、农业区位选择及农业生产对地理环境影响等内容。",
+    "source_refs": [
+      {
+        "page": 142,
+        "evidence_quote": "2 农业区位因素的变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:fe42e49ebe5d",
+    "subject": "地理",
+    "name": "第二节 工业区位因素及其变化",
+    "canonical_name": "第二节 工业区位因素及其变化",
+    "parent_id": "csf:地理:c:efee5694368af6f4",
+    "structure_type": "section",
+    "description": "原文明确标出的节级标题。",
+    "source_refs": [
+      {
+        "page": 147,
+        "evidence_quote": "第二节 工业区位因素及其变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9035b2f62a23",
+    "subject": "地理",
+    "name": "第三节 服务业区位因素及其变化",
+    "canonical_name": "第三节 服务业区位因素及其变化",
+    "parent_id": "csf:地理:c:efee5694368af6f4",
+    "structure_type": "section",
+    "description": "原文明确标出的节级标题。",
+    "source_refs": [
+      {
+        "page": 154,
+        "evidence_quote": "第三节 服务业区位因素及其变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c91b1424d59f",
+    "subject": "地理",
+    "name": "金融中心和中心地理论（版本聚合）",
+    "canonical_name": "金融中心和中心地理论（版本聚合）",
+    "parent_id": "csf:地理:c:efee5694368af6f4",
+    "structure_type": "topic",
+    "description": "原文以“金融中心和中心地理论（版本聚合）”组织金融中心与中心地理论相关内容。",
+    "source_refs": [
+      {
+        "page": 157,
+        "evidence_quote": "金融中心和中心地理论（版本聚合）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:055aa69fbb46ba5c",
+    "subject": "地理",
+    "name": "第一节 区域发展对交通运输布局的影响 …",
+    "canonical_name": "第一节 区域发展对交通运输布局的影响 …",
+    "parent_id": "cs01:地理:5fae60e9c085",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 159,
+        "printed_page": 145,
+        "evidence_quote": "目录：第一节 区域发展对交通运输布局的影响 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f1ce647afd48",
+    "subject": "地理",
+    "name": "第一节 区域发展对交通运输布局的影响",
+    "canonical_name": "第一节 区域发展对交通运输布局的影响",
+    "parent_id": "cs01:地理:5fae60e9c085",
+    "structure_type": "section",
+    "description": "原文明确标出的节级标题。",
+    "source_refs": [
+      {
+        "page": 160,
+        "evidence_quote": "第一节 区域发展对交通运输布局的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:04749ce03cc1",
+    "subject": "地理",
+    "name": "交通运输布局",
+    "canonical_name": "交通运输布局",
+    "parent_id": "cs01:地理:5fae60e9c085",
+    "structure_type": "topic",
+    "description": "页161至163涉及社会经济因素、一般原则、发展趋势、交通运输需求、资金、运输方式选择、交通运输点线选址等内容，原文未明确其上级章标题。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "4. 交通运输布局的一般原则"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:0c3da355e806",
+    "subject": "地理",
+    "name": "促进区域经济发展",
+    "canonical_name": "促进区域经济发展",
+    "parent_id": "cs01:地理:5fae60e9c085",
+    "structure_type": "topic",
+    "description": "包括交通运输布局促进区域经济发展和一带一路建设等。",
+    "source_refs": [
+      {
+        "page": 164,
+        "evidence_quote": "1 促进区域经济发展 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:671eb5159f35",
+    "subject": "地理",
+    "name": "第二节 交通运输布局对区域发展的影响",
+    "canonical_name": "第二节 交通运输布局对区域发展的影响",
+    "parent_id": "cs01:地理:5fae60e9c085",
+    "structure_type": "section",
+    "description": "原文明确为第二节，内容涉及促进区域经济发展和影响聚落发展；其所属章标题未在本段明确出现。",
+    "source_refs": [
+      {
+        "page": 164,
+        "evidence_quote": "第二节 交通运输布局对区域发展的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a1b9657caa9c",
+    "subject": "地理",
+    "name": "影响聚落发展",
+    "canonical_name": "影响聚落发展",
+    "parent_id": "cs01:地理:5fae60e9c085",
+    "structure_type": "topic",
+    "description": "包括交通运输布局与城镇聚落、乡村聚落，以及交通运输方式演变对聚落形态和发展的影响。",
+    "source_refs": [
+      {
+        "page": 165,
+        "evidence_quote": "2 影响聚落发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2673ef4de468",
+    "subject": "地理",
+    "name": "必修第二册 第五章 环境与发展",
+    "canonical_name": "必修第二册 第五章 环境与发展",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "原文明确出现第五章，统摄环境问题、可持续发展、中国国家发展战略举例三节。",
+    "source_refs": [
+      {
+        "page": 168,
+        "evidence_quote": "必修第二册 第五章 环境与发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7de1785a5b1b",
+    "subject": "地理",
+    "name": "第一节 人类面临的主要环境问题",
+    "canonical_name": "第一节 人类面临的主要环境问题",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "section",
+    "description": "包含环境问题及其产生的原因、环境问题的表现等主题。",
+    "source_refs": [
+      {
+        "page": 169,
+        "evidence_quote": "第一节 人类面临的主要环境问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b2c61b59ac71",
+    "subject": "地理",
+    "name": "环境问题及其产生的原因",
+    "canonical_name": "环境问题及其产生的原因",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "包含环境问题内涵、产生原因、人类社会与环境关系。",
+    "source_refs": [
+      {
+        "page": 169,
+        "evidence_quote": "1 环境问题及其产生的原因 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b68b463b274b",
+    "subject": "地理",
+    "name": "环境问题的表现",
+    "canonical_name": "环境问题的表现",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "包含主要环境问题及表现、地区差异、发展趋势。",
+    "source_refs": [
+      {
+        "page": 170,
+        "evidence_quote": "环境问题的表现"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:04afdbded302",
+    "subject": "地理",
+    "name": "第二节 走向人地协调——可持续发展",
+    "canonical_name": "第二节 走向人地协调——可持续发展",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "section",
+    "description": "包含可持续发展、走可持续发展道路等主题。",
+    "source_refs": [
+      {
+        "page": 173,
+        "evidence_quote": "第二节 走向人地协调——可持续发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:934d4285c498",
+    "subject": "地理",
+    "name": "可持续发展",
+    "canonical_name": "可持续发展",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "包含可持续发展概念、内涵和基本原则。",
+    "source_refs": [
+      {
+        "page": 173,
+        "evidence_quote": "可持续发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:bcf7527a5920",
+    "subject": "地理",
+    "name": "走可持续发展道路",
+    "canonical_name": "走可持续发展道路",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "包含践行主体、消除贫困、绿色经济、可持续消费。",
+    "source_refs": [
+      {
+        "page": 174,
+        "evidence_quote": "走可持续发展道路"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:583cf444d6fa",
+    "subject": "地理",
+    "name": "建设主体功能区",
+    "canonical_name": "建设主体功能区",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "包含主体功能概念、建设背景、划分、特点及发展方向。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "1 建设主体功能区"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7d2fd8c50ef6",
+    "subject": "地理",
+    "name": "第三节 中国国家发展战略举例",
+    "canonical_name": "第三节 中国国家发展战略举例",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "section",
+    "description": "包含建设主体功能区、推动区域协调发展、拓展蓝色经济空间等主题。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "第三节 中国国家发展战略举例"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:825409f2ab15",
+    "subject": "地理",
+    "name": "推动区域协调发展",
+    "canonical_name": "推动区域协调发展",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "以长江经济带为例说明区域发展战略。",
+    "source_refs": [
+      {
+        "page": 179,
+        "evidence_quote": "2 推动区域协调发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:be4637f9d172",
+    "subject": "地理",
+    "name": "拓展蓝色经济空间",
+    "canonical_name": "拓展蓝色经济空间",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "包含我国海洋国情。",
+    "source_refs": [
+      {
+        "page": 180,
+        "evidence_quote": "3 拓展蓝色经济空间"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:8237bfa76a2f",
+    "subject": "地理",
+    "name": "海洋权益与海洋强国",
+    "canonical_name": "海洋权益与海洋强国",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "组织海洋权益概念、范围、中国海洋权益举例、维护海洋权益意义及海洋强国战略。",
+    "source_refs": [
+      {
+        "page": 181,
+        "evidence_quote": "维护海洋权益"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:bc01bb63512b",
+    "subject": "地理",
+    "name": "区域协调发展与国家级战略",
+    "canonical_name": "区域协调发展与国家级战略",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "组织区域协调发展、京津冀协同发展及国家级三大发展战略。",
+    "source_refs": [
+      {
+        "page": 182,
+        "evidence_quote": "区域协调发展（真实情境中的地理）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:3166d153a497",
+    "subject": "地理",
+    "name": "海洋开发、环境与保护",
+    "canonical_name": "海洋开发、环境与保护",
+    "parent_id": "csf:地理:c:d01278119d1ad3b2",
+    "structure_type": "topic",
+    "description": "组织海洋资源与空间开发、海洋环境污染与生态破坏、海洋环境保护。",
+    "source_refs": [
+      {
+        "page": 183,
+        "evidence_quote": "海洋的开发与利用（真实情境中的地理）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:8d58220eb43b",
+    "subject": "地理",
+    "name": "第一节 地球的自转和公转",
+    "canonical_name": "第一节 地球的自转和公转",
+    "parent_id": "cs01:地理:4873abdf5e5e",
+    "structure_type": "section",
+    "description": "组织地球自转、公转、黄赤交角及其影响。",
+    "source_refs": [
+      {
+        "page": 186,
+        "evidence_quote": "第一节 地球的自转和公转"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:30453511aa93",
+    "subject": "地理",
+    "name": "第二节 地球运动的地理意义",
+    "canonical_name": "第二节 地球运动的地理意义",
+    "parent_id": "cs01:地理:4873abdf5e5e",
+    "structure_type": "section",
+    "description": "组织昼夜交替、时差、昼夜长短、正午太阳高度、四季五带等内容。",
+    "source_refs": [
+      {
+        "page": 192,
+        "evidence_quote": "第二节 地球运动的地理意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:234928a7f231",
+    "subject": "地理",
+    "name": "选择性必修1 第二章 地表形态的塑造",
+    "canonical_name": "选择性必修1 第二章 地表形态的塑造",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "本章统摄内力作用、外力作用、构造地貌、河流地貌等地表形态塑造内容。",
+    "source_refs": [
+      {
+        "page": 201,
+        "evidence_quote": "# 选择性必修1 第二章 地表形态的塑造"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:1e1ef099702b",
+    "subject": "地理",
+    "name": "内力作用",
+    "canonical_name": "内力作用",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "内力作用的能量来源、表现形式及对地表形态的影响。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "## 内力作用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f2d48618fe97",
+    "subject": "地理",
+    "name": "第一节 塑造地表形态的力量",
+    "canonical_name": "第一节 塑造地表形态的力量",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "section",
+    "description": "第一节介绍内力作用、外力作用与岩石圈物质循环。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "# 第一节 塑造地表形态的力量"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:885edc3842f1",
+    "subject": "地理",
+    "name": "外力作用",
+    "canonical_name": "外力作用",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "外力作用的能量来源、表现形式、地貌及影响因素。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "## 2 外力作用 ☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:bf9bcb2c7851",
+    "subject": "地理",
+    "name": "岩石圈的物质循环",
+    "canonical_name": "岩石圈的物质循环",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "三大类岩石及岩石圈物质循环过程。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "## 3 岩石圈的物质循环"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:182090c3bf2e",
+    "subject": "地理",
+    "name": "地质构造与地貌",
+    "canonical_name": "地质构造与地貌",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "褶皱、断层等地质构造及其地貌表现。",
+    "source_refs": [
+      {
+        "page": 208,
+        "evidence_quote": "## 1 地质构造与地貌 ★★☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f45c9e10ef74",
+    "subject": "地理",
+    "name": "第二节 构造地貌的形成",
+    "canonical_name": "第二节 构造地貌的形成",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "section",
+    "description": "第二节介绍地质构造与地貌、板块运动与地貌、山地对交通的影响等。",
+    "source_refs": [
+      {
+        "page": 208,
+        "evidence_quote": "## 第二节 构造地貌的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2ea348b48f58",
+    "subject": "地理",
+    "name": "板块运动与地貌",
+    "canonical_name": "板块运动与地貌",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "板块构造学说观点、六大板块及板块运动形成的宏观地形。",
+    "source_refs": [
+      {
+        "page": 209,
+        "evidence_quote": "## 2 板块运动与地貌"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:896d9f24f334",
+    "subject": "地理",
+    "name": "山地对交通的影响",
+    "canonical_name": "山地对交通的影响",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "山地交通建设的方式、线路分布、走向及桥隧结合等。",
+    "source_refs": [
+      {
+        "page": 210,
+        "evidence_quote": "## 3 山地对交通的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5078e9483642",
+    "subject": "地理",
+    "name": "火山活动与地表形态",
+    "canonical_name": "火山活动与地表形态",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "火山喷发、火山组成、火山分类及利弊分析。",
+    "source_refs": [
+      {
+        "page": 211,
+        "evidence_quote": "## 火山活动与地表形态（版本聚合）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b0128979237e",
+    "subject": "地理",
+    "name": "第三节 河流地貌的发育",
+    "canonical_name": "第三节 河流地貌的发育",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "section",
+    "description": "第三节介绍河谷、冲积平原及河流地貌对聚落分布的影响。",
+    "source_refs": [
+      {
+        "page": 215,
+        "evidence_quote": "## 第三节 河流地貌的发育"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:fca2d56bd7bf",
+    "subject": "地理",
+    "name": "河谷",
+    "canonical_name": "河谷",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "河谷形成、发育过程及河流阶地。",
+    "source_refs": [
+      {
+        "page": 215,
+        "evidence_quote": "## 1 河谷 ☆☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a72348e61d0f",
+    "subject": "地理",
+    "name": "冲积平原",
+    "canonical_name": "冲积平原",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "冲积扇、河漫滩、三角洲等河流堆积地貌。",
+    "source_refs": [
+      {
+        "page": 216,
+        "evidence_quote": "## 冲积平原☆☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:bba753e454c1",
+    "subject": "地理",
+    "name": "河流地貌对聚落分布的影响",
+    "canonical_name": "河流地貌对聚落分布的影响",
+    "parent_id": "csf:地理:c:0feb8c5906b2ecec",
+    "structure_type": "topic",
+    "description": "河流冲积平原成为聚落集中分布区的原因及聚落选址。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "## 3 河流地貌对聚落分布的影响 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:490d9c6049b6",
+    "subject": "地理",
+    "name": "选择性必修1 第三章 大气的运动",
+    "canonical_name": "选择性必修1 第三章 大气的运动",
+    "parent_id": "csf:地理:c:c0991281ce1f45ee",
+    "structure_type": "topic",
+    "description": "原文末尾出现第三章章首概览，涉及常见天气系统和气候形成的影响因素。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "## 选择性必修1 第三章 大气的运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:76fdd9d586fa",
+    "subject": "地理",
+    "name": "常见天气系统",
+    "canonical_name": "常见天气系统",
+    "parent_id": "csf:地理:c:c0991281ce1f45ee",
+    "structure_type": "topic",
+    "description": "锋、气旋、反气旋与天气。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "常见天气系统"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:8bc76819c07f",
+    "subject": "地理",
+    "name": "气候形成的影响因素",
+    "canonical_name": "气候形成的影响因素",
+    "parent_id": "csf:地理:c:c0991281ce1f45ee",
+    "structure_type": "topic",
+    "description": "大气环流、太阳辐射、下垫面性质等气候形成因素。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "气候形成的影响因素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:868052f4e0f110ec",
+    "subject": "地理",
+    "name": "第一节 常见天气系统",
+    "canonical_name": "第一节 常见天气系统",
+    "parent_id": "csf:地理:c:c0991281ce1f45ee",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 220,
+        "printed_page": 206,
+        "evidence_quote": "目录：第一节 常见天气系统"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:f7d4878bbe163879",
+    "subject": "地理",
+    "name": "第二节 气压带和风带",
+    "canonical_name": "第二节 气压带和风带",
+    "parent_id": "csf:地理:c:c0991281ce1f45ee",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 226,
+        "printed_page": 212,
+        "evidence_quote": "目录：第二节 气压带和风带"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:2298527505437a08",
+    "subject": "地理",
+    "name": "第三节 气压带和风带对气候的影响",
+    "canonical_name": "第三节 气压带和风带对气候的影响",
+    "parent_id": "csf:地理:c:c0991281ce1f45ee",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 232,
+        "printed_page": 218,
+        "evidence_quote": "目录：第三节 气压带和风带对气候的影响"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:85617c8455e9",
+    "subject": "地理",
+    "name": "第一节 陆地水体及其相互关系",
+    "canonical_name": "第一节 陆地水体及其相互关系",
+    "parent_id": "cs01:地理:81552635cd72",
+    "structure_type": "section",
+    "description": "讲述陆地水体、水圈构成、陆地水体相互关系、河流补给类型、河流特征、湖泊成因及流量过程曲线图判读。",
+    "source_refs": [
+      {
+        "page": 243,
+        "evidence_quote": "第一节 陆地水体及其相互关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:0ee4ca62ce10",
+    "subject": "地理",
+    "name": "第二节 洋流",
+    "canonical_name": "第二节 洋流",
+    "parent_id": "cs01:地理:81552635cd72",
+    "structure_type": "section",
+    "description": "讲述洋流分类、世界表层洋流分布规律、洋流对气候和海洋生物的影响、海雾与渔场。",
+    "source_refs": [
+      {
+        "page": 248,
+        "evidence_quote": "第二节 洋流"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6b8fffba8277",
+    "subject": "地理",
+    "name": "第三节 海—气相互作用",
+    "canonical_name": "第三节 海—气相互作用",
+    "parent_id": "cs01:地理:81552635cd72",
+    "structure_type": "section",
+    "description": "讲述海—气相互作用、全球水热平衡、水量平衡、厄尔尼诺和拉尼娜现象、沃克环流。",
+    "source_refs": [
+      {
+        "page": 253,
+        "evidence_quote": "第三节 海—气相互作用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:538f17f3af2a",
+    "subject": "地理",
+    "name": "第一节 自然环境的整体性",
+    "canonical_name": "第一节 自然环境的整体性",
+    "parent_id": "cs01:地理:838ce3898da6",
+    "structure_type": "section",
+    "description": "讲述自然环境要素间的物质迁移和能量交换、整体功能、统一演化与整体响应。",
+    "source_refs": [
+      {
+        "page": 257,
+        "evidence_quote": "第一节 自然环境的整体性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:4269a4f3c1e6",
+    "subject": "地理",
+    "name": "第二节 自然环境的地域差异性",
+    "canonical_name": "第二节 自然环境的地域差异性",
+    "parent_id": "cs01:地理:838ce3898da6",
+    "structure_type": "section",
+    "description": "原文明确标出的节标题，组织地域差异、陆地地域分异规律、垂直地域分异规律、地方性分异规律等；其上位章名本节原文未给出。",
+    "source_refs": [
+      {
+        "page": 262,
+        "evidence_quote": "第二节 自然环境的地域差异性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a08716aaf699",
+    "subject": "地理",
+    "name": "第一节 多种多样的区域",
+    "canonical_name": "第一节 多种多样的区域",
+    "parent_id": "cs01:地理:7196423e3fe4",
+    "structure_type": "section",
+    "description": "第一章第一节，讲区域含义、区域特征、区域类型、不同空间尺度的区域及区域分析思路。",
+    "source_refs": [
+      {
+        "page": 270,
+        "evidence_quote": "第一节 多种多样的区域"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ebbf4ba7cca8",
+    "subject": "地理",
+    "name": "第二节 区域整体性和关联性",
+    "canonical_name": "第二节 区域整体性和关联性",
+    "parent_id": "cs01:地理:7196423e3fe4",
+    "structure_type": "section",
+    "description": "第一章第二节，讲区域整体性、区域差异与区域关联性、因地制宜与区域发展。",
+    "source_refs": [
+      {
+        "page": 273,
+        "evidence_quote": "第二节 区域整体性和关联性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:0ad159e5524e",
+    "subject": "地理",
+    "name": "第一节 区域发展的自然环境基础",
+    "canonical_name": "第一节 区域发展的自然环境基础",
+    "parent_id": "cs01:地理:88eaf5e7d07a",
+    "structure_type": "section",
+    "description": "第二章第一节，讲自然条件与区域发展、自然资源与区域发展。",
+    "source_refs": [
+      {
+        "page": 278,
+        "evidence_quote": "第一节 区域发展的自然环境基础"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:19ec776e80bd",
+    "subject": "地理",
+    "name": "自然资源与区域发展（原文“总结”部分）",
+    "canonical_name": "自然资源与区域发展（原文“总结”部分）",
+    "parent_id": "cs01:地理:88eaf5e7d07a",
+    "structure_type": "topic",
+    "description": "281页以“总结”形式组织自然资源对人类活动、区域发展及空间分布与区域发展关系的知识，原文未给出该节标题。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "总结 1. 自然资源对人类活动的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:8903de48a285",
+    "subject": "地理",
+    "name": "第二节 生态脆弱区的综合治理",
+    "canonical_name": "第二节 生态脆弱区的综合治理",
+    "parent_id": "cs01:地理:88eaf5e7d07a",
+    "structure_type": "section",
+    "description": "原文明确以“第二节 生态脆弱区的综合治理”组织生态脆弱区、土地退化及综合治理内容。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "第二节 生态脆弱区的综合治理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2d83ae3694cb",
+    "subject": "地理",
+    "name": "第三节 资源枯竭型城市的转型发展",
+    "canonical_name": "第三节 资源枯竭型城市的转型发展",
+    "parent_id": "cs01:地理:88eaf5e7d07a",
+    "structure_type": "section",
+    "description": "原文明确以“第三节 资源枯竭型城市的转型发展”组织资源型城市、资源枯竭型城市及其转型内容。",
+    "source_refs": [
+      {
+        "page": 285,
+        "evidence_quote": "第三节 资源枯竭型城市的转型发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ec076b59bfe1",
+    "subject": "地理",
+    "name": "第一节 城市的辐射功能",
+    "canonical_name": "第一节 城市的辐射功能",
+    "parent_id": "cs01:地理:22f58a9e7cdd",
+    "structure_type": "section",
+    "description": "原文明确以“第一节 城市的辐射功能”组织城市与区域、城市辐射功能、纽约和上海等内容。",
+    "source_refs": [
+      {
+        "page": 290,
+        "evidence_quote": "第一节 城市的辐射功能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7e08a59dc9a6",
+    "subject": "地理",
+    "name": "第二节 地区产业结构变化",
+    "canonical_name": "第二节 地区产业结构变化",
+    "parent_id": "cs01:地理:22f58a9e7cdd",
+    "structure_type": "section",
+    "description": "原文明确以“第二节 地区产业结构变化”组织地区产业结构、产业结构升级和上海产业结构变化等内容。",
+    "source_refs": [
+      {
+        "page": 294,
+        "evidence_quote": "第二节 地区产业结构变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:797dc245193a",
+    "subject": "地理",
+    "name": "第一节 流域内协调发展",
+    "canonical_name": "第一节 流域内协调发展",
+    "parent_id": "cs01:地理:61ce41ac7a1f",
+    "structure_type": "section",
+    "description": "原文明确以“第一节 流域内协调发展”组织流域、流域内部水资源协作开发等内容。",
+    "source_refs": [
+      {
+        "page": 300,
+        "evidence_quote": "第一节 流域内协调发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c4ee1c58cab6",
+    "subject": "地理",
+    "name": "黄河的调沙减淤",
+    "canonical_name": "黄河的调沙减淤",
+    "parent_id": "cs01:地理:61ce41ac7a1f",
+    "structure_type": "topic",
+    "description": "原文编号为2的小节，所属章未在片段中明确，内容聚焦黄河泥沙与下游淤积治理。",
+    "source_refs": [
+      {
+        "page": 301,
+        "evidence_quote": "2 黄河的调沙减淤"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:62d664a8766b",
+    "subject": "地理",
+    "name": "黄河流域水资源的调配",
+    "canonical_name": "黄河流域水资源的调配",
+    "parent_id": "cs01:地理:61ce41ac7a1f",
+    "structure_type": "topic",
+    "description": "原文编号为3的小节，所属章未在片段中明确，内容聚焦黄河水资源调配、断流及治理。",
+    "source_refs": [
+      {
+        "page": 302,
+        "evidence_quote": "3 黄河流域水资源的调配"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7983728ba487",
+    "subject": "地理",
+    "name": "第二节 资源跨区域调配",
+    "canonical_name": "第二节 资源跨区域调配",
+    "parent_id": "cs01:地理:61ce41ac7a1f",
+    "structure_type": "section",
+    "description": "第四章第二节，内容涉及资源跨区域调配、西气东输、南水北调、西电东送、北煤南运。",
+    "source_refs": [
+      {
+        "page": 306,
+        "evidence_quote": "第二节 资源跨区域调配"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:48ba6d06246d",
+    "subject": "地理",
+    "name": "第三节 产业转移",
+    "canonical_name": "第三节 产业转移",
+    "parent_id": "cs01:地理:61ce41ac7a1f",
+    "structure_type": "section",
+    "description": "第四章第三节，内容涉及产业转移影响因素、东亚东南亚产业转移及其影响。",
+    "source_refs": [
+      {
+        "page": 311,
+        "evidence_quote": "第三节 产业转移"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:755034320a15",
+    "subject": "地理",
+    "name": "第四节 国际合作",
+    "canonical_name": "第四节 国际合作",
+    "parent_id": "cs01:地理:61ce41ac7a1f",
+    "structure_type": "section",
+    "description": "第四章第四节，内容涉及经济全球化、国际合作与“一带一路”。",
+    "source_refs": [
+      {
+        "page": 314,
+        "evidence_quote": "第四节 国际合作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6d1c359ecd21",
+    "subject": "地理",
+    "name": "第一节 自然环境的服务功能",
+    "canonical_name": "第一节 自然环境的服务功能",
+    "parent_id": "cs01:地理:531d42ed5e6c",
+    "structure_type": "section",
+    "description": "第一章第一节，内容涉及自然环境服务功能的概念、类型、特点及可持续利用。",
+    "source_refs": [
+      {
+        "page": 319,
+        "evidence_quote": "第一节 自然环境的服务功能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c47cf5aeab55",
+    "subject": "地理",
+    "name": "第二节 自然资源及其利用",
+    "canonical_name": "第二节 自然资源及其利用",
+    "parent_id": "cs01:地理:531d42ed5e6c",
+    "structure_type": "section",
+    "description": "原文未给出所属章标题，作为独立课程节识别；内容包括自然资源及其属性、数量特征、质量特征、空间分布特征。",
+    "source_refs": [
+      {
+        "page": 321,
+        "evidence_quote": "第二节 自然资源及其利用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:e809bf8733ca",
+    "subject": "地理",
+    "name": "第三节 环境问题及其危害",
+    "canonical_name": "第三节 环境问题及其危害",
+    "parent_id": "cs01:地理:531d42ed5e6c",
+    "structure_type": "section",
+    "description": "原文未给出所属章标题，作为独立课程节识别；内容包括环境问题产生与危害。",
+    "source_refs": [
+      {
+        "page": 326,
+        "evidence_quote": "第三节 环境问题及其危害"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:73bf0d33d2b8",
+    "subject": "地理",
+    "name": "第一节 资源安全对国家安全的影响",
+    "canonical_name": "第一节 资源安全对国家安全的影响",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "section",
+    "description": "第二章第一节，讲资源安全概念、资源安全问题及其对国家安全的影响、保障资源安全。",
+    "source_refs": [
+      {
+        "page": 329,
+        "evidence_quote": "第一节 资源安全对国家安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9e3996451fb0",
+    "subject": "地理",
+    "name": "第二节 中国的能源安全",
+    "canonical_name": "第二节 中国的能源安全",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "section",
+    "description": "第二章第二节，讲中国能源供需特点、石油和煤炭开发利用与能源安全、未来能源需求与保障措施。",
+    "source_refs": [
+      {
+        "page": 333,
+        "evidence_quote": "第二节 中国的能源安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:bac6b4085688",
+    "subject": "地理",
+    "name": "第三节 中国的耕地资源与粮食安全",
+    "canonical_name": "第三节 中国的耕地资源与粮食安全",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "section",
+    "description": "第二章第三节，讲粮食安全、我国耕地资源与粮食生产能力特征、实现粮食安全的途径。",
+    "source_refs": [
+      {
+        "page": 340,
+        "evidence_quote": "第三节 中国的耕地资源与粮食安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b7bfdc56b553",
+    "subject": "地理",
+    "name": "实现粮食安全的其他途径",
+    "canonical_name": "实现粮食安全的其他途径",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "topic",
+    "description": "包括粮食跨区调剂、利用国际市场、建立粮食储备等。",
+    "source_refs": [
+      {
+        "page": 341,
+        "evidence_quote": "## 2. 实现粮食安全的其他途径"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:bfce786312b1",
+    "subject": "地理",
+    "name": "未来粮食安全的耕地保障",
+    "canonical_name": "未来粮食安全的耕地保障",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "topic",
+    "description": "围绕粮食安全战略、挑战与保护耕地措施展开。",
+    "source_refs": [
+      {
+        "page": 341,
+        "evidence_quote": "## 3 未来粮食安全的耕地保障"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:e36c9ec3473a43ad",
+    "subject": "地理",
+    "name": "第四节 海洋空间资源开发与国家安全",
+    "canonical_name": "第四节 海洋空间资源开发与国家安全",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 343,
+        "printed_page": 329,
+        "evidence_quote": "目录：第四节 海洋空间资源开发与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:1f76e33c3610",
+    "subject": "地理",
+    "name": "海洋空间资源开发与国家安全",
+    "canonical_name": "海洋空间资源开发与国家安全",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "section",
+    "description": "第四节，讲述海洋空间资源开发及其对资源安全、海洋国土安全的影响。",
+    "source_refs": [
+      {
+        "page": 344,
+        "evidence_quote": "# 第四节 海洋空间资源开发与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:382faa97df8b",
+    "subject": "地理",
+    "name": "海洋空间资源开发",
+    "canonical_name": "海洋空间资源开发",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "topic",
+    "description": "海洋空间资源开发历程、特点、领域与意义。",
+    "source_refs": [
+      {
+        "page": 344,
+        "evidence_quote": "## 1 海洋空间资源开发"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:cfbcd6a320a4",
+    "subject": "地理",
+    "name": "对国家资源安全的影响",
+    "canonical_name": "对国家资源安全的影响",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "topic",
+    "description": "海洋空间资源开发对资源安全的三方面影响。",
+    "source_refs": [
+      {
+        "page": 345,
+        "evidence_quote": "## 2 对国家资源安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:d3f2d6bb5080",
+    "subject": "地理",
+    "name": "对国家海洋国土安全的影响",
+    "canonical_name": "对国家海洋国土安全的影响",
+    "parent_id": "cs01:地理:ccd20dfba1f8",
+    "structure_type": "topic",
+    "description": "海洋国土概念、权益及开发对海洋国土安全的影响。",
+    "source_refs": [
+      {
+        "page": 345,
+        "evidence_quote": "## 3 对国家海洋国土安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:8b2e198a6e4f019f",
+    "subject": "地理",
+    "name": "第一节 环境安全对国家安全的影响",
+    "canonical_name": "第一节 环境安全对国家安全的影响",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 348,
+        "printed_page": 334,
+        "evidence_quote": "目录：第一节 环境安全对国家安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:58c9531ff120",
+    "subject": "地理",
+    "name": "环境安全对国家安全的影响",
+    "canonical_name": "环境安全对国家安全的影响",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "第三章第一节，讲述环境安全、环境安全问题及其对国家安全的影响与应对。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "# 第一节 环境安全对国家安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7ad420903744",
+    "subject": "地理",
+    "name": "环境安全问题",
+    "canonical_name": "环境安全问题",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "环境安全问题的概念、分类及影响。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "## 环境安全问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:4c970282f9cac250",
+    "subject": "地理",
+    "name": "第二节 环境污染与国家安全",
+    "canonical_name": "第二节 环境污染与国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 350,
+        "printed_page": 336,
+        "evidence_quote": "目录：第二节 环境污染与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5743322f9275",
+    "subject": "地理",
+    "name": "环境污染与国家安全",
+    "canonical_name": "环境污染与国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "第三章第二节，讲述突发环境事件、污染物跨国转移及跨国污染问题应对。",
+    "source_refs": [
+      {
+        "page": 351,
+        "evidence_quote": "## 第二节 环境污染与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9c1744b2e1e0",
+    "subject": "地理",
+    "name": "突发环境事件影响国家安全",
+    "canonical_name": "突发环境事件影响国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "突发环境事件的概念、特点及其对国家安全的影响。",
+    "source_refs": [
+      {
+        "page": 352,
+        "evidence_quote": "## 1 突发环境事件影响国家安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c371bb66a8fd",
+    "subject": "地理",
+    "name": "污染物跨国转移影响国家安全",
+    "canonical_name": "污染物跨国转移影响国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "污染物跨国转移的方式及对国家安全的影响。",
+    "source_refs": [
+      {
+        "page": 352,
+        "evidence_quote": "## 2 污染物跨国转移影响国家安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5935e4ff49a7",
+    "subject": "地理",
+    "name": "跨国污染问题的应对",
+    "canonical_name": "跨国污染问题的应对",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "从源头防范、事中控制、事后治理及国际合作应对跨国污染。",
+    "source_refs": [
+      {
+        "page": 353,
+        "evidence_quote": "## 3 跨国污染问题的应对 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:eaae1c05a0ffd219",
+    "subject": "地理",
+    "name": "第三节 生态保护与国家安全",
+    "canonical_name": "第三节 生态保护与国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 354,
+        "printed_page": 340,
+        "evidence_quote": "目录：第三节 生态保护与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7aa56ddc6869",
+    "subject": "地理",
+    "name": "生态退化及其对国家安全的影响",
+    "canonical_name": "生态退化及其对国家安全的影响",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "生态退化的原因、表现、特点及对国家安全的威胁。",
+    "source_refs": [
+      {
+        "page": 355,
+        "evidence_quote": "## 1 生态退化及其对国家安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ed4480610522",
+    "subject": "地理",
+    "name": "生态保护与国家安全",
+    "canonical_name": "生态保护与国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "第三章第三节，讲述生态退化、生态修复和自然保护区建设。",
+    "source_refs": [
+      {
+        "page": 355,
+        "evidence_quote": "## 第三节 生态保护与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:400073043a16",
+    "subject": "地理",
+    "name": "实施生态修复",
+    "canonical_name": "实施生态修复",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "生态修复概念、自然恢复与人工修复及我国生态修复工程。",
+    "source_refs": [
+      {
+        "page": 356,
+        "evidence_quote": "## 2 实施生态修复"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:da38a38eea2b",
+    "subject": "地理",
+    "name": "建立自然保护区",
+    "canonical_name": "建立自然保护区",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "自然保护区的概念、保护对象、划分及意义。",
+    "source_refs": [
+      {
+        "page": 356,
+        "evidence_quote": "## 3 建立自然保护区"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:5421bc25a5c48ece",
+    "subject": "地理",
+    "name": "第四节 全球气候变化与国家安全",
+    "canonical_name": "第四节 全球气候变化与国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 358,
+        "printed_page": 344,
+        "evidence_quote": "目录：第四节 全球气候变化与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:690b9dc99250",
+    "subject": "地理",
+    "name": "全球气候变化与国家安全",
+    "canonical_name": "全球气候变化与国家安全",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "section",
+    "description": "第三章第四节，讲述全球气候变化、人为碳排放、对国家安全影响及应对措施。",
+    "source_refs": [
+      {
+        "page": 359,
+        "evidence_quote": "## 第四节 全球气候变化与国家安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:be98b929a9d7",
+    "subject": "地理",
+    "name": "全球气候变化与人为碳排放",
+    "canonical_name": "全球气候变化与人为碳排放",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "全球气候变化趋势、温室效应与碳循环。",
+    "source_refs": [
+      {
+        "page": 359,
+        "evidence_quote": "## 1 全球气候变化与人为碳排放"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:2f028a1b005e",
+    "subject": "地理",
+    "name": "全球气候变化对国家安全的影响",
+    "canonical_name": "全球气候变化对国家安全的影响",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "全球变暖对自然系统、人类社会及国家安全的影响。",
+    "source_refs": [
+      {
+        "page": 360,
+        "evidence_quote": "## 2 全球气候变化对国家安全的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f7c28156c7f9",
+    "subject": "地理",
+    "name": "应对全球气候变化",
+    "canonical_name": "应对全球气候变化",
+    "parent_id": "cs01:地理:a229a6ca6294",
+    "structure_type": "topic",
+    "description": "减缓措施与适应措施。",
+    "source_refs": [
+      {
+        "page": 360,
+        "evidence_quote": "## 3 应对全球气候变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:b2bac1cf0cb7",
+    "subject": "地理",
+    "name": "第一节 走向生态文明",
+    "canonical_name": "第一节 走向生态文明",
+    "parent_id": "cs01:地理:8996be5cd955",
+    "structure_type": "section",
+    "description": "第四章第一节，内容包括人地关系演变、生态文明含义、生态文明下的资源环境与国家安全。",
+    "source_refs": [
+      {
+        "page": 364,
+        "evidence_quote": "## 第一节 走向生态文明"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7c8e53f43c48",
+    "subject": "地理",
+    "name": "第二节 国家战略与政策",
+    "canonical_name": "第二节 国家战略与政策",
+    "parent_id": "cs01:地理:8996be5cd955",
+    "structure_type": "section",
+    "description": "第四章第二节，内容包括保障资源领域国家安全、保障环境领域国家安全和推动公众参与。",
+    "source_refs": [
+      {
+        "page": 367,
+        "evidence_quote": "## 第二节 国家战略与政策"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ee11405231d0",
+    "subject": "地理",
+    "name": "第三节 国际合作",
+    "canonical_name": "第三节 国际合作",
+    "parent_id": "cs01:地理:8996be5cd955",
+    "structure_type": "section",
+    "description": "第四章第三节，内容包括国际合作的必要性和途径、中国在行动。",
+    "source_refs": [
+      {
+        "page": 370,
+        "evidence_quote": "## 第三节 国际合作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f199763a700f",
+    "subject": "地理",
+    "name": "第一节 世界地理概况",
+    "canonical_name": "第一节 世界地理概况",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "世界地理概况，包括世界陆地和海洋、地形、气候、自然资源、居民和国家。",
+    "source_refs": [
+      {
+        "page": 373,
+        "evidence_quote": "# 第一节 世界地理概况"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:ef1b92b55c4a",
+    "subject": "地理",
+    "name": "第二节 亚洲",
+    "canonical_name": "第二节 亚洲",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "亚洲区域地理，包括亚洲概况、亚洲气候特征成因及分布、东亚和日本。",
+    "source_refs": [
+      {
+        "page": 378,
+        "evidence_quote": "## 第二节 亚洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:4edec7821720",
+    "subject": "地理",
+    "name": "中亚",
+    "canonical_name": "中亚",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "中亚的位置范围、自然地理特征、人文地理特征及中哈原油管道专题。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "## 三、 中亚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:52e9782524e0",
+    "subject": "地理",
+    "name": "日本（东亚）",
+    "canonical_name": "日本（东亚）",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "日本的位置、范围、自然地理特征和经济概况。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "东亚东部、太平洋西北部的岛国，大部分位于北温带。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:581643d0400c",
+    "subject": "地理",
+    "name": "东南亚",
+    "canonical_name": "东南亚",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "东南亚的位置范围、自然地理特征、人文地理特征及新加坡专题。",
+    "source_refs": [
+      {
+        "page": 383,
+        "evidence_quote": "## 四、 东南亚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9f7246ea94d5",
+    "subject": "地理",
+    "name": "南亚",
+    "canonical_name": "南亚",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "南亚的位置范围、自然地理特征、人文地理特征及印度专题。",
+    "source_refs": [
+      {
+        "page": 384,
+        "evidence_quote": "## 五、 南亚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:dcc35cefd95c",
+    "subject": "地理",
+    "name": "西亚",
+    "canonical_name": "西亚",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "西亚的位置范围、自然地理特征、人文地理特征及石油、死海专题。",
+    "source_refs": [
+      {
+        "page": 386,
+        "evidence_quote": "## 六、 西亚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:7ba342c24e83e1ee",
+    "subject": "地理",
+    "name": "第三节 非洲和欧洲",
+    "canonical_name": "第三节 非洲和欧洲",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 387,
+        "printed_page": 373,
+        "evidence_quote": "目录：第三节 非洲和欧洲"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:65ac62bb92d5",
+    "subject": "地理",
+    "name": "非洲",
+    "canonical_name": "非洲",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "非洲的位置范围、自然地理特征、人文地理特征及埃及专题。",
+    "source_refs": [
+      {
+        "page": 388,
+        "evidence_quote": "## 一、 非洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:307b1b520496",
+    "subject": "地理",
+    "name": "欧洲西部",
+    "canonical_name": "欧洲西部",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "欧洲西部的位置范围、自然地理特征、人文地理特征及德国专题。",
+    "source_refs": [
+      {
+        "page": 390,
+        "evidence_quote": "## 二、 欧洲西部"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6db3c7abf8e7",
+    "subject": "地理",
+    "name": "欧洲东部和北亚",
+    "canonical_name": "欧洲东部和北亚",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "欧洲东部和北亚的位置范围、自然地理特征、人文地理特征及俄罗斯专题。",
+    "source_refs": [
+      {
+        "page": 392,
+        "evidence_quote": "## 三、 欧洲东部和北亚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:f47c387f31654ea1",
+    "subject": "地理",
+    "name": "第四节 美洲",
+    "canonical_name": "第四节 美洲",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 392,
+        "printed_page": 378,
+        "evidence_quote": "目录：第四节 美洲"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5a94a5501c69",
+    "subject": "地理",
+    "name": "北美",
+    "canonical_name": "北美",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "北美的位置范围、自然地理特征、人文地理特征及美国专题。",
+    "source_refs": [
+      {
+        "page": 393,
+        "evidence_quote": "## 一、 北美☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:e9760bda17c1",
+    "subject": "地理",
+    "name": "拉丁美洲",
+    "canonical_name": "拉丁美洲",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "拉丁美洲的位置范围、自然地理特征、人文地理特征及巴西专题。",
+    "source_refs": [
+      {
+        "page": 396,
+        "evidence_quote": "## 二、 拉丁美洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:9995d47654709005",
+    "subject": "地理",
+    "name": "第五节 大洋洲和极地地区",
+    "canonical_name": "第五节 大洋洲和极地地区",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 397,
+        "printed_page": 383,
+        "evidence_quote": "目录：第五节 大洋洲和极地地区"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:8d6fec6ec54c",
+    "subject": "地理",
+    "name": "大洋洲",
+    "canonical_name": "大洋洲",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "大洋洲的位置范围、人文地理特征及澳大利亚专题。",
+    "source_refs": [
+      {
+        "page": 398,
+        "evidence_quote": "## 一、 大洋洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:cb7c21090e84",
+    "subject": "地理",
+    "name": "极地地区",
+    "canonical_name": "极地地区",
+    "parent_id": "cs01:地理:029800719e54",
+    "structure_type": "section",
+    "description": "北极地区和南极地区的位置范围、自然地理特征。",
+    "source_refs": [
+      {
+        "page": 400,
+        "evidence_quote": "## 二、 极地地区"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5bdfc3602c23",
+    "subject": "地理",
+    "name": "资源和科研宝地",
+    "canonical_name": "资源和科研宝地",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "本段开头的两极地区资源与科学考察主题，所属上级章节名未在给定原文中出现。",
+    "source_refs": [
+      {
+        "page": 401,
+        "evidence_quote": "## 2 资源和科研宝地"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:888c4b4e4896",
+    "subject": "地理",
+    "name": "第一节 中国自然地理",
+    "canonical_name": "第一节 中国自然地理",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "section",
+    "description": "中国地理的自然地理部分。",
+    "source_refs": [
+      {
+        "page": 402,
+        "evidence_quote": "## 第一节 中国自然地理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a0a5c54d9032",
+    "subject": "地理",
+    "name": "中国的疆域和行政区划",
+    "canonical_name": "中国的疆域和行政区划",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括面积、位置、四至点、邻国、临海岛屿、行政区划和主要地理界线。",
+    "source_refs": [
+      {
+        "page": 402,
+        "evidence_quote": "## 中国的疆域和行政区划"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:a2c148c471a7",
+    "subject": "地理",
+    "name": "中国的地形",
+    "canonical_name": "中国的地形",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括地势地形特征、主要山脉、高原、盆地、平原和丘陵。",
+    "source_refs": [
+      {
+        "page": 404,
+        "evidence_quote": "## 中国的地形"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c8ccfee0d7d4",
+    "subject": "地理",
+    "name": "气温、降水与气候",
+    "canonical_name": "气温、降水与气候",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "原文以“1. 气温”“2. 降水”“3. 气候”组织，归为气候相关主题。",
+    "source_refs": [
+      {
+        "page": 406,
+        "evidence_quote": "### 1. 气温"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:f39d355791cb",
+    "subject": "地理",
+    "name": "中国的河流与湖泊",
+    "canonical_name": "中国的河流与湖泊",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括河流基本特点、外流河与内流河水文特征、长江、黄河、珠江、京杭运河和湖泊。",
+    "source_refs": [
+      {
+        "page": 408,
+        "evidence_quote": "## 4 中国的河流与湖泊 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:d0493628fa1a",
+    "subject": "地理",
+    "name": "中国的自然资源",
+    "canonical_name": "中国的自然资源",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括土地、水、水能、矿产、新能源和海洋资源。",
+    "source_refs": [
+      {
+        "page": 411,
+        "evidence_quote": "## 5 中国的自然资源"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:5369f295e4e7",
+    "subject": "地理",
+    "name": "中国的人口和民族",
+    "canonical_name": "中国的人口和民族",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括人口数量、分布、问题、政策和民族。",
+    "source_refs": [
+      {
+        "page": 413,
+        "evidence_quote": "## 1 中国的人口和民族"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6024ce1fc65f",
+    "subject": "地理",
+    "name": "第二节 中国人文地理",
+    "canonical_name": "第二节 中国人文地理",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "section",
+    "description": "中国地理的人文地理部分。",
+    "source_refs": [
+      {
+        "page": 413,
+        "evidence_quote": "## 第二节 中国人文地理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:982aca0e5cf0",
+    "subject": "地理",
+    "name": "中国的农业",
+    "canonical_name": "中国的农业",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括农业地区差异、种植业、粮食与经济作物、农业区、畜牧业、林业和渔业。",
+    "source_refs": [
+      {
+        "page": 414,
+        "evidence_quote": "## 2 中国的农业 ★★☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:c0f7f0bcf601",
+    "subject": "地理",
+    "name": "中国的工业",
+    "canonical_name": "中国的工业",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括基础工业部门、四大工业基地和三大工业地带。",
+    "source_refs": [
+      {
+        "page": 417,
+        "evidence_quote": "## 3 中国的工业"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:dd24513a84e7",
+    "subject": "地理",
+    "name": "中国的交通运输业",
+    "canonical_name": "中国的交通运输业",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "包括公路运输、铁路干线和海港铁路联系。",
+    "source_refs": [
+      {
+        "page": 419,
+        "evidence_quote": "## 4 中国的交通运输业"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:7204950136ae",
+    "subject": "地理",
+    "name": "中国的商业和旅游业",
+    "canonical_name": "中国的商业和旅游业",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "section",
+    "description": "讲述我国商业中心、对外贸易和旅游业的知识单元。",
+    "source_refs": [
+      {
+        "page": 421,
+        "evidence_quote": "## 5 中国的商业和旅游业 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:地理:s:7eb5bda7eceec2d8",
+    "subject": "地理",
+    "name": "第三节 中国地理分区",
+    "canonical_name": "第三节 中国地理分区",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 421,
+        "printed_page": 407,
+        "evidence_quote": "目录：第三节 中国地理分区"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:9dc7efaf4ebc",
+    "subject": "地理",
+    "name": "中国地理分区",
+    "canonical_name": "中国地理分区",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "section",
+    "description": "讲述我国区域差异、四大地理区域及不同尺度区域的知识单元。",
+    "source_refs": [
+      {
+        "page": 422,
+        "evidence_quote": "## 第三节 中国地理分区"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:6b763dd8bfd3",
+    "subject": "地理",
+    "name": "我国不同尺度的地理区域",
+    "canonical_name": "我国不同尺度的地理区域",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "topic",
+    "description": "选取北京、新疆、珠江三角洲、西双版纳、黄土高原、长江经济带、港澳台等区域进行案例分析。",
+    "source_refs": [
+      {
+        "page": 424,
+        "evidence_quote": "## 2 我国不同尺度的地理区域"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:地理:d593271310b0",
+    "subject": "地理",
+    "name": "附录：地理题型方法",
+    "canonical_name": "附录：地理题型方法",
+    "parent_id": "cs01:地理:6aaa06c1d0fa",
+    "structure_type": "section",
+    "description": "归纳地理特征描述、空间分布描述、成因分析、分析评价、对策措施、地理意义和开放探究等题型方法。",
+    "source_refs": [
+      {
+        "page": 428,
+        "evidence_quote": "## 附录"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

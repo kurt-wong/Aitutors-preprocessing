@@ -1,0 +1,444 @@
+{
+  "subject": "物理",
+  "batch": 26,
+  "request_ids": [
+    "kfch2:物理:716d6e46c54aca07",
+    "kfch2:物理:9d1e12558ffaee2d",
+    "kfch2:物理:9ef17fccc06d7002",
+    "kfch2:物理:b67f78f4e38b8e0a",
+    "kfch2:物理:c7e3204e08fd8876",
+    "kfch2:物理:da8f4a7bdd5b3b84",
+    "kfch2:物理:e2971efbb796e34c",
+    "kfch2:物理:e47aaa85ede0898d",
+    "kfch2:物理:e74c55dac7899ce4",
+    "kfch2:物理:efbe19c9b124bb57",
+    "kfch2:物理:f44de49e119bb66a",
+    "kfch2:物理:f53078115a2d924a",
+    "kfch2:物理:fc5423f7c6e27530",
+    "kfch2:物理:079332363d9cf22c",
+    "kfch2:物理:10218b49d04f488c",
+    "kfch2:物理:21eb94cc3a68a2a5",
+    "kfch2:物理:2ce3e9e881ee47f4",
+    "kfch2:物理:2cfbe3be3f98713f",
+    "kfch2:物理:2dc9a16b57a1ddc1",
+    "kfch2:物理:2e5272b062c49bbd",
+    "kfch2:物理:2e803892c4d093ae",
+    "kfch2:物理:351581225ade803d",
+    "kfch2:物理:3e16099023071446",
+    "kfch2:物理:42d0e9e197c3a19d",
+    "kfch2:物理:4671810e39511c4e",
+    "kfch2:物理:49c1b637b30429f3",
+    "kfch2:物理:4d27da257a5eb7f0",
+    "kfch2:物理:522b688903e3641c",
+    "kfch2:物理:56adbf95b97c805a",
+    "kfch2:物理:59b8f58860f1fd8e"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:716d6e46c54aca07",
+      "canonical_name": "光电效应瞬时性",
+      "node_type": "property",
+      "definition": "光电效应的瞬时性指入射光频率不低于截止频率时，光照射金属后几乎立即产生光电子并形成光电流，不需要可观测的积累时间。",
+      "scope": "适用于发生光电效应的条件，强调频率条件和弱光情形；光强大小和光照时间积累不决定能否立即产生光电流。",
+      "aliases": [
+        "光电效应的瞬时性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:9d1e12558ffaee2d",
+      "canonical_name": "α粒子散射实验",
+      "node_type": "experiment",
+      "definition": "α粒子散射实验是用α粒子束轰击金箔并观察其偏转情况的实验，结果显示绝大多数α粒子几乎不偏转，少数大角度偏转，极少数被反弹。",
+      "scope": "用于推断原子内部存在小而集中的带正电核；实验现象不能直接说明核外电子排布的全部细节。",
+      "aliases": [
+        "卢瑟福散射实验",
+        "α散射实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:9ef17fccc06d7002",
+      "canonical_name": "氢原子光谱",
+      "node_type": "concept",
+      "definition": "氢原子光谱是氢原子发出的光经分光后形成的一系列分立波长谱线，呈线状谱而非连续谱。",
+      "scope": "描述氢原子能级跃迁产生的特征辐射，可用于研究能级结构和进行光谱分析；不同元素的特征谱线不同。",
+      "aliases": [
+        "氢光谱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b67f78f4e38b8e0a",
+      "canonical_name": "能级与定态",
+      "node_type": "concept",
+      "definition": "能级是原子等微观系统允许的量子化能量值；定态是系统具有确定能量且不向外辐射电磁波的稳定状态。",
+      "scope": "用于解释原子光谱和跃迁；能级强调能量取值，定态强调系统状态，两者相关但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含能级和定态两个相关但可区分的概念，宜分别说明。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:c7e3204e08fd8876",
+      "canonical_name": "光电效应实验",
+      "node_type": "experiment",
+      "definition": "光电效应实验是研究光照射金属阴极发射光电子规律的实验，通常用真空管中的阴极K和阳极A测量光电流随电压和光强等的变化。",
+      "scope": "用于探究截止频率、遏止电压、饱和电流等规律；实验装置和测量条件不等同于光电效应本身的定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:da8f4a7bdd5b3b84",
+      "canonical_name": "量子力学",
+      "node_type": "concept",
+      "definition": "量子力学是描述微观粒子运动规律的理论，用波函数、概率和量子化等概念处理原子、电子、光子等微观系统。",
+      "scope": "适用于微观尺度现象，并在宏观低速极限下与经典力学衔接；不能简单套用经典轨道描述核外电子。",
+      "aliases": [
+        "量子理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:e2971efbb796e34c",
+      "canonical_name": "饱和电流",
+      "node_type": "property",
+      "definition": "饱和电流是在一定频率和光强照射下，随加速电压增大光电流达到的不再增大的最大值。",
+      "scope": "描述光电效应中光电流的电压特性；在频率不变时，入射光越强，饱和电流越大。",
+      "aliases": [
+        "饱和光电流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e47aaa85ede0898d",
+      "canonical_name": "黑体辐射实验规律",
+      "node_type": "law",
+      "definition": "黑体辐射实验规律指黑体辐射强度随波长和温度变化的实验规律：同温度下存在辐射强度极大值，温度升高时各波长辐射强度增加且极大值向短波方向移动。",
+      "scope": "描述黑体辐射的宏观实验事实，是能量量子化假说的实验基础；不涉及具体材料表面发射率的修正。",
+      "aliases": [
+        "黑体辐射规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e74c55dac7899ce4",
+      "canonical_name": "电子云",
+      "node_type": "model",
+      "definition": "电子云是量子力学中用来表示核外电子在空间各处出现概率分布的模型，点的疏密表示电子出现概率密度大小。",
+      "scope": "用于描述微观电子概率分布，不表示电子有确定轨道；适用于原子和分子中电子运动状态的近似图示。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:efbe19c9b124bb57",
+      "canonical_name": "普朗克常量",
+      "node_type": "constant",
+      "definition": "普朗克常量是联系能量子能量与频率的比例常量，符号为 h，数值约为 6.626×10⁻³⁴ J·s。",
+      "scope": "出现在能量量子化、光电效应和光子能量等关系式中；它不同于约化普朗克常量。",
+      "aliases": [
+        "普朗克常数",
+        "h"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f44de49e119bb66a",
+      "canonical_name": "光谱分析",
+      "node_type": "application",
+      "definition": "光谱分析是利用物质发射或吸收的特征谱线来鉴别物质种类和确定其组成成分的方法。",
+      "scope": "适用于原子光谱具有元素特征性的情形；需要将待测谱线与已知元素特征谱线比较。",
+      "aliases": [
+        "光谱分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f53078115a2d924a",
+      "canonical_name": "截止频率",
+      "node_type": "property",
+      "definition": "截止频率是金属发生光电效应的最低入射光频率，入射光频率低于该值时无论光强多大都不能产生光电子。",
+      "scope": "由金属材料决定，与入射光强无关；与遏止电压和逸出功通过光电效应方程相联系。",
+      "aliases": [
+        "极限频率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:fc5423f7c6e27530",
+      "canonical_name": "电子束衍射实验",
+      "node_type": "experiment",
+      "definition": "电子束衍射实验是让电子束通过晶体或狭缝等障碍物产生衍射图样的实验，证实实物粒子具有波动性。",
+      "scope": "为物质波假说提供实验证据；衍射现象在电子等微观粒子尺度显著，宏观物体波长极短难以观察。",
+      "aliases": [
+        "电子衍射实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:079332363d9cf22c",
+      "canonical_name": "核反应",
+      "node_type": "process",
+      "definition": "核反应是原子核在其他粒子轰击下产生新原子核或发生状态变化的过程，反应中质量数和电荷数守恒。",
+      "scope": "通常用单向箭头表示，一般不可逆；与自发衰变不同，核反应需要入射粒子引发或特定条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:10218b49d04f488c",
+      "canonical_name": "核力",
+      "node_type": "concept",
+      "definition": "核力是核子之间存在的强相互作用力，使核子结合成稳定的原子核；它是短程力，只在相邻核子之间显著。",
+      "scope": "作用范围约在原子核尺度内，比库仑力强得多；只存在于核子之间，不能解释核外电子运动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:21eb94cc3a68a2a5",
+      "canonical_name": "热核反应",
+      "node_type": "concept",
+      "definition": "热核反应是在超高温条件下，原子核因剧烈热运动获得足够动能克服库仑斥力而发生聚变的核反应。",
+      "scope": "是核聚变在高温条件下的实现形式，需要极高温度和约束条件；与裂变反应和常温核反应不同。",
+      "aliases": [
+        "核聚变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2ce3e9e881ee47f4",
+      "canonical_name": "核反应方程书写",
+      "node_type": "method",
+      "definition": "核反应方程书写是用元素符号和粒子符号表示核反应前后原子核与粒子的方法，需遵守质量数守恒和电荷数守恒。",
+      "scope": "方程用单向箭头表示，生成物必须以实验事实为依据；守恒关系可用于配平但不能单独证明反应可以发生。",
+      "aliases": [
+        "核反应方程的书写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2cfbe3be3f98713f",
+      "canonical_name": "放射性同位素",
+      "node_type": "concept",
+      "definition": "放射性同位素是具有放射性的同位素，其原子核能自发衰变并放出射线。",
+      "scope": "包括天然和人工放射性同位素；人工放射性同位素具有种类多、强度易控制、半衰期较短等特点，便于应用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2dc9a16b57a1ddc1",
+      "canonical_name": "质能关系",
+      "node_type": "formula",
+      "definition": "质能关系是质量和能量相联系的关系式 ΔE=Δmc²，表明质量亏损对应释放能量。",
+      "scope": "用于核反应和衰变中的能量计算；当质量亏损以原子质量单位 u 给出时，可用 ΔE=Δm×931.5 MeV 计算。",
+      "aliases": [
+        "质能方程",
+        "爱因斯坦质能方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2e5272b062c49bbd",
+      "canonical_name": "射线测厚度",
+      "node_type": "application",
+      "definition": "射线测厚度是利用射线穿透材料后强度随厚度变化的规律来测量或控制材料厚度的方法。",
+      "scope": "适用于工业生产中的非接触厚度测量；需根据材料厚度和密度选择合适射线及探测器。",
+      "aliases": [
+        "射线厚度检测"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:2e803892c4d093ae",
+      "canonical_name": "质量数守恒和电荷数守恒",
+      "node_type": "law",
+      "definition": "质量数守恒和电荷数守恒指核反应或衰变前后，反应物的质量数总和与电荷数总和分别保持不变。",
+      "scope": "是书写核反应方程、判断衰变次数和配平的基本依据；它不保证反应在能量或实验上一定发生。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含质量数守恒和电荷数守恒两条守恒规律，宜分别表述。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:351581225ade803d",
+      "canonical_name": "三种射线",
+      "node_type": "concept",
+      "definition": "三种射线指天然放射现象中放出的α射线、β射线和γ射线，分别为α粒子流、高速电子流和光子流。",
+      "scope": "用于比较射线的电荷、质量、速度、贯穿本领和电离作用；不同射线在电场和磁场中偏转情况不同。",
+      "aliases": [
+        "αβγ射线",
+        "α、β、γ三种射线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3e16099023071446",
+      "canonical_name": "核子平均质量",
+      "node_type": "concept",
+      "definition": "核子平均质量是原子核总质量除以核子数所得的平均值，用来比较不同原子核中核子的平均质量大小。",
+      "scope": "与比结合能相关；比结合能大的原子核核子平均质量较小，原子核较稳定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:42d0e9e197c3a19d",
+      "canonical_name": "天然放射现象",
+      "node_type": "process",
+      "definition": "天然放射现象是放射性元素自发地放出射线的现象，如铀、钋、镭等元素自发辐射。",
+      "scope": "由贝克勒尔发现铀的放射性，居里夫妇发现钋和镭；与人工放射性和人工核反应不同。",
+      "aliases": [
+        "天然放射性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:4671810e39511c4e",
+      "canonical_name": "希格斯玻色子",
+      "node_type": "concept",
+      "definition": "希格斯玻色子是希格斯场的量子激发，基本粒子因与希格斯场耦合而获得质量。",
+      "scope": "属于粒子物理标准模型内容，用于解释基本粒子质量起源；不是原子核部分的常规核反应对象。",
+      "aliases": [
+        "上帝粒子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:49c1b637b30429f3",
+      "canonical_name": "惯性约束",
+      "node_type": "method",
+      "definition": "惯性约束是利用激光等从各个方向照射聚变物质，使其被挤压并发生聚变，反应时间很短，物质因惯性来不及扩散的约束方法。",
+      "scope": "用于受控核聚变中约束高温等离子体；与磁约束相比利用惯性而非磁场维持短时高密度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:4d27da257a5eb7f0",
+      "canonical_name": "磁场中衰变径迹",
+      "node_type": "model",
+      "definition": "磁场中衰变径迹是静止原子核在磁场中衰变时，由动量守恒和洛伦兹力使粒子与新核形成两相切圆轨迹的分析模型。",
+      "scope": "α衰变两圆外切，β衰变两圆内切；可由半径 r=mv/qB 判断新核与放出粒子的轨迹。",
+      "aliases": [
+        "磁场中衰变轨迹分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:522b688903e3641c",
+      "canonical_name": "核电站",
+      "node_type": "application",
+      "definition": "核电站是利用核反应堆释放的热量发电的设施，能量转化过程为核能到内能、机械能再到电能。",
+      "scope": "以可控链式裂变反应为热源；与核聚变实验装置和放射性同位素应用不同。",
+      "aliases": [
+        "核电厂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:56adbf95b97c805a",
+      "canonical_name": "磁约束",
+      "node_type": "method",
+      "definition": "磁约束是利用磁场对运动带电粒子的洛伦兹力约束高温聚变物质，使其不飞散的约束方法。",
+      "scope": "用于受控核聚变，托卡马克是典型装置；与惯性约束的约束机制不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:59b8f58860f1fd8e",
+      "canonical_name": "链式反应",
+      "node_type": "process",
+      "definition": "链式反应是重核裂变产生的中子再引发新的裂变，使裂变反应一代接一代持续进行的过程。",
+      "scope": "需要满足临界体积或临界质量等条件；受控链式反应可用于核电站，失控则可能造成事故。",
+      "aliases": [
+        "链式裂变反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

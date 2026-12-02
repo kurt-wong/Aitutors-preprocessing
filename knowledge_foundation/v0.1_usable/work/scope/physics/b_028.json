@@ -1,0 +1,66 @@
+{
+  "subject": "物理",
+  "batch": 28,
+  "request_ids": [
+    "kfch2:物理:ed52faa8d465a951",
+    "kfch2:物理:f3c8a87da1ce6d6c",
+    "kfch2:物理:f3da3b7760a6c428",
+    "kfch2:物理:f90ffffe81cb5d6e"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:ed52faa8d465a951",
+      "canonical_name": "α衰变",
+      "node_type": "process",
+      "definition": "α衰变是原子核自发放射出α粒子而转变为另一种原子核的衰变；α粒子即氦核，因此新核的核子数比原核少4，质子数和中子数各少2。",
+      "scope": "研究对象是不稳定重核的α放射性；与β衰变不同，α衰变中质量数和电荷数均改变，不能把β衰变的中子转变成质子的过程混入。",
+      "aliases": [
+        "阿尔法衰变"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称只对应α衰变，但描述和内容混入了β衰变，应把β衰变内容拆分出去。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:f3c8a87da1ce6d6c",
+      "canonical_name": "临界体积和临界质量",
+      "node_type": "concept",
+      "definition": "临界体积是裂变物质能够维持链式反应所需的最小体积；与之对应的最小质量称为临界质量。",
+      "scope": "适用于可裂变物质如铀块的自持链式反应条件；体积或质量低于临界值时，链式反应不能持续。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "临界体积和临界质量常合并表述，但分别指最小体积与对应的最小质量。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f3da3b7760a6c428",
+      "canonical_name": "示踪原子",
+      "node_type": "application",
+      "definition": "示踪原子是利用放射性同位素原子发出的射线可被探测这一性质，把它掺入研究对象中以追踪物质运动、转化或结构功能的原子。",
+      "scope": "应用对象是可用放射性同位素标记的系统，如生物大分子；需保证标记量可探测且不显著改变研究对象性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f90ffffe81cb5d6e",
+      "canonical_name": "质子",
+      "node_type": "concept",
+      "definition": "质子是原子核中带正电的核子，符号为p，电荷量等于一个元电荷，质量约为一个原子质量单位；1919年卢瑟福用α粒子轰击氮原子核发现质子。",
+      "scope": "研究对象为原子核的组成；质子与中子同为核子，质子数决定元素种类，不能与中子或电子混淆。",
+      "aliases": [
+        "p"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "4/4"
+}

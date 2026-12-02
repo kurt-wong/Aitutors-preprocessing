@@ -1,0 +1,433 @@
+{
+  "subject": "历史",
+  "batch": 1,
+  "request_ids": [
+    "kfch2:历史:824afa893a3b453b",
+    "kfch2:历史:882dcf6b21f959da",
+    "kfch2:历史:88e22bdc86d4edce",
+    "kfch2:历史:89e747ad407f9272",
+    "kfch2:历史:8a4c0c6e86f0668a",
+    "kfch2:历史:90b044e0b259c0fa",
+    "kfch2:历史:948f904c2adf9f1e",
+    "kfch2:历史:98d023330bca5fbd",
+    "kfch2:历史:9a87704b93d13b2c",
+    "kfch2:历史:9b3e5d81c15f75ac",
+    "kfch2:历史:9fdc08c174ed7e96",
+    "kfch2:历史:a07f579cef3ff925",
+    "kfch2:历史:a465dc18ca87bba6",
+    "kfch2:历史:a5f2a4463212f2ee",
+    "kfch2:历史:a805d4dacfeba695",
+    "kfch2:历史:a836c69342ba3800",
+    "kfch2:历史:abc69b1bf36bda07",
+    "kfch2:历史:b13afc7ff7c8b40f",
+    "kfch2:历史:b39b5003d6ed55ce",
+    "kfch2:历史:b8b7ae63b2de03d9",
+    "kfch2:历史:bb246fc7a2cc657b",
+    "kfch2:历史:be3ea54b96f5493d",
+    "kfch2:历史:c567a9effbf65dad",
+    "kfch2:历史:ca684c0a7c75d708",
+    "kfch2:历史:ccbb6284d3517c89",
+    "kfch2:历史:ce5292d2bedcdb78",
+    "kfch2:历史:ce99a60c025d84eb",
+    "kfch2:历史:d59036d8a3192f5a",
+    "kfch2:历史:d8949837ca527d0c",
+    "kfch2:历史:d9b688d3ceb152a3"
+  ],
+  "items": [
+    {
+      "id": "kfch2:历史:824afa893a3b453b",
+      "canonical_name": "二里头遗址",
+      "node_type": "concept",
+      "definition": "位于河南洛阳偃师的一处青铜时代早期大型都邑遗址，出土宫殿基址、青铜器等，学界多认为它很有可能是夏文化的遗存。",
+      "scope": "用作探讨夏朝与中华文明起源的考古证据，属遗址类材料，不等同于文献记载中的夏王朝本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:历史:882dcf6b21f959da",
+      "canonical_name": "文景之治",
+      "node_type": "event",
+      "definition": "西汉文帝、景帝在位期间，尊奉黄老无为思想，采取与民休息政策，减轻赋税徭役刑罚、提倡节俭，形成经济明显恢复、社会稳定的局面。",
+      "scope": "指汉初休养生息政策取得成效的时期，与汉武帝时期积极有为的政策形成对照，不涵盖西汉全部历史。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:历史:88e22bdc86d4edce",
+      "canonical_name": "《史记》",
+      "node_type": "text_type",
+      "definition": "西汉司马迁所著纪传体通史，以本纪、表、书、世家、列传叙述上起黄帝、下至汉武帝年间的历史，首创纪传体通史体裁。",
+      "scope": "中国古代第一部纪传体通史，其体裁为后世正史所沿用；与《汉书》等纪传体断代史相区别。",
+      "aliases": [
+        "太史公书"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:89e747ad407f9272",
+      "canonical_name": "皇帝制",
+      "node_type": "institution",
+      "definition": "秦朝统一后兼采三皇五帝名号确立的君主称号与权力制度，突出皇帝独尊地位，皇帝对国家事务拥有至高无上的决定权。",
+      "scope": "秦朝中央集权制度的核心内容之一，与三公九卿制、郡县制并列，为以后历代王朝所沿用。",
+      "aliases": [
+        "皇帝制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:历史:8a4c0c6e86f0668a",
+      "canonical_name": "百家争鸣",
+      "node_type": "event",
+      "definition": "春秋战国社会大变革在意识形态领域的反映，诸子学派就治国、伦理与天人关系等问题相互辩难，形成中国历史上第一次波澜壮阔的思想解放运动。",
+      "scope": "时间限于春秋战国时期，是后世中华思想文化的源头活水；与汉代尊崇儒术后儒学独尊的思想格局相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:历史:90b044e0b259c0fa",
+      "canonical_name": "中华文明多元一体",
+      "node_type": "property",
+      "definition": "指中华文明起源多源并起、黄河流域与长江流域及辽河流域等均有重要文化遗存，并在相互影响中逐渐汇聚融合为统一文明的特征。",
+      "scope": "用于概括中华文明起源至早期发展的总体格局，不指某一具体遗址、文化或王朝。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:948f904c2adf9f1e",
+      "canonical_name": "韩非思想",
+      "node_type": "concept",
+      "definition": "战国末期法家代表韩非的主张，代表新兴地主阶级利益，认为应以法为工具管理国家、控制臣民，体现中央集权的政治思想。",
+      "scope": "法家思想的集大成，与儒家德治、道家无为主张相对，是秦朝治国理念的重要理论来源之一。",
+      "aliases": [
+        "韩非子思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:历史:98d023330bca5fbd",
+      "canonical_name": "汉赋",
+      "node_type": "text_type",
+      "definition": "汉代盛行的文体，介于韵文和散文之间，讲究铺陈排比、辞藻华丽。",
+      "scope": "汉代文学的代表体裁之一，多用于铺叙京都宫苑等宏大题材；与质朴反映民间生活的乐府诗相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:9a87704b93d13b2c",
+      "canonical_name": "《神农本草经》",
+      "node_type": "text_type",
+      "definition": "成书于东汉的中国古代第一部药物学专著。",
+      "scope": "中医药学早期经典，属药物学著作；与《黄帝内经》等医学理论著作相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:9b3e5d81c15f75ac",
+      "canonical_name": "早期国家特征",
+      "node_type": "property",
+      "definition": "夏商西周时期王朝国家的共同特征：建立世袭王朝，具备职官、军队、刑法等国家机器，但中央集权程度不高。",
+      "scope": "适用于夏、商、西周早期国家，内部结构为部族方国联盟或分封制，职官实行世卿世禄制；与秦以后中央集权制度相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:历史:9fdc08c174ed7e96",
+      "canonical_name": "龙山文化",
+      "node_type": "concept",
+      "definition": "距今约5000年前后分布于黄河中下游的新石器时代晚期文化，以黑陶特别是蛋壳陶著称。",
+      "scope": "黄河流域新石器时代晚期代表性文化；与大汶口文化、长江下游的良渚文化等相区分。",
+      "aliases": [
+        "黑陶文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:历史:a07f579cef3ff925",
+      "canonical_name": "尊崇儒术",
+      "node_type": "institution",
+      "definition": "汉武帝接受董仲舒建议，抬高儒学地位并使之成为国家指导思想的文化政策，此后儒学成为我国封建社会的主流意识形态。",
+      "scope": "汉代思想文化统治政策，理论基础是董仲舒新儒学；与秦朝焚书坑儒的思想政策相对。",
+      "aliases": [
+        "罢黜百家，独尊儒术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:历史:a465dc18ca87bba6",
+      "canonical_name": "《九章算术》",
+      "node_type": "text_type",
+      "definition": "中国古代重要数学著作，按九章分类汇编数学问题及解法，在中国数学史乃至世界数学史上都占有重要地位。",
+      "scope": "属秦汉时期的数学成就，标志中国古代数学体系的形成；与《神农本草经》等医药著作分属不同领域。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch2:历史:a5f2a4463212f2ee",
+      "canonical_name": "大汶口文化",
+      "node_type": "concept",
+      "definition": "距今约7000至5000年前分布于黄河下游的新石器时代文化。",
+      "scope": "黄河下游地区新石器时代中晚期文化；与黄河中游的仰韶文化、长江下游的河姆渡文化相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:a805d4dacfeba695",
+      "canonical_name": "乐府诗",
+      "node_type": "text_type",
+      "definition": "汉代乐府机构采集民歌并加工修改而成的诗歌，其中很多反映了当时社会的真实情况。",
+      "scope": "汉代诗歌的代表形式，风格质朴写实；与讲究铺陈排比、辞藻华丽的汉赋相区别。",
+      "aliases": [
+        "乐府"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:历史:a836c69342ba3800",
+      "canonical_name": "均输平准",
+      "node_type": "institution",
+      "definition": "汉武帝时期国家插手并经营商业贸易的经济政策，通过统一征调运输与贱买贵卖，增加政府收入并平抑物价。",
+      "scope": "与盐铁官营、统一铸币同属汉武帝加强经济控制的措施，属经济制度而非思想文化政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:历史:abc69b1bf36bda07",
+      "canonical_name": "王莽改制",
+      "node_type": "event",
+      "definition": "公元9年外戚王莽夺取皇位、改国号为新后推行的一系列改革，因不切实际使社会矛盾更加激化，23年王莽政权被绿林军推翻。",
+      "scope": "指新朝一代的统治与改革，属西汉末年社会矛盾激化的结果；与东汉光武中兴的调整相衔接而不同。",
+      "aliases": [
+        "王莽新政"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:b13afc7ff7c8b40f",
+      "canonical_name": "党锢之祸",
+      "node_type": "event",
+      "definition": "东汉后期正直官员和士人品评人物、抨击时政，触犯宦官集团利益，被诬陷为党人而遭到严厉镇压的事件。",
+      "scope": "东汉中后期外戚宦官交替专权、政治腐败的表现之一，属统治集团内部斗争。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.87
+    },
+    {
+      "id": "kfch2:历史:b39b5003d6ed55ce",
+      "canonical_name": "董仲舒新儒学",
+      "node_type": "concept",
+      "definition": "董仲舒把阴阳五行学说与儒家天命、天道思想结合而形成的新儒学体系，以天人感应论证君权神授，提出大一统和三纲五常。",
+      "scope": "适应封建统治者强化中央集权和巩固统一的需要，是汉武帝尊崇儒术的理论基础；与先秦孔孟儒学相区别。",
+      "aliases": [
+        "董仲舒儒学"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:b8b7ae63b2de03d9",
+      "canonical_name": "黄巾起义",
+      "node_type": "event",
+      "definition": "184年张角以太平道组织信众在多地同时发动的农民起义，因起义者头裹黄巾而得名，动摇了东汉王朝的统治基础。",
+      "scope": "东汉末年农民大起义，是东汉衰亡的重要转折；与秦末陈胜吴广起义分属不同时期。",
+      "aliases": [
+        "黄巾之乱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:bb246fc7a2cc657b",
+      "canonical_name": "战国七雄",
+      "node_type": "event",
+      "definition": "战国时期经三家分晋、田氏代齐等长期纷争，形成齐、楚、燕、韩、赵、魏、秦七个大国并立的格局。",
+      "scope": "指战国时期诸侯兼并的政治格局，终于公元前221年秦统一；与春秋五霸的争霸局面相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:历史:be3ea54b96f5493d",
+      "canonical_name": "秦统一",
+      "node_type": "event",
+      "definition": "公元前230年至前221年秦国相继灭掉东方六国，建立中国历史上第一个统一多民族封建王朝秦朝，定都咸阳。",
+      "scope": "包括灭六国建秦朝及南征越族、北击匈奴、修筑万里长城等巩固统一的措施，不涵盖秦朝全部制度内容。",
+      "aliases": [
+        "秦灭六国",
+        "秦的统一"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:历史:c567a9effbf65dad",
+      "canonical_name": "中央集权制度",
+      "node_type": "institution",
+      "definition": "秦朝确立的以皇帝制、三公九卿制和郡县制为主要内容的君主专制中央集权政治制度。",
+      "scope": "秦朝确立后被以后历代王朝长期沿用，影响深远；与夏商西周的部族方国联盟、分封制相对。",
+      "aliases": [
+        "专制主义中央集权制度",
+        "君主专制中央集权制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:历史:ca684c0a7c75d708",
+      "canonical_name": "旧石器时代",
+      "node_type": "concept",
+      "definition": "以打制方法制作石器的原始社会阶段，人们从事渔猎和采集，过群居生活并已学会用火，代表遗址有元谋人和北京人。",
+      "scope": "中国境内人类早期阶段；与新石器时代以磨制石器、农业和陶器为标志的阶段相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:历史:ccbb6284d3517c89",
+      "canonical_name": "秦朝暴政",
+      "node_type": "concept",
+      "definition": "秦始皇征发繁重、刑法严苛、焚书坑儒，秦二世又实行严刑峻法、加重人民负担，致使阶级矛盾和统治阶层内部矛盾尖锐化的统治状况。",
+      "scope": "是秦末农民起义爆发与秦朝速亡的直接原因；与汉初休养生息、减轻赋役的政策形成对照。",
+      "aliases": [
+        "秦的暴政"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:ce5292d2bedcdb78",
+      "canonical_name": "陈胜吴广起义",
+      "node_type": "event",
+      "definition": "公元前209年陈胜、吴广领导发动的中国历史上第一次农民大起义，起义军建立张楚政权。",
+      "scope": "秦末农民起义的开端，属反秦斗争；与东汉黄巾起义等后世农民起义分属不同时期。",
+      "aliases": [
+        "大泽乡起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:历史:ce99a60c025d84eb",
+      "canonical_name": "春秋五霸",
+      "node_type": "event",
+      "definition": "春秋时期齐国、晋国、楚国、吴国、越国等诸侯国国君先后建立霸权，史书将这些建立霸权的国君统称为春秋五霸。",
+      "scope": "反映春秋时期王室衰微、诸侯争霸的政治局面；与战国七雄的兼并称雄格局相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:d59036d8a3192f5a",
+      "canonical_name": "汉承秦制",
+      "node_type": "concept",
+      "definition": "指西汉初年的各种制度基本沿袭秦朝，如皇帝制度、中央官制、地方郡县与法律体系等。",
+      "scope": "说明汉初制度对秦制的继承关系，同时汉初在地方推行郡国并行、在经济上休养生息而有所变通，故并非全盘照搬。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.87
+    },
+    {
+      "id": "kfch2:历史:d8949837ca527d0c",
+      "canonical_name": "内外服制",
+      "node_type": "institution",
+      "definition": "商朝的国家管理制度，内服是商王直接控制的王畿地区，外服是商王间接控制的方国和部族。",
+      "scope": "商代处理中央与地方关系的制度；与西周分封制、秦朝郡县制相区别。",
+      "aliases": [
+        "内外服制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:d9b688d3ceb152a3",
+      "canonical_name": "孔子思想",
+      "node_type": "concept",
+      "definition": "孔子以仁为核心观念、主张为政以德、希望恢复西周礼乐制度但承认制度应有所改良的儒家学说，教育上提倡有教无类并整理《诗》《书》《礼》《易》《春秋》等文献。",
+      "scope": "儒家学派创始人的思想，涉及政治、伦理与教育主张；与孟子、荀子思想及董仲舒新儒学相区别。",
+      "aliases": [
+        "孔子学说",
+        "儒家创始人思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

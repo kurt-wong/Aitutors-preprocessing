@@ -1,0 +1,420 @@
+{
+  "subject": "思想政治",
+  "batch": 3,
+  "request_ids": [
+    "kfch:思想政治:2f2b46c36c009796",
+    "kfch:思想政治:34a437cb35d82f39",
+    "kfch:思想政治:353f56eeb5711dfe",
+    "kfch:思想政治:379c756dc67f4afe",
+    "kfch:思想政治:432422352d0e3e0f",
+    "kfch:思想政治:4f42d10898f89566",
+    "kfch:思想政治:51f09940f1c64ce8",
+    "kfch:思想政治:54208b5f88e6b9c2",
+    "kfch:思想政治:681273cb83f6928b",
+    "kfch:思想政治:7de3b0e18296998b",
+    "kfch:思想政治:86e6a92a6cff0d42",
+    "kfch:思想政治:88b61fa312eaebd6",
+    "kfch:思想政治:8a16042cd638ed3e",
+    "kfch:思想政治:91fb85dfc7875065",
+    "kfch:思想政治:994b9bd8ae8bf223",
+    "kfch:思想政治:9d9fe32419e9ab87",
+    "kfch:思想政治:a3544db7ed262c04",
+    "kfch:思想政治:a87ab9f5e8c17156",
+    "kfch:思想政治:a8edbdd3eecd98b4",
+    "kfch:思想政治:ae3d7ec0015d3664",
+    "kfch:思想政治:b239037b74bfe5a2",
+    "kfch:思想政治:bb1b39f7d07fbe36",
+    "kfch:思想政治:bb6bafda98ee4d85",
+    "kfch:思想政治:bd1b04a61b056438",
+    "kfch:思想政治:bd2f510a1d7203c2",
+    "kfch:思想政治:d2f0091e41ea7c81",
+    "kfch:思想政治:d70048edadce0301",
+    "kfch:思想政治:dcb7fb36996b7558",
+    "kfch:思想政治:e43fee65d457f4a3",
+    "kfch:思想政治:ebf54834c925d73f"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:2f2b46c36c009796",
+      "canonical_name": "构建高水平社会主义市场经济体制",
+      "node_type": "concept",
+      "definition": "指在社会主义基本经济制度框架下，通过完善产权、市场准入、公平竞争、社会信用等制度，使市场在资源配置中起决定性作用并更好发挥政府作用的经济体制建设任务。",
+      "scope": "适用于宏观经济体制改革领域，核心边界是处理政府与市场关系；不等同于基本经济制度全部内容。",
+      "aliases": [
+        "高水平社会主义市场经济体制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:34a437cb35d82f39",
+      "canonical_name": "发展壮大国有经济",
+      "node_type": "concept",
+      "definition": "指通过优化国有经济布局结构、深化国资国企改革、完善中国特色现代企业制度等，增强国有经济竞争力、创新力、控制力、影响力和抗风险能力的实践任务。",
+      "scope": "对象是国有经济整体及国有企业改革，不涵盖非公有制经济发展；与国有经济主导作用概念相互关联但不相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:353f56eeb5711dfe",
+      "canonical_name": "习近平经济思想",
+      "node_type": "concept",
+      "definition": "习近平新时代中国特色社会主义思想在经济领域的集中体现，是新时代推动经济高质量发展的科学指引和理论体系。",
+      "scope": "覆盖党对经济工作领导、以人民为中心、新发展阶段理念格局、高质量发展、基本经济制度等经济工作领域；不等同于全部习近平新时代中国特色社会主义思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:379c756dc67f4afe",
+      "canonical_name": "社会主义市场经济体制的基本特征",
+      "node_type": "concept",
+      "definition": "指社会主义市场经济体制区别于一般市场经济、体现社会主义制度属性的若干特征，包括坚持党的领导、促进共同富裕、科学宏观调控和有效政府治理、社会主义制度与市场经济有机结合等。",
+      "scope": "用于说明社会主义市场经济体制的性质和优势；与市场经济一般规律、具体体制构建措施相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:432422352d0e3e0f",
+      "canonical_name": "市场体系",
+      "node_type": "concept",
+      "definition": "指由商品和服务市场、生产要素市场等各类市场相互作用、有机联系形成的整体。",
+      "scope": "研究对象是市场之间的结构和联系；统一开放、竞争有序是其建设目标，不等同于单一市场或市场调节机制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4f42d10898f89566",
+      "canonical_name": "多种所有制经济共同发展",
+      "node_type": "principle",
+      "definition": "指在社会主义初级阶段公有制经济与非公有制经济相辅相成、相得益彰、共同发展，统一于社会主义现代化建设进程。",
+      "scope": "适用于我国基本经济制度中的所有制结构；强调不同所有制共同发展，不是取消公有制主体地位。",
+      "aliases": [
+        "坚持多种所有制经济共同发展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:51f09940f1c64ce8",
+      "canonical_name": "外商投资经济",
+      "node_type": "concept",
+      "definition": "指外国投资者依照我国法律法规在境内设立独资企业以及中外共同设立企业中的外商投资部分所形成的经济形式。",
+      "scope": "港澳台地区在内地（大陆）投资参照外商投资管理；不同于全部外资经济统计口径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:54208b5f88e6b9c2",
+      "canonical_name": "土地权属",
+      "node_type": "concept",
+      "definition": "指土地所有权的归属状态。我国城市土地属于国家所有，农村和城市郊区土地除法律规定属于国家所有外属于集体所有。",
+      "scope": "说明土地所有权归属，不直接等同于土地使用权、承包经营权等权能。",
+      "aliases": [
+        "土地所有权归属"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:681273cb83f6928b",
+      "canonical_name": "私营经济",
+      "node_type": "concept",
+      "definition": "指企业资产属于私人所有、存在雇佣劳动关系的非公有制经济形式。",
+      "scope": "以私人所有和雇佣劳动关系为识别条件；与个体经济以劳动者个人支配使用生产资料相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:7de3b0e18296998b",
+      "canonical_name": "市场决定价格机制",
+      "node_type": "concept",
+      "definition": "指主要由市场供求和竞争形成价格、政府减少不当干预的价格形成机制。",
+      "scope": "建设高标准市场体系的重要内容；政府定价主要限于重要公用事业、公益性服务和网络型自然垄断环节等。",
+      "aliases": [
+        "主要由市场决定价格的机制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:86e6a92a6cff0d42",
+      "canonical_name": "政府的经济职能",
+      "node_type": "concept",
+      "definition": "指政府为保持宏观经济稳定、促进结构优化和可持续发展等而履行的经济管理职责，包括实施发展战略规划、宏观经济政策、产业区域环境政策以及市场监管和公共服务等。",
+      "scope": "范围大于宏观调控；宏观调控只是政府主要经济职能之一。",
+      "aliases": [
+        "政府经济职能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:88b61fa312eaebd6",
+      "canonical_name": "公有制主体地位",
+      "node_type": "principle",
+      "definition": "指公有制经济在社会主义初级阶段所有制结构中居于主体地位，是社会主义经济制度的根本特征和共同富裕的基本前提。",
+      "scope": "主要体现在公有资产在社会总资产中占优势、国有经济控制国民经济命脉并起主导作用；不等同于国有经济主导作用。",
+      "aliases": [
+        "公有制的主体地位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8a16042cd638ed3e",
+      "canonical_name": "国有经济",
+      "node_type": "concept",
+      "definition": "指生产资料归国家所有、由社会主义国家代表全体人民占有和支配的经济形式。",
+      "scope": "其主导作用主要体现在控制力上，对关系国民经济命脉的重要行业和关键领域占支配地位；与国有企业是整体与实现形式的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:91fb85dfc7875065",
+      "canonical_name": "社会主义市场经济体制",
+      "node_type": "concept",
+      "definition": "指把社会主义制度与市场经济有机结合、使市场在资源配置中起决定性作用并更好发挥政府作用的经济体制。",
+      "scope": "是社会主义基本经济制度的重要组成部分；与社会主义市场经济体制的基本特征、具体构建措施相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:994b9bd8ae8bf223",
+      "canonical_name": "公有制经济",
+      "node_type": "concept",
+      "definition": "指生产资料归全体人民或部分劳动群众共同所有的经济形式，包括国有经济、集体经济以及混合所有制经济中的国有成分和集体成分。",
+      "scope": "是社会主义经济制度的基础；与公有制主体地位概念不同，后者说明其在所有制结构中的地位。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:9d9fe32419e9ab87",
+      "canonical_name": "三个平等和两个不可侵犯",
+      "node_type": "concept",
+      "definition": "指支持非公有制经济发展要坚持权利平等、机会平等、规则平等，并确认公有制经济财产权和非公有制经济财产权同样不可侵犯的政策要求。",
+      "scope": "适用于非公有制经济发展和产权保护领域；是政策原则，不是具体市场准入或产权登记制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含三个平等与两个不可侵犯两项并列政策要求，教材通常合并为同一知识条目。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:a3544db7ed262c04",
+      "canonical_name": "财政政策",
+      "node_type": "institution",
+      "definition": "指政府通过调节财政收入和财政支出总量来影响总需求、使之与总供给相适应的宏观经济政策，如税收变动、发行国债等。",
+      "scope": "属于宏观调控政策工具之一；与货币政策、产业政策等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:a87ab9f5e8c17156",
+      "canonical_name": "个体经济",
+      "node_type": "concept",
+      "definition": "指生产资料归劳动者个人所有并由劳动者个人支配使用、一般不存在雇佣劳动关系的非公有制经济形式。",
+      "scope": "以个人占有和支配生产资料为识别特征；与存在雇佣劳动关系的私营经济相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:a8edbdd3eecd98b4",
+      "canonical_name": "生产资料所有制",
+      "node_type": "concept",
+      "definition": "指人们在生产资料占有、支配和使用方面形成的经济关系，是生产关系的核心和经济制度的基础。",
+      "scope": "占支配地位的生产资料所有制决定社会基本性质和发展方向；不同于具体所有制实现形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:ae3d7ec0015d3664",
+      "canonical_name": "企业经营发展的措施",
+      "node_type": "concept",
+      "definition": "指企业为提升经营发展能力而采取的战略、创新、诚信、分配、机制、文化、责任和理念等方面的经营管理举措。",
+      "scope": "面向企业微观经营行为；不等同于国家宏观经济政策或市场监管措施。",
+      "aliases": [
+        "企业经营发展的举措"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:b239037b74bfe5a2",
+      "canonical_name": "市场调节",
+      "node_type": "concept",
+      "definition": "指通过价格、供求、竞争等市场机制引导和调节资源在全社会配置的方式，常被比喻为“看不见的手”。",
+      "scope": "是市场经济配置资源的一般方式；与政府宏观调控、计划调节相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:bb1b39f7d07fbe36",
+      "canonical_name": "公有制主体地位与国有经济主导作用对比",
+      "node_type": "concept",
+      "definition": "指对公有制主体地位和国有经济主导作用在侧重点、体现和意义上进行比较的知识内容。",
+      "scope": "用于辨析所有制结构中的地位与国民经济中的作用；二者相互联系但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:bb6bafda98ee4d85",
+      "canonical_name": "资源配置",
+      "node_type": "concept",
+      "definition": "指社会为满足多种需要，把有限资源在不同用途和主体之间进行安排和组合的过程。",
+      "scope": "解决资源有限性与需求无限性矛盾；计划与市场是两种基本配置手段。",
+      "aliases": [
+        "资源分配"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:bd1b04a61b056438",
+      "canonical_name": "国有企业",
+      "node_type": "concept",
+      "definition": "指国家出资设立或国家拥有控制权、依法自主经营的企业，是国有经济最主要的实现形式。",
+      "scope": "是中国特色社会主义重要物质基础和政治基础；与国有经济是部分实现形式与整体经济形式的关系。",
+      "aliases": [
+        "国企"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:bd2f510a1d7203c2",
+      "canonical_name": "农村基本经营制度",
+      "node_type": "institution",
+      "definition": "指以家庭承包经营为基础、统分结合的双层经营体制。",
+      "scope": "是我国农村集体经济的基本经营制度；不涵盖农村土地集体所有权本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:d2f0091e41ea7c81",
+      "canonical_name": "市场基础制度规则统一",
+      "node_type": "method",
+      "definition": "指建设高标准市场体系时统一产权保护、市场准入、公平竞争、社会信用等市场基础制度规则。",
+      "scope": "是高标准市场体系建设的方法要求；不等同于全部市场体系或宏观调控。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:d70048edadce0301",
+      "canonical_name": "农村集体经济",
+      "node_type": "concept",
+      "definition": "指农村社区成员集体所有生产资料、共同发展生产的公有制经济形式。",
+      "scope": "发展重点是深化农村土地制度改革、巩固完善农村基本经营制度、发展新型农村集体经济和适度规模经营；与农村基本经营制度相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:dcb7fb36996b7558",
+      "canonical_name": "物质资料生产",
+      "node_type": "concept",
+      "definition": "指人类为满足基本生活需要而进行的生产活动，是人类社会存在和发展的基础，基本要素是人的劳动和生产资料。",
+      "scope": "劳动是物质财富的源泉和价值唯一源泉，生产资料是创造财富和价值的条件；不等同于全部社会生产。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:e43fee65d457f4a3",
+      "canonical_name": "配置资源的基本手段",
+      "node_type": "method",
+      "definition": "指社会配置资源所采用的基本方式，主要包括计划和市场两种手段。",
+      "scope": "用于说明资源配置方式；与具体市场机制或政府经济职能相区别。",
+      "aliases": [
+        "资源配置的基本手段"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:ebf54834c925d73f",
+      "canonical_name": "民营经济",
+      "node_type": "concept",
+      "definition": "指由民间主体投资经营、以非公有制经济为主体的经济形式，通常包括个体经济、私营经济等。",
+      "scope": "我国鼓励、支持、引导其发展；其韧性和活力既来自制度环境和市场法治环境，也来自企业自身经营创新。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

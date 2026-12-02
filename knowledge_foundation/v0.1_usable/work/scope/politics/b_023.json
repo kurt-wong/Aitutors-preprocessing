@@ -1,0 +1,416 @@
+{
+  "subject": "思想政治",
+  "batch": 23,
+  "request_ids": [
+    "kfch:思想政治:8a4ec7f3ecbfb264",
+    "kfch:思想政治:8c78311c4e101f32",
+    "kfch:思想政治:8c7a224e683d86e0",
+    "kfch:思想政治:9a14ca7042625543",
+    "kfch:思想政治:9cdcabd3d2033fc7",
+    "kfch:思想政治:9f88e83a94cf12e8",
+    "kfch:思想政治:a48052db47369a08",
+    "kfch:思想政治:a68dbe3d529ce42c",
+    "kfch:思想政治:a8e8660524c09b4c",
+    "kfch:思想政治:adf5cd5658f539e4",
+    "kfch:思想政治:b23ba7d6f7dd1a71",
+    "kfch:思想政治:b2a58f90df92867d",
+    "kfch:思想政治:b9bf7f2f4e035f7b",
+    "kfch:思想政治:bfe05954e5b9a701",
+    "kfch:思想政治:c142a17920a95f2c",
+    "kfch:思想政治:c5a1934e00ee5df2",
+    "kfch:思想政治:c7bd750072c1c86e",
+    "kfch:思想政治:cf904cd3b259d924",
+    "kfch:思想政治:cfb0c21b4d769d95",
+    "kfch:思想政治:d57c1279fe4aeba6",
+    "kfch:思想政治:d5e9877f936efaa4",
+    "kfch:思想政治:e501d93c3869c906",
+    "kfch:思想政治:e9bd46679219cefb",
+    "kfch:思想政治:ec3f9d1217ad3452",
+    "kfch:思想政治:ecd7f4a0b3b8a22c",
+    "kfch:思想政治:f041eaa59a1a6aea",
+    "kfch:思想政治:f17efad14ff9d58c",
+    "kfch:思想政治:f5133611325e564e",
+    "kfch:思想政治:f5a190a18a40659e",
+    "kfch:思想政治:f62bfeafb57a8039"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:8a4ec7f3ecbfb264",
+      "canonical_name": "担保物权",
+      "node_type": "concept",
+      "definition": "担保物权是为确保债权实现而在债务人或第三人特定财产上设立的物权，权利人支配该财产的交换价值并享有优先受偿等效力。",
+      "scope": "适用于抵押、质押等情形，以债权存在为前提，区别于用益物权对使用价值的支配。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8c78311c4e101f32",
+      "canonical_name": "民事法律关系",
+      "node_type": "concept",
+      "definition": "民事法律关系是由民法调整的平等主体之间的人身关系和财产关系，由主体、客体和内容三要素构成。",
+      "scope": "只涵盖平等主体之间的人身关系和财产关系；行政关系、刑事关系等不受民法调整。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8c7a224e683d86e0",
+      "canonical_name": "商标权",
+      "node_type": "concept",
+      "definition": "商标权是商标注册人对其注册商标依法享有的专用权，用于区别商品或服务来源。",
+      "scope": "以依法注册为前提，未注册商标一般不能享有注册商标专用权；保护范围以核准注册的商标和核定使用的商品或服务为限。",
+      "aliases": [
+        "注册商标专用权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:9a14ca7042625543",
+      "canonical_name": "侵权责任",
+      "node_type": "concept",
+      "definition": "侵权责任是行为人侵害他人民事权益依法应承担的法律责任。",
+      "scope": "以存在侵害民事权益的行为、损害及因果关系等为要件，与违约责任等责任形态相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:9cdcabd3d2033fc7",
+      "canonical_name": "名誉权和荣誉权",
+      "node_type": "concept",
+      "definition": "名誉权是民事主体维护其社会评价不受侵害的人格权，荣誉权是民事主体维护其荣誉称号不受非法剥夺、诋毁和贬损的人格权。",
+      "scope": "名誉权保护一般社会评价，荣誉权保护特定组织授予的荣誉称号；二者都禁止侮辱、诽谤、非法剥夺或贬损。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含名誉权和荣誉权两个相互关联但可区分的人格权。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:9f88e83a94cf12e8",
+      "canonical_name": "个人信息",
+      "node_type": "concept",
+      "definition": "个人信息是以电子或者其他方式记录的能够单独或者与其他信息结合识别特定自然人的各种信息。",
+      "scope": "包括姓名、出生日期、身份证件号码、生物识别、住址、电话、健康、行踪等；处理个人信息须遵循合法、正当、必要、诚信等原则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a48052db47369a08",
+      "canonical_name": "限制民事行为能力",
+      "node_type": "concept",
+      "definition": "限制民事行为能力是指自然人只能独立实施纯获利益或与其年龄、智力、精神健康状况相适应的民事法律行为，其他行为须经法定代理人同意或追认。",
+      "scope": "适用于8周岁以上未成年人和不能完全辨认自己行为的成年人；与无民事行为能力、完全民事行为能力相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a68dbe3d529ce42c",
+      "canonical_name": "用益物权",
+      "node_type": "concept",
+      "definition": "用益物权是对他人所有的不动产或者动产依法享有占有、使用和收益的物权。",
+      "scope": "主要适用于土地承包经营权、宅基地使用权、建设用地使用权等，支配物的使用价值，区别于担保物权支配交换价值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a8e8660524c09b4c",
+      "canonical_name": "人身关系",
+      "node_type": "concept",
+      "definition": "人身关系是基于人格或身份发生的、不直接体现财产利益的权利义务关系。",
+      "scope": "属于民法调整对象之一，与财产关系并列；平等主体之间的人身关系才由民法调整。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:adf5cd5658f539e4",
+      "canonical_name": "所有权",
+      "node_type": "concept",
+      "definition": "所有权是权利人对自己的不动产或者动产依法享有占有、使用、收益和处分的物权。",
+      "scope": "包括国家所有、集体所有、私人所有等类型；是物权中最完整、最充分的权利形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b23ba7d6f7dd1a71",
+      "canonical_name": "合同订立",
+      "node_type": "process",
+      "definition": "合同订立是当事人通过要约和承诺达成合意、形成合同的过程。",
+      "scope": "一般经过要约与承诺两个阶段；合同成立不等于合同生效，是否生效还须看法律和当事人约定。",
+      "aliases": [
+        "订立合同"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b2a58f90df92867d",
+      "canonical_name": "侵权责任的承担方式",
+      "node_type": "concept",
+      "definition": "侵权责任的承担方式是法律规定的对侵权损害进行救济、由侵权人承担责任的具体形式，包括停止侵害、赔偿损失、赔礼道歉等。",
+      "scope": "各方式适用于不同侵权情形，可单独或合并适用；与违约责任承担方式相区分。",
+      "aliases": [
+        "侵权责任方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b9bf7f2f4e035f7b",
+      "canonical_name": "平等主体",
+      "node_type": "concept",
+      "definition": "平等主体是参加民事法律关系时地位平等、相互间不存在领导管理服从关系的当事人。",
+      "scope": "是民法调整对象的前提条件；国家机关以平等身份参与民事活动时也可成为平等主体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:bfe05954e5b9a701",
+      "canonical_name": "惩罚性赔偿",
+      "node_type": "concept",
+      "definition": "惩罚性赔偿是侵权人以恶意、故意、欺诈等方式实施加害行为致权利人损害时，权利人可获得超过实际损害的金钱赔偿。",
+      "scope": "以法律有明确规定为前提，具有惩罚和遏制功能，区别于补偿性赔偿。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:c142a17920a95f2c",
+      "canonical_name": "特殊侵权责任",
+      "node_type": "concept",
+      "definition": "特殊侵权责任是侵权责任中适用过错推定责任或无过错责任等特殊归责原则的类型。",
+      "scope": "包括过错推定责任与无过错侵权责任；与一般过错责任在举证责任和免责条件上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:c5a1934e00ee5df2",
+      "canonical_name": "法定许可使用",
+      "node_type": "concept",
+      "definition": "法定许可使用是法律规定的情形下，他人可以不经著作权人同意直接使用其作品，但应支付使用费并指明作者和作品出处。",
+      "scope": "通常以权利人事先未声明不许使用为条件，适用于报刊转载、编写教科书汇编等法定情形；区别于合理使用。",
+      "aliases": [
+        "法定许可"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:c7bd750072c1c86e",
+      "canonical_name": "民法",
+      "node_type": "concept",
+      "definition": "民法是调整平等主体的自然人、法人和非法人组织之间人身关系和财产关系的法律部门。",
+      "scope": "调整对象限于平等主体之间的人身关系和财产关系，不调整行政管理关系、刑事关系等；是民事权利和义务的基本法律依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:cf904cd3b259d924",
+      "canonical_name": "民法坚持法治与德治的统一",
+      "node_type": "concept",
+      "definition": "民法坚持法治与德治的统一，是指民法既体现法治理念和规则意识，又融入社会主义核心价值观、传统美德和社会公德。",
+      "scope": "体现在民法基本原则和具体制度中，强调公序良俗、诚实信用、契约精神等价值导向。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:cfb0c21b4d769d95",
+      "canonical_name": "合理使用",
+      "node_type": "concept",
+      "definition": "合理使用是法律规定的特定情形下，使用他人作品不需著作权人同意也不需支付使用费，但应指明作者和作品出处。",
+      "scope": "适用于个人学习研究欣赏、适当引用、新闻报道、学校课堂教学或科学研究等法定情形；区别于法定许可使用。",
+      "aliases": [
+        "作品的合理使用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d57c1279fe4aeba6",
+      "canonical_name": "违约责任承担方式",
+      "node_type": "method",
+      "definition": "违约责任承担方式是违约方依法承担违约责任的具体形式，包括继续履行、采取补救措施、赔偿损失、支付违约金、适用定金罚则等。",
+      "scope": "适用于合同当事人不履行或不适当履行合同义务的情形；与侵权责任承担方式相区分。",
+      "aliases": [
+        "违约责任方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d5e9877f936efaa4",
+      "canonical_name": "合同履行",
+      "node_type": "process",
+      "definition": "合同履行是合同当事人按照合同约定实现各自权利、履行各自义务的行为。",
+      "scope": "贯穿合同关系存续过程，须遵循全面履行、诚信履行等要求；与合同订立、变更、解除相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:e501d93c3869c906",
+      "canonical_name": "姓名权",
+      "node_type": "concept",
+      "definition": "姓名权是自然人依法决定、使用、变更或者许可他人使用自己姓名并排除他人侵害的人格权。",
+      "scope": "不得违背公序良俗；禁止以干涉、盗用、假冒等方式侵害他人姓名权。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:e9bd46679219cefb",
+      "canonical_name": "承诺",
+      "node_type": "concept",
+      "definition": "承诺是受要约人同意要约的意思表示。",
+      "scope": "有效承诺须由受要约人向要约人作出，内容与要约一致，并在要约确定期限内到达；与要约共同构成合同订立阶段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ec3f9d1217ad3452",
+      "canonical_name": "违约免责",
+      "node_type": "principle",
+      "definition": "违约免责是指在合同履行中遇到约定的免责事由或不可抗力时，根据影响全部或者部分免除违约方违约责任。",
+      "scope": "不可抗力免责是“可以免除”而非“应当免除”；须受不可抗力影响程度和法律规定、当事人约定限制。",
+      "aliases": [
+        "违约责任免除"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ecd7f4a0b3b8a22c",
+      "canonical_name": "知识产权的限制",
+      "node_type": "concept",
+      "definition": "知识产权的限制是法律为平衡权利人与社会公共利益，对知识产权行使作出的必要约束，在著作权上表现为合理使用和法定许可使用等。",
+      "scope": "适用于著作权等知识产权领域；即使合理使用或法定许可使用，仍须指明作者和作品出处。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f041eaa59a1a6aea",
+      "canonical_name": "人身自由和人格尊严",
+      "node_type": "concept",
+      "definition": "人身自由是自然人身体活动不受非法限制的自由，人格尊严是自然人作为人的尊严和人身利益应受尊重的权利。",
+      "scope": "人身自由侧重身体层面，人格尊严侧重精神层面；二者与生命权、身体权、健康权等具体人格权相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含人身自由和人格尊严两个相互关联但可区分的权利对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:f17efad14ff9d58c",
+      "canonical_name": "完全民事行为能力",
+      "node_type": "concept",
+      "definition": "完全民事行为能力是指自然人能够独立实施民事法律行为并独立承担法律后果的资格。",
+      "scope": "适用于18周岁以上的成年人，以及16周岁以上以自己的劳动收入为主要生活来源的未成年人；与限制、无民事行为能力相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f5133611325e564e",
+      "canonical_name": "合同变更或解除",
+      "node_type": "principle",
+      "definition": "合同变更或解除是合同订立后，当事人依法或协商一致改变合同内容、终止合同权利义务关系的行为。",
+      "scope": "一般须当事人协商一致或符合法定条件；一方不能擅自单方变更或解除，否则承担违约责任。",
+      "aliases": [
+        "合同的变更和解除"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称包含合同变更与合同解除两个可区分的合同变动情形。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:f5a190a18a40659e",
+      "canonical_name": "民事权利",
+      "node_type": "concept",
+      "definition": "民事权利是民法赋予民事主体为实现特定利益而为一定行为或不为一定行为的自由。",
+      "scope": "与民事义务相互对立又相互联系，通常一方的权利对应另一方的义务；包括人身权和财产权等类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f62bfeafb57a8039",
+      "canonical_name": "非法人组织",
+      "node_type": "concept",
+      "definition": "非法人组织是不具有法人资格但能够依法以自己的名义从事民事活动的组织。",
+      "scope": "包括个人独资企业、合伙企业等；与法人组织在责任承担和主体资格上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

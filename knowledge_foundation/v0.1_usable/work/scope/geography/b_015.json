@@ -1,0 +1,430 @@
+{
+  "subject": "地理",
+  "batch": 15,
+  "request_ids": [
+    "kfch:地理:e9feb4589bc95262",
+    "kfch:地理:ef36bf5eb2fd0f73",
+    "kfch:地理:fc924ee37ab33c32",
+    "kfch:地理:05a441045e2cc8dc",
+    "kfch:地理:0ef363c2a018bdc0",
+    "kfch:地理:22b42f340c222bd0",
+    "kfch:地理:289df66056b6496e",
+    "kfch:地理:2a77df68580388c0",
+    "kfch:地理:38267fd079abd445",
+    "kfch:地理:44b31614ce2b1a2e",
+    "kfch:地理:793000a23018d16b",
+    "kfch:地理:7ba4310da9722e66",
+    "kfch:地理:8b8dfa67cef62c85",
+    "kfch:地理:9c2207ec24509046",
+    "kfch:地理:c3cdcd0113c0c12c",
+    "kfch:地理:ca0b9b1a85f57a2e",
+    "kfch:地理:da71fb76809d33f6",
+    "kfch:地理:dd42073b915af96e",
+    "kfch:地理:e3f506f17ae4f1da",
+    "kfch:地理:e8bc0f07d0286c0f",
+    "kfch:地理:efbacb3cb996018e",
+    "kfch:地理:f76d2c450912e190",
+    "kfch:地理:fbb1b8ae4d3e00a3",
+    "kfch:地理:0dca5c87f2fc3422",
+    "kfch:地理:19d2091c91c1ccbd",
+    "kfch:地理:383cf8fbb4fdfa5e",
+    "kfch:地理:3b35a73c045ceba2",
+    "kfch:地理:3ee3af7db0729ec7",
+    "kfch:地理:43d7d39614cc2851",
+    "kfch:地理:966cc6a2e2d42f6d"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:e9feb4589bc95262",
+      "canonical_name": "补偿流",
+      "node_type": "concept",
+      "definition": "补偿流是因海水流失或增水引起水位差异，为恢复水量平衡而产生的洋流，分为水平补偿流和垂直补偿流，垂直补偿流又分为上升流和下降流。",
+      "scope": "属于洋流按成因分类的一种，与风海流、密度流相区分，强调由水位差异驱动的补偿运动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:ef36bf5eb2fd0f73",
+      "canonical_name": "洋流对自然环境的影响",
+      "node_type": "concept",
+      "definition": "洋流对自然环境的影响指洋流运动对气候、海洋生物分布等自然要素及现象产生的作用。",
+      "scope": "主要分析洋流对沿岸气候冷暖湿干的调节以及对渔场和海洋生物分布的影响，不等同于洋流对航海或污染的人文影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:fc924ee37ab33c32",
+      "canonical_name": "水量平衡",
+      "node_type": "principle",
+      "definition": "水量平衡是某一地区或全球在一定时段内收入水量与支出水量相等的水文关系，多年平均降水量等于多年平均蒸发量。",
+      "scope": "适用于全球、流域或区域水量收支分析，以水循环为基础，考察降水、蒸发、径流和储水变化等项。",
+      "aliases": [
+        "水量收支平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:05a441045e2cc8dc",
+      "canonical_name": "垂直带谱",
+      "node_type": "concept",
+      "definition": "垂直带谱是山地随海拔升高出现的自然景观带序列，从山麓到山顶依次分布不同自然带。",
+      "scope": "用于分析山地垂直地域分异，复杂程度受纬度、海拔和相对高度影响，并可依据基带判断所在温度带和气候类型。",
+      "aliases": [
+        "山地垂直自然带谱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:0ef363c2a018bdc0",
+      "canonical_name": "雪线",
+      "node_type": "concept",
+      "definition": "雪线是常年积雪带的下界，即年降雪量与消融量大致相等的高度界线。",
+      "scope": "分布高度受气温、降水、坡向和纬度影响，通常低纬和阳坡雪线较高，高纬和阴坡雪线较低。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:22b42f340c222bd0",
+      "canonical_name": "地域差异",
+      "node_type": "concept",
+      "definition": "地域差异是不同空间地域在自然环境或人文特征上表现出的差异，由地域外部条件与内部物质、能量运动共同作用形成。",
+      "scope": "用于理解区域分异和区域关联，可体现在不同空间尺度，并涉及元素迁移等过程对地域特征的影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:289df66056b6496e",
+      "canonical_name": "陆地自然带",
+      "node_type": "concept",
+      "definition": "陆地自然带是陆地表面气候、植被、土壤等相互作用形成的自然地带，通常以植被类型命名。",
+      "scope": "对应气候类型和植被类型，命名形式为温度带加植被类型加带，与典型植被名称有区别。",
+      "aliases": [
+        "自然带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2a77df68580388c0",
+      "canonical_name": "自然环境整体性",
+      "node_type": "concept",
+      "definition": "自然环境整体性指自然环境各要素通过物质迁移和能量交换相互联系、相互制约、相互渗透，形成具有统一演化和整体响应特征的整体。",
+      "scope": "以水循环、生物循环、岩石圈物质循环等为联系基础，分析要素变化引起的连锁反应，不等同于区域整体性。",
+      "aliases": [
+        "自然地理环境的整体性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:38267fd079abd445",
+      "canonical_name": "非地带性分异",
+      "node_type": "concept",
+      "definition": "非地带性分异是由海陆分布、地势起伏等非地带性因素引起的地域分异，表现为与纬向或经向地带性规律不一致的自然带分布。",
+      "scope": "多与地球内能造成的海陆分布和地势起伏有关，尺度较大，与地方性分异在成因和尺度上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:44b31614ce2b1a2e",
+      "canonical_name": "垂直地域分异规律",
+      "node_type": "concept",
+      "definition": "垂直地域分异规律是高大山体随海拔变化出现水热状况差异，自然景观呈垂直变化并形成垂直带谱的地域分异规律。",
+      "scope": "影响因素包括纬度、海拔和相对高度，主要适用于高大山体，与由赤道到两极和从沿海向内陆的分异规律相区分。",
+      "aliases": [
+        "垂直地带性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:793000a23018d16b",
+      "canonical_name": "地方性分异规律",
+      "node_type": "concept",
+      "definition": "地方性分异规律是受地形、岩石风化物等地方性因素影响，通过物质与能量再分配形成的小尺度地域分异规律。",
+      "scope": "常表现与陆地地域分异规律或垂直地域分异规律不相吻合的现象，成因和尺度不同于非地带性分异。",
+      "aliases": [
+        "地方性分异"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7ba4310da9722e66",
+      "canonical_name": "自然环境对干扰的整体响应",
+      "node_type": "concept",
+      "definition": "自然环境对干扰的整体响应指某一自然要素受外部干扰后，通过改变要素间物质迁移和能量交换引起其他要素连锁变化，最终导致整个自然环境改变。",
+      "scope": "强调牵一发而动全身以及变化快速、要素变化不同步，用于分析人类活动或自然扰动下的环境整体变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:8b8dfa67cef62c85",
+      "canonical_name": "林线",
+      "node_type": "concept",
+      "definition": "林线是高纬度地区或高山因低温、风及土壤等条件限制不能形成森林的界线，一般指高山森林上限。",
+      "scope": "高度受纬度、最热月气温和水热条件影响，与雪线不同，林线是森林分布上限而非常年积雪下界。",
+      "aliases": [
+        "高山林线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:9c2207ec24509046",
+      "canonical_name": "自然环境生产功能",
+      "node_type": "concept",
+      "definition": "自然环境生产功能是自然环境通过光合作用合成有机物、为生物提供物质和能量的能力。",
+      "scope": "主要依赖绿色植物光合作用，属于自然环境的功能之一，与稳定功能相并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c3cdcd0113c0c12c",
+      "canonical_name": "物质迁移和能量交换",
+      "node_type": "concept",
+      "definition": "物质迁移和能量交换是自然环境各要素之间通过水循环、生物循环、岩石圈物质循环等过程进行的物质转移和能量传递。",
+      "scope": "是自然环境整体性的基础，联系大气、水、土壤、生物、岩石和地貌等要素，不等同于单个循环过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ca0b9b1a85f57a2e",
+      "canonical_name": "由赤道到两极的地域分异规律",
+      "node_type": "concept",
+      "definition": "由赤道到两极的地域分异规律是以热量为主导、自然地带呈东西延伸南北更替的地域分异规律。",
+      "scope": "成因是太阳辐射从赤道向两极递减，典型于低纬度和高纬度地区，也称纬度地带性分异规律。",
+      "aliases": [
+        "纬度地带性分异规律",
+        "纬度地带性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:da71fb76809d33f6",
+      "canonical_name": "自然环境要素",
+      "node_type": "concept",
+      "definition": "自然环境要素是组成自然环境的各个基本成分，包括大气、水、土壤、生物、岩石和地貌等。",
+      "scope": "用于分析自然环境结构和整体性，各要素通过物质迁移和能量交换相互作用。",
+      "aliases": [
+        "自然地理要素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:dd42073b915af96e",
+      "canonical_name": "自然环境统一演化",
+      "node_type": "concept",
+      "definition": "自然环境统一演化指自然环境各要素不断演化且演化过程相互统一，一个要素演化必然伴随其他要素演化。",
+      "scope": "用于说明要素间协调和阶段性要素组合的形成，强调演化方向与阶段的统一性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e3f506f17ae4f1da",
+      "canonical_name": "自然环境稳定功能",
+      "node_type": "concept",
+      "definition": "自然环境稳定功能是自然环境要素通过物质迁移和能量交换进行自我调节、保持性质相对稳定的能力。",
+      "scope": "例如大气二氧化碳通过光合作用固碳和海气相互作用沉淀等保持相对稳定，与生产功能并列为自然环境功能。",
+      "aliases": [
+        "稳定功能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e8bc0f07d0286c0f",
+      "canonical_name": "自然环境差异性",
+      "node_type": "concept",
+      "definition": "自然环境差异性指自然环境在不同空间尺度上表现出的地域差异和分异现象。",
+      "scope": "包括由赤道到两极、从沿海向内陆、垂直地域分异和地方性分异等，与整体性相对又相互联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:efbacb3cb996018e",
+      "canonical_name": "生物循环",
+      "node_type": "concept",
+      "definition": "生物循环是生物从环境中吸收物质并在生物与环境中反复循环的过程，将自然环境要素联系为整体。",
+      "scope": "影响大气成分、陆地水元素组成、沉积岩与化石能源形成、岩石风化和土壤形成，区别于水循环和岩石圈物质循环。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:f76d2c450912e190",
+      "canonical_name": "陆地地域分异规律",
+      "node_type": "concept",
+      "definition": "陆地地域分异规律是大尺度陆地上自然地带分异的规律，包括由赤道到两极的地域分异规律和从沿海向内陆的地域分异规律。",
+      "scope": "分别也称纬度地带性分异规律和经度地带性分异规律，不等同于垂直地域分异和地方性分异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:fbb1b8ae4d3e00a3",
+      "canonical_name": "从沿海向内陆的地域分异规律",
+      "node_type": "concept",
+      "definition": "从沿海向内陆的地域分异规律是以水分为主导、自然地带呈南北延伸东西更替的地域分异规律。",
+      "scope": "成因是降水从沿海向内陆递减，典型于中纬度地区，也称经度地带性分异规律。",
+      "aliases": [
+        "经度地带性分异规律",
+        "经度地带性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:0dca5c87f2fc3422",
+      "canonical_name": "区域关联性",
+      "node_type": "principle",
+      "definition": "区域关联性是区域之间通过自然要素和人文要素流动而发生联系、相互作用并影响区域发展方向的属性。",
+      "scope": "以区域差异为基础，关注流动要素的种类、方向和强度变化，与区域整体性、区域差异性并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:19d2091c91c1ccbd",
+      "canonical_name": "区域差异比较",
+      "node_type": "method",
+      "definition": "区域差异比较是比较不同区域条件或特征的相同点与不同点、有利与不利条件以及自然和社会经济特征的方法。",
+      "scope": "常用于认识区域差异，重点比较不同点，从自然环境和人类活动两方面进行。",
+      "aliases": [
+        "区域比较"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:383cf8fbb4fdfa5e",
+      "canonical_name": "区域整体性",
+      "node_type": "principle",
+      "definition": "区域整体性是区域内自然要素和人文要素相互作用、相互制约，使区域构成整体的属性。",
+      "scope": "用于分析区域要素相互联系及其对区域发展的影响，可通过景观直接或间接反映区域要素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:3b35a73c045ceba2",
+      "canonical_name": "区域之间的关系",
+      "node_type": "principle",
+      "definition": "区域之间的关系指不同尺度或同一尺度区域之间在发展条件、发展方向和相互促进方面的联系。",
+      "scope": "不同尺度区域发展可相互促进，同一尺度区域因面积和地理位置差异具有不同发展条件与方向。",
+      "aliases": [
+        "区际关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:3ee3af7db0729ec7",
+      "canonical_name": "区域发展阶段",
+      "node_type": "concept",
+      "definition": "区域发展阶段是区域发展按产业结构、经济水平、开放程度和人地关系等划分的阶段性过程，一般包括初级阶段、成长阶段、转型阶段和高效益综合发展阶段。",
+      "scope": "用于分析区域发展水平与人地关系演变，各阶段特征体现在产业比重、集聚程度、开放程度和环境状况等方面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:43d7d39614cc2851",
+      "canonical_name": "区域特征",
+      "node_type": "concept",
+      "definition": "区域特征是区域具有一定范围、形状和边界，内部特定性质相对一致，并具有整体性、差异性、开放性和动态性等属性。",
+      "scope": "用于认识区域，划分目的、指标和方法不同会形成不同区域类型，边界有明确也有过渡。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:966cc6a2e2d42f6d",
+      "canonical_name": "区域空间尺度",
+      "node_type": "concept",
+      "definition": "区域空间尺度是区域所占空间范围和层级高低的表现，较大尺度区域可包含若干较小尺度区域。",
+      "scope": "用于划分区域层级和分析不同尺度区域的发展条件，同一尺度区域层级相同但面积可能不同。",
+      "aliases": [
+        "区域尺度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

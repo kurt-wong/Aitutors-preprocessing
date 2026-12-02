@@ -1,0 +1,434 @@
+{
+  "subject": "化学",
+  "batch": 19,
+  "request_ids": [
+    "kfch:化学:f55ddd3acd550ca9",
+    "kfch:化学:0fdc0daecd6ec249",
+    "kfch:化学:216429ef2285e005",
+    "kfch:化学:381bfce18135712b",
+    "kfch:化学:38d6538bc004a50d",
+    "kfch:化学:4a33cee710b26c44",
+    "kfch:化学:4c4e02591967c840",
+    "kfch:化学:51a1c83d4939311a",
+    "kfch:化学:5ff9c13c352eae14",
+    "kfch:化学:754de96cccdce09b",
+    "kfch:化学:7683d6050fedf112",
+    "kfch:化学:80ffa5b05614bfa5",
+    "kfch:化学:81ea2305d19357d5",
+    "kfch:化学:8560b30b74cbff5c",
+    "kfch:化学:88c27a428ac23754",
+    "kfch:化学:893f3b55b7c93fb5",
+    "kfch:化学:94c74917f39b345d",
+    "kfch:化学:965b0d81618451cc",
+    "kfch:化学:98dd9b5d6976e4d4",
+    "kfch:化学:a21a62ade4cf9aed",
+    "kfch:化学:ac60d9195499b0f8",
+    "kfch:化学:b10ce5a4238810a1",
+    "kfch:化学:b291a5339b7b4def",
+    "kfch:化学:b2fc7cf96c395a53",
+    "kfch:化学:b4e410dc8bf74955",
+    "kfch:化学:b64448b91287ab72",
+    "kfch:化学:c2fefaf935bb632e",
+    "kfch:化学:c759c1b7d7909c2f",
+    "kfch:化学:cc6747822fb90a9a",
+    "kfch:化学:cf58c14185afc371"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:f55ddd3acd550ca9",
+      "canonical_name": "研究有机化合物的一般步骤",
+      "node_type": "concept",
+      "definition": "研究有机化合物通常经历分离提纯、元素分析确定实验式、测定相对分子质量确定分子式、波谱分析确定分子结构等步骤。",
+      "scope": "适用于新有机化合物的组成与结构测定，强调从混合物提纯到结构表征的先后逻辑。",
+      "aliases": [
+        "研究有机物的一般步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:0fdc0daecd6ec249",
+      "canonical_name": "烷烃的取代反应",
+      "node_type": "reaction",
+      "definition": "烷烃中的氢原子被卤素原子取代，生成卤代烷和卤化氢的反应。",
+      "scope": "典型对象为烷烃与卤素单质在光照或一定条件下的反应，不适用于溴水使苯或烯烃褪色的物理萃取或加成过程，产物常为多种卤代物的混合物。",
+      "aliases": [
+        "烷烃的卤代反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:216429ef2285e005",
+      "canonical_name": "烷烃的化学性质",
+      "node_type": "property",
+      "definition": "烷烃常温下对强酸、强碱、强氧化剂和还原剂较稳定，可发生取代、氧化和分解等反应。",
+      "scope": "描述烷烃整体的化学性质，具体反应条件、产物和机理分别见取代反应、氧化反应、分解反应及氯代机理等对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:381bfce18135712b",
+      "canonical_name": "溴苯的实验室制法",
+      "node_type": "experiment",
+      "definition": "用苯与液溴在铁屑生成的三溴化铁催化下反应制取溴苯，并用导管导气和冷凝回流。",
+      "scope": "适用于实验室制备溴苯，反应物须用液溴而不能用溴水，铁屑的作用是生成催化剂三溴化铁。",
+      "aliases": [
+        "溴苯的制备"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:38d6538bc004a50d",
+      "canonical_name": "氧化反应",
+      "node_type": "concept",
+      "definition": "物质失去电子或元素化合价升高的反应；在烃类中包括燃烧以及烯烃、炔烃被酸性高锰酸钾溶液氧化等。",
+      "scope": "本对象范围限于烃的氧化，包括完全燃烧和使酸性高锰酸钾溶液褪色，不等同于所有有机氧化反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:4a33cee710b26c44",
+      "canonical_name": "烷烃与氯气反应的机理",
+      "node_type": "process",
+      "definition": "光照下氯气均裂产生氯自由基，氯自由基夺取烷烃氢形成烷基自由基，再通过链增长和自由基结合完成取代。",
+      "scope": "用于解释甲烷等烷烃的光照氯代反应，属于自由基链式取代机理，不用于描述所有卤代反应。",
+      "aliases": [
+        "烷烃氯代反应机理",
+        "自由基取代机理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:4c4e02591967c840",
+      "canonical_name": "烷烃的物理性质",
+      "node_type": "property",
+      "definition": "烷烃的聚集状态随碳原子数变化，常温常压下低碳烷烃为气态，随碳数增加依次变为液态和固态；同碳数支链越多熔沸点越低。",
+      "scope": "讨论常温常压下烷烃的状态和熔沸点规律，新戊烷等支链结构会出现例外，比较时需控制碳原子数相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:51a1c83d4939311a",
+      "canonical_name": "含苯环有机物同分异构体数目的判断",
+      "node_type": "method",
+      "definition": "依据苯环上取代基数目、取代基种类及相对位置来计数含苯环有机物同分异构体的方法。",
+      "scope": "一取代时看烃基种数，二取代时看邻间对关系及不同取代基组合，适用于苯环上取代位置的计数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:5ff9c13c352eae14",
+      "canonical_name": "烯烃的化学性质",
+      "node_type": "property",
+      "definition": "烯烃因碳碳双键可发生氧化、加成和加聚反应，能使酸性高锰酸钾溶液和溴的四氯化碳溶液褪色。",
+      "scope": "主要针对链状单烯烃，强调碳碳双键决定的性质，具体反应类型和产物分别见加成、加聚和氧化产物等对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:754de96cccdce09b",
+      "canonical_name": "烯烃的加聚反应",
+      "node_type": "reaction",
+      "definition": "烯烃在一定条件下通过碳碳双键相互加成形成聚烯烃的反应。",
+      "scope": "适用于含碳碳双键的烯烃单体，产物为高分子，与小分子之间的普通加成反应相区别。",
+      "aliases": [
+        "烯烃聚合反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:7683d6050fedf112",
+      "canonical_name": "烷烃的分解反应",
+      "node_type": "reaction",
+      "definition": "烷烃在高温或催化条件下断裂碳碳键，生成碳链较短的烷烃和烯烃，还可能生成碳单质和氢气。",
+      "scope": "描述烷烃的热裂解或分解，条件不同于燃烧和取代反应。",
+      "aliases": [
+        "烷烃裂解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:80ffa5b05614bfa5",
+      "canonical_name": "烯烃的立体异构",
+      "node_type": "property",
+      "definition": "由于双键不能绕键轴旋转，双键两端碳各连不同原子或基团时会产生顺反异构。",
+      "scope": "属于烯烃的立体异构，主要讨论顺反异构，不涉及构造异构；顺反异构体化学性质相近而物理性质有差异。",
+      "aliases": [
+        "烯烃顺反异构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:81ea2305d19357d5",
+      "canonical_name": "烯烃",
+      "node_type": "concept",
+      "definition": "含碳碳双键的烃，单烯烃通式一般表示为CnH2n且n≥2，双键碳为sp2杂化。",
+      "scope": "以碳碳双键为官能团界定，本对象主要讨论单烯烃；环状或含多个双键的烃需另行限定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:8560b30b74cbff5c",
+      "canonical_name": "苯的化学性质",
+      "node_type": "property",
+      "definition": "苯易发生取代、可发生加成、难被氧化，不能使酸性高锰酸钾溶液或溴的四氯化碳溶液褪色。",
+      "scope": "描述苯环本身的反应性；苯使溴水褪色主要是萃取过程，与苯的同系物侧链被氧化相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:88c27a428ac23754",
+      "canonical_name": "烷烃的习惯命名法",
+      "node_type": "concept",
+      "definition": "按分子中碳原子数后加烷字来命名烷烃的简单命名方法。",
+      "scope": "仅适用于碳原子数少、结构简单的烷烃，复杂烷烃需采用系统命名法。",
+      "aliases": [
+        "烷烃普通命名法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:893f3b55b7c93fb5",
+      "canonical_name": "烷烃的结构",
+      "node_type": "concept",
+      "definition": "烷烃碳原子均采取sp3杂化，以σ键与其他碳原子或氢原子结合，共价键全部为单键。",
+      "scope": "描述烷烃的饱和碳骨架和成键特点，除甲烷外分子中同时含C-H键和C-C键，不涉及构象异构和具体同分异构计数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:94c74917f39b345d",
+      "canonical_name": "烃基",
+      "node_type": "concept",
+      "definition": "烃分子中去掉一个氢原子后剩余的基团；烷基是烷烃分子中去掉一个氢原子后剩余的基团。",
+      "scope": "作为取代基或结构片段用于命名和同分异构计数，不是独立稳定的分子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:965b0d81618451cc",
+      "canonical_name": "双烯合成",
+      "node_type": "reaction",
+      "definition": "共轭二烯烃与含碳碳双键的化合物发生环加成生成六元环产物的反应，如1,3-丁二烯与乙烯生成环己烯。",
+      "scope": "典型为共轭二烯烃与亲双烯体的环加成，区别于普通烯烃的简单加成。",
+      "aliases": [
+        "双烯加成",
+        "Diels-Alder反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:98dd9b5d6976e4d4",
+      "canonical_name": "苯的同系物的命名",
+      "node_type": "concept",
+      "definition": "以苯环为母体对烷基苯进行命名，一元取代物称某苯，二元取代物可用邻、间、对或系统编号表示。",
+      "scope": "适用于苯环上带有烷基等取代基的同系物，复杂取代时需选择母体并按最小位次编号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a21a62ade4cf9aed",
+      "canonical_name": "硝基苯的实验室制法",
+      "node_type": "experiment",
+      "definition": "苯与浓硝酸在浓硫酸催化和吸水条件下于50至60℃水浴中反应生成硝基苯。",
+      "scope": "实验室制备时需先配制混酸再逐滴加入苯并控制温度，长玻璃管用于冷凝回流；与苯的同系物硝化相区别。",
+      "aliases": [
+        "硝基苯的制备"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:ac60d9195499b0f8",
+      "canonical_name": "烯烃被酸性KMnO4溶液氧化的产物",
+      "node_type": "method",
+      "definition": "根据双键碳所连基团判断酸性高锰酸钾氧化产物的方法，可理解为双键断裂、键端加氧并进一步氧化。",
+      "scope": "用于推断烯烃氧化产物：CH2氧化为CO2，RCH氧化为羧酸，R2C氧化为酮。",
+      "aliases": [
+        "烯烃高锰酸钾氧化产物判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b10ce5a4238810a1",
+      "canonical_name": "苯的结构",
+      "node_type": "concept",
+      "definition": "苯为平面正六边形结构，六个碳原子均sp2杂化，键角约120度，碳碳键等长并形成大π键。",
+      "scope": "描述苯分子的空间构型和成键特征，用于解释苯的稳定性和特殊反应性。",
+      "aliases": [
+        "苯分子结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b291a5339b7b4def",
+      "canonical_name": "烯烃的加成反应",
+      "node_type": "reaction",
+      "definition": "烯烃与X2、HX、H2、H2O等试剂在适宜条件下打开碳碳双键发生加成。",
+      "scope": "适用于含碳碳双键的不饱和烃，不对称烯烃与不对称试剂加成可能有两种取向，具体产物需结合条件判断。",
+      "aliases": [
+        "烯烃加成"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b2fc7cf96c395a53",
+      "canonical_name": "烷烃的分解反应",
+      "node_type": "reaction",
+      "definition": "烷烃在高温或催化条件下断裂碳碳键，生成碳链较短的烷烃和烯烃，还可能生成碳单质和氢气。",
+      "scope": "适用于烷烃的热裂解或分解，不用于描述燃烧和取代反应。",
+      "aliases": [],
+      "duplicate_of": "kfch:化学:7683d6050fedf112",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:b4e410dc8bf74955",
+      "canonical_name": "芳香烃",
+      "node_type": "concept",
+      "definition": "含苯环的烃；苯及其同系物属于芳香烃，但芳香烃不一定是苯的同系物。",
+      "scope": "以是否含苯环作为界定，区别于只含脂环的环烷烃和链状不饱和烃。",
+      "aliases": [
+        "芳烃"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b64448b91287ab72",
+      "canonical_name": "有机物分子中原子共面共线问题",
+      "node_type": "method",
+      "definition": "以甲烷正四面体、乙烯平面、乙炔直线和苯平面为基本模型，判断有机物分子中原子共面或共线情况的方法。",
+      "scope": "需结合单键可旋转、双键和三键不能旋转以及平面间连接方式分析，不等同于分子真实立体结构的完整表示。",
+      "aliases": [
+        "原子共面共线判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c2fefaf935bb632e",
+      "canonical_name": "苯的同系物的化学性质",
+      "node_type": "property",
+      "definition": "苯的同系物可发生苯环上的取代和加成，侧链可被酸性高锰酸钾氧化，燃烧火焰明亮并带浓烟。",
+      "scope": "与苯本身相区别，侧链氧化要求与苯环相连的碳原子上有氢；硝化可生成一硝基至三硝基取代物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c759c1b7d7909c2f",
+      "canonical_name": "苯的同系物一元取代物数目的判断",
+      "node_type": "method",
+      "definition": "用等效氢法判断苯环上可被取代氢原子的种数，从而确定苯环上一元取代物数目的方法。",
+      "scope": "适用于苯的同系物苯环上一元取代计数，可结合换元法处理某些多元取代问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:cc6747822fb90a9a",
+      "canonical_name": "环烷烃",
+      "node_type": "concept",
+      "definition": "含脂环结构的饱和烃，单环无取代基时通式一般表示为CnH2n且n≥3，化学性质与烷烃相似。",
+      "scope": "以饱和脂环为结构特征，区别于芳香烃和含双键的环烯烃；小环与五元、六元环的稳定性有差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:cf58c14185afc371",
+      "canonical_name": "分子立体结构的表示",
+      "node_type": "method",
+      "definition": "用特定图形表示分子中各键在纸平面前后空间取向的方法，常用楔形式表达真实立体结构。",
+      "scope": "结构式和结构简式主要表示原子连接关系，楔形式用于表示立体构型，不等同于同分异构分类。",
+      "aliases": [
+        "楔形式表示法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

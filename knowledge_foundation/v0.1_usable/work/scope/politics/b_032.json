@@ -1,0 +1,420 @@
+{
+  "subject": "思想政治",
+  "batch": 32,
+  "request_ids": [
+    "kfch:思想政治:223eeb822da9f73d",
+    "kfch:思想政治:25e0b80eb5e62296",
+    "kfch:思想政治:2797c3286254da90",
+    "kfch:思想政治:2a8e223726227ff9",
+    "kfch:思想政治:2ec5a90ff910c665",
+    "kfch:思想政治:3c5fb483e4497622",
+    "kfch:思想政治:4107a2c933daf966",
+    "kfch:思想政治:4a58321c4a6e57b9",
+    "kfch:思想政治:4b59826d8c2a506c",
+    "kfch:思想政治:51cfb980790895c2",
+    "kfch:思想政治:580598461feea869",
+    "kfch:思想政治:59270b705eade234",
+    "kfch:思想政治:6087fe77b7eeea45",
+    "kfch:思想政治:62c77e07c7dfc92a",
+    "kfch:思想政治:65a90d1b4d369715",
+    "kfch:思想政治:6960a9e55097452b",
+    "kfch:思想政治:6995ab52da64baaa",
+    "kfch:思想政治:6a59bc023e30339d",
+    "kfch:思想政治:6ccd2594e8c64a5f",
+    "kfch:思想政治:6ec10db5e927c376",
+    "kfch:思想政治:756482cfdfbf5d78",
+    "kfch:思想政治:7983fc2e652331cd",
+    "kfch:思想政治:7d4509a325c3661e",
+    "kfch:思想政治:7e9a88a9313abc8d",
+    "kfch:思想政治:82137a8c889357a7",
+    "kfch:思想政治:82fbd627ee22c435",
+    "kfch:思想政治:83373e4690fc52fa",
+    "kfch:思想政治:8c327412e9964aa4",
+    "kfch:思想政治:8edecefce51e8097",
+    "kfch:思想政治:9614ddb5910e5838"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:223eeb822da9f73d",
+      "canonical_name": "肯定与否定的辩证关系",
+      "node_type": "principle",
+      "definition": "事物内部肯定方面与否定方面既对立又统一的关系。二者在维持或改变事物性质中表现对立，又相互包含、相互渗透。",
+      "scope": "用于分析事物自我否定和辩证否定的内在根据，说明事物性质保持或根本改变的内在机制。",
+      "aliases": [
+        "肯定方面与否定方面的辩证关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:25e0b80eb5e62296",
+      "canonical_name": "结构综合",
+      "node_type": "method",
+      "definition": "综合方法之一，把对象内部各要素、部分和层次的结构联系联结起来，以认识对象的整体结构及其功能。",
+      "scope": "适用于从结构角度把握对象整体，在科学研究中常与功能综合等结合使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2797c3286254da90",
+      "canonical_name": "间断性",
+      "node_type": "concept",
+      "definition": "事物发展过程中连续性中断、发生质变和飞跃的特征。它表示事物从旧质到新质的转变。",
+      "scope": "用于描述质变和飞跃过程，与连续性相对，并与渐进性、飞跃性等概念配合使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2a8e223726227ff9",
+      "canonical_name": "连续性",
+      "node_type": "concept",
+      "definition": "事物在量变阶段保持自身质的稳定、发展过程未发生中断的特征。现实中该事物仍表现为它自身。",
+      "scope": "用于描述事物发展中的渐进性过程，与间断性相对，并与量变、渐进性等概念相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2ec5a90ff910c665",
+      "canonical_name": "分析与综合的辩证关系",
+      "node_type": "concept",
+      "definition": "分析与综合既方向相反又相互依存、相互促进的对立统一关系。分析是综合的基础，综合是分析的先导。",
+      "scope": "用于辩证思维中处理部分与整体关系，是矛盾分析法在思维过程中的体现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:3c5fb483e4497622",
+      "canonical_name": "量",
+      "node_type": "concept",
+      "definition": "事物存在和发展的规模、程度、速度等可以用数量表示的规定性，以及事物构成因素在空间上的排列组合方式。",
+      "scope": "与质相对，认识事物的量是认识的深化和精确化；量在度的范围内与质相互结合、相互规定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:4107a2c933daf966",
+      "canonical_name": "功能分析",
+      "node_type": "method",
+      "definition": "确定研究对象是否具有某些功能或具有哪些功能的分析方法。它主要回答对象有什么作用的问题。",
+      "scope": "适用于从功能角度认识对象，常与结构分析、结构综合等结合使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:4a58321c4a6e57b9",
+      "canonical_name": "辩证否定",
+      "node_type": "principle",
+      "definition": "事物自身发展中的否定，具有肯定与否定双重性，是克服与保留、间断性与连续性相统一的扬弃。",
+      "scope": "它是事物发展的环节和联系的环节，用于说明新事物对旧事物的批判继承和自身发展。",
+      "aliases": [
+        "扬弃"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:4b59826d8c2a506c",
+      "canonical_name": "综合",
+      "node_type": "method",
+      "definition": "把认识对象的各个部分、要素、层次和不同发展阶段按照其固有联系联结和统一起来考察的思维方法。",
+      "scope": "从部分走向整体，强调整体性；与分析方法方向相反并相互补充。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:51cfb980790895c2",
+      "canonical_name": "肯定方面",
+      "node_type": "concept",
+      "definition": "事物内部保持自身存在、维持其质的规定性的方面。它肯定这一事物为它自身。",
+      "scope": "与否定方面相对；当肯定方面处于优势时，事物保持原有性质和自身存在。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:580598461feea869",
+      "canonical_name": "辩证思维的动态性",
+      "node_type": "property",
+      "definition": "辩证思维用变化发展、矛盾运动的观点看问题，把事物的现状、历史和未来联系起来考察的性质。",
+      "scope": "与静态性相对，强调运动变化发展的绝对性，要求科学把握事物发生发展的过程。",
+      "aliases": [
+        "动态性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:59270b705eade234",
+      "canonical_name": "思维抽象",
+      "node_type": "concept",
+      "definition": "从多样性统一的事物整体中抽取某一方面的本质规定，或者从个性中抽取共性的思维活动。",
+      "scope": "具有抽离性、纯粹性、简洁性等特征，是感性具体走向思维具体的中介环节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:6087fe77b7eeea45",
+      "canonical_name": "适度原则",
+      "node_type": "principle",
+      "definition": "在度的范围内寻求和把握事物发展适当程度的原则。它要求把握分寸、得中而处之。",
+      "scope": "用于处理量变与质变、过与不及的关系，与度、关节点等概念直接相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:62c77e07c7dfc92a",
+      "canonical_name": "否定方面",
+      "node_type": "concept",
+      "definition": "事物内部促使该事物灭亡、促使它转化为他事物的方面。",
+      "scope": "与肯定方面相对；当否定方面取得支配地位时，事物改变根本性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:65a90d1b4d369715",
+      "canonical_name": "量变",
+      "node_type": "concept",
+      "definition": "事物量的变化，即规模、程度、速度以及构成因素排列组合等数量关系的变化。",
+      "scope": "量变是质变的必要前提；在度的范围内量变保持事物性质的稳定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:6960a9e55097452b",
+      "canonical_name": "求同法",
+      "node_type": "method",
+      "definition": "在被考察现象出现的多个场合中寻找共同有关因素，由此推断该因素是现象原因的方法。",
+      "scope": "其特点是异中求同，属于不完全归纳推理中的因果归纳方法。",
+      "aliases": [
+        "契合法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6995ab52da64baaa",
+      "canonical_name": "度",
+      "node_type": "concept",
+      "definition": "一事物保持自身质的稳定性的量的限度。",
+      "scope": "度两端为关节点；在度的范围内质与量相互结合、相互规定，量变超出度会引起质变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:6a59bc023e30339d",
+      "canonical_name": "定性分析",
+      "node_type": "method",
+      "definition": "确定研究对象是否具有某种性质或某种成分的分析方法。它主要回答有没有、是不是的问题。",
+      "scope": "与定量分析相对，适用于从性质或成分上判定研究对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6ccd2594e8c64a5f",
+      "canonical_name": "类比推理的方法",
+      "node_type": "method",
+      "definition": "根据两个或两类对象在某些属性上相同或相似，推出它们在另一些属性上也相同或相似的推理方法。",
+      "scope": "包括模拟方法以及从结构、功能、功能条件等方面进行类比；提高可靠性需增加根据、接近本质属性并排除排斥属性。",
+      "aliases": [
+        "类比法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6ec10db5e927c376",
+      "canonical_name": "质变的形式",
+      "node_type": "concept",
+      "definition": "事物根本性质变化所采取的形式，主要有爆发式飞跃和非爆发式飞跃。",
+      "scope": "用于说明不同事物质变过程的外部表现，如火山喷发、社会革命与物种变异、社会改革等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:756482cfdfbf5d78",
+      "canonical_name": "或然推理",
+      "node_type": "concept",
+      "definition": "前提与结论之间的联系具有或然性、不能保证从真前提推出真结论的推理。",
+      "scope": "不完全归纳推理和类比推理属于或然推理，与必然推理相对。",
+      "aliases": [
+        "或然性推理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:7983fc2e652331cd",
+      "canonical_name": "因果分析",
+      "node_type": "method",
+      "definition": "确定引起某一现象发生或变化原因的分析方法。它主要回答研究对象为什么的问题。",
+      "scope": "适用于探究现象间的因果联系，常与求同法、求异法等因果归纳方法相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:7d4509a325c3661e",
+      "canonical_name": "坚持辩证否定观的要求",
+      "node_type": "method",
+      "definition": "坚持辩证否定观，要深刻把握肯定与否定之间的辩证关系，对旧事物既否定又保留其合理因素。",
+      "scope": "用于对待旧事物、文化遗产等，反对肯定一切或否定一切的形而上学态度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:7e9a88a9313abc8d",
+      "canonical_name": "关节点",
+      "node_type": "concept",
+      "definition": "度的两端存在的临界点，是量变达到的极限和引起质变的节点。",
+      "scope": "度是关节点范围内的幅度；量变达到关节点会引发事物根本性质的变化。",
+      "aliases": [
+        "临界点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:82137a8c889357a7",
+      "canonical_name": "演绎推理与归纳推理的关系",
+      "node_type": "concept",
+      "definition": "演绎推理与归纳推理在推理方向、结论所断定知识范围和前提与结论联系程度上相区别又相互依赖的关系。",
+      "scope": "演绎推理从一般性前提推出个别性结论，归纳推理从个别性前提推出一般性结论；二者在认识过程中相互补充。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:82fbd627ee22c435",
+      "canonical_name": "渐进性",
+      "node_type": "concept",
+      "definition": "事物在量变阶段保持自身质、发展过程逐步推进的特征。现实中该事物仍表现为它自身。",
+      "scope": "与飞跃性相对，并与连续性、间断性相互区别又相互包含。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:83373e4690fc52fa",
+      "canonical_name": "形而上学思维",
+      "node_type": "concept",
+      "definition": "用孤立、静止、片面的观点看问题，切断事物联系、否认变化发展的思维。",
+      "scope": "与辩证思维相对，不能正确反映事物本来面貌，常表现为刻舟求剑、头痛医头等。",
+      "aliases": [
+        "形而上学思维方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:8c327412e9964aa4",
+      "canonical_name": "功能综合",
+      "node_type": "method",
+      "definition": "综合方法之一，把对象各组成部分的功能联系联结起来，以认识对象的整体功能及其性质。",
+      "scope": "适用于从功能角度把握对象整体，在科学研究中常与结构综合等结合使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8edecefce51e8097",
+      "canonical_name": "辩证思维的整体性",
+      "node_type": "property",
+      "definition": "辩证思维用全面观点看问题，把认识对象的各要素、各种联系在头脑中再现并从整体角度思考的性质。",
+      "scope": "与孤立、片面思维相对，要求处理整体与部分、此与彼的关系，并把多层次、多视角认识综合起来。",
+      "aliases": [
+        "整体性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:9614ddb5910e5838",
+      "canonical_name": "感性具体",
+      "node_type": "concept",
+      "definition": "对事物直观整体表象的认识，是事物多种多样的现象和外部联系在头脑中的反映。",
+      "scope": "只停留在事物外部形象上，未揭示内部联系和本质，是认识上升为思维抽象和思维具体的起点。",
+      "aliases": [
+        "感性具体认识"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

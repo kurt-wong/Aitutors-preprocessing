@@ -1,0 +1,416 @@
+{
+  "subject": "地理",
+  "batch": 14,
+  "request_ids": [
+    "kfch:地理:ed778f93f53cce89",
+    "kfch:地理:f0b0711d34f5e6e2",
+    "kfch:地理:f208163455345727",
+    "kfch:地理:f66694bddb9a65d1",
+    "kfch:地理:f885e7be6bec94f9",
+    "kfch:地理:fa6d800ccf370a24",
+    "kfch:地理:006b80660a9c3380",
+    "kfch:地理:048e9ee1ab0d4163",
+    "kfch:地理:14a862a250eef879",
+    "kfch:地理:165fe6bb023b08c5",
+    "kfch:地理:265ed94db35ceebe",
+    "kfch:地理:2d81023e7b526c28",
+    "kfch:地理:3989a951c8c481d8",
+    "kfch:地理:399d62a34d0fcd35",
+    "kfch:地理:4422f851e16fcd24",
+    "kfch:地理:55a634993673fb15",
+    "kfch:地理:58bbd290f92f52eb",
+    "kfch:地理:66237bc3319249c5",
+    "kfch:地理:69426f6f8f37a89b",
+    "kfch:地理:694a358fb5a36df2",
+    "kfch:地理:6a60e211923ec049",
+    "kfch:地理:74ee77e9b5c4b330",
+    "kfch:地理:78fcfd0ee388f3cc",
+    "kfch:地理:801de773dc447086",
+    "kfch:地理:b1437fadf37807cc",
+    "kfch:地理:cc12390b35834762",
+    "kfch:地理:db10f7eb6e669846",
+    "kfch:地理:dd4ee845067b9504",
+    "kfch:地理:e158180fa1f16edc",
+    "kfch:地理:e6f80efef51282c3"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:ed778f93f53cce89",
+      "canonical_name": "温带大陆性气候",
+      "node_type": "concept",
+      "definition": "温带大陆性气候是终年受大陆气团控制、夏热冬冷且干旱少雨的气候类型。",
+      "scope": "主要分布在中纬度大陆内部，海洋影响弱；与温带海洋性气候相比降水较少、气温年较差较大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:f0b0711d34f5e6e2",
+      "canonical_name": "气压带和风带",
+      "node_type": "concept",
+      "definition": "由高低纬受热不均和地转偏向力共同作用形成的全球性大气环流系统，包括七个气压带和六个风带。",
+      "scope": "用于解释全球气候成因和风带分布；赤道低压带和极地高压带属热力原因，副热带高压带和副极地低压带属动力原因。",
+      "aliases": [
+        "气压带风带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:f208163455345727",
+      "canonical_name": "亚热带季风气候",
+      "node_type": "concept",
+      "definition": "亚热带季风气候是主要由海陆热力差异形成、夏季高温多雨冬季温和少雨的气候类型。",
+      "scope": "适用于分析亚热带大陆东岸受季风影响的气候；与温带季风气候相比冬季气温较高、雨季较长。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:f66694bddb9a65d1",
+      "canonical_name": "温带海洋性气候",
+      "node_type": "concept",
+      "definition": "温带海洋性气候是全年受盛行西风带控制、终年温和湿润的气候类型。",
+      "scope": "主要分布在南北纬40°～60°的大陆西岸，海洋影响显著，气温年较差小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:f885e7be6bec94f9",
+      "canonical_name": "伏旱",
+      "node_type": "concept",
+      "definition": "伏旱是长江流域夏季受反气旋控制形成的特殊天气现象，常表现为高温少雨。",
+      "scope": "多出现在盛夏长江流域；与梅雨天气的成因和表现不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:fa6d800ccf370a24",
+      "canonical_name": "盛行西风",
+      "node_type": "concept",
+      "definition": "盛行西风是副热带高压带向较高纬度流出的气流受地转偏向力偏转形成的风，北半球表现为西南风。",
+      "scope": "属于西风带，影响中纬度大陆西岸气候；南半球同纬度风向为西北风。",
+      "aliases": [
+        "西风"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:006b80660a9c3380",
+      "canonical_name": "沃克环流",
+      "node_type": "process",
+      "definition": "沃克环流是热带太平洋上空东西向的大气热力环流，正常情况下空气在东太平洋较冷洋面下沉、在西太平洋暖洋面上升。",
+      "scope": "是理解厄尔尼诺和拉尼娜现象发生机制的重要环流背景；其强弱与赤道太平洋东西部海温差异有关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:048e9ee1ab0d4163",
+      "canonical_name": "厄尔尼诺现象",
+      "node_type": "concept",
+      "definition": "厄尔尼诺现象是赤道附近太平洋中东部表层海水温度异常升高的现象。",
+      "scope": "发生时赤道太平洋东部下沉气流减弱或消失，甚至转为上升气流，气候由干燥少雨变为多雨并可能引发洪涝。",
+      "aliases": [
+        "厄尔尼诺"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:14a862a250eef879",
+      "canonical_name": "北印度洋季风洋流",
+      "node_type": "concept",
+      "definition": "北印度洋季风洋流是北印度洋海区随季风方向改变而改变流向的洋流系统，冬季呈逆时针、夏季呈顺时针流动。",
+      "scope": "主要受东北季风和西南季风驱动；其流向季节变化是北印度洋特有的洋流现象。",
+      "aliases": [
+        "季风洋流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:165fe6bb023b08c5",
+      "canonical_name": "季节性积雪融水补给",
+      "node_type": "concept",
+      "definition": "季节性积雪融水补给是河流以春季气温回升时融化的季节性积雪融水为主要来源的补给方式。",
+      "scope": "主要发生在纬度较高地区，常形成春汛；与冰川融水补给形成的夏汛不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:265ed94db35ceebe",
+      "canonical_name": "雨水补给",
+      "node_type": "concept",
+      "definition": "雨水补给是河流以大气降水为直接来源的补给方式，径流量随降水量变化。",
+      "scope": "是世界上绝大多数河流最主要的补给方式；多雨季节补给量大，径流变化与降水季节分配一致。",
+      "aliases": [
+        "降水补给"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:2d81023e7b526c28",
+      "canonical_name": "河流水文特征",
+      "node_type": "concept",
+      "definition": "河流水文特征是描述河流流量、含沙量、结冰、汛期等水文要素特征的总称。",
+      "scope": "可用于推断流域气候、地形和补给状况；与河流水系特征侧重流向、形态等不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:3989a951c8c481d8",
+      "canonical_name": "河流流量过程曲线图",
+      "node_type": "method",
+      "definition": "河流流量过程曲线图是以时间为横坐标、流量为纵坐标，表示河流流量随时间变化的统计图。",
+      "scope": "用于判读河流补给类型、汛期和流量变化；出现春汛和夏汛说明有季节性积雪融水补给和雨水补给。",
+      "aliases": [
+        "流量过程线图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:399d62a34d0fcd35",
+      "canonical_name": "冰川融水补给",
+      "node_type": "concept",
+      "definition": "冰川融水补给是河流以永久性积雪和冰川融水为主要来源的补给方式，夏季气温升高时补给量增大。",
+      "scope": "主要发生在高海拔地区，常形成夏汛；干旱地区以冰川融水补给为主的河流冬季多断流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:4422f851e16fcd24",
+      "canonical_name": "渔场形成条件",
+      "node_type": "condition",
+      "definition": "渔场形成条件是有利于鱼类聚集和渔场形成的自然条件，包括大陆架浅海、寒暖流交汇、上升流等。",
+      "scope": "用于分析渔场区位；寒暖流交汇和上升流都能把下层营养物质带到表层，促进浮游生物繁殖。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:55a634993673fb15",
+      "canonical_name": "世界表层洋流分布规律",
+      "node_type": "concept",
+      "definition": "世界表层洋流分布规律是对全球大洋表层洋流流向和环流格局的概括。",
+      "scope": "包括中低纬大洋环流北顺南逆、北半球中高纬逆时针、南半球中高纬西风漂流以及北印度洋季风洋流夏顺冬逆。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:58bbd290f92f52eb",
+      "canonical_name": "海雾",
+      "node_type": "concept",
+      "definition": "海雾是海面低层大气中的水汽凝结形成的雾。",
+      "scope": "寒暖流交汇处多海雾；寒流流经区多海雾主要在中低纬度夏季，暖流流经区多海雾主要在中高纬度冬季。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:66237bc3319249c5",
+      "canonical_name": "河流水系特征",
+      "node_type": "concept",
+      "definition": "河流水系特征是描述河流流向、水系形态、河床形态等水系结构特征的总称。",
+      "scope": "可用于判断地形，如向心状水系指示盆地、辐射状水系指示山地；与水文特征侧重流量等不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:69426f6f8f37a89b",
+      "canonical_name": "风海流",
+      "node_type": "concept",
+      "definition": "风海流是盛行风吹拂海面、推动海水随风漂流并在海洋表层形成的规模很大的洋流。",
+      "scope": "其方向和分布主要受盛行风带控制；与密度流因海水密度差异形成不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:694a358fb5a36df2",
+      "canonical_name": "湖泊水补给",
+      "node_type": "concept",
+      "definition": "湖泊水补给是河流以湖泊水为来源的补给方式，取决于湖泊水位与河流水位的高低关系。",
+      "scope": "全年可发生，中下游湖泊可调节河流径流，使径流量较平稳。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:6a60e211923ec049",
+      "canonical_name": "海—气相互作用",
+      "node_type": "process",
+      "definition": "海—气相互作用是海洋与大气之间进行大量且复杂的物质和能量交换的过程。",
+      "scope": "海洋为大气运动提供能量，大气通过风向海洋传递动能并驱动表层海水运动；是理解水热传输和气候异常的重要基础。",
+      "aliases": [
+        "海气相互作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:74ee77e9b5c4b330",
+      "canonical_name": "洋流对海洋生物的影响",
+      "node_type": "process",
+      "definition": "洋流对海洋生物的影响是洋流通过扰动海水、输送营养物质等方式影响浮游生物繁殖和鱼类聚集的过程。",
+      "scope": "寒暖流交汇处和上升流海区易形成渔场；与渔场形成条件相比更侧重洋流作用机制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:78fcfd0ee388f3cc",
+      "canonical_name": "湖泊成因类型",
+      "node_type": "concept",
+      "definition": "湖泊成因类型是按湖盆形成原因划分的湖泊类别，包括构造湖、火山口湖、牛轭湖、海迹湖、堰塞湖、冰川湖、人工湖等。",
+      "scope": "用于判断湖泊形成机制，如贝加尔湖是地壳断陷形成的构造湖，湖盆仍在展宽、蓄水量大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:801de773dc447086",
+      "canonical_name": "洋流对气候的影响",
+      "node_type": "process",
+      "definition": "洋流对气候的影响是洋流通过促进高低纬热量交换和改变沿岸水汽热量条件而影响气候的过程。",
+      "scope": "暖流增温增湿，寒流降温减湿；对全球热量平衡和沿岸气候类型分布有重要意义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:b1437fadf37807cc",
+      "canonical_name": "河流补给类型",
+      "node_type": "concept",
+      "definition": "河流补给类型是按河流水源划分的补给类别，主要包括雨水、季节性积雪融水、永久性积雪和冰川融水、湖泊水、地下水等。",
+      "scope": "用于分析河流径流季节变化和汛期成因；不同补给类型对应不同气候和地形条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:cc12390b35834762",
+      "canonical_name": "地下水补给",
+      "node_type": "concept",
+      "definition": "地下水补给是河流以地下水为来源的补给方式，通常在地下水位高于河流水位时发生。",
+      "scope": "使河流径流量较稳定；与雨水补给相比受降水季节变化影响较小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:db10f7eb6e669846",
+      "canonical_name": "陆地水体",
+      "node_type": "concept",
+      "definition": "陆地水体是存在于陆地上的各种水体的总称，包括冰川、河流、湖泊、沼泽、地下水等。",
+      "scope": "与自然环境和人类活动关系密切；自然环境制约其类型、水量和分布，陆地水体也会调节气温和湿度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:dd4ee845067b9504",
+      "canonical_name": "密度流",
+      "node_type": "concept",
+      "definition": "密度流是因不同海域海水密度存在差异而形成的洋流。",
+      "scope": "其成因与风海流不同，主要由海水密度差驱动；常发生在连通海域之间。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e158180fa1f16edc",
+      "canonical_name": "拉尼娜现象",
+      "node_type": "concept",
+      "definition": "拉尼娜现象是赤道附近太平洋中东部表层海水温度异常降低的现象。",
+      "scope": "发生时赤道太平洋东西部温度差异增大，沃克环流增强；常与厄尔尼诺现象相对。",
+      "aliases": [
+        "拉尼娜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:e6f80efef51282c3",
+      "canonical_name": "陆地水体相互关系",
+      "node_type": "process",
+      "definition": "陆地水体相互关系是陆地各水体之间通过水的交换和转化形成的联系，河流是连接其他水体的纽带。",
+      "scope": "丰水期河流水位高于地下水位和湖泊水位时，河流补给地下水和湖泊；枯水期关系可能相反。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

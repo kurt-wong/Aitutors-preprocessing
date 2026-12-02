@@ -1,0 +1,433 @@
+{
+  "subject": "数学",
+  "batch": 2,
+  "request_ids": [
+    "kfch2:数学:4968c13c4930fe6d",
+    "kfch2:数学:4cdd511d883e5f83",
+    "kfch2:数学:5650e1d3d5f4a5ca",
+    "kfch2:数学:5ad0131065d8427e",
+    "kfch2:数学:5f0d76f150c74cd8",
+    "kfch2:数学:605bb7745be515cf",
+    "kfch2:数学:631c573b38b7cdee",
+    "kfch2:数学:63a7201b4861d0c7",
+    "kfch2:数学:676fa2d6c9491f16",
+    "kfch2:数学:6c5d06ed70e76ea1",
+    "kfch2:数学:6da22dd0faf8e9f2",
+    "kfch2:数学:716fbbab8025654d",
+    "kfch2:数学:74b5c173af57ddbe",
+    "kfch2:数学:7516824d8bc4c828",
+    "kfch2:数学:8257f4ec3e594f6b",
+    "kfch2:数学:8b498a82e053be62",
+    "kfch2:数学:94ed67078e8aa804",
+    "kfch2:数学:95e149f96b2fa5d8",
+    "kfch2:数学:965c488b13824f79",
+    "kfch2:数学:98a880c88340158c",
+    "kfch2:数学:b4c7d94f7041a607",
+    "kfch2:数学:b60911677e780131",
+    "kfch2:数学:bc54f82a56414b32",
+    "kfch2:数学:c4c724a52ec722ec",
+    "kfch2:数学:c518949f1aaf5988",
+    "kfch2:数学:c72b8b9085256cce",
+    "kfch2:数学:caab14ed36b0e566",
+    "kfch2:数学:e64f6c992b3d10ed",
+    "kfch2:数学:fea070d2f0df74f4",
+    "kfch2:数学:03be6febccc04b8d"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:4968c13c4930fe6d",
+      "canonical_name": "增函数",
+      "node_type": "concept",
+      "definition": "设函数f(x)的定义域为D，若对D内任意x1<x2都有f(x1)<f(x2)，则称f(x)为增函数；若只在区间I上满足，则称f(x)在I上单调递增。",
+      "scope": "讨论增函数需在给定定义域或区间内比较函数值；与减函数的区别在于自变量增大时函数值也增大。",
+      "aliases": [
+        "递增函数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:4cdd511d883e5f83",
+      "canonical_name": "反比例函数模型",
+      "node_type": "model",
+      "definition": "反比例函数模型是用f(x)=k/x（k≠0）刻画两个变量成反比例关系的函数模型。",
+      "scope": "适用于实际问题中两个量的乘积为常数且自变量与因变量均不取零的情形；与一次函数模型、二次函数模型的增长方式不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:5650e1d3d5f4a5ca",
+      "canonical_name": "对勾函数",
+      "node_type": "property",
+      "definition": "对勾函数是形如f(x)=x+a/x（a≠0）的函数，其图象在a>0时呈对勾状。",
+      "scope": "研究其定义域x≠0、奇偶性、单调区间和值域；a>0时可利用基本不等式求最值，a<0时性质需另行讨论。",
+      "aliases": [
+        "双勾函数",
+        "耐克函数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:5ad0131065d8427e",
+      "canonical_name": "一般幂函数",
+      "node_type": "concept",
+      "definition": "一般幂函数是形如y=x^α的函数，其中α为实常数。",
+      "scope": "研究其定义域、图象、奇偶性与单调性，需按α的取值分类讨论；所有幂函数在(0,+∞)有定义且过点(1,1)。",
+      "aliases": [
+        "幂函数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:5f0d76f150c74cd8",
+      "canonical_name": "求函数定义域",
+      "node_type": "method",
+      "definition": "求函数定义域是根据函数解析式有意义的条件，列出并求解不等式或不等式组，得到自变量取值集合的方法。",
+      "scope": "结果必须用集合或区间表示；常见限制包括分母不为零、偶次根号下非负、对数的真数为正等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:605bb7745be515cf",
+      "canonical_name": "函数的最大值",
+      "node_type": "concept",
+      "definition": "若存在实数M，使对定义域内任意x都有f(x)≤M，且存在x0使f(x0)=M，则M称为函数的最大值。",
+      "scope": "最大值是函数在定义域上的整体概念，必须同时满足上界与取到两个条件；与局部极大值不同。",
+      "aliases": [
+        "最大值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:631c573b38b7cdee",
+      "canonical_name": "幂函数模型",
+      "node_type": "model",
+      "definition": "幂函数模型是用f(x)=kx^α（k≠0）刻画实际问题中幂型关系的函数模型。",
+      "scope": "适用于变量间呈幂次增长或衰减且比例系数不为零的实际问题；与一般幂函数y=x^α在参数和建模用途上有区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:63a7201b4861d0c7",
+      "canonical_name": "分段函数模型",
+      "node_type": "model",
+      "definition": "分段函数模型是用在不同区间上具有不同解析式的函数刻画实际问题的模型。",
+      "scope": "适用于条件在过程中发生变化的实际问题，需分段建立解析式并注意各段定义域和衔接。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:676fa2d6c9491f16",
+      "canonical_name": "待定系数法",
+      "node_type": "method",
+      "definition": "待定系数法是先设出含待定系数的函数解析式，再利用已知条件列方程求出系数的求解析式方法。",
+      "scope": "当已知函数类型（如一次函数、二次函数、反比例函数等）时适用；若函数类型未知，需先判断或选择模型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:6c5d06ed70e76ea1",
+      "canonical_name": "判断函数单调性的方法",
+      "node_type": "method",
+      "definition": "判断函数单调性的方法包括定义法、图象法、运算性质法、复合函数同增异减法以及抽象函数的凑定义或赋值法等。",
+      "scope": "使用时需先确定讨论区间和定义域；不同方法适用于解析式已知、图象已知或抽象函数等不同情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称概括了定义法、图象法、性质法、复合函数法和赋值法等多种具体判断方法，本对象按方法类整体处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:6da22dd0faf8e9f2",
+      "canonical_name": "偶函数",
+      "node_type": "concept",
+      "definition": "若函数f(x)的定义域关于原点对称，且对定义域内任意x都有f(-x)=f(x)，则f(x)为偶函数。",
+      "scope": "偶函数图象关于y轴对称；判断时必须先检查定义域是否关于原点对称。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:716fbbab8025654d",
+      "canonical_name": "奇函数",
+      "node_type": "concept",
+      "definition": "若函数f(x)的定义域关于原点对称，且对定义域内任意x都有f(-x)=-f(x)，则f(x)为奇函数。",
+      "scope": "奇函数图象关于原点对称；若在x=0处有定义，则f(0)=0。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:74b5c173af57ddbe",
+      "canonical_name": "函数图象的平移变换",
+      "node_type": "method",
+      "definition": "函数图象的平移变换是指将y=f(x)的图象沿x轴左加右减、沿y轴上加下减，得到相应函数图象的方法。",
+      "scope": "平移不改变图象形状，只改变位置；左右平移针对自变量x整体替换，上下平移针对函数值整体加减。",
+      "aliases": [
+        "平移变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:7516824d8bc4c828",
+      "canonical_name": "函数三要素",
+      "node_type": "concept",
+      "definition": "函数三要素是定义域、对应关系和值域，它们共同确定一个函数。",
+      "scope": "判断两个函数是否相同主要看定义域和对应关系是否相同；值域由定义域和对应关系确定。",
+      "aliases": [
+        "函数的三要素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:8257f4ec3e594f6b",
+      "canonical_name": "列表法",
+      "node_type": "concept",
+      "definition": "列表法是用表格表示两个变量之间对应关系的函数表示方法。",
+      "scope": "适用于样本点个数不太多、需要直接列出有序实数对的情形；优点是准确、全面、不易遗漏，但难以展示连续变化趋势。",
+      "aliases": [
+        "表格法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:8b498a82e053be62",
+      "canonical_name": "图象法",
+      "node_type": "concept",
+      "definition": "图象法是用图象表示两个变量之间对应关系的函数表示方法。",
+      "scope": "适用于直观展示函数变化趋势和整体特征；需注意图象可能只是函数的一部分或近似表示。",
+      "aliases": [
+        "图像法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:94ed67078e8aa804",
+      "canonical_name": "单调区间",
+      "node_type": "concept",
+      "definition": "若函数在区间I上具有单调性，则区间I称为该函数的单调区间。",
+      "scope": "单调区间是定义域的子区间，须说明是增区间还是减区间；端点是否包含按定义域和单调性定义处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:95e149f96b2fa5d8",
+      "canonical_name": "函数图象的对称变换",
+      "node_type": "method",
+      "definition": "函数图象的对称变换是利用关于x轴、y轴或原点对称得到新图象的方法，分别对应y=-f(x)、y=f(-x)、y=-f(-x)。",
+      "scope": "适用于研究函数图象的对称关系；变换前后定义域和值域会随对称方式相应变化。",
+      "aliases": [
+        "对称变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:965c488b13824f79",
+      "canonical_name": "解析法",
+      "node_type": "concept",
+      "definition": "解析法是用数学表达式表示两个变量之间对应关系的函数表示方法。",
+      "scope": "适用于能写出明确函数解析式的情形；便于运算和分析性质，但有时不够直观。",
+      "aliases": [
+        "解析式法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:98a880c88340158c",
+      "canonical_name": "二次函数模型",
+      "node_type": "model",
+      "definition": "二次函数模型是用f(x)=ax^2+bx+c（a≠0）刻画实际问题的函数模型。",
+      "scope": "适用于变化趋势为先增后减或先减后增且可用二次关系描述的实际问题；需注意定义域和对称轴。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:b4c7d94f7041a607",
+      "canonical_name": "无穷大",
+      "node_type": "concept",
+      "definition": "无穷大是符号∞所表示的无限增大趋势，-∞与+∞分别读作负无穷大和正无穷大，用于表示无界区间。",
+      "scope": "无穷大不是实数，不能与实数进行普通大小比较；在区间表示中(-∞,+∞)表示全体实数。",
+      "aliases": [
+        "∞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:b60911677e780131",
+      "canonical_name": "配凑法",
+      "node_type": "method",
+      "definition": "配凑法是通过配方、凑项等变形，把f(g(x))化为关于g(x)的解析式，再用x代替g(x)求f(x)的方法。",
+      "scope": "适用于已知复合函数f(g(x))的表达式且能凑出g(x)整体的情形；与换元法、消元法求解析式的适用条件不同。",
+      "aliases": [
+        "凑配法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:bc54f82a56414b32",
+      "canonical_name": "一次函数模型",
+      "node_type": "model",
+      "definition": "一次函数模型是用f(x)=kx+b（k≠0）刻画实际问题的函数模型。",
+      "scope": "适用于变量间呈线性变化且变化率恒定的实际问题；与常函数模型和二次函数模型的增长特征不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c4c724a52ec722ec",
+      "canonical_name": "函数",
+      "node_type": "concept",
+      "definition": "函数是从非空实数集A到非空实数集B的一种对应关系：对A中任意x，按确定关系f，在B中有唯一确定的y与之对应。",
+      "scope": "高中函数概念强调集合间的对应关系，定义域为非空实数集A；判断对应是否为函数要看A中每个x是否有唯一y。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:c518949f1aaf5988",
+      "canonical_name": "函数的最小值",
+      "node_type": "concept",
+      "definition": "若存在实数M，使对定义域内任意x都有f(x)≥M，且存在x0使f(x0)=M，则M称为函数的最小值。",
+      "scope": "最小值是函数在定义域上的整体概念，必须同时满足下界与取到两个条件；与局部极小值不同。",
+      "aliases": [
+        "最小值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:c72b8b9085256cce",
+      "canonical_name": "函数建模",
+      "node_type": "process",
+      "definition": "函数建模是把实际问题转化为函数模型，通过审题、建模、解模、还原等步骤解决问题的过程。",
+      "scope": "适用于可用函数关系描述的实际问题；建模时需明确变量、定义域和模型适用范围，并对结果进行实际意义检验。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:caab14ed36b0e566",
+      "canonical_name": "消元法",
+      "node_type": "method",
+      "definition": "消元法是通过替换变量构造含f(x)与f(1/x)或f(-x)等的方程组，消去其他未知函数式来求f(x)解析式的方法。",
+      "scope": "适用于已知关于f(x)与相关函数式的方程或方程组的情形；也称解方程组法，需保证替换后方程与原条件等价。",
+      "aliases": [
+        "解方程组法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:e64f6c992b3d10ed",
+      "canonical_name": "赋值法",
+      "node_type": "method",
+      "definition": "赋值法是通过给变量或展开式中的字母赋予特殊值，求函数值、确定关系或求系数和的方法。",
+      "scope": "在函数问题中可用于抽象函数求值，在二项展开式中用于求各项系数和、奇数项或偶数项系数和；赋值需在定义域内且满足等式条件。",
+      "aliases": [
+        "特殊值法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:fea070d2f0df74f4",
+      "canonical_name": "函数图象的翻折变换",
+      "node_type": "method",
+      "definition": "函数图象的翻折变换是由y=f(x)得到y=|f(x)|或y=f(|x|)图象的方法：前者保留x轴及其上方图象并把下方翻上，后者保留y轴右边图象并翻折到左边。",
+      "scope": "翻折变换常用于含绝对值的函数图象；作y=f(|x|)时需先明确f(x)在x≥0部分的图象。",
+      "aliases": [
+        "翻折变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称包含由y=f(x)到y=|f(x)|和到y=f(|x|)两种翻折，本对象按翻折变换方法整体处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:03be6febccc04b8d",
+      "canonical_name": "指数型复合函数性质",
+      "node_type": "property",
+      "definition": "指数型复合函数性质是研究y=a^(f(x))与y=f(a^x)的定义域、值域和单调性等性质的内容。",
+      "scope": "研究时需结合内层函数f(x)与外层指数函数a^x的定义域、值域及同增异减规律；底数a的取值会影响单调性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

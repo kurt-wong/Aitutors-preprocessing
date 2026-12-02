@@ -1,0 +1,467 @@
+{
+  "subject": "英语",
+  "batch": 11,
+  "request_ids": [
+    "kfch:英语:b781ca3ad28d616f",
+    "kfch:英语:c00b00106961a894",
+    "kfch:英语:c047d34921c6fd01",
+    "kfch:英语:c0af1c818eb4cd57",
+    "kfch:英语:c24ce973876ef63c",
+    "kfch:英语:c26f40219c51b629",
+    "kfch:英语:c2e0bf91cf6ef080",
+    "kfch:英语:c7bc74d647277750",
+    "kfch:英语:c8f33972d3a8aa03",
+    "kfch:英语:c98b2cccd38b753a",
+    "kfch:英语:d29bf04ee819ee5b",
+    "kfch:英语:e1131a1a062f57f7",
+    "kfch:英语:e23e68929a611b0d",
+    "kfch:英语:e2933370fcdb2a92",
+    "kfch:英语:e3a0a3fba00a5941",
+    "kfch:英语:e76e729a668901e7",
+    "kfch:英语:e92cb3a8e794166f",
+    "kfch:英语:eeef11013acb1ff0",
+    "kfch:英语:f16d86e01a978f1d",
+    "kfch:英语:f4c24cd9eda8ca7b",
+    "kfch:英语:f69abffd2e4aecfb",
+    "kfch:英语:f731570669f6355f",
+    "kfch:英语:f8121ba2e17abf5c",
+    "kfch:英语:fac83f3251776f81",
+    "kfch:英语:fc5d5daef5706464",
+    "kfch:英语:002aff0eaab361b0",
+    "kfch:英语:017686cce105f0aa",
+    "kfch:英语:01dc560ecc1ff975",
+    "kfch:英语:03bf73d8e9e79e25",
+    "kfch:英语:050117da75650051"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:b781ca3ad28d616f",
+      "canonical_name": "书信/邮件",
+      "node_type": "concept",
+      "definition": "高考书面表达中以书信或电子邮件为载体的写作形式，具有称呼、正文和落款等固定格式，并按写作目的分为多种子类型。",
+      "scope": "适用于应用文写作中需要按提纲完成邀请、告知、建议等交际任务的场景；与记叙文、议论文等文体区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含书信和电子邮件两种载体，但二者格式与写作方法基本一致。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c00b00106961a894",
+      "canonical_name": "细节表达题",
+      "node_type": "concept",
+      "definition": "阅读表达中要求依据文中细节信息，用简洁准确的句子作答的题型，答案可在提炼后用自己的话概括。",
+      "scope": "适用于阅读表达中针对具体事实、原因、方式等细节设问的题目；与主旨概括题和开放表达题区分。",
+      "aliases": [
+        "细节题",
+        "阅读表达细节题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c047d34921c6fd01",
+      "canonical_name": "直接信息题",
+      "node_type": "concept",
+      "definition": "阅读理解中围绕时间、地点、联系方式、网址、活动名称等具体信息设问，答案可直接从原文获取的题型。",
+      "scope": "适用于定位和提取显性事实的阅读题；与需要推理或概括的间接信息题区分。",
+      "aliases": [
+        "事实细节题",
+        "直接事实题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c0af1c818eb4cd57",
+      "canonical_name": "建议信/推荐信",
+      "node_type": "concept",
+      "definition": "建议信是就某事向收件人提出建议的信件，推荐信是向收件人推荐人或物的信件，二者均属应用文写作。",
+      "scope": "适用于书面表达中需说明写作目的、给出理由并表达期望的交际任务；与邀请信、感谢信等类型区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称合并了建议信和推荐信两种独立书信类型，可分别作为独立对象处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c24ce973876ef63c",
+      "canonical_name": "段落大意类",
+      "node_type": "concept",
+      "definition": "主旨大意题的一种考查方式，要求概括某一个段落的核心内容。",
+      "scope": "适用于阅读中针对单一段落设问的概括题；与全文主旨题、标题归纳题区分。",
+      "aliases": [
+        "段落主旨题",
+        "段落大意题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:c26f40219c51b629",
+      "canonical_name": "利用关键词解题",
+      "node_type": "concept",
+      "definition": "听力或阅读解题方法，通过辨听或识别同词复现、同话题词暗示和语义转化来捕捉关键信息。",
+      "scope": "适用于需要根据关键词定位信息或匹配选项的听力、阅读题；需结合语境判断，不能只凭词形相同。",
+      "aliases": [
+        "关键词法",
+        "关键词定位法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c2e0bf91cf6ef080",
+      "canonical_name": "具体语境法",
+      "node_type": "method",
+      "definition": "根据画线词所在上下文的内容和信息提示，选择符合具体语境的答案的词义猜测方法。",
+      "scope": "适用于阅读理解中词义猜测题；与仅凭构词法或词典义判断的方法区分。",
+      "aliases": [
+        "语境猜词法",
+        "上下文语境法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c7bc74d647277750",
+      "canonical_name": "七选五重点关注位置",
+      "node_type": "concept",
+      "definition": "七选五阅读解题策略，指出应优先关注文章标题、主题句、首尾段以及段落标题和段落首尾句。",
+      "scope": "适用于七选五阅读中快速把握语篇结构和设空位置；属于阅读策略而非具体衔接方法。",
+      "aliases": [
+        "七选五重点位置"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c8f33972d3a8aa03",
+      "canonical_name": "七选五解题技巧",
+      "node_type": "concept",
+      "definition": "七选五阅读中运用词汇衔接、逻辑衔接和结构衔接寻找突破点，并通过分析对比选项确定和验证答案的方法集合。",
+      "scope": "适用于七选五阅读的选项筛选与答案验证；与七选五重点关注位置和干扰项特征相互配合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:c98b2cccd38b753a",
+      "canonical_name": "结构法",
+      "node_type": "method",
+      "definition": "根据文章总分总、分总、分总分或无主题式等结构特点概括主旨的解题方法。",
+      "scope": "适用于主旨大意题中借助语篇结构定位主题句或归纳中心；需与内容理解结合。",
+      "aliases": [
+        "结构分析法",
+        "篇章结构法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:d29bf04ee819ee5b",
+      "canonical_name": "阅读表达解题指导",
+      "node_type": "concept",
+      "definition": "阅读表达题的三步解题指导，包括审题确定题型、用自己的语言回答细节题和主旨题、基于文章内容回答开放性问题。",
+      "scope": "适用于阅读表达整类题型的作答流程；与单一题型的具体技巧区分。",
+      "aliases": [
+        "阅读表达答题指导"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:e1131a1a062f57f7",
+      "canonical_name": "求助信",
+      "node_type": "concept",
+      "definition": "就某一问题向收信人寻求帮助的信件，通常包含问候或自我介绍、求助事由和求助内容、感谢与期盼回复。",
+      "scope": "适用于书面表达中以请求帮助为目的的应用文写作；与建议信、邀请信等交际功能区分。",
+      "aliases": [
+        "求助类书信",
+        "请求帮助信"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:e23e68929a611b0d",
+      "canonical_name": "听前预测",
+      "node_type": "concept",
+      "definition": "听力测试策略，指听前快速浏览问题和选项，根据选项或开篇信息句预测材料内容、背景和角度。",
+      "scope": "适用于听力考试正式开始前的准备阶段；与听中记笔记和听后核对策略区分。",
+      "aliases": [
+        "听力预测",
+        "听前预判"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:e2933370fcdb2a92",
+      "canonical_name": "听力测试",
+      "node_type": "concept",
+      "definition": "以语篇为载体的语言测试形式，考查理解所听信息并快速反应的能力，包括抓住大意、获取具体信息及理解说话人意图和情感态度。",
+      "scope": "适用于高考英语听力部分，通常分短对话和中长对话或独白等部分；与阅读测试和口语测试区分。",
+      "aliases": [
+        "听力考试",
+        "听力理解测试"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:e3a0a3fba00a5941",
+      "canonical_name": "文章出处/文章类型题",
+      "node_type": "concept",
+      "definition": "阅读题中要求根据材料内容、话题、结构或文体特征推断文章出处或语篇类型的题型。",
+      "scope": "适用于广告、报纸、网页、杂志等来源判断及语篇类型识别；与主旨题和写作意图题区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称合并了文章出处题和文章类型题两个相关但可独立的题型。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:e76e729a668901e7",
+      "canonical_name": "读后续写句式升级",
+      "node_type": "skill",
+      "definition": "读后续写中通过使用状语、非谓语、独立主格、倒装、强调及复杂结构等提升句式多样性和表达效果的技能。",
+      "scope": "适用于读后续写语言润色阶段；与情节构思和文本分析步骤区分。",
+      "aliases": [
+        "续写句式升级",
+        "句式丰富"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:e92cb3a8e794166f",
+      "canonical_name": "书面表达审题与成文流程",
+      "node_type": "method",
+      "definition": "书面表达从审题、谋篇、起草、检查到誊写的完整写作流程。",
+      "scope": "适用于高考英语应用文等书面表达任务的成文过程；与具体书信类型的格式要求区分。",
+      "aliases": [
+        "书面表达写作流程",
+        "书面表达步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:eeef11013acb1ff0",
+      "canonical_name": "逻辑关系法",
+      "node_type": "method",
+      "definition": "通过关注画线词所在句与前后句的逻辑关系以及衔接词、并列结构或标点符号来推测词义的猜词方法。",
+      "scope": "适用于阅读理解词义猜测题；常利用并列、因果、递进、列举等逻辑关系。",
+      "aliases": [
+        "逻辑猜词法",
+        "逻辑关系猜词法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:f16d86e01a978f1d",
+      "canonical_name": "作者身份/目标读者题",
+      "node_type": "concept",
+      "definition": "阅读题中要求根据文章内容、措辞、人称和语气推断作者身份或目标读者的题型。",
+      "scope": "适用于推断作者是谁、文章写给谁看的阅读题；与写作意图题和文章出处题区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称合并了作者身份题和目标读者题两个相关但可独立的推断题型。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:f4c24cd9eda8ca7b",
+      "canonical_name": "写作意图/写作手法题",
+      "node_type": "concept",
+      "definition": "阅读题中要求推断作者写作目的或分析文章、段落所使用写作手法的题型。",
+      "scope": "适用于考查写作目的、例证功能、比较、引用专家观点等手法的阅读题；与文章出处题和主旨题区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称合并了写作意图题和写作手法题两个相关但可独立的题型。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:f69abffd2e4aecfb",
+      "canonical_name": "逆向法+排除法",
+      "node_type": "method",
+      "definition": "一种阅读解题方法，先根据选项意义预测文章主要内容，通读时查找验证信息并排除明显错误选项。",
+      "scope": "适用于无明显主题句或需要快速筛选答案的阅读题；常与通读全文和比对选项结合。",
+      "aliases": [
+        "逆向排除法"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称由逆向法和排除法组合而成，二者可分别作为独立方法使用。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:f731570669f6355f",
+      "canonical_name": "句型分析",
+      "node_type": "concept",
+      "definition": "对听力材料中的特殊句式或长难句进行整句理解的分析过程，以避免仅凭个别词误选。",
+      "scope": "适用于听力中答案信息句为特殊句式或复杂长难句时的理解；与词汇辨音和关键词捕捉区分。",
+      "aliases": [
+        "长难句分析",
+        "句式分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:f8121ba2e17abf5c",
+      "canonical_name": "读后续写动作场景描写",
+      "node_type": "skill",
+      "definition": "读后续写中用多个谓语动词和镜头式描写呈现人物先后动作与互动场景的写作技能。",
+      "scope": "适用于续写中增强画面感和动作连贯性的段落；与心理描写、环境描写等技能区分。",
+      "aliases": [
+        "动作场景描写",
+        "镜头式动作描写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:fac83f3251776f81",
+      "canonical_name": "读后续写步骤",
+      "node_type": "method",
+      "definition": "读后续写的文本分析、预测情节发展和遣词造句三个步骤组成的方法。",
+      "scope": "适用于读后续写从阅读原文到完成续写的全过程；与句式升级、动作描写等局部技能区分。",
+      "aliases": [
+        "读后续写流程",
+        "续写步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:fc5d5daef5706464",
+      "canonical_name": "七选五干扰项特征",
+      "node_type": "concept",
+      "definition": "七选五阅读中两个多余选项的设题特征，常体现为主旨句过宽或以偏概全、过渡句不能反映行文结构、细节句与上下文脱节。",
+      "scope": "适用于七选五选项筛选和排除；与正确选项的衔接判断相互配合。",
+      "aliases": [
+        "七选五多余选项特征",
+        "七选五干扰项"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:002aff0eaab361b0",
+      "canonical_name": "ten degrees below zero",
+      "node_type": "concept",
+      "definition": "英语表达，表示零下10摄氏度，用于描述温度低于冰点10度的天气或环境。",
+      "scope": "常用于天气、气温或环境描写的语境；与表示具体温度数值的其他表达区分。",
+      "aliases": [
+        "零下10摄氏度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:017686cce105f0aa",
+      "canonical_name": "in summary",
+      "node_type": "concept",
+      "definition": "英语连接短语，意为总的说来、概括说来，用于引出总结性陈述。",
+      "scope": "适用于书面或口头语篇的总结部分；与 in conclusion、to sum up 等总结表达近义但语体略有差异。",
+      "aliases": [
+        "总的说来",
+        "概括说来"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:01dc560ecc1ff975",
+      "canonical_name": "strengthen",
+      "node_type": "concept",
+      "definition": "英语动词，意为加强、增强，使某事物更牢固或更有力。",
+      "scope": "常用于抽象关系、能力、效果等的增强，如加强与年轻人的联系；与名词 strength 和形容词 strong 区分词性。",
+      "aliases": [
+        "reinforce",
+        "fortify"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:03bf73d8e9e79e25",
+      "canonical_name": "概要写作步骤",
+      "node_type": "method",
+      "definition": "概要写作中阅读文章判断体裁、概括段落主题、筛选整合信息和转换表达的步骤方法。",
+      "scope": "适用于概要写作从理解原文到形成简洁概括的整个过程；与读后续写步骤和书面表达成文流程区分。",
+      "aliases": [
+        "概要写作流程",
+        "摘要写作步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:050117da75650051",
+      "canonical_name": "英语音素",
+      "node_type": "concept",
+      "definition": "英语语音的最小单位；英语共有48个音素，其中元音音素20个，辅音音素28个。",
+      "scope": "适用于英语语音分析和音标学习；与字母、音标符号等书写单位区分。",
+      "aliases": [
+        "音素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,439 @@
+{
+  "subject": "物理",
+  "batch": 17,
+  "request_ids": [
+    "kfch2:物理:57a3a72156440bee",
+    "kfch2:物理:60e786ff7a4a5a15",
+    "kfch2:物理:648cd414b20b8264",
+    "kfch2:物理:7002ade3fec2c5a7",
+    "kfch2:物理:8736891c3b3a9143",
+    "kfch2:物理:98ffaa0ac321252f",
+    "kfch2:物理:aacee408655faeef",
+    "kfch2:物理:b7dcc16932c1f15a",
+    "kfch2:物理:c36ca2c09c89da5d",
+    "kfch2:物理:c39be1e9a0c816de",
+    "kfch2:物理:cdeac8b6a01452c4",
+    "kfch2:物理:d24f764127d95467",
+    "kfch2:物理:d3ff91861f152a27",
+    "kfch2:物理:d95ef676f76ce796",
+    "kfch2:物理:e141780db165d2e5",
+    "kfch2:物理:e2fe70ecf2de89ca",
+    "kfch2:物理:f1c05346731b19a2",
+    "kfch2:物理:f490deadf44b1900",
+    "kfch2:物理:f6a211e1e1528bee",
+    "kfch2:物理:fca5b8e9a977320f",
+    "kfch2:物理:0cc7d20ddcebfe45",
+    "kfch2:物理:1eecd0127020b14a",
+    "kfch2:物理:2dad563b3123d206",
+    "kfch2:物理:3613aa7aab4d4ffe",
+    "kfch2:物理:52760f86b618fe72",
+    "kfch2:物理:544acaaae0ac2814",
+    "kfch2:物理:5b3e1b2f8f795b5c",
+    "kfch2:物理:5c838fbaec994444",
+    "kfch2:物理:6089be94a01c30b3",
+    "kfch2:物理:64ea3b9bd02ce853"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:57a3a72156440bee",
+      "canonical_name": "视深",
+      "node_type": "concept",
+      "definition": "视深是从空气观察光密介质中物体时，观察者所看到的物体深度。它由折射成像决定，满足 n=h/h'，且小于物体的实际深度 h。",
+      "scope": "适用于从空气观察折射率为 n 的介质中物体、近轴观察的情形；与从介质中观察空气物体的视高不同。",
+      "aliases": [
+        "视深度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:60e786ff7a4a5a15",
+      "canonical_name": "反射定律",
+      "node_type": "law",
+      "definition": "反射定律是描述光在两种介质分界面上反射时传播方向规律的定律：反射光线、入射光线和法线共面，反射光线与入射光线分居法线两侧，反射角等于入射角。",
+      "scope": "适用于光在光滑分界面上的反射，包括镜面反射；与折射定律描述光进入另一介质的偏折不同。",
+      "aliases": [
+        "光的反射定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:648cd414b20b8264",
+      "canonical_name": "相干光",
+      "node_type": "concept",
+      "definition": "相干光是频率相同、相位差恒定、振动方向相同，能产生稳定干涉现象的光。",
+      "scope": "用于光的干涉条件判断；可由同一光源分束、同一束光的两束反射光或激光获得。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:7002ade3fec2c5a7",
+      "canonical_name": "自然光",
+      "node_type": "concept",
+      "definition": "自然光是垂直于传播方向的平面上沿一切方向振动、且各方向振动强度相同的光。",
+      "scope": "用于偏振现象分析；经偏振片后成为偏振光，与只沿特定方向振动的偏振光相对。",
+      "aliases": [
+        "非偏振光"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8736891c3b3a9143",
+      "canonical_name": "偏振光",
+      "node_type": "concept",
+      "definition": "偏振光是在垂直于传播方向的平面上只沿某个特定方向振动的光。",
+      "scope": "描述光的横波特性；自然光经偏振片后可获得偏振光，与自然光各方向振动强度相同不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:98ffaa0ac321252f",
+      "canonical_name": "折射定律",
+      "node_type": "law",
+      "definition": "折射定律是描述光斜射入另一介质时传播方向规律的定律：折射光线、入射光线和法线共面，折射光线与入射光线分居法线两侧，入射角正弦与折射角正弦成正比。",
+      "scope": "适用于光在两种透明介质分界面上的折射；比例常数与介质折射率有关，与反射定律描述光返回原介质不同。",
+      "aliases": [
+        "斯涅尔定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:aacee408655faeef",
+      "canonical_name": "平行玻璃砖",
+      "node_type": "model",
+      "definition": "平行玻璃砖是上下表面平行的玻璃砖模型；光穿过时出射光线与入射光线平行但发生侧移，透过它看到物体的虚像。",
+      "scope": "用于分析两次折射后光线方向不变、仅产生侧移的光路；与三棱镜、圆柱形玻璃砖的偏折特征不同。",
+      "aliases": [
+        "平行玻璃板"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:b7dcc16932c1f15a",
+      "canonical_name": "光的反射",
+      "node_type": "concept",
+      "definition": "光的反射是光在两种介质分界面上返回原介质中传播的现象。",
+      "scope": "研究反射光线的方向遵循反射定律；与光的折射是光进入另一介质不同。",
+      "aliases": [
+        "反射现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c36ca2c09c89da5d",
+      "canonical_name": "激光",
+      "node_type": "concept",
+      "definition": "激光是原子受激发产生的光，具有相干性好、平行度好、亮度高等特点，通常为偏振光。",
+      "scope": "用于说明相干光来源和光的偏振应用；与普通自然光在相干性、方向性和亮度上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c39be1e9a0c816de",
+      "canonical_name": "视高",
+      "node_type": "concept",
+      "definition": "视高是从介质中观察空气中物体时观察者所看到的高度，由折射成像决定，满足 n=h'/h，且大于物体实际高度 h。",
+      "scope": "适用于从光密介质观察光疏介质中物体、近轴观察的情形；与从空气观察介质中物体的视深不同。",
+      "aliases": [
+        "视高度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:cdeac8b6a01452c4",
+      "canonical_name": "光的色散",
+      "node_type": "concept",
+      "definition": "光的色散是含有多种颜色的光被分解为单色光的现象；同种介质对频率大的光折射率大，偏折角大。",
+      "scope": "用于棱镜等折射元件中不同色光偏折差异的分析；涉及频率、折射率、临界角、介质中速度和波长随颜色变化的比较。",
+      "aliases": [
+        "色散现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d24f764127d95467",
+      "canonical_name": "圆柱形玻璃砖",
+      "node_type": "model",
+      "definition": "圆柱形玻璃砖是横截面为圆形的玻璃砖模型；径向入射光线经两次折射后向圆心偏折，径向入射时法线过圆心。",
+      "scope": "用于分析圆柱形介质中的折射光路；竖直方向可类比平行玻璃砖，水平方向可类比凸透镜，与平行玻璃砖、三棱镜不同。",
+      "aliases": [
+        "圆柱玻璃砖"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:d3ff91861f152a27",
+      "canonical_name": "全反射",
+      "node_type": "concept",
+      "definition": "全反射是光从光密介质射入光疏介质时，入射角增大到使折射角达到90°后，折射光完全消失、只剩反射光的现象。",
+      "scope": "发生条件是光从光密介质射入光疏介质且入射角大于或等于临界角，两个条件缺一不可；用于光导纤维等。",
+      "aliases": [
+        "全反射现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:d95ef676f76ce796",
+      "canonical_name": "光的折射",
+      "node_type": "concept",
+      "definition": "光的折射是光在两种介质分界面上斜射入另一种介质中传播的现象。",
+      "scope": "研究折射光线的方向遵循折射定律；与光的反射是光返回原介质不同。",
+      "aliases": [
+        "折射现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e141780db165d2e5",
+      "canonical_name": "光的偏振",
+      "node_type": "concept",
+      "definition": "光的偏振是光振动方向在垂直于传播方向的平面上呈现特定方向性的现象，是横波特有的现象，证明光是一种横波。",
+      "scope": "用于说明光是横波以及自然光与偏振光的区别；与干涉、衍射等波动现象不同但同属光的波动性表现。",
+      "aliases": [
+        "偏振现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:e2fe70ecf2de89ca",
+      "canonical_name": "光导纤维",
+      "node_type": "application",
+      "definition": "光导纤维是利用全反射原理传输光信息或图像的光学纤维，内芯折射率比外套大。",
+      "scope": "应用于纤维式内窥镜和光纤通信；工作条件是光在内芯与外套界面发生全反射。",
+      "aliases": [
+        "光纤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:f1c05346731b19a2",
+      "canonical_name": "三棱镜",
+      "node_type": "model",
+      "definition": "三棱镜是横截面为三角形的棱镜模型；光经两次折射后出射光线向棱镜底面偏折，不同色光偏折角不同。",
+      "scope": "用于光的色散和折射偏折分析；折射率越大偏折角越大，与平行玻璃砖只侧移不改变方向不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:f490deadf44b1900",
+      "canonical_name": "临界角",
+      "node_type": "concept",
+      "definition": "临界角是光从介质射向真空或空气时折射角为90°对应的入射角，用C表示，满足 sin C=1/n。",
+      "scope": "用于判断全反射是否发生；只有光从光密介质射入光疏介质时才有临界角，且介质折射率越大临界角越小。",
+      "aliases": [
+        "全反射临界角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:f6a211e1e1528bee",
+      "canonical_name": "增反膜",
+      "node_type": "application",
+      "definition": "增反膜是在光学元件表面镀特定厚度薄膜，使反射光干涉加强，从而增加反射光强度、减弱透射光。",
+      "scope": "用于利用薄膜干涉控制反射与透射光强；膜厚满足 2d=λ/2，即 d=λ/4 时反射光干涉加强。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:fca5b8e9a977320f",
+      "canonical_name": "折射率",
+      "node_type": "concept",
+      "definition": "折射率是光从真空斜射入某种介质时入射角正弦与折射角正弦之比，称该介质的绝对折射率；也等于真空中光速 c 与介质中光速 v 之比。",
+      "scope": "描述介质对光的偏折本领；同一介质对不同频率光折射率不同，与临界角 sin C=1/n 相关。",
+      "aliases": [
+        "绝对折射率",
+        "n"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:0cc7d20ddcebfe45",
+      "canonical_name": "放缩圆法",
+      "node_type": "method",
+      "definition": "放缩圆法是带电粒子速度方向一定、大小不同时，以固定入射点为定点，将轨迹圆半径放缩作圆，从而探索临界条件的方法。",
+      "scope": "适用于有界磁场中粒子入射方向确定、速度大小变化的轨迹分析；与速度大小一定、方向变化的旋转圆法不同。",
+      "aliases": [
+        "放缩圆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:1eecd0127020b14a",
+      "canonical_name": "安培力作用下导体运动判定方法",
+      "node_type": "method",
+      "definition": "该方法是判断安培力作用下导体运动方向或运动趋势的方法，包括结论法、等效法、电流元法、转换研究对象法和特殊位置法。",
+      "scope": "用于通电导体在磁场中受力运动方向或趋势的判断；与处理平衡、运动问题的受力分析方法不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:2dad563b3123d206",
+      "canonical_name": "安培力",
+      "node_type": "concept",
+      "definition": "安培力是通电导线在磁场中受到的力；当电流方向与磁场方向垂直时大小为 F=ILB，方向由左手定则判断。",
+      "scope": "描述磁场对通电导线的作用；与洛伦兹力描述磁场对运动电荷的作用相邻但对象不同。",
+      "aliases": [
+        "磁场对通电导线的作用力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:3613aa7aab4d4ffe",
+      "canonical_name": "安培力作用下力学问题处理方法",
+      "node_type": "method",
+      "definition": "该方法是处理安培力作用下导体平衡或运动问题的一般方法：将立体图转化为平面图，标出电流和磁场方向，判断安培力方向并进行受力分析。",
+      "scope": "用于安培力参与的静力平衡或运动问题；与仅判断导体运动方向的方法侧重点不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:52760f86b618fe72",
+      "canonical_name": "显像管",
+      "node_type": "application",
+      "definition": "显像管是利用偏转磁场控制电子束打在荧光屏上的器件，其偏转区水平方向和竖直方向都有偏转磁场。",
+      "scope": "用于说明磁场对运动电荷的偏转作用；通过改变水平和竖直偏转磁场控制电子束落点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:544acaaae0ac2814",
+      "canonical_name": "左手定则",
+      "node_type": "law",
+      "definition": "左手定则是判断安培力和洛伦兹力方向的方法：伸开左手，使拇指与其余四指垂直且同掌面，让磁感线穿入手心，四指指向电流方向或正电荷运动方向、负电荷运动反方向，拇指所指为相应力的方向。",
+      "scope": "用于安培力和洛伦兹力方向判断；与右手定则判断感应电流方向等不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:5b3e1b2f8f795b5c",
+      "canonical_name": "有界磁场中的对称性",
+      "node_type": "law",
+      "definition": "有界磁场中的对称性是指带电粒子进出直线边界磁场时速度关于磁场边界对称，在圆形边界磁场中沿半径方向射入必沿半径方向射出。",
+      "scope": "用于带电粒子在有界磁场中轨迹和出射方向的定性分析；与磁发散模型中轨迹半径等于磁场半径的特殊情形不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:5c838fbaec994444",
+      "canonical_name": "电偏转",
+      "node_type": "process",
+      "definition": "电偏转是带电粒子垂直射入匀强电场时，受恒定电场力作用而做类平抛运动的过程，加速度恒为 a=qE/m，属于匀变速曲线运动。",
+      "scope": "描述匀强电场对带电粒子的偏转；与磁场中洛伦兹力造成的圆周偏转机制不同。",
+      "aliases": [
+        "电场偏转"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6089be94a01c30b3",
+      "canonical_name": "洛伦兹力",
+      "node_type": "concept",
+      "definition": "洛伦兹力是运动电荷在磁场中受到的力；当速度方向与磁场方向垂直时大小为 F=qvB，方向由左手定则判断。",
+      "scope": "描述磁场对运动电荷的作用，洛伦兹力不做功；与安培力描述磁场对通电导线的作用不同。",
+      "aliases": [
+        "磁场对运动电荷的作用力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:64ea3b9bd02ce853",
+      "canonical_name": "磁发散",
+      "node_type": "model",
+      "definition": "磁发散是带电粒子从圆形有界匀强磁场边界同一点射入时，若轨迹半径与磁场区域半径相等，则粒子出射方向与入射点切线方向平行的一种模型。",
+      "scope": "适用于圆形有界磁场中轨迹半径等于磁场半径的特殊情形；用于分析同一点射入粒子的出射方向规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,429 @@
+{
+  "subject": "历史",
+  "batch": 41,
+  "request_ids": [
+    "kfch:历史:98e6f4719c5e6d56",
+    "kfch:历史:98eda82ced9b4b5c",
+    "kfch:历史:99433b66c4fc10a0",
+    "kfch:历史:9bdf0d7905c9093d",
+    "kfch:历史:a06a315b87c9d2ca",
+    "kfch:历史:a99bfed4063cc685",
+    "kfch:历史:ade0c2aebf5e3ef5",
+    "kfch:历史:b8ed33a5c938d498",
+    "kfch:历史:c60379e1bdda6522",
+    "kfch:历史:c96a59f514e1dbff",
+    "kfch:历史:cf05ec941430a689",
+    "kfch:历史:d14c8e3ce1ba7075",
+    "kfch:历史:d571095dc14a86cd",
+    "kfch:历史:d74f732cb68e3b66",
+    "kfch:历史:d7a7740b6abd6dfe",
+    "kfch:历史:d83f42565b16e67d",
+    "kfch:历史:d954bac13561892b",
+    "kfch:历史:daa9f0f100a52d26",
+    "kfch:历史:de2d40745b83656a",
+    "kfch:历史:e77d85266f174f2d",
+    "kfch:历史:eb0e24fe6d102077",
+    "kfch:历史:ebb0d514c0e7ad31",
+    "kfch:历史:ef3779b9f656a5a7",
+    "kfch:历史:f11cd733d0e53944",
+    "kfch:历史:f39ff6cf7140e102",
+    "kfch:历史:f5531e2b56a12e38",
+    "kfch:历史:fd357d1f590cccb7",
+    "kfch:历史:fecfd20192b740e1",
+    "kfch:历史:ff974ceefcd3179e",
+    "kfch:历史:173203edc15d5fee"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:98e6f4719c5e6d56",
+      "canonical_name": "《肘后备急方》",
+      "node_type": "concept",
+      "definition": "东晋葛洪所著的中医方书，记载青蒿对疟疾的治疗作用，后启发青蒿素研究。",
+      "scope": "属于中国古代医药学著作与疫病治疗知识，区别于《千金方》《伤寒杂病论》等其他医书。",
+      "aliases": [
+        "肘后备急方"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:98eda82ced9b4b5c",
+      "canonical_name": "中华优秀传统文化的特点",
+      "node_type": "concept",
+      "definition": "中华优秀传统文化在本土起源、内容构成、对外关系、民族凝聚和传承延续等方面表现出的本土性、多样性、包容性、凝聚性和连续性。",
+      "scope": "用于概括中华优秀传统文化的整体特征，不等同于某一具体文化现象或某一时期的思想流派。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:99433b66c4fc10a0",
+      "canonical_name": "药品供应体系",
+      "node_type": "concept",
+      "definition": "现代医疗卫生体系中保障药品生产、流通、价格与可及性的制度安排，西方国家药品供应得到基本保障，中国不断规范药品收费标准并加大医疗扶贫力度。",
+      "scope": "属于现代医疗卫生体系的组成部分，区别于医疗保障制度和公共卫生监管制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:9bdf0d7905c9093d",
+      "canonical_name": "威廉·哈维《心血运动论》",
+      "node_type": "concept",
+      "definition": "17世纪英国生理学家威廉·哈维所著、揭示血液循环规律的著作。",
+      "scope": "属于近代生理学与医学革命的重要成果，区别于古代中医学的脏腑经络学说。",
+      "aliases": [
+        "《心血运动论》",
+        "心血运动论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:a06a315b87c9d2ca",
+      "canonical_name": "全民卫生意识的强化",
+      "node_type": "concept",
+      "definition": "现代社会中公共卫生观念日益深化、卫生知识宣传普及、公民养成讲卫生习惯并关注精神卫生和心理健康的现象。",
+      "scope": "是医疗卫生事业发展对社会生活影响的一个方面，区别于具体卫生制度和医疗技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:a99bfed4063cc685",
+      "canonical_name": "《黄帝内经》",
+      "node_type": "concept",
+      "definition": "成书于战国至西汉间、总结先秦和秦汉医家经验的中医基础理论著作，奠定了中医理论的基础。",
+      "scope": "属于中医基础理论源头，区别于侧重临床辨证的《伤寒杂病论》。",
+      "aliases": [
+        "黄帝内经"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ade0c2aebf5e3ef5",
+      "canonical_name": "斑疹伤寒",
+      "node_type": "concept",
+      "definition": "一种传染病，20世纪早期在俄国和波兰大流行，造成数百万人死亡。",
+      "scope": "属于具体疫病史实，区别于天花、黄热病等其他传染病。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:b8ed33a5c938d498",
+      "canonical_name": "实验药理学",
+      "node_type": "concept",
+      "definition": "19世纪人们将生理学与临床结合起来、通过实验探索药物功能和作用而创立的药理学分支。",
+      "scope": "属于近代医学和药学发展成果，区别于传统本草学和一般临床经验用药。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:c60379e1bdda6522",
+      "canonical_name": "列文虎克显微镜观察",
+      "node_type": "concept",
+      "definition": "荷兰人列文虎克通过手工磨制的显微镜，对肉眼不可见的微生物进行细致观察。",
+      "scope": "属于早期显微镜观察和微生物认识成果，不等于完整的微生物学理论体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:c96a59f514e1dbff",
+      "canonical_name": "古代疫病的危害",
+      "node_type": "concept",
+      "definition": "古代疫病直接导致人口大量死亡，给国计民生带来损失，甚至影响战争胜负和王朝更替，并影响社会思想文化发展。",
+      "scope": "概括疫病的社会危害，区别于某一具体疫病的流行史实。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:cf05ec941430a689",
+      "canonical_name": "世界卫生组织",
+      "node_type": "concept",
+      "definition": "联合国下属的专门卫生机构，成立于1948年，中国是创始国之一，宗旨是使全世界人民获得尽可能高水平的健康。",
+      "scope": "是国际上最大的政府间卫生组织，只有主权国家才能参加，在流行病和地方病防治、公共卫生、疾病医疗等方面发挥作用。",
+      "aliases": [
+        "WHO",
+        "世卫组织"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:d14c8e3ce1ba7075",
+      "canonical_name": "以人为本",
+      "node_type": "concept",
+      "definition": "重视人的地位和价值的思想，周公提出敬天保民并制礼作乐，孔子提倡仁和仁者爱人，在政治伦理上表现为民本思想。",
+      "scope": "属于中华传统文化中的人本和民本思想脉络，区别于西方近代人本主义。",
+      "aliases": [
+        "人本思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d571095dc14a86cd",
+      "canonical_name": "理学",
+      "node_type": "concept",
+      "definition": "宋代儒佛道学说相互渗透、吸收佛道思想阐释儒学的新学派，朱熹强调存天理灭人欲并提倡格物致知。",
+      "scope": "属于宋明儒学的新形态，区别于先秦原始儒学和明清之际批判理学的新思想。",
+      "aliases": [
+        "宋明理学"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:d74f732cb68e3b66",
+      "canonical_name": "孙思邈《千金方》",
+      "node_type": "concept",
+      "definition": "唐代孙思邈所著临床百科全书式医书，孙思邈被后人尊称为药王。",
+      "scope": "属于中国古代临床医学重要著作，区别于《黄帝内经》的基础理论和《伤寒杂病论》的辨证施治。",
+      "aliases": [
+        "《千金方》",
+        "千金方"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d7a7740b6abd6dfe",
+      "canonical_name": "文化认同",
+      "node_type": "concept",
+      "definition": "作为民族认同、国家认同基础的价值取向，为政治统一奠定信念基础，并具有凝聚民族精神等功能。",
+      "scope": "主要指向中华文化认同及其社会功能，不等同于制度认同或单纯政治认同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:d83f42565b16e67d",
+      "canonical_name": "人们生活方式的改变",
+      "node_type": "concept",
+      "definition": "二战后公共卫生建设推广净化饮用水、科学处理垃圾粪便污水等做法，改善乡村卫生条件并促使个人卫生习惯养成；中国爱国卫生运动也推动形成文明卫生的生活方式。",
+      "scope": "是医疗卫生事业发展对社会生活影响的一个方面，区别于具体医疗制度和疾病防治技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d954bac13561892b",
+      "canonical_name": "詹纳牛痘接种法",
+      "node_type": "method",
+      "definition": "18世纪晚期英国医生詹纳发明的预防天花的方法，使天花发病率大大降低。",
+      "scope": "属于近代免疫接种技术，区别于一般药物治疗和疫病治疗。",
+      "aliases": [
+        "牛痘接种法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:daa9f0f100a52d26",
+      "canonical_name": "黄热病",
+      "node_type": "concept",
+      "definition": "一种传染病，17世纪暴发于墨西哥，在美洲、非洲与欧洲国家流行，肆虐两个世纪。",
+      "scope": "属于具体疫病史实，区别于天花、斑疹伤寒等其他传染病。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:de2d40745b83656a",
+      "canonical_name": "明清之际新思想",
+      "node_type": "concept",
+      "definition": "明清之际出现、提倡个性自由、批判理学、抨击封建专制并倡导经世致用的思想。",
+      "scope": "以黄宗羲、顾炎武、王夫之等为代表，具有早期民主启蒙特征，但未能成为主流思想或推动社会转型。",
+      "aliases": [
+        "明清之际进步思潮",
+        "明清之际早期启蒙思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e77d85266f174f2d",
+      "canonical_name": "中国公共卫生事业发展的特点及优势",
+      "node_type": "concept",
+      "definition": "中国公共卫生事业具有预防为主、城乡协调发展、健全卫生防疫网络、中西医结合和广泛发动群众参与等特点，以及党和政府重视、社会主义制度优越性、服务人民群众宗旨落实和创造性确立适合国情模式等优势。",
+      "scope": "是对中国现代公共卫生事业整体特征和制度优势的概括，区别于具体医疗保障制度和药品供应体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:eb0e24fe6d102077",
+      "canonical_name": "民本思想",
+      "node_type": "concept",
+      "definition": "以人为本在政治伦理上的体现，强调顺应民意、体察民情、反对苛政和民贵君轻。",
+      "scope": "属于中国传统政治文化的重要特征，与以人为本相关但更侧重君民关系和政治实践。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ebb0d514c0e7ad31",
+      "canonical_name": "针灸",
+      "node_type": "method",
+      "definition": "建立在经络学说基础上、通过针刺和灸法治疗疾病的中医方法，治疗效果显著且简便经济。",
+      "scope": "属于中医治疗技术，区别于中药方剂和外科手术。",
+      "aliases": [
+        "针法灸法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ef3779b9f656a5a7",
+      "canonical_name": "张仲景《伤寒杂病论》",
+      "node_type": "concept",
+      "definition": "东汉张仲景所著、提出辨证施治原则并奠定中医临床学基础的医学著作。",
+      "scope": "属于中医临床学奠基性著作，区别于基础理论著作《黄帝内经》。",
+      "aliases": [
+        "《伤寒杂病论》",
+        "伤寒杂病论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:f11cd733d0e53944",
+      "canonical_name": "中国现代医疗保障体系",
+      "node_type": "concept",
+      "definition": "中国从20世纪60年代将城镇工作人员纳入公费医疗系统，改革开放后建立城镇职工基本医疗保险、城乡居民基本医疗保险和城乡医疗救助制度，使全民病有所医的保障体系。",
+      "scope": "属于中国现代社会保障和医疗卫生制度，具有政府主导、起步晚发展快、覆盖全民等特点，区别于药品供应体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f39ff6cf7140e102",
+      "canonical_name": "崇德尚贤、天下为公",
+      "node_type": "concept",
+      "definition": "主张明德敬德、为政以德、尚贤使能，并推崇天下为公、选贤与能的思想。",
+      "scope": "属于中华传统政治伦理和社会理想，区别于侧重君民关系的民本思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f5531e2b56a12e38",
+      "canonical_name": "医疗卫生事业发展与社会生活",
+      "node_type": "concept",
+      "definition": "教材从促进人民健康状况改善、改变人们生活方式、强化全民卫生意识三个方面说明医疗卫生事业发展对社会生活影响的综述性目题。",
+      "scope": "属于单元综述或教材目题，统摄多个具体影响，不作为一个独立史实对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.8
+    },
+    {
+      "id": "kfch:历史:fd357d1f590cccb7",
+      "canonical_name": "中华文化发展历程",
+      "node_type": "process",
+      "definition": "中华文化从先秦奠基，经秦汉、魏晋隋唐、宋元、明清至近代救亡图存的发展过程。",
+      "scope": "属于宏观文化史进程，区别于某一时期的具体思想流派或文化现象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:fecfd20192b740e1",
+      "canonical_name": "天花",
+      "node_type": "concept",
+      "definition": "一种烈性传染病，古埃及、18世纪欧洲及中国清朝均有流行，多位君主感染，普通百姓感染不计其数。",
+      "scope": "属于具体疫病史实，与牛痘接种法相关但不等同于接种技术。",
+      "aliases": [
+        "痘疮"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ff974ceefcd3179e",
+      "canonical_name": "和而不同",
+      "node_type": "concept",
+      "definition": "认识和处理事情的方法与思想，主张和实生物、和为贵、君子和而不同。",
+      "scope": "体现中华文化包容与和谐精神，区别于无原则的附和或同一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:173203edc15d5fee",
+      "canonical_name": "中华文化传入周边地区",
+      "node_type": "process",
+      "definition": "中华文化通过琉球、华侨移居东南亚和郑和下西洋等途径向周边地区传播的过程。",
+      "scope": "属于中华文化对外传播史实，区别于近代西学东渐。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

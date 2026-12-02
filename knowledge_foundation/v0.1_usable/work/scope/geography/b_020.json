@@ -1,0 +1,416 @@
+{
+  "subject": "地理",
+  "batch": 20,
+  "request_ids": [
+    "kfch:地理:10f379aff299c13b",
+    "kfch:地理:12323b72086b6584",
+    "kfch:地理:15f52c71aee6f887",
+    "kfch:地理:20d9a3ac45b1039e",
+    "kfch:地理:218dc6a82a9f98ff",
+    "kfch:地理:4275d50d4b9b6f7f",
+    "kfch:地理:4369de7721d1b4e7",
+    "kfch:地理:4abccc2c17023cdb",
+    "kfch:地理:4e3dfdbc62ca7a2c",
+    "kfch:地理:63ed2de1d55b2fa1",
+    "kfch:地理:7ad4209037443424",
+    "kfch:地理:87c9425b38b37519",
+    "kfch:地理:8fce2626564e9f0a",
+    "kfch:地理:928b8c976c16019b",
+    "kfch:地理:997eb32e66bd54f5",
+    "kfch:地理:9dc1f7aaae04908b",
+    "kfch:地理:a1ddb1650547fd68",
+    "kfch:地理:a3018c1f882a4f09",
+    "kfch:地理:ac80dd5a07350711",
+    "kfch:地理:b1e961560fed8108",
+    "kfch:地理:c8213f728bb29b58",
+    "kfch:地理:cc4d307eac1c5ec1",
+    "kfch:地理:de91fd0947c4b30a",
+    "kfch:地理:e8f0feae62ab172b",
+    "kfch:地理:ebc627d3df0342cb",
+    "kfch:地理:1f4ba04cd8c2cbe4",
+    "kfch:地理:218a7029cebd5aa7",
+    "kfch:地理:3cf3bdb252d72dea",
+    "kfch:地理:494934e5e9760d3b",
+    "kfch:地理:4ccf38362f9a0258"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:10f379aff299c13b",
+      "canonical_name": "酸雨污染物跨国转移",
+      "node_type": "concept",
+      "definition": "酸性气体在大气环流作用下从一国向另一国输送，并在适宜条件下形成酸雨降落，使污染范围跨越国界的现象。",
+      "scope": "研究对象为致酸气体及其跨国界沉降过程，关注大气传输路径与受影响国家或地区间的环境争端；不等同于一般污染物跨国转移的全部方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:12323b72086b6584",
+      "canonical_name": "环境安全风险",
+      "node_type": "concept",
+      "definition": "环境安全问题发生及其造成损害的可能性与程度，由环境问题严重程度和受体敏感程度、抵抗能力共同决定。",
+      "scope": "用于评估特定环境问题是否可能突破环境安全临界值；区别于已发生的环境安全问题或突发环境事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:15f52c71aee6f887",
+      "canonical_name": "生态沟渠",
+      "node_type": "concept",
+      "definition": "利用植物吸收、底泥吸附等生态过程拦截和处理水体中氮素等污染物的沟渠设施。",
+      "scope": "适用于农田排水和养殖废水等面源污染治理，常布设在排水沟下游集中处理；不等同于一般灌溉渠道。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:20d9a3ac45b1039e",
+      "canonical_name": "自然保护区功能区",
+      "node_type": "concept",
+      "definition": "自然保护区内部按保护要求划分的核心区、缓冲区和实验区等功能分区。",
+      "scope": "用于指导自然保护区差别化管理，核心区严格保护、缓冲区过渡、实验区可有限利用；区别于自然保护区整体。",
+      "aliases": [
+        "自然保护区功能分区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:218dc6a82a9f98ff",
+      "canonical_name": "生态退化",
+      "node_type": "process",
+      "definition": "生态系统结构受损、功能下降的过程，表现为森林破坏、土壤侵蚀、土地荒漠化、物种灭绝等。",
+      "scope": "属于累积性环境安全问题，关注长期渐进和区域差异；区别于突发性环境污染事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:4275d50d4b9b6f7f",
+      "canonical_name": "温室效应",
+      "node_type": "process",
+      "definition": "大气中水汽、二氧化碳、甲烷等温室气体吸收地面长波辐射，减少地球向外散失热量，对地表起保温作用的过程。",
+      "scope": "研究对象为温室气体对地气系统辐射平衡的影响；自然温室效应是地球生命存在的条件，人类增强温室效应则与全球变暖相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:4369de7721d1b4e7",
+      "canonical_name": "减缓措施",
+      "node_type": "concept",
+      "definition": "通过减少人为温室气体排放和增加温室气体吸收，控制大气温室气体含量、减缓全球变暖速度的应对措施。",
+      "scope": "主要针对气候变化的原因端，包括减排与增汇；区别于针对已发生或预期影响而提高适应能力的适应措施。",
+      "aliases": [
+        "减缓气候变化措施"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:4abccc2c17023cdb",
+      "canonical_name": "自然保护区",
+      "node_type": "concept",
+      "definition": "依法划出一定面积，对具有代表性的自然生态系统、珍稀濒危野生动植物天然集中分布区和有特殊意义的自然遗迹等保护对象予以特殊保护和管理的区域。",
+      "scope": "以保护自然本底和生物多样性为主要目的，内部可划分核心区、缓冲区和实验区；区别于以国家代表性自然生态系统为主要保护目的的国家公园。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:4e3dfdbc62ca7a2c",
+      "canonical_name": "巴塞尔公约",
+      "node_type": "concept",
+      "definition": "控制危险废物越境转移及其处置的国际公约，遵循共同但有区别的责任原则。",
+      "scope": "适用于危险废物跨国转移的国际治理，为缔约国合作提供制度保障；不涵盖所有污染物的越境传输。",
+      "aliases": [
+        "《巴塞尔公约》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:63ed2de1d55b2fa1",
+      "canonical_name": "碳循环",
+      "node_type": "process",
+      "definition": "碳元素在大气圈、水圈、生物圈和岩石圈之间迁移、转化所构成的循环过程。",
+      "scope": "自然碳循环维持大气中二氧化碳等温室气体含量相对稳定，是理解碳源、碳汇和全球气候变化的基础；不等同于人为碳排放过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7ad4209037443424",
+      "canonical_name": "环境安全问题",
+      "node_type": "concept",
+      "definition": "环境问题的严重程度超过一定临界值，导致自然环境不能满足人类某种需求或造成不可接受损害的状态。",
+      "scope": "判定取决于不同人类活动对环境服务的需求和相应的环境安全临界值；区别于一般环境问题及环境安全风险。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:87c9425b38b37519",
+      "canonical_name": "环境安全合作",
+      "node_type": "concept",
+      "definition": "各国严格遵守国际环境公约和双边协定，不以邻为壑、不故意将污染物转移到其他国家，并就跨境环境事件联合应对的合作机制。",
+      "scope": "主要适用于跨国污染和跨境环境事件治理；区别于国内环境管理措施和一般国际环保倡议。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:8fce2626564e9f0a",
+      "canonical_name": "污染物跨国转移",
+      "node_type": "process",
+      "definition": "污染物通过自然过程或人为方式从一国转移到其他国家的现象，方式包括污染物跨国传输、废弃物跨国转移和含有毒有害物质的产品贸易。",
+      "scope": "研究对象为污染物的跨境流动路径与方式；酸雨污染物跨国转移是其具体类型之一，不能与之等同。",
+      "aliases": [
+        "污染物跨境转移"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:928b8c976c16019b",
+      "canonical_name": "突发性环境安全问题",
+      "node_type": "concept",
+      "definition": "由超高浓度污染物排放、危险化学品泄漏、核泄漏等突然发生的严重环境污染事件导致的环境安全问题。",
+      "scope": "特点是短时间造成重大危害并需应急响应；区别于长期累积形成的生态退化等累积性环境安全问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:997eb32e66bd54f5",
+      "canonical_name": "全球气候变化",
+      "node_type": "concept",
+      "definition": "20世纪以来全球气温总体上升、以变暖为突出特征的气候变化现象，20世纪50年代以来增温尤其明显。",
+      "scope": "关注全球尺度的气候系统长期变化；不等同于一般天气变化或局地气候波动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:9dc1f7aaae04908b",
+      "canonical_name": "环境安全",
+      "node_type": "concept",
+      "definition": "又称生态安全，指自然环境受到的破坏与威胁处于环境或社会经济可承受范围之内，自然环境保护良好或其服务能力可满足可持续发展需要。",
+      "scope": "评价尺度包括区域和全球，关注环境问题是否威胁人类生存与发展；区别于环境安全问题这一具体越界状态。",
+      "aliases": [
+        "生态安全"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:a1ddb1650547fd68",
+      "canonical_name": "突发环境事件",
+      "node_type": "concept",
+      "definition": "由自然或人为因素导致、突然爆发并造成严重影响的重大环境污染事件。",
+      "scope": "具有随机性、瞬时性、成因与形式多样性、危害广泛性和严重性，是引发突发性环境安全问题的事件类型；不等同于环境安全问题本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:a3018c1f882a4f09",
+      "canonical_name": "碳零排放节能大楼",
+      "node_type": "concept",
+      "definition": "我国首座碳零排放节能建筑，利用地源热泵、光伏发电、雨水循环利用等可再生能源和资源循环措施实现碳零排放。",
+      "scope": "属于建筑节能与低碳技术案例，说明可再生能源在建筑供冷供热中的应用；不代表普遍建筑排放标准。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:ac80dd5a07350711",
+      "canonical_name": "黑天鹅事件",
+      "node_type": "concept",
+      "definition": "不可预测且可能产生重大影响的小概率事件，具有稀有性、不可预测性和冲击性。",
+      "scope": "用于分析突发环境事件等难以预见但影响巨大的风险；区别于可预测的常规风险事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:b1e961560fed8108",
+      "canonical_name": "国家公园",
+      "node_type": "concept",
+      "definition": "由国家批准设立并主导管理，以保护具有国家代表性的自然生态系统为主要目的，实现自然资源科学保护和合理利用的特定陆域或海域。",
+      "scope": "属于自然保护地体系，强调国家代表性和全民公益性；区别于一般自然保护区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:c8213f728bb29b58",
+      "canonical_name": "生态修复",
+      "node_type": "method",
+      "definition": "利用自然环境自身恢复能力或辅以人工措施，使受损生态系统逐步恢复或趋向良性循环的过程和方法。",
+      "scope": "包括自然恢复和人工修复，适用于受损但未完全崩溃的生态系统；区别于单纯停止干扰的生态保护。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:cc4d307eac1c5ec1",
+      "canonical_name": "跨国污染问题应对",
+      "node_type": "method",
+      "definition": "从污染物源头防范、事中风险控制和事后治理等环节采取措施，并通过环境安全合作等方式应对跨国污染问题的方法。",
+      "scope": "适用于跨境污染物传输、废弃物越境转移和含毒有害产品贸易等情形；侧重治理环节与风险管控，不等同于环境安全合作制度本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:de91fd0947c4b30a",
+      "canonical_name": "应对全球气候变化的国际合作",
+      "node_type": "method",
+      "definition": "各国基于公平原则和共同但有区别的责任原则采取减排行动，发达国家率先减排并向发展中国家提供资金、技术转让和能力建设支持的国际合作机制。",
+      "scope": "适用于全球气候变化治理和《联合国气候变化框架公约》等国际进程；区别于国家内部的气候政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:e8f0feae62ab172b",
+      "canonical_name": "碳汇",
+      "node_type": "concept",
+      "definition": "从大气中吸收并储存二氧化碳等温室气体的自然或人工过程与设施，如森林、土壤、海洋和地质封存等。",
+      "scope": "用于增加温室气体吸收、服务碳中和目标；与碳源相对，不等同于减少排放的减排措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:ebc627d3df0342cb",
+      "canonical_name": "适应措施",
+      "node_type": "concept",
+      "definition": "为提高人类和自然系统对气候变化影响的适应能力、趋利避害而采取的措施，如预防措施、水利工程、灾害保险和调整作物品种等。",
+      "scope": "针对气候变化影响和风险端；区别于减少温室气体排放、增加碳汇的减缓措施。",
+      "aliases": [
+        "适应气候变化措施"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:1f4ba04cd8c2cbe4",
+      "canonical_name": "战略资源储备",
+      "node_type": "method",
+      "definition": "以保障国家安全为宗旨，根据本国战略资源特点并综合分析因素，明确储备资源种类及规模的政策和行动。",
+      "scope": "适用于石油、矿产等关系国家安全的战略资源保障；区别于一般商业库存和企业储备。",
+      "aliases": [
+        "战略资源储备政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:218a7029cebd5aa7",
+      "canonical_name": "人与自然和谐共生的资源与环境安全观",
+      "node_type": "concept",
+      "definition": "生态文明的具体体现，强调在地球资源环境允许边界内利用自然，寻求自然环境服务可持续利用和服务效益最大化的平衡。",
+      "scope": "用于指导资源环境安全战略，避免资源短缺和环境问题威胁国家安全、区域稳定和国际安全；属于观念层面，不等同于具体治理措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:3cf3bdb252d72dea",
+      "canonical_name": "公众参与行为准则",
+      "node_type": "method",
+      "definition": "面向公众的绿色行为规范，包括实行家庭绿色消费、参与创建绿色学校活动和协助创建绿色社区等。",
+      "scope": "适用于日常生活和社区层面的资源环境行动；区别于政府推动公众参与的制度安排。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:494934e5e9760d3b",
+      "canonical_name": "推动公众参与",
+      "node_type": "method",
+      "definition": "通过法律义务、环境意识培养和社会监督等方式，促进公众参与资源环境事务治理的方法。",
+      "scope": "侧重政府和社会的组织动员与制度保障；区别于公众自身的行为准则和绿色生活方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:4ccf38362f9a0258",
+      "canonical_name": "生活方式绿色化",
+      "node_type": "method",
+      "definition": "加快形成勤俭节约、绿色低碳、文明健康的生活方式和消费模式。",
+      "scope": "面向个人和家庭消费行为，属于公众参与资源环境保护的实践路径；不等同于生产方式绿色化。",
+      "aliases": [
+        "绿色生活方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

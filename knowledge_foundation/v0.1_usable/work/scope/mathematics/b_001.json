@@ -1,0 +1,462 @@
+{
+  "subject": "数学",
+  "batch": 1,
+  "request_ids": [
+    "kfch2:数学:bd86336231bdc0ae",
+    "kfch2:数学:c16a5f42e8ea50c7",
+    "kfch2:数学:c194c764ea637fb3",
+    "kfch2:数学:c5726558c9a912fb",
+    "kfch2:数学:c71705051b82661a",
+    "kfch2:数学:cc14d456b7c2b646",
+    "kfch2:数学:cf24bb68a0e79107",
+    "kfch2:数学:d51c91b39594091f",
+    "kfch2:数学:d5abde44bbfd3475",
+    "kfch2:数学:e4172d5de52b4aa2",
+    "kfch2:数学:e64d7f4ee10c4d8c",
+    "kfch2:数学:e6f76d450ae77e93",
+    "kfch2:数学:e9aa9973e2a639ba",
+    "kfch2:数学:eeee350357d1490d",
+    "kfch2:数学:ef06202c3d87346d",
+    "kfch2:数学:efd1de57f1119213",
+    "kfch2:数学:efe4000fcece2630",
+    "kfch2:数学:f6b79cd1914e48f7",
+    "kfch2:数学:0e7b6144d3f00820",
+    "kfch2:数学:12a9a00cc1b5d025",
+    "kfch2:数学:143fbadde100e251",
+    "kfch2:数学:21d7aae46f2184d5",
+    "kfch2:数学:253232109ef516ab",
+    "kfch2:数学:28d9c7f5e9d6fa1b",
+    "kfch2:数学:2d00a7d29100b6f3",
+    "kfch2:数学:3521ac5e81e72479",
+    "kfch2:数学:353720b892483170",
+    "kfch2:数学:383c4a4517f88797",
+    "kfch2:数学:397996a0196ad1b5",
+    "kfch2:数学:48ad96da208bc24e"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:bd86336231bdc0ae",
+      "canonical_name": "利用不等式性质证明不等式",
+      "node_type": "method",
+      "definition": "依据不等式的基本性质，对已知不等式或待证不等式作等价变形，从而推出结论的证明方法。",
+      "scope": "适用于已知不等式结构可经加减乘除、取倒数等性质变形得到待证式的证明，变形需保持等价并检查性质适用条件。",
+      "aliases": [
+        "不等式性质法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c16a5f42e8ea50c7",
+      "canonical_name": "倒数法则",
+      "node_type": "theorem",
+      "definition": "若a>b且ab>0，则1/a<1/b；即同号两数同向不等式取倒数后不等号方向改变。",
+      "scope": "仅当两数同号即ab>0时适用；正数范围可写作a>b>0，负数范围可写作0>a>b。",
+      "aliases": [
+        "取倒数法则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:c194c764ea637fb3",
+      "canonical_name": "分式不等式的解法",
+      "node_type": "method",
+      "definition": "将分式不等式移项、通分后化为整式不等式或不等式组求解，并排除使分母为0的值。",
+      "scope": "适用于分母含未知数的不等式；含≥或≤时解集须剔除分母零点，转化为整式时注意等价性。",
+      "aliases": [
+        "分式不等式解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c5726558c9a912fb",
+      "canonical_name": "用不等式组表示不等关系",
+      "node_type": "method",
+      "definition": "把实际问题中的多个不等关系分别设为不等式，再联立成不等式组表示这些条件。",
+      "scope": "用于含多个限制条件的实际问题建模；需明确变量及取值单位，并选择正确不等号。",
+      "aliases": [
+        "不等式组建模"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:c71705051b82661a",
+      "canonical_name": "利用基本不等式证明不等式",
+      "node_type": "method",
+      "definition": "通过拆项、配凑、变形或结合附加条件构造基本不等式的适用形式，从而证明待证不等式。",
+      "scope": "适用于正数条件下和、积、平方和或倒数和等结构的不等式证明；需检查等号成立条件及变量正负。",
+      "aliases": [
+        "基本不等式证明法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:cc14d456b7c2b646",
+      "canonical_name": "利用基本不等式比较大小",
+      "node_type": "method",
+      "definition": "借助基本不等式及其变形对和式与积式进行放缩，从而比较两个代数式的大小。",
+      "scope": "用于满足正数条件的和积转化与大小比较；不等号方向依赖基本不等式及变形条件。",
+      "aliases": [
+        "基本不等式比较法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:cf24bb68a0e79107",
+      "canonical_name": "不等式符号的含义",
+      "node_type": "concept",
+      "definition": "说明≠、>、≥、<、≤等符号所表示的大小关系，其中≥表示大于或等于，≤表示小于或等于。",
+      "scope": "用于把文字语言中的超过、至少、不超过等表述准确翻译为不等式；注意≥与≤含等号而>与<不含。",
+      "aliases": [
+        "不等号含义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:d51c91b39594091f",
+      "canonical_name": "常见不等式变形",
+      "node_type": "formula",
+      "definition": "由糖水不等式等结论提炼出的一组分式大小比较变形，如正实数条件下a>b时(b+m)/(a+m)>b/a。",
+      "scope": "适用于正实数且m>0等特定前提下的分式大小比较；使用前须核对a、b、m的符号与大小关系。",
+      "aliases": [
+        "分式不等式变形"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:d5abde44bbfd3475",
+      "canonical_name": "不等式的实际应用",
+      "node_type": "application",
+      "definition": "从实际问题中提取不等关系并建立不等式模型，进而求解和解释结果的过程。",
+      "scope": "用于最优化、范围限制等实际情境；需注意变量取值范围和结果的实际意义。",
+      "aliases": [
+        "不等式应用题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:e4172d5de52b4aa2",
+      "canonical_name": "一元二次不等式恒成立或能成立问题",
+      "node_type": "method",
+      "definition": "研究一元二次不等式在给定范围内恒成立或能成立的条件，常转化为函数最值或参数范围问题。",
+      "scope": "适用于含参数的一元二次不等式；恒成立常化为最值条件，能成立常化为相反的最值条件，需区分变量与参数。",
+      "aliases": [
+        "一元二次不等式恒成立问题",
+        "一元二次不等式能成立问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:e64d7f4ee10c4d8c",
+      "canonical_name": "二次函数与一元二次方程、不等式的对应关系",
+      "node_type": "principle",
+      "definition": "用二次函数图象、一元二次方程根的情况和一元二次不等式解集之间的联系描述三个二次对象的关系。",
+      "scope": "以a>0为主讨论ax²+bx+c>0或<0的解集，按判别式Δ>0、Δ=0、Δ<0分类；a<0需先化正或相应调整。",
+      "aliases": [
+        "三个二次关系",
+        "二次函数方程不等式关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:e6f76d450ae77e93",
+      "canonical_name": "糖水不等式",
+      "node_type": "formula",
+      "definition": "若b>a>0且m>0，则a/b<(a+m)/(b+m)，表示正分式分子分母同加正数后分式增大。",
+      "scope": "适用于正数且m>0的分式比较；可解释为糖水加糖变甜，反向或符号不明时不能直接套用。",
+      "aliases": [
+        "加糖不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:e9aa9973e2a639ba",
+      "canonical_name": "基本不等式链",
+      "node_type": "formula",
+      "definition": "对a>0,b>0，有2/(1/a+1/b)≤√ab≤(a+b)/2≤√((a²+b²)/2)，当且仅当a=b时各等号成立。",
+      "scope": "研究两个正数的调和平均、几何平均、算术平均和平方平均之间的大小关系；四个量相等当且仅当a=b。",
+      "aliases": [
+        "均值不等式链",
+        "四个平均数不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:eeee350357d1490d",
+      "canonical_name": "n元基本不等式",
+      "node_type": "theorem",
+      "definition": "对n个正实数，其算术平均数不小于几何平均数，当且仅当各数相等时等号成立。",
+      "scope": "适用于n个正实数的均值比较与最值问题；等号条件要求所有数相等。",
+      "aliases": [
+        "n元均值不等式",
+        "n元算术几何平均不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:ef06202c3d87346d",
+      "canonical_name": "一元高次不等式的解法",
+      "node_type": "method",
+      "definition": "将一元高次不等式因式分解后转化为低次不等式组，或用穿根引线法直接确定解集。",
+      "scope": "适用于可分解且能求出实根的高次不等式；穿根时需按根的重数处理，偶次根穿而不过、奇次根穿过。",
+      "aliases": [
+        "高次不等式解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:efd1de57f1119213",
+      "canonical_name": "利用不等式性质求代数式取值范围",
+      "node_type": "method",
+      "definition": "通过待定系数法建立待求代数式与已知范围代数式的线性组合关系，再依不等式性质求其取值范围。",
+      "scope": "适用于已知若干代数式范围求另一代数式范围的问题；不能先分别求出各变量范围再组合，以免范围扩大。",
+      "aliases": [
+        "待定系数法求取值范围"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:efe4000fcece2630",
+      "canonical_name": "解含参数的一元二次不等式",
+      "node_type": "method",
+      "definition": "对含参数的一元二次不等式，按二次项系数、判别式和两根大小分类讨论后写出解集。",
+      "scope": "适用于二次项系数或常数项含参数的不等式；需讨论二次项系数为0、正、负及Δ与0的关系和根的大小。",
+      "aliases": [
+        "含参一元二次不等式解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:f6b79cd1914e48f7",
+      "canonical_name": "可转化为一元二次不等式或不等式组的不等式解法",
+      "node_type": "method",
+      "definition": "通过换元或整体代换，把关于x²、√x、|x|等表达式的不等式化为一元二次不等式或不等式组求解。",
+      "scope": "适用于可整体化为二次形式的不等式；解出整体范围后需结合非负性、绝对值等条件回求原变量范围。",
+      "aliases": [
+        "换元转化法解不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:0e7b6144d3f00820",
+      "canonical_name": "函数图象变换",
+      "node_type": "concept",
+      "definition": "对函数图象进行平移、对称、翻折等操作，得到新函数图象的变换方式。",
+      "scope": "研究函数图象的位置和形状变化与解析式变化之间的对应；不同变换的先后顺序可能影响结果。",
+      "aliases": [
+        "图象变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:12a9a00cc1b5d025",
+      "canonical_name": "判断函数奇偶性的方法",
+      "node_type": "method",
+      "definition": "依据奇偶性定义、图象对称性或函数性质判断函数是奇函数、偶函数还是非奇非偶的方法。",
+      "scope": "定义域必须关于原点对称；分段函数需逐段检验并注意f(0)等特殊值。",
+      "aliases": [
+        "函数奇偶性判定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:143fbadde100e251",
+      "canonical_name": "函数的值域",
+      "node_type": "concept",
+      "definition": "函数在定义域内所有自变量对应的函数值组成的集合。",
+      "scope": "值域由定义域和对应关系共同决定，是函数三要素之一；与函数最值相关但不等于最值。",
+      "aliases": [
+        "值域"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:21d7aae46f2184d5",
+      "canonical_name": "换元法",
+      "node_type": "method",
+      "definition": "令g(x)=t，解出x并代入f(g(x))得到f(t)，再用x替换t求得f(x)的解析式。",
+      "scope": "适用于已知复合函数f(g(x))求f(x)的解析式；换元后需确定t的取值范围并保持定义域一致。",
+      "aliases": [
+        "换元求解析式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:253232109ef516ab",
+      "canonical_name": "对应关系",
+      "node_type": "concept",
+      "definition": "函数中把每个自变量x按确定规则对应到唯一函数值y的规则f。",
+      "scope": "对应关系是函数三要素的核心；同一对应关系可作用于不同定义域，但需保证函数有意义。",
+      "aliases": [
+        "对应法则",
+        "函数对应关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:28d9c7f5e9d6fa1b",
+      "canonical_name": "函数的单调性",
+      "node_type": "concept",
+      "definition": "若函数在区间I上单调递增或单调递减，则称函数在该区间具有单调性。",
+      "scope": "单调性必须相对于区间而言；讨论时需指明区间，并区分增函数与减函数。",
+      "aliases": [
+        "单调性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:2d00a7d29100b6f3",
+      "canonical_name": "函数的定义域",
+      "node_type": "concept",
+      "definition": "使函数有意义的自变量x组成的集合。",
+      "scope": "定义域是函数三要素之一；求定义域需考虑分母不为0、偶次根号下非负、对数真数为正等限制。",
+      "aliases": [
+        "定义域"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:3521ac5e81e72479",
+      "canonical_name": "区间",
+      "node_type": "concept",
+      "definition": "用[a,b]、(a,b)、[a,b)、(a,b]等形式表示满足相应不等式的实数集合。",
+      "scope": "区间用于表示连续实数范围，设a<b；含端点用方括号，不含端点用圆括号，无穷端点只能用圆括号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:353720b892483170",
+      "canonical_name": "复合函数单调性",
+      "node_type": "law",
+      "definition": "复合函数y=f(g(x))的单调性由内层函数与外层函数单调性共同决定，简记为同增异减。",
+      "scope": "讨论时需保证复合函数在相应区间有意义；内外层单调性相同则复合为增，相反则复合为减。",
+      "aliases": [
+        "同增异减"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:383c4a4517f88797",
+      "canonical_name": "五个常见幂函数",
+      "node_type": "concept",
+      "definition": "当α=1,2,3,1/2,-1时对应的五个幂函数y=x、y=x²、y=x³、y=x^(1/2)、y=x^(-1)，其图象都过点(1,1)。",
+      "scope": "用于认识幂函数随指数变化的图象与性质；各函数定义域不同，如y=x^(-1)不含x=0。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:397996a0196ad1b5",
+      "canonical_name": "减函数",
+      "node_type": "concept",
+      "definition": "若函数在定义域上单调递减，则称为减函数；若在区间I上单调递减，则称在区间I上单调递减。",
+      "scope": "减函数通常指整个定义域上的单调递减，局部区间上的递减需指明区间；与增函数相对。",
+      "aliases": [
+        "单调递减函数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:48ad96da208bc24e",
+      "canonical_name": "求函数最值或值域的常用方法",
+      "node_type": "method",
+      "definition": "求函数最大值、最小值或值域时常用的一类方法，包括单调性法、配方法、图象法、基本不等式法、换元法、分离常数法和判别式法。",
+      "scope": "适用于不同类型函数的极值与值域问题；选择方法需依据函数结构和定义域，并检验最值能否取到。",
+      "aliases": [
+        "函数最值求法",
+        "函数值域求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

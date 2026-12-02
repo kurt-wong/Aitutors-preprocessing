@@ -1,0 +1,450 @@
+{
+  "subject": "物理",
+  "batch": 9,
+  "request_ids": [
+    "kfch2:物理:88987c586a1f87a9",
+    "kfch2:物理:88ff2a7cc2f3ca15",
+    "kfch2:物理:8f3033b55c3c0ab3",
+    "kfch2:物理:9c49f6c730596341",
+    "kfch2:物理:a0a50788860cff7c",
+    "kfch2:物理:aad8d2303bbf4ddf",
+    "kfch2:物理:b2ac3047af37f824",
+    "kfch2:物理:b7af4e92e9e39620",
+    "kfch2:物理:b807bd9b61c5eb70",
+    "kfch2:物理:b8fd47580a592b04",
+    "kfch2:物理:be31b5b4136da008",
+    "kfch2:物理:ca430680cb5414d3",
+    "kfch2:物理:cd8c642bc8a94b08",
+    "kfch2:物理:ce49c6060fce1df2",
+    "kfch2:物理:d3d428dfaedb200a",
+    "kfch2:物理:d6e7b763eba84f32",
+    "kfch2:物理:daa183994f48cc21",
+    "kfch2:物理:dbf786c0eebd953d",
+    "kfch2:物理:e44b774630bbb355",
+    "kfch2:物理:e47588732d53e925",
+    "kfch2:物理:ec9e902a233c4dfb",
+    "kfch2:物理:ffa8eca98ed0e58f",
+    "kfch2:物理:1632aa454532bd51",
+    "kfch2:物理:1e11926682854542",
+    "kfch2:物理:2cd269a4f02344c5",
+    "kfch2:物理:2e288153155145b0",
+    "kfch2:物理:4a9fde1a1f4b153a",
+    "kfch2:物理:55e436a05c7bec8d",
+    "kfch2:物理:5e8033e33cfdd325",
+    "kfch2:物理:658276c7324b161c"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:88987c586a1f87a9",
+      "canonical_name": "重力做功与重力势能变化关系",
+      "node_type": "formula",
+      "definition": "重力做的功等于初态重力势能减末态重力势能，也等于重力势能变化量的负值，即 W_G=Ep初-Ep末=-ΔEp。",
+      "scope": "适用于重力做功与重力势能变化关系的计算，重力势能变化需相对同一零势能面确定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:88ff2a7cc2f3ca15",
+      "canonical_name": "微元法求变力做功",
+      "node_type": "method",
+      "definition": "把变力做功的过程分成许多微小位移段，使每段内力近似为恒力，求各段功后代数和得到总功。",
+      "scope": "适用于力随位移连续变化且可分割为微小段的情形，分割越细结果越精确。",
+      "aliases": [
+        "微元法求功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:8f3033b55c3c0ab3",
+      "canonical_name": "非质点类物体机械能守恒",
+      "node_type": "method",
+      "definition": "链条、绳索等非质点类物体在只有重力做功时，整体机械能守恒，可用重心位置变化表示重力势能变化。",
+      "scope": "适用于物体各部分相对位置变化但仍可整体分析的系统，需忽略其他力做功。",
+      "aliases": [
+        "非质点物体机械能守恒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:9c49f6c730596341",
+      "canonical_name": "验证机械能守恒定律实验",
+      "node_type": "experiment",
+      "definition": "用打点计时器记录自由下落重物的运动，测纸带上各点速度与下落高度，比较重力势能减少量mgh与动能增加量。",
+      "scope": "适用于自由落体或类似只有重力做功的实验验证，需选择密度较大的重物并尽量减小阻力影响。",
+      "aliases": [
+        "验证机械能守恒实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:a0a50788860cff7c",
+      "canonical_name": "弹性势能",
+      "node_type": "concept",
+      "definition": "弹性势能是物体因发生弹性形变而储存的能量，弹簧的弹性势能与形变量和劲度系数有关。",
+      "scope": "弹性势能属于发生弹性形变的物体系统，通常取弹簧原长为零势能点，其变化由弹力做功量度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:aad8d2303bbf4ddf",
+      "canonical_name": "平均值法求变力做功",
+      "node_type": "method",
+      "definition": "当力方向不变、大小随位移均匀变化时，用平均力 F平均=(F1+F2)/2 代替变力，按恒力功公式求功。",
+      "scope": "仅适用于力方向不变且大小随位移线性变化的情形，不适用于力随时间均匀变化求功。",
+      "aliases": [
+        "平均力法求变力做功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:b2ac3047af37f824",
+      "canonical_name": "跳绳的平均功率估算",
+      "node_type": "application",
+      "definition": "通过跳绳周期、腾空时间和起跳速度估算每次克服重力做功，再除以周期求平均功率。",
+      "scope": "属于估算模型，忽略空气阻力等影响，适用于跳绳类周期性跳跃的平均功率数量级估算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:b7af4e92e9e39620",
+      "canonical_name": "机车恒定加速度启动",
+      "node_type": "model",
+      "definition": "机车以恒定加速度启动时先做匀加速运动，功率随速度增大；达到额定功率后牵引力减小、加速度减小，最终匀速。",
+      "scope": "适用于机车质量恒定、阻力恒定且额定功率给定的启动过程分析。",
+      "aliases": [
+        "匀加速启动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:b807bd9b61c5eb70",
+      "canonical_name": "机车启动问题物理量求法",
+      "node_type": "method",
+      "definition": "抓住牵引力与阻力的关系 F-f=ma 和功率关系 P=Fv，求机车启动中的最大速度、匀加速时间及瞬时加速度等。",
+      "scope": "适用于机车启动类动态过程，使用时需区分恒定功率启动与恒定加速度启动两种方式。",
+      "aliases": [
+        "机车启动问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:b8fd47580a592b04",
+      "canonical_name": "瞬时功率",
+      "node_type": "concept",
+      "definition": "瞬时功率是某一时刻或某一位置做功的快慢，等于力、瞬时速度及二者夹角余弦的乘积。",
+      "scope": "用于描述瞬时做功快慢；在 P=Fv cosα 中取瞬时速度时得到瞬时功率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:be31b5b4136da008",
+      "canonical_name": "额定功率",
+      "node_type": "concept",
+      "definition": "额定功率是动力机械长时间正常工作时允许输出的最大功率，或用电器在额定电压下消耗的功率。",
+      "scope": "对机车指额定输出功率，对用电器指额定电压下的功率；额定功率与实际功率不同。",
+      "aliases": [
+        "额定输出功率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:ca430680cb5414d3",
+      "canonical_name": "滑动摩擦力做功",
+      "node_type": "property",
+      "definition": "滑动摩擦力对单个物体可做正功、负功或不做功；一对滑动摩擦力所做功的代数和总为负。",
+      "scope": "讨论时需明确研究对象是单个物体还是一对相互作用物体，系统内一对摩擦力做功与内能变化相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:cd8c642bc8a94b08",
+      "canonical_name": "变力做功",
+      "node_type": "method",
+      "definition": "变力做功不能直接用 W=Flcosα，需要根据力变化规律用平均值法、微元法、图像法、等效法或动能定理等求解。",
+      "scope": "适用于力的大小或方向随位移变化的做功计算；恒力功公式只适用于恒力。",
+      "aliases": [
+        "变力功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:ce49c6060fce1df2",
+      "canonical_name": "功率公式",
+      "node_type": "formula",
+      "definition": "功率定义式为 P=W/t；计算式为 P=Fv cosα，表示力、速度及二者夹角余弦的乘积。",
+      "scope": "P=W/t 求平均功率；P=Fv cosα 中取平均速度得平均功率，取瞬时速度得瞬时功率。",
+      "aliases": [
+        "功率的计算式",
+        "P=Fv cosα"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:d3d428dfaedb200a",
+      "canonical_name": "验证机械能守恒定律的其他方案",
+      "node_type": "experiment",
+      "definition": "除打点计时器自由落体方案外，可用气垫导轨重物牵引滑块、摆球通过光电门、小球沿光滑斜面频闪照片等方案验证机械能守恒。",
+      "scope": "适用于实验方案拓展，核心仍是测量动能变化与势能变化并比较。",
+      "aliases": [
+        "验证机械能守恒的其他方案"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:d6e7b763eba84f32",
+      "canonical_name": "机车恒定功率启动",
+      "node_type": "model",
+      "definition": "机车以恒定功率启动时，由 F=P额/v，速度增大使牵引力减小、加速度减小，最终 F=f 时速度最大并匀速。",
+      "scope": "适用于额定功率恒定、阻力恒定的机车启动过程，与恒定加速度启动的动态过程不同。",
+      "aliases": [
+        "恒定功率启动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:daa183994f48cc21",
+      "canonical_name": "重力势能公式",
+      "node_type": "formula",
+      "definition": "重力势能等于物体质量、重力加速度和相对零势能面高度三者的乘积，即 Ep=mgh。",
+      "scope": "适用于地面附近重力加速度近似恒定的情形，h 需相对选定零势能面取值。",
+      "aliases": [
+        "Ep=mgh"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:dbf786c0eebd953d",
+      "canonical_name": "多个物体的机械能守恒",
+      "node_type": "method",
+      "definition": "由多个物体组成的系统若只有动能和势能相互转化，则系统机械能守恒，解题需找连接物及速度、位移关系。",
+      "scope": "适用于系统内只有重力或弹力做功、没有摩擦等耗散力做功的多物体系统。",
+      "aliases": [
+        "多物体系统机械能守恒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:e44b774630bbb355",
+      "canonical_name": "平均功率",
+      "node_type": "concept",
+      "definition": "平均功率是一段时间内做功的平均快慢，等于总功除以时间，也可用平均速度表示。",
+      "scope": "对应一段时间或一段位移；与瞬时功率不同，不描述某一时刻的做功快慢。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e47588732d53e925",
+      "canonical_name": "重力势能",
+      "node_type": "concept",
+      "definition": "重力势能是物体由于被举高而具有的能量，表达式为 Ep=mgh，是物体与地球共有的、具有相对性的标量。",
+      "scope": "重力势能大小与零势能面选取有关，正负表示相对零势能面的高低，属于物体与地球组成的系统。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:ec9e902a233c4dfb",
+      "canonical_name": "功的公式",
+      "node_type": "formula",
+      "definition": "恒力做功等于力的大小、位移大小和力与位移夹角余弦的乘积，即 W=Flcosα。",
+      "scope": "仅适用于恒力做功；变力做功不能直接套用该公式。",
+      "aliases": [
+        "恒力做功公式",
+        "W=Flcosα"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:ffa8eca98ed0e58f",
+      "canonical_name": "图像法求变力做功",
+      "node_type": "method",
+      "definition": "在 F-x 图像中，图线与 x 轴所围面积表示力做的功，x 轴上方为正功、下方为负功。",
+      "scope": "适用于力随位移变化且可作 F-x 图像的情形，本质是微元求和。",
+      "aliases": [
+        "F-x图像法求功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:1632aa454532bd51",
+      "canonical_name": "点电荷",
+      "node_type": "model",
+      "definition": "当带电体间距离远大于自身大小，其大小、形状和电荷分布对相互作用影响可忽略时，可视为带电的点。",
+      "scope": "点电荷是理想化模型，只有电荷量没有大小和形状；与元电荷不是同一概念。",
+      "aliases": [
+        "点电荷模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:1e11926682854542",
+      "canonical_name": "库仑力作用下运动模型",
+      "node_type": "model",
+      "definition": "带电体或系统在静电力作用下运动时，按力学问题思路进行受力分析和运动分析，并结合库仑定律求解。",
+      "scope": "适用于静电力参与且可视为力学运动模型的带电体系统，需考虑加速度、速度等运动关系。",
+      "aliases": [
+        "库仑力作用下的运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:2cd269a4f02344c5",
+      "canonical_name": "电场叠加原理",
+      "node_type": "principle",
+      "definition": "空间有多个带电体同时存在时，某点合场强等于各带电体单独存在时在该点产生场强的矢量和。",
+      "scope": "适用于静电场场强的矢量叠加，需按平行四边形定则求和。",
+      "aliases": [
+        "场强叠加原理",
+        "电场叠加"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:2e288153155145b0",
+      "canonical_name": "静电复印",
+      "node_type": "application",
+      "definition": "利用有机光导体光敏特性使电荷排列成文字图样，通过静电吸附墨粉并转印到纸上的静电应用。",
+      "scope": "属于静电现象在复印技术中的应用，核心是光敏导电与静电吸附。",
+      "aliases": [
+        "静电复印技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:4a9fde1a1f4b153a",
+      "canonical_name": "防静电屏蔽袋",
+      "node_type": "application",
+      "definition": "利用类似法拉第笼的静电屏蔽结构，使袋内合场强为零、外界静电场不影响内部，电荷只留在袋外表层。",
+      "scope": "属于静电屏蔽在包装防护中的应用，用于保护袋内敏感器件免受外界静电场影响。",
+      "aliases": [
+        "静电屏蔽袋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:55e436a05c7bec8d",
+      "canonical_name": "点电荷电场强度",
+      "node_type": "formula",
+      "definition": "真空中静止点电荷在距其 r 处产生的电场强度大小 E=kQ/r^2，方向由场源电荷正负决定。",
+      "scope": "适用于真空中静止点电荷的场强计算，Q 为场源电荷量，r 为到点电荷的距离。",
+      "aliases": [
+        "点电荷场强公式",
+        "E=kQ/r^2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:5e8033e33cfdd325",
+      "canonical_name": "拆分法",
+      "node_type": "method",
+      "definition": "把不对称的多个场源电荷或连续带电体拆分为具有对称性的部分，再利用场强叠加和对称性求解。",
+      "scope": "适用于连续带电体或多电荷场强叠加中可通过拆分获得对称性的问题。",
+      "aliases": [
+        "对称法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:658276c7324b161c",
+      "canonical_name": "接触起电",
+      "node_type": "process",
+      "definition": "导体与带电导体接触后，电荷在导体间重新分布，使导体带上与带电体相同电性的电荷。",
+      "scope": "适用于导体接触时的电荷转移；绝缘体一般不能通过接触起电明显转移电荷。",
+      "aliases": [
+        "接触带电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,3544 @@
+[
+  {
+    "structure_id": "cs01:数学:b2879b5a6130",
+    "subject": "数学",
+    "name": "必修 第一册",
+    "canonical_name": "必修 第一册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中数学教材模块，原文速查清单与目录均出现。",
+    "source_refs": [
+      {
+        "page": 22,
+        "evidence_quote": "目录：必修 第一册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 22,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:a6d23542fb99",
+    "subject": "数学",
+    "name": "必修 第二册",
+    "canonical_name": "必修 第二册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中数学教材模块，原文速查清单与目录均出现。",
+    "source_refs": [
+      {
+        "page": 180,
+        "evidence_quote": "目录：必修 第二册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 160,
+    "ocr_page": 180,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:449050e58570",
+    "subject": "数学",
+    "name": "选择性必修 第一册",
+    "canonical_name": "选择性必修 第一册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中数学选择性必修模块，原文速查清单与目录均出现。",
+    "source_refs": [
+      {
+        "page": 322,
+        "evidence_quote": "目录：选择性必修 第一册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 302,
+    "ocr_page": 322,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:41564dc9b27e",
+    "subject": "数学",
+    "name": "选择性必修 第二册",
+    "canonical_name": "选择性必修 第二册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中数学选择性必修模块，原文速查清单与目录均出现。",
+    "source_refs": [
+      {
+        "page": 418,
+        "evidence_quote": "目录：选择性必修 第二册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 398,
+    "ocr_page": 418,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:7e821c349081",
+    "subject": "数学",
+    "name": "选择性必修 第三册",
+    "canonical_name": "选择性必修 第三册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中数学选择性必修模块，原文速查清单与目录均出现。",
+    "source_refs": [
+      {
+        "page": 490,
+        "evidence_quote": "目录：选择性必修 第三册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 470,
+    "ocr_page": 490,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:fc86284e2ee8",
+    "subject": "数学",
+    "name": "第一章 集合与常用逻辑用语",
+    "canonical_name": "第一章 集合与常用逻辑用语",
+    "parent_id": "cs01:数学:b2879b5a6130",
+    "structure_type": "chapter",
+    "description": "必修第一册第一章，目录列出集合概念、集合间关系、集合运算、充分必要条件、量词等。",
+    "source_refs": [
+      {
+        "page": 22,
+        "printed_page": 2,
+        "evidence_quote": "目录：第一章 集合与常用逻辑用语"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 22,
+    "ocr_page_end": 39,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:4e983bffe024",
+    "subject": "数学",
+    "name": "第二章 一元二次函数、方程和不等式",
+    "canonical_name": "第二章 一元二次函数、方程和不等式",
+    "parent_id": "cs01:数学:b2879b5a6130",
+    "structure_type": "chapter",
+    "description": "必修第一册第二章，目录列出一元二次函数、方程和不等式。",
+    "source_refs": [
+      {
+        "page": 40,
+        "printed_page": 20,
+        "evidence_quote": "目录：第二章 一元二次函数、方程和不等式"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 20,
+    "ocr_page_start": 40,
+    "ocr_page_end": 61,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:85a67a07f7ad",
+    "subject": "数学",
+    "name": "第三章 函数的概念与性质",
+    "canonical_name": "第三章 函数的概念与性质",
+    "parent_id": "cs01:数学:b2879b5a6130",
+    "structure_type": "chapter",
+    "description": "必修第一册第三章，目录列出函数概念、表示、基本性质、幂函数、函数应用等。",
+    "source_refs": [
+      {
+        "page": 62,
+        "printed_page": 42,
+        "evidence_quote": "目录：第三章 函数的概念与性质"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 42,
+    "ocr_page_start": 62,
+    "ocr_page_end": 94,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:4bc795937b4d",
+    "subject": "数学",
+    "name": "第四章 指数函数与对数函数",
+    "canonical_name": "第四章 指数函数与对数函数",
+    "parent_id": "cs01:数学:b2879b5a6130",
+    "structure_type": "chapter",
+    "description": "必修第一册第四章，涵盖指数幂运算、指数函数、对数函数、函数零点与模型增长差异等。",
+    "source_refs": [
+      {
+        "page": 95,
+        "printed_page": 75,
+        "evidence_quote": "目录：第四章 指数函数与对数函数"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 75,
+    "ocr_page_start": 95,
+    "ocr_page_end": 127,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6e4ea708487e",
+    "subject": "数学",
+    "name": "第五章 三角函数",
+    "canonical_name": "第五章 三角函数",
+    "parent_id": "cs01:数学:b2879b5a6130",
+    "structure_type": "chapter",
+    "description": "必修第一册第五章，目录列出任意角与弧度制、三角函数概念、诱导公式、图象性质、三角恒等变换、三角函数应用等。",
+    "source_refs": [
+      {
+        "page": 128,
+        "printed_page": 108,
+        "evidence_quote": "目录：第五章 三角函数"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 108,
+    "ocr_page_start": 128,
+    "ocr_page_end": 179,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:26c67829d1b2",
+    "subject": "数学",
+    "name": "第六章 平面向量及其应用",
+    "canonical_name": "第六章 平面向量及其应用",
+    "parent_id": "cs01:数学:a6d23542fb99",
+    "structure_type": "chapter",
+    "description": "必修第二册第六章，目录列出平面向量概念、运算、基本定理与坐标表示、平面向量应用。",
+    "source_refs": [
+      {
+        "page": 180,
+        "printed_page": 160,
+        "evidence_quote": "目录：第六章 平面向量及其应用"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 160,
+    "ocr_page_start": 180,
+    "ocr_page_end": 222,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:1fac01d7b654",
+    "subject": "数学",
+    "name": "第七章 复数",
+    "canonical_name": "第七章 复数",
+    "parent_id": "cs01:数学:a6d23542fb99",
+    "structure_type": "chapter",
+    "description": "必修第二册第七章，目录列出复数概念、四则运算、三角表示。",
+    "source_refs": [
+      {
+        "page": 223,
+        "printed_page": 203,
+        "evidence_quote": "目录：第七章 复数"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 203,
+    "ocr_page_start": 223,
+    "ocr_page_end": 238,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:e0a0de53149e",
+    "subject": "数学",
+    "name": "第八章 立体几何初步",
+    "canonical_name": "第八章 立体几何初步",
+    "parent_id": "cs01:数学:a6d23542fb99",
+    "structure_type": "chapter",
+    "description": "必修第二册第八章，目录列出基本立体图形、直观图、表面积与体积、空间位置关系、平行与垂直。",
+    "source_refs": [
+      {
+        "page": 239,
+        "printed_page": 219,
+        "evidence_quote": "目录：第八章 立体几何初步"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 219,
+    "ocr_page_start": 239,
+    "ocr_page_end": 291,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:68c7a5671fd4",
+    "subject": "数学",
+    "name": "第九章 统计",
+    "canonical_name": "第九章 统计",
+    "parent_id": "cs01:数学:a6d23542fb99",
+    "structure_type": "chapter",
+    "description": "必修第二册第九章，目录列出随机抽样、用样本估计总体。",
+    "source_refs": [
+      {
+        "page": 292,
+        "printed_page": 272,
+        "evidence_quote": "目录：第九章 统计"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 272,
+    "ocr_page_start": 292,
+    "ocr_page_end": 305,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:8c8c3f8809f0",
+    "subject": "数学",
+    "name": "第十章 概率",
+    "canonical_name": "第十章 概率",
+    "parent_id": "cs01:数学:a6d23542fb99",
+    "structure_type": "chapter",
+    "description": "必修第二册第十章，目录列出随机事件与概率、事件相互独立性、频率与概率。",
+    "source_refs": [
+      {
+        "page": 306,
+        "printed_page": 286,
+        "evidence_quote": "目录：第十章 概率"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 286,
+    "ocr_page_start": 306,
+    "ocr_page_end": 321,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:fd85c92e1b5d",
+    "subject": "数学",
+    "name": "第一章 空间向量与立体几何",
+    "canonical_name": "第一章 空间向量与立体几何",
+    "parent_id": "cs01:数学:449050e58570",
+    "structure_type": "chapter",
+    "description": "选择性必修第一册第一章，目录列出空间向量及其运算、基本定理、坐标表示、空间向量应用。",
+    "source_refs": [
+      {
+        "page": 322,
+        "printed_page": 302,
+        "evidence_quote": "目录：第一章 空间向量与立体几何"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 302,
+    "ocr_page_start": 322,
+    "ocr_page_end": 348,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:8019d75c2e97",
+    "subject": "数学",
+    "name": "第二章 直线和圆的方程",
+    "canonical_name": "第二章 直线和圆的方程",
+    "parent_id": "cs01:数学:449050e58570",
+    "structure_type": "chapter",
+    "description": "选择性必修第一册第二章，目录列出直线倾斜角与斜率、直线方程、交点与距离、圆的方程、直线与圆圆与圆位置关系。",
+    "source_refs": [
+      {
+        "page": 349,
+        "printed_page": 329,
+        "evidence_quote": "目录：第二章 直线和圆的方程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 329,
+    "ocr_page_start": 349,
+    "ocr_page_end": 384,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:37ec89f3c2dd",
+    "subject": "数学",
+    "name": "第三章 圆锥曲线的方程",
+    "canonical_name": "第三章 圆锥曲线的方程",
+    "parent_id": "cs01:数学:449050e58570",
+    "structure_type": "chapter",
+    "description": "选择性必修第一册第三章，目录列出椭圆、双曲线、抛物线及圆锥曲线微专题。",
+    "source_refs": [
+      {
+        "page": 385,
+        "printed_page": 365,
+        "evidence_quote": "目录：第三章 圆锥曲线的方程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 365,
+    "ocr_page_start": 385,
+    "ocr_page_end": 417,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:403c9ecf363b",
+    "subject": "数学",
+    "name": "第四章 数列",
+    "canonical_name": "第四章 数列",
+    "parent_id": "cs01:数学:41564dc9b27e",
+    "structure_type": "chapter",
+    "description": "选择性必修第二册第四章，目录列出数列概念、等差数列、等比数列、数学归纳法。",
+    "source_refs": [
+      {
+        "page": 418,
+        "printed_page": 398,
+        "evidence_quote": "目录：第四章 数列"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 398,
+    "ocr_page_start": 418,
+    "ocr_page_end": 461,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:05d9853a2216",
+    "subject": "数学",
+    "name": "第五章 一元函数的导数及其应用",
+    "canonical_name": "第五章 一元函数的导数及其应用",
+    "parent_id": "cs01:数学:41564dc9b27e",
+    "structure_type": "chapter",
+    "description": "选择性必修第二册第五章，目录列导数概念与意义、导数运算、导数在研究函数中的应用。",
+    "source_refs": [
+      {
+        "page": 462,
+        "printed_page": 442,
+        "evidence_quote": "目录：第五章 一元函数的导数及其应用"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 442,
+    "ocr_page_start": 462,
+    "ocr_page_end": 489,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:49e1f4a1f878",
+    "subject": "数学",
+    "name": "第六章 计数原理",
+    "canonical_name": "第六章 计数原理",
+    "parent_id": "cs01:数学:7e821c349081",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第六章，目录列出分类加法与分步乘法计数原理、排列与组合、二项式定理。",
+    "source_refs": [
+      {
+        "page": 490,
+        "printed_page": 470,
+        "evidence_quote": "目录：第六章 计数原理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 470,
+    "ocr_page_start": 490,
+    "ocr_page_end": 511,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:cb3c4185656c",
+    "subject": "数学",
+    "name": "第七章 随机变量及其分布",
+    "canonical_name": "第七章 随机变量及其分布",
+    "parent_id": "cs01:数学:7e821c349081",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第七章，目录列出条件概率与全概率公式、离散型随机变量及其分布列、数字特征、二项分布与超几何分布、正态分布。",
+    "source_refs": [
+      {
+        "page": 512,
+        "printed_page": 492,
+        "evidence_quote": "目录：第七章 随机变量及其分布"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 492,
+    "ocr_page_start": 512,
+    "ocr_page_end": 534,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:9417e3d51d1a",
+    "subject": "数学",
+    "name": "第八章 成对数据的统计分析",
+    "canonical_name": "第八章 成对数据的统计分析",
+    "parent_id": "cs01:数学:7e821c349081",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第八章，目录列出成对数据统计相关性、一元线性回归模型、列联表与独立性检验。",
+    "source_refs": [
+      {
+        "page": 535,
+        "printed_page": 515,
+        "evidence_quote": "目录：第八章 成对数据的统计分析"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 515,
+    "ocr_page_start": 535,
+    "ocr_page_end": 548,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:229783f6cfcc",
+    "subject": "数学",
+    "name": "1.1 集合的概念",
+    "canonical_name": "1.1 集合的概念",
+    "parent_id": "cs01:数学:fc86284e2ee8",
+    "structure_type": "section",
+    "description": "集合的含义、元素与集合关系、集合中元素特性、常用数集与表示方法。",
+    "source_refs": [
+      {
+        "page": 23,
+        "evidence_quote": "### 1.1 集合的概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:7e364e3c4f4f",
+    "subject": "数学",
+    "name": "1.2 集合间的基本关系",
+    "canonical_name": "1.2 集合间的基本关系",
+    "parent_id": "cs01:数学:fc86284e2ee8",
+    "structure_type": "section",
+    "description": "子集、集合相等、真子集、空集等集合间关系。",
+    "source_refs": [
+      {
+        "page": 26,
+        "evidence_quote": "### 1.2 集合间的基本关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:019c6f8afe16",
+    "subject": "数学",
+    "name": "1.3 集合的基本运算",
+    "canonical_name": "1.3 集合的基本运算",
+    "parent_id": "cs01:数学:fc86284e2ee8",
+    "structure_type": "section",
+    "description": "并集、交集、全集与补集及其运算。",
+    "source_refs": [
+      {
+        "page": 29,
+        "evidence_quote": "### 1.3 集合的基本运算"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:95d7c667b15a",
+    "subject": "数学",
+    "name": "1.4 充分条件与必要条件",
+    "canonical_name": "1.4 充分条件与必要条件",
+    "parent_id": "cs01:数学:fc86284e2ee8",
+    "structure_type": "section",
+    "description": "充分条件、必要条件、充要条件及其判断与证明。",
+    "source_refs": [
+      {
+        "page": 33,
+        "evidence_quote": "### 1.4 充分条件与必要条件"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:59f15f804092",
+    "subject": "数学",
+    "name": "1.5 全称量词与存在量词",
+    "canonical_name": "1.5 全称量词与存在量词",
+    "parent_id": "cs01:数学:fc86284e2ee8",
+    "structure_type": "section",
+    "description": "全称量词、存在量词、含量词命题及其否定。",
+    "source_refs": [
+      {
+        "page": 36,
+        "evidence_quote": "### 1.5 全称量词与存在量词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:15fbf670fad1",
+    "subject": "数学",
+    "name": "2.1 等式性质与不等式性质",
+    "canonical_name": "2.1 等式性质与不等式性质",
+    "parent_id": "cs01:数学:4e983bffe024",
+    "structure_type": "topic",
+    "description": "围绕不等式概念、不等式符号、实数大小比较、等式与不等式基本性质、比较大小方法、求范围与证明、实际应用及常见变形展开。",
+    "source_refs": [
+      {
+        "page": 41,
+        "evidence_quote": "### 2.1 等式性质与不等式性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:fc8ed5601dfd",
+    "subject": "数学",
+    "name": "2.2 基本不等式",
+    "canonical_name": "2.2 基本不等式",
+    "parent_id": "cs01:数学:4e983bffe024",
+    "structure_type": "topic",
+    "description": "围绕重要不等式、基本不等式、基本不等式链、最值定理及其在求最值、比较大小、证明、恒成立和实际应用中的使用展开。",
+    "source_refs": [
+      {
+        "page": 46,
+        "evidence_quote": "### 2.2 基本不等式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:d6ea2811d66c",
+    "subject": "数学",
+    "name": "2.3 二次函数与一元二次方程、不等式",
+    "canonical_name": "2.3 二次函数与一元二次方程、不等式",
+    "parent_id": "cs01:数学:4e983bffe024",
+    "structure_type": "topic",
+    "description": "围绕一元二次不等式及其解法、二次函数零点、三个二次的对应关系、含参不等式、分式/高次/绝对值不等式、恒能成立及一元二次方程根的分布展开。",
+    "source_refs": [
+      {
+        "page": 53,
+        "evidence_quote": "### 2.3 二次函数与一元二次方程、不等式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:74a146a25d35",
+    "subject": "数学",
+    "name": "数学建模",
+    "canonical_name": "数学建模",
+    "parent_id": "cs01:数学:4e983bffe024",
+    "structure_type": "topic",
+    "description": "原文开头独立标为第7节，介绍数学建模素养、过程及商品定价例题。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "## 7 数学建模"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:742fe8022bf7",
+    "subject": "数学",
+    "name": "必修第一册 第三章 函数的概念与性质",
+    "canonical_name": "必修第一册 第三章 函数的概念与性质",
+    "parent_id": "cs01:数学:85a67a07f7ad",
+    "structure_type": "topic",
+    "description": "本段主体章节，包含函数概念、表示法、基本性质及章末总结图示。",
+    "source_refs": [
+      {
+        "page": 62,
+        "evidence_quote": "## 必修第一册 第三章 函数的概念与性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:4d645b2ad7ca",
+    "subject": "数学",
+    "name": "3.1 函数的概念及其表示",
+    "canonical_name": "3.1 函数的概念及其表示",
+    "parent_id": "cs01:数学:85a67a07f7ad",
+    "structure_type": "section",
+    "description": "讲解函数概念、三要素、区间、同一个函数、表示法、分段函数及定义域/函数值/解析式求法。",
+    "source_refs": [
+      {
+        "page": 63,
+        "evidence_quote": "### 3.1 函数的概念及其表示"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6ce2c0afc8ec",
+    "subject": "数学",
+    "name": "3.2 函数的基本性质",
+    "canonical_name": "3.2 函数的基本性质",
+    "parent_id": "cs01:数学:85a67a07f7ad",
+    "structure_type": "section",
+    "description": "讲解单调性、最值、奇偶性及函数单调性和最值的判断与求解方法。",
+    "source_refs": [
+      {
+        "page": 72,
+        "evidence_quote": "### 3.2 函数的基本性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:d4502baacde7",
+    "subject": "数学",
+    "name": "3.3 幂函数",
+    "canonical_name": "3.3 幂函数",
+    "parent_id": "cs01:数学:85a67a07f7ad",
+    "structure_type": "section",
+    "description": "幂函数章节，包含幂函数概念、五个常见幂函数图象与性质、一般幂函数图象与性质及其应用。",
+    "source_refs": [
+      {
+        "page": 86,
+        "evidence_quote": "### 3.3 幂函数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:c87616283220",
+    "subject": "数学",
+    "name": "3.4 函数的应用(一)",
+    "canonical_name": "3.4 函数的应用(一)",
+    "parent_id": "cs01:数学:85a67a07f7ad",
+    "structure_type": "section",
+    "description": "函数应用章节，包含常见函数模型、建模步骤以及一次、二次、反比例、幂函数、分段函数模型和数据拟合。",
+    "source_refs": [
+      {
+        "page": 90,
+        "evidence_quote": "### 3.4 函数的应用(一)"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:bb40155e01ce",
+    "subject": "数学",
+    "name": "4.1 指数",
+    "canonical_name": "4.1 指数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "section",
+    "description": "指数章节，包含根式、分数指数幂、无理数指数幂及实数指数幂运算、根式与指数幂化简、指数方程等。",
+    "source_refs": [
+      {
+        "page": 96,
+        "evidence_quote": "### 4.1 指数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:35829c7cb9fd",
+    "subject": "数学",
+    "name": "4.2 指数函数",
+    "canonical_name": "4.2 指数函数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "section",
+    "description": "指数函数章节，原文给出标题和知识图谱，具体正文未在给定页展开。",
+    "source_refs": [
+      {
+        "page": 100,
+        "evidence_quote": "### 4.2 指数函数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:57e732f5d07f",
+    "subject": "数学",
+    "name": "指数函数",
+    "canonical_name": "指数函数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "topic",
+    "description": "围绕指数函数概念、图象与性质、底数影响、图象变换与识辨、指数型复合函数及实际应用组织的课程主题。",
+    "source_refs": [
+      {
+        "page": 101,
+        "evidence_quote": "## 1 指数函数的概念 ★☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:663bcb33c4672d2d",
+    "subject": "数学",
+    "name": "4.3 对数",
+    "canonical_name": "4.3 对数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 106,
+        "printed_page": 86,
+        "evidence_quote": "目录：4.3 对数"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:aaeb7f6982e8",
+    "subject": "数学",
+    "name": "对数",
+    "canonical_name": "对数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "topic",
+    "description": "围绕对数概念、性质、对数恒等式、常用对数与自然对数、运算性质、换底公式、对数方程及实际应用组织的课程主题。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "### 4.3 对数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:2ac3c469c971de8b",
+    "subject": "数学",
+    "name": "4.4 对数函数",
+    "canonical_name": "4.4 对数函数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 111,
+        "printed_page": 91,
+        "evidence_quote": "目录：4.4 对数函数"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:5032d939c699",
+    "subject": "数学",
+    "name": "对数函数",
+    "canonical_name": "对数函数",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "topic",
+    "description": "围绕对数函数概念、图象与性质、底数影响、反函数、不同函数增长差异、对数型函数图象与性质应用组织的课程主题。",
+    "source_refs": [
+      {
+        "page": 112,
+        "evidence_quote": "### 4.4 对数函数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:6645dd7dde395e69",
+    "subject": "数学",
+    "name": "4.5 函数的应用(二)",
+    "canonical_name": "4.5 函数的应用(二)",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 119,
+        "printed_page": 99,
+        "evidence_quote": "目录：4.5 函数的应用(二)"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:786e3c4f3f93",
+    "subject": "数学",
+    "name": "函数的应用(二)",
+    "canonical_name": "函数的应用(二)",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "topic",
+    "description": "围绕函数零点概念、函数零点存在定理组织的课程主题。",
+    "source_refs": [
+      {
+        "page": 120,
+        "evidence_quote": "### 4.5 函数的应用(二)"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:eb6311eb0717",
+    "subject": "数学",
+    "name": "函数零点与二分法",
+    "canonical_name": "函数零点与二分法",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "topic",
+    "description": "围绕函数零点存在定理、二分法求零点近似值及相关区间、个数问题组织。",
+    "source_refs": [
+      {
+        "page": 121,
+        "evidence_quote": "对函数零点存在定理的理解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f5b6353c6045",
+    "subject": "数学",
+    "name": "函数模型",
+    "canonical_name": "函数模型",
+    "parent_id": "cs01:数学:4bc795937b4d",
+    "structure_type": "topic",
+    "description": "围绕常见函数模型、函数模型应用步骤及散点图选择模型组织。",
+    "source_refs": [
+      {
+        "page": 122,
+        "evidence_quote": "常见的8种函数模型"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:0cc484d8f642",
+    "subject": "数学",
+    "name": "三角函数",
+    "canonical_name": "三角函数",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "topic",
+    "description": "原文显式标题为“三 三角函数”，统领后续三角函数内容。",
+    "source_refs": [
+      {
+        "page": 128,
+        "evidence_quote": "三 角函数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:671f0008dfea60fe",
+    "subject": "数学",
+    "name": "5.1 任意角和弧度制",
+    "canonical_name": "5.1 任意角和弧度制",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 128,
+        "printed_page": 108,
+        "evidence_quote": "目录：5.1 任意角和弧度制"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:44c618e945cd",
+    "subject": "数学",
+    "name": "任意角和弧度制",
+    "canonical_name": "任意角和弧度制",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "5.1节，包含任意角、终边相同的角、象限角与轴线角、角度制与弧度制、扇形公式等。",
+    "source_refs": [
+      {
+        "page": 129,
+        "evidence_quote": "5.1 任意角和弧度制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:12ee3585c006df54",
+    "subject": "数学",
+    "name": "5.2 三角函数的概念",
+    "canonical_name": "5.2 三角函数的概念",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 135,
+        "printed_page": 115,
+        "evidence_quote": "目录：5.2 三角函数的概念"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:0f5a21065d8e",
+    "subject": "数学",
+    "name": "三角函数的概念",
+    "canonical_name": "三角函数的概念",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "5.2节，包含三角函数定义、定义域值域、符号、诱导公式一和同角三角函数基本关系。",
+    "source_refs": [
+      {
+        "page": 136,
+        "evidence_quote": "5.2 三角函数的概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:cb786401d7e3",
+    "subject": "数学",
+    "name": "同角三角函数的基本关系及其应用",
+    "canonical_name": "同角三角函数的基本关系及其应用",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "topic",
+    "description": "页码141-143中围绕同角三角函数基本关系进行求值、化简、证明的内容；原文未明确标出所属小节编号。",
+    "source_refs": [
+      {
+        "page": 141,
+        "evidence_quote": "1. 已知角的一个三角函数值求其余三角函数值"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:cbb7cc9900da",
+    "subject": "数学",
+    "name": "5.3 诱导公式",
+    "canonical_name": "5.3 诱导公式",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "介绍三角函数的诱导公式、记忆理解，以及利用诱导公式求值、化简、证明和解决三角形问题。",
+    "source_refs": [
+      {
+        "page": 143,
+        "evidence_quote": "### 5.3 诱导公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:147a09b5a9a8",
+    "subject": "数学",
+    "name": "5.4 三角函数的图象与性质",
+    "canonical_name": "5.4 三角函数的图象与性质",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "介绍正弦、余弦、正切函数的图象与性质，以及周期性、单调性、奇偶性、对称性、最值、零点等应用。",
+    "source_refs": [
+      {
+        "page": 148,
+        "evidence_quote": "# 5.4 三角函数的图象与性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:dd2ecdfde40d60b2",
+    "subject": "数学",
+    "name": "5.5 三角恒等变换",
+    "canonical_name": "5.5 三角恒等变换",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 160,
+        "printed_page": 140,
+        "evidence_quote": "目录：5.5 三角恒等变换"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:67a4285d277c",
+    "subject": "数学",
+    "name": "三角恒等变换",
+    "canonical_name": "三角恒等变换",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "第五章第5节，包含两角和与差公式、辅助角公式、二倍角公式、半角公式、万能公式、积化和差与和差化积公式及恒等变换应用。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "### 5.5 三角恒等变换"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:527da3ca93c43113",
+    "subject": "数学",
+    "name": "5.6 函数 $ y = A\\sin(\\omega x + \\varphi) $",
+    "canonical_name": "5.6 函数 $ y = A\\sin(\\omega x + \\varphi) $",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 170,
+        "printed_page": 150,
+        "evidence_quote": "目录：5.6 函数 $ y = A\\sin(\\omega x + \\varphi) $"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:5531ae44f2ee",
+    "subject": "数学",
+    "name": "函数 y=A sin(ωx+φ)",
+    "canonical_name": "函数 y=A sin(ωx+φ)",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "第五章第6节，研究φ、ω、A对函数y=sin(x+φ)、y=sin(ωx+φ)、y=A sin(ωx+φ)图象的影响、图象变换途径、性质及综合应用。",
+    "source_refs": [
+      {
+        "page": 171,
+        "evidence_quote": "# 5.6 函数 $ y = A \\sin(\\omega x + \\varphi) $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:a005404e38b6",
+    "subject": "数学",
+    "name": "三角函数的应用",
+    "canonical_name": "三角函数的应用",
+    "parent_id": "cs01:数学:6e4ea708487e",
+    "structure_type": "section",
+    "description": "第五章第7节，包括简谐运动、利用三角函数解决实际问题的步骤，以及物理和实际生活中的应用。",
+    "source_refs": [
+      {
+        "page": 177,
+        "evidence_quote": "### 5.7 三角函数的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:636afed164f0",
+    "subject": "数学",
+    "name": "平面向量及其应用",
+    "canonical_name": "平面向量及其应用",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "必修第二册第六章，概述平面向量的概念、线性运算、数量积、基本定理、坐标运算及余弦定理、正弦定理等应用。",
+    "source_refs": [
+      {
+        "page": 180,
+        "evidence_quote": "# 必修第二册 第六章 平面向量及其应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:82a15d4c95135975",
+    "subject": "数学",
+    "name": "6.1 平面向量的概念",
+    "canonical_name": "6.1 平面向量的概念",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 180,
+        "printed_page": 160,
+        "evidence_quote": "目录：6.1 平面向量的概念"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:0e8f866f2c7a",
+    "subject": "数学",
+    "name": "相关概念",
+    "canonical_name": "相关概念",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "原文以“相关概念”栏目组织向量、零向量、单位向量、平行向量、相等向量等概念。",
+    "source_refs": [
+      {
+        "page": 181,
+        "evidence_quote": "相关概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:1ef9dca5b3e6",
+    "subject": "数学",
+    "name": "6.2 平面向量的运算",
+    "canonical_name": "6.2 平面向量的运算",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "section",
+    "description": "原文显式编号的节，包含向量的加法、减法、数乘、数量积等内容。",
+    "source_refs": [
+      {
+        "page": 183,
+        "evidence_quote": "### 6.2 平面向量的运算"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:649d75c8de87",
+    "subject": "数学",
+    "name": "6.3 平面向量基本定理及坐标表示",
+    "canonical_name": "6.3 平面向量基本定理及坐标表示",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "section",
+    "description": "原文显式编号的节，包含平面向量基本定理、正交分解、坐标表示及坐标运算。",
+    "source_refs": [
+      {
+        "page": 193,
+        "evidence_quote": "### 6.3 平面向量基本定理及坐标表示"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:92c2f591b7bd",
+    "subject": "数学",
+    "name": "平面向量与三角函数的综合问题",
+    "canonical_name": "平面向量与三角函数的综合问题",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "三角函数与平面向量结合的专题，通过向量坐标运算转化为三角函数化简、求值等问题。",
+    "source_refs": [
+      {
+        "page": 201,
+        "evidence_quote": "## 5 平面向量与三角函数的综合问题 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:499e43ae8666",
+    "subject": "数学",
+    "name": "斜坐标系及其应用",
+    "canonical_name": "斜坐标系及其应用",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "定义斜坐标系并讨论斜坐标下的向量运算与数量积。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "## 7 斜坐标系及其应用（深研拓展）☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:70dc61dca168",
+    "subject": "数学",
+    "name": "向量数量积不等式的应用",
+    "canonical_name": "向量数量积不等式的应用",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "围绕|a·b|≤|a||b|及其推广形式的应用专题。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "6  $ |a \\cdot b| \\leq |a| $  $ |b| $ 的应用（深研拓展）★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:50c81ae34ad0",
+    "subject": "数学",
+    "name": "向量在平面几何中的应用",
+    "canonical_name": "向量在平面几何中的应用",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "用向量方法解决平面几何中的线段关系、角度、形状和最值等问题。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "## 1 向量在平面几何中的应用 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:948f11e6427b",
+    "subject": "数学",
+    "name": "向量在物理中的应用",
+    "canonical_name": "向量在物理中的应用",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "位移、速度、力等物理量的向量表示与运算应用。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "## 2 向量在物理中的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:9d0b636a5b95",
+    "subject": "数学",
+    "name": "6.4 平面向量的应用",
+    "canonical_name": "6.4 平面向量的应用",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "原文以“6.4 平面向量的应用”组织向量几何与物理应用、正余弦定理、解三角形和测量等内容。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "### 6.4 平面向量的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:83f84f23422d",
+    "subject": "数学",
+    "name": "测量问题",
+    "canonical_name": "测量问题",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "利用正余弦定理解决距离、高度、角度等实际测量问题。",
+    "source_refs": [
+      {
+        "page": 206,
+        "evidence_quote": "## 6 测量角度问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:9f9bd7858be1",
+    "subject": "数学",
+    "name": "解三角形",
+    "canonical_name": "解三角形",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "由三角形已知元素求其他元素，包含正弦定理、余弦定理、面积和最值等问题。",
+    "source_refs": [
+      {
+        "page": 211,
+        "evidence_quote": "一般地，三角形的三个角 A, B, C 和它们的对边 a, b, c 叫做三角形的元素。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:cf208f22a22b",
+    "subject": "数学",
+    "name": "向量解题模型",
+    "canonical_name": "向量解题模型",
+    "parent_id": "cs01:数学:26c67829d1b2",
+    "structure_type": "topic",
+    "description": "本段开头的向量几何模型与例题，含模型三至模型五",
+    "source_refs": [
+      {
+        "page": 221,
+        "evidence_quote": "模型三： $ (\\overrightarrow{OA}-\\overrightarrow{OC})\\cdot(\\overrightarrow{OB}-\\overrightarrow{OC})=0 $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:e15167b97718",
+    "subject": "数学",
+    "name": "7.1 复数的概念",
+    "canonical_name": "7.1 复数的概念",
+    "parent_id": "cs01:数学:1fac01d7b654",
+    "structure_type": "section",
+    "description": "复数的引入、相关概念、相等、几何意义、模与共轭复数",
+    "source_refs": [
+      {
+        "page": 224,
+        "evidence_quote": "### 7.1 复数的概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:58a039808770",
+    "subject": "数学",
+    "name": "7.2 复数的四则运算",
+    "canonical_name": "7.2 复数的四则运算",
+    "parent_id": "cs01:数学:1fac01d7b654",
+    "structure_type": "section",
+    "description": "复数加法、减法、乘法、除法及实系数一元二次方程根",
+    "source_refs": [
+      {
+        "page": 228,
+        "evidence_quote": "### 7.2 复数的四则运算"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:e6ac9cd5b367d118",
+    "subject": "数学",
+    "name": "7.3 复数的三角表示",
+    "canonical_name": "7.3 复数的三角表示",
+    "parent_id": "cs01:数学:1fac01d7b654",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 232,
+        "printed_page": 212,
+        "evidence_quote": "目录：7.3 复数的三角表示"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:41b49eb6676c",
+    "subject": "数学",
+    "name": "7.3 * 复数的三角表示",
+    "canonical_name": "7.3 * 复数的三角表示",
+    "parent_id": "cs01:数学:1fac01d7b654",
+    "structure_type": "section",
+    "description": "复数三角表示式、辐角主值、乘除三角表示、棣莫弗定理与1的n次方根",
+    "source_refs": [
+      {
+        "page": 233,
+        "evidence_quote": "### 7.3 $ ^{*} $ 复数的三角表示"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f41b64ae36ed",
+    "subject": "数学",
+    "name": "微专题集锦：复数问题中的思想方法",
+    "canonical_name": "微专题集锦：复数问题中的思想方法",
+    "parent_id": "cs01:数学:1fac01d7b654",
+    "structure_type": "topic",
+    "description": "复数问题中的函数与方程、数形结合、转化与化归思想",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "# 微专题集锦"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:05b0ccd7d302",
+    "subject": "数学",
+    "name": "简单几何体的表面积与体积",
+    "canonical_name": "简单几何体的表面积与体积",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "柱体、锥体、台体、球的表面积与体积公式",
+    "source_refs": [
+      {
+        "page": 239,
+        "evidence_quote": "## 简单几何体的表面积与体积"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:3cf8e369667d",
+    "subject": "数学",
+    "name": "立体图形的直观图",
+    "canonical_name": "立体图形的直观图",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "斜二测画法",
+    "source_refs": [
+      {
+        "page": 239,
+        "evidence_quote": "## 立体图形的直观图"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:bfc55c36a211",
+    "subject": "数学",
+    "name": "空间垂直关系的判定及性质",
+    "canonical_name": "空间垂直关系的判定及性质",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "线面垂直、面面垂直的判定定理与性质定理，以及空间距离与角",
+    "source_refs": [
+      {
+        "page": 239,
+        "evidence_quote": "## 空间垂直关系的判定及性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f547c50a825b",
+    "subject": "数学",
+    "name": "空间平行关系的判定及性质",
+    "canonical_name": "空间平行关系的判定及性质",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "线面平行、面面平行的判定定理与性质定理",
+    "source_refs": [
+      {
+        "page": 239,
+        "evidence_quote": "## 空间平行关系的判定及性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:21576c5641e8",
+    "subject": "数学",
+    "name": "8.1 基本立体图形",
+    "canonical_name": "8.1 基本立体图形",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "空间几何体、多面体、旋转体、棱柱等基本立体图形概念",
+    "source_refs": [
+      {
+        "page": 240,
+        "evidence_quote": "### 8.1 基本立体图形"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:c406d50093a1",
+    "subject": "数学",
+    "name": "空间几何体的结构特征",
+    "canonical_name": "空间几何体的结构特征",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "涵盖棱柱、棱锥、棱台、圆柱、圆锥、圆台、球及简单组合体的定义、分类、结构特征与截面性质。",
+    "source_refs": [
+      {
+        "page": 245,
+        "evidence_quote": "## 1 空间几何体的结构特征 ☆☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:a3e4589bb9d6",
+    "subject": "数学",
+    "name": "8.2 立体图形的直观图",
+    "canonical_name": "8.2 立体图形的直观图",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "讲解斜二测画法、平面图形与空间几何体直观图的画法以及直观图面积关系。",
+    "source_refs": [
+      {
+        "page": 249,
+        "evidence_quote": "### 8.2 立体图形的直观图"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:4df863eb9c01",
+    "subject": "数学",
+    "name": "8.3 简单几何体的表面积与体积",
+    "canonical_name": "8.3 简单几何体的表面积与体积",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "讲解简单几何体表面积、体积公式及其应用，包含组合体、外接球与内切球问题。",
+    "source_refs": [
+      {
+        "page": 252,
+        "evidence_quote": "### 8.3 简单几何体的表面积与体积"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b5797ba368c9",
+    "subject": "数学",
+    "name": "与几何体的体积、表面积有关的实际问题",
+    "canonical_name": "与几何体的体积、表面积有关的实际问题",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "将实际问题抽象成空间几何体，再依据数据表示几何元素并用表面积或体积公式求解。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "## 5 与几何体的体积、表面积有关的实际问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:c5ba7cf0c2c9",
+    "subject": "数学",
+    "name": "祖暅原理（深研拓展）",
+    "canonical_name": "祖暅原理（深研拓展）",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "以祖暅原理及其在体积转化中的应用为内容。",
+    "source_refs": [
+      {
+        "page": 262,
+        "evidence_quote": "## 6 祖暅原理（深研拓展）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:b63a5775881a71e3",
+    "subject": "数学",
+    "name": "8.4 空间点、直线、平面之间的位置关系 …",
+    "canonical_name": "8.4 空间点、直线、平面之间的位置关系 …",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 262,
+        "printed_page": 242,
+        "evidence_quote": "目录：8.4 空间点、直线、平面之间的位置关系 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:4d9d5c93e31d",
+    "subject": "数学",
+    "name": "8.4 空间点、直线、平面之间的位置关系",
+    "canonical_name": "8.4 空间点、直线、平面之间的位置关系",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "包含平面、基本事实与推论、空间点线面位置关系、异面直线及共线共点共面问题等。",
+    "source_refs": [
+      {
+        "page": 263,
+        "evidence_quote": "### 8.4 空间点、直线、平面之间的位置关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:5f94e5323c24",
+    "subject": "数学",
+    "name": "8.5 空间直线、平面的平行",
+    "canonical_name": "8.5 空间直线、平面的平行",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "包含基本事实4、空间等角定理、线面与面面平行的判定和性质定理及平行关系综合应用。",
+    "source_refs": [
+      {
+        "page": 270,
+        "evidence_quote": "### 8.5 空间直线、平面的平行"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:2cf8919241e3",
+    "subject": "数学",
+    "name": "8.6 空间直线、平面的垂直",
+    "canonical_name": "8.6 空间直线、平面的垂直",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "section",
+    "description": "包含异面直线所成角、线面垂直、线面角、距离、二面角及面面垂直等内容。",
+    "source_refs": [
+      {
+        "page": 276,
+        "evidence_quote": "# 8.6 空间直线、平面的垂直"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:30d515ddd219",
+    "subject": "数学",
+    "name": "求空间中的角",
+    "canonical_name": "求空间中的角",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "讨论异面直线所成角、线面角和二面角的求法，含定义法、垂面法、垂线法、射影面积法等。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "## 2 求空间中的角"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:962757b9a1e5",
+    "subject": "数学",
+    "name": "求空间距离",
+    "canonical_name": "求空间距离",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "讨论点线距离、点面距离以及线面距离、面面距离的转化求法。",
+    "source_refs": [
+      {
+        "page": 285,
+        "evidence_quote": "## 3 求空间距离"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:2ffc285e70bd",
+    "subject": "数学",
+    "name": "平面与平面垂直的性质定理的应用",
+    "canonical_name": "平面与平面垂直的性质定理的应用",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "利用两平面垂直时垂直于交线的直线垂直于另一平面进行转化。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "## 5 平面与平面垂直的性质定理的应用 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:78a28b4b2427",
+    "subject": "数学",
+    "name": "直线与平面垂直的性质的应用",
+    "canonical_name": "直线与平面垂直的性质的应用",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "应用直线与平面垂直的性质，注意异面垂直及与判定定理的综合应用。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "## 4 直线与平面垂直的性质的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:e098ae68db5a",
+    "subject": "数学",
+    "name": "与垂直有关的探索性问题",
+    "canonical_name": "与垂直有关的探索性问题",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "讨论是否存在一点使线面垂直或面面垂直，常用倒推法及垂直关系转化。",
+    "source_refs": [
+      {
+        "page": 289,
+        "evidence_quote": "## 6 与垂直有关的探索性问题 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:e23759543d4d",
+    "subject": "数学",
+    "name": "与空间角、距离有关的结构不良问题",
+    "canonical_name": "与空间角、距离有关的结构不良问题",
+    "parent_id": "cs01:数学:e0a0de53149e",
+    "structure_type": "topic",
+    "description": "条件或结论开放，需要从所给条件中选择补充后求解空间角或距离。",
+    "source_refs": [
+      {
+        "page": 290,
+        "evidence_quote": "## 7 与空间角、距离有关的结构不良问题 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f27698389138",
+    "subject": "数学",
+    "name": "必修第二册 第九章 统计",
+    "canonical_name": "必修第二册 第九章 统计",
+    "parent_id": "cs01:数学:68c7a5671fd4",
+    "structure_type": "topic",
+    "description": "统计章节，包含随机抽样和用样本估计总体。",
+    "source_refs": [
+      {
+        "page": 292,
+        "evidence_quote": "## 必修第二册 第九章 统计"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6b5a6fb52959",
+    "subject": "数学",
+    "name": "9.1 随机抽样",
+    "canonical_name": "9.1 随机抽样",
+    "parent_id": "cs01:数学:68c7a5671fd4",
+    "structure_type": "section",
+    "description": "介绍统计概念、简单随机抽样、总体均值与样本均值、分层随机抽样及获取数据途径。",
+    "source_refs": [
+      {
+        "page": 293,
+        "evidence_quote": "### 9.1 随机抽样"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:dd02a570ff7b",
+    "subject": "数学",
+    "name": "9.2 用样本估计总体",
+    "canonical_name": "9.2 用样本估计总体",
+    "parent_id": "cs01:数学:68c7a5671fd4",
+    "structure_type": "section",
+    "description": "介绍频率分布表和直方图、其他统计图、百分位数和集中趋势估计。",
+    "source_refs": [
+      {
+        "page": 298,
+        "evidence_quote": "### 9.2 用样本估计总体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:1873d5d1b854",
+    "subject": "数学",
+    "name": "总体离散程度的估计",
+    "canonical_name": "总体离散程度的估计",
+    "parent_id": "cs01:数学:68c7a5671fd4",
+    "structure_type": "topic",
+    "description": "原文统计部分的小节标题，涉及极差、方差、标准差及总体（样本）方差和标准差。",
+    "source_refs": [
+      {
+        "page": 301,
+        "evidence_quote": "## 5 总体离散程度的估计"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:ee5e8eebac30",
+    "subject": "数学",
+    "name": "10.1 随机事件与概率",
+    "canonical_name": "10.1 随机事件与概率",
+    "parent_id": "cs01:数学:8c8c3f8809f0",
+    "structure_type": "topic",
+    "description": "随机试验、样本空间、事件关系与运算、古典概型、概率基本性质等内容。",
+    "source_refs": [
+      {
+        "page": 307,
+        "evidence_quote": "### 10.1 随机事件与概率"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:51ccaa6b4e0e",
+    "subject": "数学",
+    "name": "10.2 事件的相互独立性",
+    "canonical_name": "10.2 事件的相互独立性",
+    "parent_id": "cs01:数学:8c8c3f8809f0",
+    "structure_type": "topic",
+    "description": "相互独立事件的定义、性质、判断及复杂事件概率求法。",
+    "source_refs": [
+      {
+        "page": 314,
+        "evidence_quote": "### 10.2 事件的相互独立性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:3e231b99fd09",
+    "subject": "数学",
+    "name": "10.3 频率与概率",
+    "canonical_name": "10.3 频率与概率",
+    "parent_id": "cs01:数学:8c8c3f8809f0",
+    "structure_type": "topic",
+    "description": "频率的随机性与稳定性、频率与概率关系、随机模拟及用频率估计概率。",
+    "source_refs": [
+      {
+        "page": 316,
+        "evidence_quote": "### 10.3 频率与概率"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6dee6f5e2098",
+    "subject": "数学",
+    "name": "概率与折线图交汇",
+    "canonical_name": "概率与折线图交汇",
+    "parent_id": "cs01:数学:8c8c3f8809f0",
+    "structure_type": "topic",
+    "description": "片段开头的概率应用主题，父级结构未在本段出现。",
+    "source_refs": [
+      {
+        "page": 321,
+        "evidence_quote": "### 2. 概率与折线图交汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b768e0ab08ad",
+    "subject": "数学",
+    "name": "1.1 空间向量及其运算",
+    "canonical_name": "1.1 空间向量及其运算",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "空间向量的概念、线性运算、共线共面、数量积等。",
+    "source_refs": [
+      {
+        "page": 323,
+        "evidence_quote": "### 1.1 空间向量及其运算"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:033358453c19",
+    "subject": "数学",
+    "name": "1.2 空间向量基本定理",
+    "canonical_name": "1.2 空间向量基本定理",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "空间向量基本定理、基底、单位正交基底与正交分解。",
+    "source_refs": [
+      {
+        "page": 328,
+        "evidence_quote": "### 1.2 空间向量基本定理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:73abb33ee3d4",
+    "subject": "数学",
+    "name": "1.3 空间向量及其运算的坐标表示",
+    "canonical_name": "1.3 空间向量及其运算的坐标表示",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "空间直角坐标系、向量坐标运算、平行垂直坐标表示及距离夹角公式。",
+    "source_refs": [
+      {
+        "page": 331,
+        "evidence_quote": "# 1.3 空间向量及其运算的坐标表示"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:aa35a286922c",
+    "subject": "数学",
+    "name": "1.4 空间向量的应用",
+    "canonical_name": "1.4 空间向量的应用",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "用空间向量表示点线面，研究位置关系、距离与空间角。",
+    "source_refs": [
+      {
+        "page": 335,
+        "evidence_quote": "### 1.4 空间向量的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:e700e9334024",
+    "subject": "数学",
+    "name": "利用空间向量求空间角",
+    "canonical_name": "利用空间向量求空间角",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "包含异面直线所成角、直线与平面所成角、二面角的向量求法。",
+    "source_refs": [
+      {
+        "page": 341,
+        "evidence_quote": "## 4 利用空间向量求空间角 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:ba0a23fc9a6c",
+    "subject": "数学",
+    "name": "利用空间向量求空间距离",
+    "canonical_name": "利用空间向量求空间距离",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "包含点到直线、点到平面、异面直线间、直线到平面、两平行平面间距离的求法。",
+    "source_refs": [
+      {
+        "page": 344,
+        "evidence_quote": "## 5 利用空间向量求空间距离 ☆☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:a6062b6315a6",
+    "subject": "数学",
+    "name": "利用空间向量解决探索性问题",
+    "canonical_name": "利用空间向量解决探索性问题",
+    "parent_id": "cs01:数学:fd85c92e1b5d",
+    "structure_type": "topic",
+    "description": "用向量法处理立体几何中的探索性问题，通过设参数、列方程求解。",
+    "source_refs": [
+      {
+        "page": 347,
+        "evidence_quote": "## 6 利用空间向量解决探索性问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:24ffc31766a6",
+    "subject": "数学",
+    "name": "选择性必修第一册 第二章 直线和圆的方程",
+    "canonical_name": "选择性必修第一册 第二章 直线和圆的方程",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "topic",
+    "description": "本段后半部分所属章节，包含直线的倾斜角与斜率、直线的方程、直线的交点坐标与距离公式，以及圆的方程和位置关系概述。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "# 选择性必修第一册 第二章 直线和圆的方程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:35f806fd1663",
+    "subject": "数学",
+    "name": "直线与圆、圆与圆的位置关系",
+    "canonical_name": "直线与圆、圆与圆的位置关系",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "topic",
+    "description": "章首概述中给出直线与圆、圆与圆的位置关系图示和相关判定式。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "直线与圆、圆与圆的位置关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:5007f6da3139",
+    "subject": "数学",
+    "name": "圆的方程",
+    "canonical_name": "圆的方程",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "topic",
+    "description": "章首概述中给出圆的标准方程和一般方程。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "## 圆的方程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:d68afd48d21d",
+    "subject": "数学",
+    "name": "2.1 直线的倾斜角与斜率",
+    "canonical_name": "2.1 直线的倾斜角与斜率",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "topic",
+    "description": "讲解直线的倾斜角、斜率、过两点斜率公式、方向向量与斜率关系，以及两条直线平行和垂直的判定。",
+    "source_refs": [
+      {
+        "page": 350,
+        "evidence_quote": "### 2.1 直线的倾斜角与斜率"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:5ae5d472b762",
+    "subject": "数学",
+    "name": "2.2 直线的方程",
+    "canonical_name": "2.2 直线的方程",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "topic",
+    "description": "讲解直线方程的五种形式、两条直线位置关系、直线系方程及求直线方程的方法。",
+    "source_refs": [
+      {
+        "page": 355,
+        "evidence_quote": "### 2.2 直线的方程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:a733a771fc9a",
+    "subject": "数学",
+    "name": "2.3 直线的交点坐标与距离公式",
+    "canonical_name": "2.3 直线的交点坐标与距离公式",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "topic",
+    "description": "讲解两条直线的交点坐标、两点间距离、点到直线距离、两条平行直线间距离及中点坐标公式。",
+    "source_refs": [
+      {
+        "page": 360,
+        "evidence_quote": "# 2.3 直线的交点坐标与距离公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:70da281f7f7d7ea3",
+    "subject": "数学",
+    "name": "2.4 圆的方程",
+    "canonical_name": "2.4 圆的方程",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 366,
+        "printed_page": 346,
+        "evidence_quote": "目录：2.4 圆的方程"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:abc73a4bf1728929",
+    "subject": "数学",
+    "name": "2.5 直线与圆、圆与圆的位置关系",
+    "canonical_name": "2.5 直线与圆、圆与圆的位置关系",
+    "parent_id": "cs01:数学:8019d75c2e97",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 372,
+        "printed_page": 352,
+        "evidence_quote": "目录：2.5 直线与圆、圆与圆的位置关系"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:73a1d5e7b7b4",
+    "subject": "数学",
+    "name": "3.1 椭圆",
+    "canonical_name": "3.1 椭圆",
+    "parent_id": "cs01:数学:37ec89f3c2dd",
+    "structure_type": "section",
+    "description": "椭圆一节，包含椭圆定义、标准方程、几何性质、焦点三角形、离心率、第二定义及实际应用。",
+    "source_refs": [
+      {
+        "page": 386,
+        "evidence_quote": "### 3.1 椭圆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:958f409684f7",
+    "subject": "数学",
+    "name": "3.2 双曲线",
+    "canonical_name": "3.2 双曲线",
+    "parent_id": "cs01:数学:37ec89f3c2dd",
+    "structure_type": "section",
+    "description": "双曲线一节，包含双曲线定义、标准方程、几何性质、渐近线、离心率、焦点三角形及直线与双曲线位置关系。",
+    "source_refs": [
+      {
+        "page": 394,
+        "evidence_quote": "### 3.2 双曲线"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:a4e78ffdeb47",
+    "subject": "数学",
+    "name": "双曲线第二定义与焦半径",
+    "canonical_name": "双曲线第二定义与焦半径",
+    "parent_id": "cs01:数学:37ec89f3c2dd",
+    "structure_type": "topic",
+    "description": "原文“5 双曲线的第二定义”及随后焦半径、准线等内容组成的小节。",
+    "source_refs": [
+      {
+        "page": 402,
+        "evidence_quote": "## 5 双曲线的第二定义 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:d3f2be7e2d52",
+    "subject": "数学",
+    "name": "抛物线",
+    "canonical_name": "抛物线",
+    "parent_id": "cs01:数学:37ec89f3c2dd",
+    "structure_type": "topic",
+    "description": "原文以“3.3 抛物线”组织的课程主题，包含抛物线定义、标准方程与几何性质、焦点弦、切线、位置关系、实际应用及关键能力例题。",
+    "source_refs": [
+      {
+        "page": 404,
+        "evidence_quote": "### 3.3 抛物线"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:7a3fdcb054be",
+    "subject": "数学",
+    "name": "微专题集锦",
+    "canonical_name": "微专题集锦",
+    "parent_id": "cs01:数学:37ec89f3c2dd",
+    "structure_type": "section",
+    "description": "原文“微专题集锦”组织圆锥曲线综合方法专题，包括最值与范围、中点弦、定点定值定直线、存在性和结构不良问题。",
+    "source_refs": [
+      {
+        "page": 411,
+        "evidence_quote": "# 微专题集锦"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b67f1e102a43",
+    "subject": "数学",
+    "name": "数列",
+    "canonical_name": "数列",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文“选择性必修第二册 第四章 数列”。",
+    "source_refs": [
+      {
+        "page": 418,
+        "evidence_quote": "## 选择性必修第二册 第四章 数列"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:ff346303e032f5d4",
+    "subject": "数学",
+    "name": "4.1 数列的概念",
+    "canonical_name": "4.1 数列的概念",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 418,
+        "printed_page": 398,
+        "evidence_quote": "目录：4.1 数列的概念"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6224f3d794a7",
+    "subject": "数学",
+    "name": "数列的概念",
+    "canonical_name": "数列的概念",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "原文“4.1 数列的概念”小节，包含数列概念、分类、通项公式、递推公式等。",
+    "source_refs": [
+      {
+        "page": 419,
+        "evidence_quote": "### 4.1 数列的概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:1a3ea33ee7da",
+    "subject": "数学",
+    "name": "4.2 等差数列",
+    "canonical_name": "4.2 等差数列",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "等差数列单元，包含概念、通项公式、性质、判定及前n项和公式等内容。",
+    "source_refs": [
+      {
+        "page": 426,
+        "evidence_quote": "### 4.2 等差数列"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:459df7a84b84",
+    "subject": "数学",
+    "name": "4.2.1 等差数列的概念",
+    "canonical_name": "4.2.1 等差数列的概念",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "等差数列的定义、等差中项、通项公式、与一次函数关系、单调性及常用性质。",
+    "source_refs": [
+      {
+        "page": 426,
+        "evidence_quote": "#### 4.2.1 等差数列的概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:68ac262b99eb",
+    "subject": "数学",
+    "name": "4.2.2 等差数列的前 n 项和公式",
+    "canonical_name": "4.2.2 等差数列的前 n 项和公式",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "等差数列前n项和公式、推导、函数特征、常用性质、最值及绝对值数列求和。",
+    "source_refs": [
+      {
+        "page": 430,
+        "evidence_quote": "#### 4.2.2 等差数列的前 n 项和公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:5929339c6d67",
+    "subject": "数学",
+    "name": "4.3 等比数列",
+    "canonical_name": "4.3 等比数列",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "等比数列单元，包含概念、通项公式、性质、判定及综合应用等内容。",
+    "source_refs": [
+      {
+        "page": 436,
+        "evidence_quote": "### 4.3 等比数列"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:fd00193904d9",
+    "subject": "数学",
+    "name": "4.3.1 等比数列的概念",
+    "canonical_name": "4.3.1 等比数列的概念",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "等比数列的定义、等比中项、通项公式、与指数函数关系、单调性及常用性质。",
+    "source_refs": [
+      {
+        "page": 436,
+        "evidence_quote": "#### 4.3.1 等比数列的概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:3335ef3d52379f2f",
+    "subject": "数学",
+    "name": "4.3.2 等比数列的前n项和公式",
+    "canonical_name": "4.3.2 等比数列的前n项和公式",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 440,
+        "printed_page": 420,
+        "evidence_quote": "目录：4.3.2 等比数列的前n项和公式"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b0401ab288a8",
+    "subject": "数学",
+    "name": "等比数列的前n项和公式",
+    "canonical_name": "等比数列的前n项和公式",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文以4.3.2标识的课程主题，包含前n项和公式、推导方法、性质及应用。",
+    "source_refs": [
+      {
+        "page": 441,
+        "evidence_quote": "#### 4.3.2 等比数列的前 n 项和公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:2881e3e3010db4b4",
+    "subject": "数学",
+    "name": "4.4 数学归纳法",
+    "canonical_name": "4.4 数学归纳法",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 445,
+        "printed_page": 425,
+        "evidence_quote": "目录：4.4 数学归纳法"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:c2bcd1a87a28",
+    "subject": "数学",
+    "name": "数学归纳法",
+    "canonical_name": "数学归纳法",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文以4.4标识的课程主题，包含归纳法、数学归纳法步骤及其应用。",
+    "source_refs": [
+      {
+        "page": 446,
+        "evidence_quote": "### 4.4 $ ^{*} $ 数学归纳法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:30d32ac9a454",
+    "subject": "数学",
+    "name": "根据数列的递推公式求通项公式",
+    "canonical_name": "根据数列的递推公式求通项公式",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文专题，归纳累加法、累乘法、构造法等求通项公式的方法。",
+    "source_refs": [
+      {
+        "page": 450,
+        "evidence_quote": "## 1 根据数列的递推公式求通项公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:36657390ecd2",
+    "subject": "数学",
+    "name": "数列求和的常用方法",
+    "canonical_name": "数列求和的常用方法",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文专题，归纳公式法、倒序相加法、错位相减法、裂项相消法、分组求和法、并项求和法等。",
+    "source_refs": [
+      {
+        "page": 454,
+        "evidence_quote": "## 2 数列求和的常用方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:81c0b23b31ba",
+    "subject": "数学",
+    "name": "与数列有关的结构不良问题",
+    "canonical_name": "与数列有关的结构不良问题",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文专题，讨论需要选择条件补充题干的数列结构不良问题。",
+    "source_refs": [
+      {
+        "page": 459,
+        "evidence_quote": "## 4 与数列有关的结构不良问题 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:69b598f99af6",
+    "subject": "数学",
+    "name": "数列与其他知识的交汇问题",
+    "canonical_name": "数列与其他知识的交汇问题",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文专题，包含新定义数列问题等交汇内容。",
+    "source_refs": [
+      {
+        "page": 460,
+        "evidence_quote": "## 5 数列与其他知识的交汇问题 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:8157bbf7dd23",
+    "subject": "数学",
+    "name": "数列与不等式的交汇问题",
+    "canonical_name": "数列与不等式的交汇问题",
+    "parent_id": "cs01:数学:403c9ecf363b",
+    "structure_type": "topic",
+    "description": "原文以“2. 数列与不等式的交汇问题”呈现的专题，涉及恒成立综合问题和不等式证明方法。",
+    "source_refs": [
+      {
+        "page": 461,
+        "evidence_quote": "2. 数列与不等式的交汇问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:0462d36d8ac5",
+    "subject": "数学",
+    "name": "一元函数的导数及其应用",
+    "canonical_name": "一元函数的导数及其应用",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "topic",
+    "description": "第五章主题，统领导数的概念及其意义、导数的运算、导数在研究函数中的应用。",
+    "source_refs": [
+      {
+        "page": 462,
+        "evidence_quote": "## 第五章 一元函数的导数及其应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:79823ac6ab07a191",
+    "subject": "数学",
+    "name": "5.1 导数的概念及其意义",
+    "canonical_name": "5.1 导数的概念及其意义",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 462,
+        "printed_page": 442,
+        "evidence_quote": "目录：5.1 导数的概念及其意义"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:971b728ac58d",
+    "subject": "数学",
+    "name": "导数的概念及其意义",
+    "canonical_name": "导数的概念及其意义",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "section",
+    "description": "5.1节，包含平均变化率、瞬时变化率与导数、导函数、导数几何意义等内容。",
+    "source_refs": [
+      {
+        "page": 463,
+        "evidence_quote": "### 5.1 导数的概念及其意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:7a177ccbc6073189",
+    "subject": "数学",
+    "name": "5.2 导数的运算",
+    "canonical_name": "5.2 导数的运算",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 466,
+        "printed_page": 446,
+        "evidence_quote": "目录：5.2 导数的运算"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:8f42f4dea40e",
+    "subject": "数学",
+    "name": "导数的运算",
+    "canonical_name": "导数的运算",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "section",
+    "description": "5.2节，包含基本初等函数导数公式、四则运算法则、复合函数求导等内容。",
+    "source_refs": [
+      {
+        "page": 467,
+        "evidence_quote": "### 5.2 导数的运算"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:356ed21d13f18d6d",
+    "subject": "数学",
+    "name": "5.3 导数在研究函数中的应用",
+    "canonical_name": "5.3 导数在研究函数中的应用",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 471,
+        "printed_page": 451,
+        "evidence_quote": "目录：5.3 导数在研究函数中的应用"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6a285400fcb7",
+    "subject": "数学",
+    "name": "导数在研究函数中的应用",
+    "canonical_name": "导数在研究函数中的应用",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "section",
+    "description": "5.3节，包含函数的单调性、极值、最值及优化应用。",
+    "source_refs": [
+      {
+        "page": 472,
+        "evidence_quote": "### 5.3 导数在研究函数中的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:80e831c8ee4c",
+    "subject": "数学",
+    "name": "利用导数研究三次函数问题",
+    "canonical_name": "利用导数研究三次函数问题",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "topic",
+    "description": "三次函数图象、性质、对称性及零点个数判定的微专题。",
+    "source_refs": [
+      {
+        "page": 481,
+        "evidence_quote": "## 1 利用导数研究三次函数问题 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:fee3d82f4b77",
+    "subject": "数学",
+    "name": "利用导数求函数的零点个数",
+    "canonical_name": "利用导数求函数的零点个数",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "topic",
+    "description": "利用导数求函数零点个数及已知零点个数求参数的微专题。",
+    "source_refs": [
+      {
+        "page": 482,
+        "evidence_quote": "### 1. 利用导数求函数的零点个数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:fba111b4d6c5",
+    "subject": "数学",
+    "name": "利用导数解决不等式问题",
+    "canonical_name": "利用导数解决不等式问题",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "topic",
+    "description": "单变量、双变量不等式恒成立/存在性及证明不等式的微专题。",
+    "source_refs": [
+      {
+        "page": 484,
+        "evidence_quote": "## 3 利用导数解决不等式问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:9942a1265054",
+    "subject": "数学",
+    "name": "极值点偏移问题",
+    "canonical_name": "极值点偏移问题",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "topic",
+    "description": "极值点偏移的定义、判定定理及常见解决方法。",
+    "source_refs": [
+      {
+        "page": 487,
+        "evidence_quote": "## 4 极值点偏移问题 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b8f4861773ef",
+    "subject": "数学",
+    "name": "洛必达法则的应用",
+    "canonical_name": "洛必达法则的应用",
+    "parent_id": "cs01:数学:05d9853a2216",
+    "structure_type": "topic",
+    "description": "洛必达法则在0/0型与∞/∞型极限中的应用。",
+    "source_refs": [
+      {
+        "page": 488,
+        "evidence_quote": "## 5 洛必达法则的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:86af08f04061",
+    "subject": "数学",
+    "name": "选择性必修第三册 第六章 计数原理",
+    "canonical_name": "选择性必修第三册 第六章 计数原理",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "topic",
+    "description": "选择性必修第三册第六章计数原理。",
+    "source_refs": [
+      {
+        "page": 490,
+        "evidence_quote": "# 选择性必修第三册 第六章 计数原理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f6c6ebb328a7",
+    "subject": "数学",
+    "name": "6.1 分类加法计数原理与分步乘法计数原理",
+    "canonical_name": "6.1 分类加法计数原理与分步乘法计数原理",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "section",
+    "description": "分类加法计数原理与分步乘法计数原理及其辨析和应用。",
+    "source_refs": [
+      {
+        "page": 491,
+        "evidence_quote": "### 6.1 分类加法计数原理与分步乘法计数原理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f88ec194a787",
+    "subject": "数学",
+    "name": "6.2 排列与组合",
+    "canonical_name": "6.2 排列与组合",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "section",
+    "description": "排列与组合，本段主要涉及排列与排列数。",
+    "source_refs": [
+      {
+        "page": 495,
+        "evidence_quote": "### 6.2 排列与组合"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:24628b4ca3cda5c1",
+    "subject": "数学",
+    "name": "6.2.1 排列 6.2.2 排列数",
+    "canonical_name": "6.2.1 排列 6.2.2 排列数",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 495,
+        "printed_page": 475,
+        "evidence_quote": "目录：6.2.1 排列 6.2.2 排列数"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:9eab06ab5da0",
+    "subject": "数学",
+    "name": "6.2.2 排列数",
+    "canonical_name": "6.2.2 排列数",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "topic",
+    "description": "排列数、排列数公式、全排列与阶乘。",
+    "source_refs": [
+      {
+        "page": 496,
+        "evidence_quote": "# 6.2.1 排列 6.2.2 排列数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b061e4397d21",
+    "subject": "数学",
+    "name": "6.2.1 排列",
+    "canonical_name": "6.2.1 排列",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "topic",
+    "description": "排列的概念、判断方法及排列问题。",
+    "source_refs": [
+      {
+        "page": 496,
+        "evidence_quote": "# 6.2.1 排列 6.2.2 排列数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:acc96006be372fcd",
+    "subject": "数学",
+    "name": "6.2.3 组合 6.2.4 组合数",
+    "canonical_name": "6.2.3 组合 6.2.4 组合数",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 500,
+        "printed_page": 480,
+        "evidence_quote": "目录：6.2.3 组合 6.2.4 组合数"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:be7f4852f2ff",
+    "subject": "数学",
+    "name": "组合与组合数",
+    "canonical_name": "组合与组合数",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "topic",
+    "description": "包含组合概念、组合数定义、组合数公式、组合数性质及组合问题方法。",
+    "source_refs": [
+      {
+        "page": 501,
+        "evidence_quote": "6.2.3 组合 6.2.4 组合数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:a160c4b5a1ed6fdf",
+    "subject": "数学",
+    "name": "6.3 二项式定理",
+    "canonical_name": "6.3 二项式定理",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 504,
+        "printed_page": 484,
+        "evidence_quote": "目录：6.3 二项式定理"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:219df1f4439d",
+    "subject": "数学",
+    "name": "二项式定理",
+    "canonical_name": "二项式定理",
+    "parent_id": "cs01:数学:49e1f4a1f878",
+    "structure_type": "topic",
+    "description": "包含二项式定理、二项展开式通项、二项式系数性质、杨辉三角及二项式定理应用。",
+    "source_refs": [
+      {
+        "page": 505,
+        "evidence_quote": "### 6.3 二项式定理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:d07ed64c61107a74",
+    "subject": "数学",
+    "name": "7.1 条件概率与全概率公式",
+    "canonical_name": "7.1 条件概率与全概率公式",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 512,
+        "printed_page": 492,
+        "evidence_quote": "目录：7.1 条件概率与全概率公式"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:7d16c77c6aa8",
+    "subject": "数学",
+    "name": "条件概率与全概率公式",
+    "canonical_name": "条件概率与全概率公式",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "7.1节，包含条件概率、概率乘法公式、全概率公式和贝叶斯公式。",
+    "source_refs": [
+      {
+        "page": 513,
+        "evidence_quote": "### 7.1 条件概率与全概率公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:1c51ef11dd589be8",
+    "subject": "数学",
+    "name": "7.2 离散型随机变量及其分布列",
+    "canonical_name": "7.2 离散型随机变量及其分布列",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 515,
+        "printed_page": 495,
+        "evidence_quote": "目录：7.2 离散型随机变量及其分布列"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:bf853fc0deb6",
+    "subject": "数学",
+    "name": "离散型随机变量及其分布列",
+    "canonical_name": "离散型随机变量及其分布列",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "7.2节，包含随机变量、离散型随机变量、分布列、两点分布及分布列求法。",
+    "source_refs": [
+      {
+        "page": 516,
+        "evidence_quote": "### 7.2 离散型随机变量及其分布列"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:539aae624c0e8330",
+    "subject": "数学",
+    "name": "7.3 离散型随机变量的数字特征",
+    "canonical_name": "7.3 离散型随机变量的数字特征",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 519,
+        "printed_page": 499,
+        "evidence_quote": "目录：7.3 离散型随机变量的数字特征"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:b0afff5a8620",
+    "subject": "数学",
+    "name": "离散型随机变量的数字特征",
+    "canonical_name": "离散型随机变量的数字特征",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "7.3节开头，包含离散型随机变量的均值等内容。",
+    "source_refs": [
+      {
+        "page": 520,
+        "evidence_quote": "### 7.3 离散型随机变量的数字特征"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:1ddeb80f0b32",
+    "subject": "数学",
+    "name": "离散型随机变量的均值与方差",
+    "canonical_name": "离散型随机变量的均值与方差",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "原文521-522页围绕均值、方差、标准差及其性质展开，并含两点分布均值方差；未显示所属上级节标题。",
+    "source_refs": [
+      {
+        "page": 521,
+        "evidence_quote": "2 均值的性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:870258cf068e32b6",
+    "subject": "数学",
+    "name": "7.4 二项分布与超几何分布",
+    "canonical_name": "7.4 二项分布与超几何分布",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 523,
+        "printed_page": 503,
+        "evidence_quote": "目录：7.4 二项分布与超几何分布"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f8143d4d73bc",
+    "subject": "数学",
+    "name": "二项分布与超几何分布",
+    "canonical_name": "二项分布与超几何分布",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "原文7.4节，含伯努利试验、二项分布、超几何分布及实际应用。",
+    "source_refs": [
+      {
+        "page": 524,
+        "evidence_quote": "### 7.4 二项分布与超几何分布"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:3a2603c49d5643af",
+    "subject": "数学",
+    "name": "7.5 正态分布",
+    "canonical_name": "7.5 正态分布",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 528,
+        "printed_page": 508,
+        "evidence_quote": "目录：7.5 正态分布"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:8f1f4eeb5e06",
+    "subject": "数学",
+    "name": "正态分布",
+    "canonical_name": "正态分布",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "原文7.5节，含连续型随机变量、正态曲线、正态分布、3σ原则及实际应用。",
+    "source_refs": [
+      {
+        "page": 529,
+        "evidence_quote": "### 7.5 正态分布"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:3684476cf330",
+    "subject": "数学",
+    "name": "概率与数列的综合问题",
+    "canonical_name": "概率与数列的综合问题",
+    "parent_id": "cs01:数学:cb3c4185656c",
+    "structure_type": "topic",
+    "description": "原文专题，含利用数列通项求概率分布、利用求和方法求离散型随机变量数学期望等。",
+    "source_refs": [
+      {
+        "page": 533,
+        "evidence_quote": "## 概率与数列的综合问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:2fa9ccd85197",
+    "subject": "数学",
+    "name": "成对数据的统计分析",
+    "canonical_name": "成对数据的统计分析",
+    "parent_id": "cs01:数学:9417e3d51d1a",
+    "structure_type": "topic",
+    "description": "选择性必修第三册第八章，含成对数据的统计相关性、一元线性回归模型及其应用、列联表与独立性检验等。",
+    "source_refs": [
+      {
+        "page": 535,
+        "evidence_quote": "# 选择性必修第三册 第八章 成对数据的统计分析"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:10468f85625e8a38",
+    "subject": "数学",
+    "name": "8.1 成对数据的统计相关性",
+    "canonical_name": "8.1 成对数据的统计相关性",
+    "parent_id": "cs01:数学:9417e3d51d1a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 535,
+        "printed_page": 515,
+        "evidence_quote": "目录：8.1 成对数据的统计相关性"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:f2b79d4c3a5d",
+    "subject": "数学",
+    "name": "成对数据的统计相关性",
+    "canonical_name": "成对数据的统计相关性",
+    "parent_id": "cs01:数学:9417e3d51d1a",
+    "structure_type": "section",
+    "description": "原文8.1节，含变量相关关系、散点图、正相关与负相关、样本相关系数。",
+    "source_refs": [
+      {
+        "page": 536,
+        "evidence_quote": "### 8.1 成对数据的统计相关性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:数学:s:4f18119a0a3dd1fe",
+    "subject": "数学",
+    "name": "8.2 一元线性回归模型及其应用",
+    "canonical_name": "8.2 一元线性回归模型及其应用",
+    "parent_id": "cs01:数学:9417e3d51d1a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 538,
+        "printed_page": 518,
+        "evidence_quote": "目录：8.2 一元线性回归模型及其应用"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:1d6f9d387fd0",
+    "subject": "数学",
+    "name": "一元线性回归模型及其应用",
+    "canonical_name": "一元线性回归模型及其应用",
+    "parent_id": "cs01:数学:9417e3d51d1a",
+    "structure_type": "section",
+    "description": "原文8.2节，含一元线性回归模型、经验回归方程、最小二乘法、残差分析和决定系数R²。",
+    "source_refs": [
+      {
+        "page": 539,
+        "evidence_quote": "### 8.2 一元线性回归模型及其应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:数学:6c6ff7d7c0f9",
+    "subject": "数学",
+    "name": "8.3 列联表与独立性检验",
+    "canonical_name": "8.3 列联表与独立性检验",
+    "parent_id": "cs01:数学:9417e3d51d1a",
+    "structure_type": "section",
+    "description": "本段明确出现的节标题，统摄分类变量、2×2列联表、等高堆积条形图、独立性检验及其应用。",
+    "source_refs": [
+      {
+        "page": 544,
+        "evidence_quote": "### 8.3 列联表与独立性检验"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

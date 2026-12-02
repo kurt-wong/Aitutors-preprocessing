@@ -1,0 +1,452 @@
+{
+  "subject": "历史",
+  "batch": 27,
+  "request_ids": [
+    "kfch:历史:e0e719b839c38eeb",
+    "kfch:历史:e2d8b87fddf4520e",
+    "kfch:历史:eab041df033d4ed4",
+    "kfch:历史:f22be4c37ff868bc",
+    "kfch:历史:f6485ead76fdc473",
+    "kfch:历史:0169f553082ad246",
+    "kfch:历史:06b4896c10cdcac5",
+    "kfch:历史:075cf387c0deed9b",
+    "kfch:历史:086cbf3cc447091a",
+    "kfch:历史:0c99d7556a02afc2",
+    "kfch:历史:0cb0007abe549a13",
+    "kfch:历史:0ee7e0af6b465c12",
+    "kfch:历史:0f94921b5151963b",
+    "kfch:历史:104feb086274c095",
+    "kfch:历史:10cde9815c6eb759",
+    "kfch:历史:1138b54183430fa5",
+    "kfch:历史:11fc4eeda2460570",
+    "kfch:历史:12d0baff70eff67b",
+    "kfch:历史:12ed6f8addd85bb5",
+    "kfch:历史:1423d83e989d6aa3",
+    "kfch:历史:161070c7ec5ad6e2",
+    "kfch:历史:1ecb7e37231b8814",
+    "kfch:历史:223f828858b617d2",
+    "kfch:历史:244488aba502a55d",
+    "kfch:历史:2657548fee22c5a0",
+    "kfch:历史:2b932a567b4bb72d",
+    "kfch:历史:2f93fba7e7c6490c",
+    "kfch:历史:34a494f7e9d001fb",
+    "kfch:历史:34c9b2f8ddee4ed7",
+    "kfch:历史:37f49218a2c10c80"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:e0e719b839c38eeb",
+      "canonical_name": "苏联三大改革比较",
+      "node_type": "concept",
+      "definition": "对赫鲁晓夫、勃列日涅夫和戈尔巴乔夫三次改革进行异同归纳与经验总结的比较性知识。",
+      "scope": "适用于分析二战后苏联社会主义改革为何未能突破苏联模式，不覆盖东欧国家改革。",
+      "aliases": [
+        "苏联三次改革比较"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e2d8b87fddf4520e",
+      "canonical_name": "拉丁美洲工业化",
+      "node_type": "concept",
+      "definition": "二战后拉美国家通过发展民族工业和促进国家间经济合作推进工业化的历史进程，巴西、墨西哥、阿根廷等国基本实现工业化。",
+      "scope": "讨论20世纪下半叶拉美经济发展与现代化，不涵盖拉美全部社会政治问题。",
+      "aliases": [
+        "拉美工业化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:eab041df033d4ed4",
+      "canonical_name": "发展中国家自身问题",
+      "node_type": "concept",
+      "definition": "发展中国家在经济社会发展中存在的政策失误、人口过快增长、社会两极分化和贪污腐败等内部问题。",
+      "scope": "聚焦发展中国家内部治理与结构性问题，不等同于其面临的全部外部挑战。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f22be4c37ff868bc",
+      "canonical_name": "万隆亚非会议",
+      "node_type": "concept",
+      "definition": "1955年举行的亚非国家会议，通过关于促进世界和平与合作的宣言，引申和发展和平共处五项原则并提出十项原则。",
+      "scope": "属于亚非发展中国家团结合作与不结盟运动前史的重要会议，不等同于联合国会议。",
+      "aliases": [
+        "万隆会议",
+        "亚非会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:f6485ead76fdc473",
+      "canonical_name": "发展中国家面临的挑战",
+      "node_type": "concept",
+      "definition": "发展中国家在当代世界经济政治格局中面临的经济风险、债务、贫困、国际经济旧秩序、殖民主义遗留和自身问题等困难的总称。",
+      "scope": "用于概括发展中国家整体挑战，包含自身问题但不限于内部问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0169f553082ad246",
+      "canonical_name": "斯巴达寡头政治",
+      "node_type": "concept",
+      "definition": "古希腊斯巴达城邦实行的寡头政体，公民大会名义上是最高权力机关，但王位世袭、长老会终身任职和监察官作用受限使权力集中于少数人。",
+      "scope": "属于古希腊城邦政治类型，常与雅典民主政治相对照。",
+      "aliases": [
+        "斯巴达寡头政体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:06b4896c10cdcac5",
+      "canonical_name": "全球治理",
+      "node_type": "concept",
+      "definition": "国际社会对全球性问题进行协调与管理的机制和过程，包括改革原有机制和运用新机制加强国际协调。",
+      "scope": "涉及联合国、国际货币基金组织、世界银行、世界贸易组织及二十国集团等平台，不等同于单一国际组织。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:075cf387c0deed9b",
+      "canonical_name": "美国联邦共和制",
+      "node_type": "concept",
+      "definition": "1787年美国宪法确立的国家结构与政体，联邦政府与各州分权，联邦层面实行三权分立。",
+      "scope": "描述美国政治制度，区别于邦联制和单一制国家结构。",
+      "aliases": [
+        "美国联邦共和政体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:086cbf3cc447091a",
+      "canonical_name": "周秦之际政治文明转型",
+      "node_type": "process",
+      "definition": "中国从西周分封制下的贵族政治转向秦朝中央集权官僚政治的历史过程。",
+      "scope": "关注个人权力集中、地方权力集权、贵族政治向官僚政治转变，不等同于整个中国古代政治制度史。",
+      "aliases": [
+        "周秦之变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0c99d7556a02afc2",
+      "canonical_name": "亚太经合组织",
+      "node_type": "concept",
+      "definition": "亚太地区层级最高、领域最广、最具影响力的经济合作机制。",
+      "scope": "成员主要来自环太平洋地区，属于区域性经济合作论坛，不等同于世界贸易组织。",
+      "aliases": [
+        "APEC",
+        "亚太经济合作组织"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0cb0007abe549a13",
+      "canonical_name": "北美自由贸易区",
+      "node_type": "concept",
+      "definition": "由美国、加拿大和墨西哥组成的区域性经济集团，是发达国家与发展中国家共同参与的自由贸易安排。",
+      "scope": "适用于北美区域经济一体化，不等同于美洲全部国家的一体化组织。",
+      "aliases": [
+        "NAFTA",
+        "北美自贸区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0ee7e0af6b465c12",
+      "canonical_name": "二十国集团",
+      "node_type": "concept",
+      "definition": "1999年成立的国际经济合作论坛，在促进世界经济增长、协调各国宏观经济政策和推动全球经济治理改革方面发挥作用。",
+      "scope": "涵盖主要发达经济体和新兴经济体，不等同于联合国或世界贸易组织。",
+      "aliases": [
+        "G20"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:0f94921b5151963b",
+      "canonical_name": "原始民主遗存",
+      "node_type": "concept",
+      "definition": "商周政体中保留的原始民主传统，君主权力不是绝对的，重大事务需征求国人意见并受舆论一定制约。",
+      "scope": "属于先秦政治制度中的有限制约机制，不能等同于后世民主制度。",
+      "aliases": [
+        "原始民主传统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:104feb086274c095",
+      "canonical_name": "发展中国家维护和平、促进发展的有效途径",
+      "node_type": "method",
+      "definition": "发展中国家为维护和平与促进发展可采取的综合路径，包括发展生产力、建立国际政治经济新秩序、反对霸权主义和强权政治、反恐、加强联合国作用及维护世界多样性。",
+      "scope": "属于政策方法层面的概括，不等同于发展中国家面临的挑战本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:10cde9815c6eb759",
+      "canonical_name": "中国方案",
+      "node_type": "concept",
+      "definition": "中国针对全球治理和国际关系提出的理念与行动方案，包括弘扬全人类共同价值、推动建设新型国际关系、倡导构建人类命运共同体以及一带一路等具体举措。",
+      "scope": "适用于当代中国外交与全球治理主张，不等同于某一个具体合作项目。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1138b54183430fa5",
+      "canonical_name": "文书制度",
+      "node_type": "concept",
+      "definition": "中国古代官僚机构以文书推行行政管理，并建立以邮传为中心的文书传送系统以保障政令到达全国的制度。",
+      "scope": "关注古代行政运行和信息传递，不等同于选官制度或监察制度。",
+      "aliases": [
+        "公文制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:11fc4eeda2460570",
+      "canonical_name": "上海合作组织",
+      "node_type": "concept",
+      "definition": "2001年成立的区域性国际组织，致力于有效维护欧亚地区安全并开展多领域合作。",
+      "scope": "以欧亚地区安全合作为重点，不等同于全球性国际组织。",
+      "aliases": [
+        "上合组织",
+        "SCO"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:12d0baff70eff67b",
+      "canonical_name": "法国等级君主制",
+      "node_type": "concept",
+      "definition": "14世纪初法国国王腓力四世召开三级会议后形成的王权与等级代表结合的政治制度，有利于强化王权。",
+      "scope": "属于法国中世纪后期政治制度，区别于专制君主制。",
+      "aliases": [
+        "法国等级君主政体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:12ed6f8addd85bb5",
+      "canonical_name": "一带一路合作倡议",
+      "node_type": "concept",
+      "definition": "2013年中国提出的国际合作倡议，旨在推动世界经济复苏、优化全球经济治理、重建世界交往理性并促进共同发展。",
+      "scope": "顺应世界多极化、经济全球化、文化多样化和社会信息化潮流，不等同于具体单个项目或国际组织。",
+      "aliases": [
+        "一带一路倡议",
+        "一带一路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:1423d83e989d6aa3",
+      "canonical_name": "解放战争时期的行政区",
+      "node_type": "concept",
+      "definition": "解放战争时期中国共产党在解放区设立的东北、华北、中南、西北等大行政区，设军政委员会或人民政府管辖若干省级及以下行政单位。",
+      "scope": "用于巩固新兴人民政权并为新中国政权建设奠定基础，不等同于新中国建立后的行政区划。",
+      "aliases": [
+        "解放区行政区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:161070c7ec5ad6e2",
+      "canonical_name": "民主革命时期人民政权",
+      "node_type": "concept",
+      "definition": "民主革命时期中国共产党建立的人民政权总称，土地革命时期为苏维埃政权，抗日战争时期为三三制政权，解放战争时期为军政委员会或人民政府。",
+      "scope": "按革命阶段区分政权形式与性质，不等同于新中国国家政权。",
+      "aliases": [
+        "新民主主义革命时期人民政权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1ecb7e37231b8814",
+      "canonical_name": "东西问题",
+      "node_type": "concept",
+      "definition": "20世纪50至90年代初国际关系中以美国和西欧为首的西方资本主义阵营同以苏联为首的东方社会主义阵营冷战对峙所体现的和平问题。",
+      "scope": "属于冷战国际关系术语，与主要反映发展问题的南北问题相区别。",
+      "aliases": [
+        "东西方问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:223f828858b617d2",
+      "canonical_name": "中国古代政治制度发展趋势",
+      "node_type": "concept",
+      "definition": "中国古代政治制度演变中皇权不断加强、相权不断削弱，中央集权不断加强、地方权力不断削弱，思想控制强化和官僚体系发展的总体趋势。",
+      "scope": "用于概括秦至清政治制度演变主线，不等同于某一具体朝代制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:244488aba502a55d",
+      "canonical_name": "世界贸易组织",
+      "node_type": "concept",
+      "definition": "1995年在关税与贸易总协定基础上成立的多边贸易组织，把贸易、投资和服务的国际化提高到新的水平。",
+      "scope": "属于全球性经济治理组织，不等同于区域性经济合作机制。",
+      "aliases": [
+        "WTO"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:2657548fee22c5a0",
+      "canonical_name": "中国共产党领导的多党合作和政治协商制度",
+      "node_type": "concept",
+      "definition": "中国的一项基本政治制度，1949年中国人民政治协商会议第一届全体会议正式确立，中国共产党执政、各民主党派参政，人民政协履行政治协商、民主监督和参政议政职能。",
+      "scope": "适用于中国社会主义政党制度与统一战线组织，不等同于西方多党竞争制度。",
+      "aliases": [
+        "中国共产党领导的多党合作制",
+        "多党合作和政治协商制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:2b932a567b4bb72d",
+      "canonical_name": "社会信息化",
+      "node_type": "concept",
+      "definition": "以计算机等智能化工具发展新生产力、建立有组织的信息网络体系并推动经济社会向高效优质转型的历史进程。",
+      "scope": "属于当代世界发展趋势之一，与全球化、多极化、文化多样化并列，并涉及信息安全问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2f93fba7e7c6490c",
+      "canonical_name": "北洋政府时期的政党政治",
+      "node_type": "concept",
+      "definition": "辛亥革命后至北洋政府时期以政党竞争议会席位为特征的早期政党政治尝试，因宋案、二次革命被镇压及袁世凯解散国民党和国会而名存实亡。",
+      "scope": "关注民国初年政党政治实践及其失败原因，不等同于中国现行政党制度。",
+      "aliases": [
+        "民初政党政治"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:34a494f7e9d001fb",
+      "canonical_name": "秦朝皇帝制度",
+      "node_type": "concept",
+      "definition": "秦朝确立的以皇帝为最高权力核心的政治制度，皇帝掌握政治、军事和法律事务的最终决定权。",
+      "scope": "属于秦朝政治制度核心，是此后中国古代皇权制度的基础，不等同于三公九卿制。",
+      "aliases": [
+        "皇帝制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:34c9b2f8ddee4ed7",
+      "canonical_name": "宗法制",
+      "node_type": "concept",
+      "definition": "以血缘亲疏和嫡庶确定继承关系与名分的制度，核心是嫡长子继承制，并与分封制配合使政治权力分配与血缘关系结合。",
+      "scope": "主要适用于先秦特别是西周政治制度，不等同于分封制。",
+      "aliases": [
+        "宗法制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:37f49218a2c10c80",
+      "canonical_name": "和平与发展",
+      "node_type": "concept",
+      "definition": "当代国际关系的时代主题，指战后未发生新的世界大战、局部冲突得到一定控制，同时世界经济政治社会科技文化发展且发展中国家崛起。",
+      "scope": "用于概括当代世界发展特点与主要趋势，区别于东西问题和南北问题等具体问题。",
+      "aliases": [
+        "和平与发展时代主题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

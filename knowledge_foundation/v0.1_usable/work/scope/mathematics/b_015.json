@@ -1,0 +1,462 @@
+{
+  "subject": "数学",
+  "batch": 15,
+  "request_ids": [
+    "kfch2:数学:ae94be85f2b4ee99",
+    "kfch2:数学:b773bb8d5df5859c",
+    "kfch2:数学:bee43632e7f2f5b5",
+    "kfch2:数学:c4b28adcd6aec2ae",
+    "kfch2:数学:fa1261d2183a9d2e",
+    "kfch2:数学:fad88bba22c40815",
+    "kfch2:数学:fe0e9437c69103c7",
+    "kfch2:数学:ffcd6dcfaafd2ea9",
+    "kfch2:数学:10458773067cafad",
+    "kfch2:数学:1081af05bd30cd71",
+    "kfch2:数学:220483ea01fa44e1",
+    "kfch2:数学:2cbe50e710a5fc2c",
+    "kfch2:数学:2e1a576d504a2ae2",
+    "kfch2:数学:31a431b835764169",
+    "kfch2:数学:393391c005b73f18",
+    "kfch2:数学:3ea024b2b8861e9c",
+    "kfch2:数学:425a22faf06fec55",
+    "kfch2:数学:493fa2b26e8115bb",
+    "kfch2:数学:502ce0857325ce1f",
+    "kfch2:数学:58fe390661bd7a45",
+    "kfch2:数学:5b604e6c06038ea2",
+    "kfch2:数学:6183184881783050",
+    "kfch2:数学:61ff5f352a6e4291",
+    "kfch2:数学:6c7647b0b78be43b",
+    "kfch2:数学:7004add7e7c3855b",
+    "kfch2:数学:91cca3b69a1d3ffd",
+    "kfch2:数学:93a53cde595bfb8c",
+    "kfch2:数学:961549c9b4ad87c5",
+    "kfch2:数学:9c1d9f334e323ed4",
+    "kfch2:数学:ad41071261f5542a"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:ae94be85f2b4ee99",
+      "canonical_name": "单位正交基底",
+      "node_type": "concept",
+      "definition": "空间的一个基底中三个基向量两两垂直且长度都为1时，这个基底称为单位正交基底，常用{i,j,k}表示。",
+      "scope": "适用于建立空间直角坐标系和用坐标表示空间向量；它首先是空间基底，并额外要求三个基向量两两垂直且均为单位向量。",
+      "aliases": [
+        "单位正交基",
+        "正交单位基底"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:b773bb8d5df5859c",
+      "canonical_name": "求平面法向量的待定系数法",
+      "node_type": "method",
+      "definition": "先设平面法向量n=(x,y,z)，在平面内取两个不共线向量AB和AC，由n·AB=0与n·AC=0列方程组，再解出x,y,z得到法向量的方法。",
+      "scope": "用于已知平面内两个不共线向量或可由平面图形求出它们时；解出的法向量不唯一，通常取一组非零解或赋值简化。",
+      "aliases": [
+        "待定系数法求平面法向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:bee43632e7f2f5b5",
+      "canonical_name": "异面直线的距离",
+      "node_type": "formula",
+      "definition": "分别在两条异面直线上取点A和B，求与两条直线方向向量都垂直的向量n，则两异面直线的距离为|AB·n|/|n|。",
+      "scope": "适用于求两条异面直线间的距离；其中n是两方向向量的公垂方向，AB是连接两直线上任意两点的向量。",
+      "aliases": [
+        "异面直线间的距离公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c4b28adcd6aec2ae",
+      "canonical_name": "直线的方向向量",
+      "node_type": "concept",
+      "definition": "在直线l上取非零向量a，则与a平行的非零向量称为直线l的方向向量。",
+      "scope": "描述直线的方向，不唯一；一条直线的任意两个方向向量共线，常用于平面或空间中用向量刻画直线。",
+      "aliases": [
+        "直线方向向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:fa1261d2183a9d2e",
+      "canonical_name": "平面的法向量",
+      "node_type": "concept",
+      "definition": "若直线l垂直于平面α，取直线l的方向向量a，则a称为平面α的法向量；过点A且以a为法向量的平面可表示为满足a·AP=0的点P的集合。",
+      "scope": "法向量垂直于平面内所有向量，一个平面有无数个法向量且它们互相平行；法向量不是平面内的向量。",
+      "aliases": [
+        "平面法向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:fad88bba22c40815",
+      "canonical_name": "空间基底",
+      "node_type": "concept",
+      "definition": "不共面的三个向量a、b、c构成的集合称为空间的一个基底，其中a、b、c都叫做基向量。",
+      "scope": "基底中的向量不共面且都不是零向量；任意三个不共面的向量都可构成基底，基底选定后空间任意向量可用它们唯一线性表示。",
+      "aliases": [
+        "空间向量基底"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:fe0e9437c69103c7",
+      "canonical_name": "空间两点间距离公式",
+      "node_type": "formula",
+      "definition": "若A(x1,y1,z1)、B(x2,y2,z2)，则AB等于向量AB的模，即√[(x2-x1)²+(y2-y1)²+(z2-z1)²]。",
+      "scope": "适用于空间直角坐标系中两点间距离的计算；是平面两点间距离公式在三维中的推广。",
+      "aliases": [
+        "空间两点距离公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:ffcd6dcfaafd2ea9",
+      "canonical_name": "坐标法求空间距离",
+      "node_type": "method",
+      "definition": "通过建立空间直角坐标系，求相关直线的方向向量或平面的法向量，利用投影和距离公式计算点线、点面、异面直线、线面、面面等距离的方法。",
+      "scope": "适用于便于建系并求出点坐标的立体几何距离问题；其他距离常可转化为点面距离处理。",
+      "aliases": [
+        "空间距离的坐标法",
+        "向量法求空间距离"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:10458773067cafad",
+      "canonical_name": "截距",
+      "node_type": "concept",
+      "definition": "直线与y轴交点(0,b)的纵坐标b称为y轴上的截距，直线与x轴交点(a,0)的横坐标a称为x轴上的截距。",
+      "scope": "截距是坐标值，可正、可负、可为零，不是距离；常用于直线方程的截距式等内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:1081af05bd30cd71",
+      "canonical_name": "圆的切线方程求法",
+      "node_type": "method",
+      "definition": "求圆的切线方程时，可用代数法设切线方程并与圆方程联立令判别式为零，也可用几何法令圆心到切线的距离等于半径；过圆上一点的切线还可用切点公式直接写出。",
+      "scope": "适用于求过已知点或具有指定条件的圆的切线；使用点斜式时要单独讨论斜率不存在的情况。",
+      "aliases": [
+        "求圆的切线方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:220483ea01fa44e1",
+      "canonical_name": "直线方程的截距式",
+      "node_type": "formula",
+      "definition": "若直线在x轴、y轴上的截距分别为a和b，且ab≠0，则直线方程为x/a+y/b=1。",
+      "scope": "适用于在两坐标轴上截距都存在且均不为零的直线；不能表示过原点或垂直于坐标轴的某些直线。",
+      "aliases": [
+        "截距式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:2cbe50e710a5fc2c",
+      "canonical_name": "过两点的直线的斜率公式",
+      "node_type": "formula",
+      "definition": "直线经过P1(x1,y1)、P2(x2,y2)且x1≠x2时，斜率k=(y2-y1)/(x2-x1)。",
+      "scope": "适用于两点横坐标不相等即直线不垂直于x轴的情形；x1=x2时斜率不存在。",
+      "aliases": [
+        "两点式斜率公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:2e1a576d504a2ae2",
+      "canonical_name": "线段垂直平分线的方程求法",
+      "node_type": "method",
+      "definition": "求线段P1P2的垂直平分线方程时，可先求中点，再由垂直关系求斜率并用点斜式写出；也可设垂直平分线上任一点Q(x,y)，由|QP1|=|QP2|列式。",
+      "scope": "适用于已知线段两端点求其垂直平分线；第二种方法不需要单独讨论斜率是否存在。",
+      "aliases": [
+        "线段中垂线方程求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:31a431b835764169",
+      "canonical_name": "待定系数法求圆的方程",
+      "node_type": "method",
+      "definition": "根据题意设圆的标准方程或一般方程，由已知条件建立关于参数的方程组，解出参数后代入所设方程得到圆的方程。",
+      "scope": "适用于已知圆过某些点、圆心或半径关系等可转化为参数条件的问题；选择标准方程或一般方程会影响参数个数与计算量。",
+      "aliases": [
+        "待定系数法求圆方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:393391c005b73f18",
+      "canonical_name": "圆的一般方程",
+      "node_type": "formula",
+      "definition": "方程x^2+y^2+Dx+Ey+F=0在D^2+E^2-4F>0时表示圆，其圆心为(-D/2,-E/2)，半径为(1/2)√(D^2+E^2-4F)。",
+      "scope": "用于表示圆的一般形式；当D^2+E^2-4F≤0时不表示圆，其中等于0时表示一个点，小于0时不表示任何实图形。",
+      "aliases": [
+        "圆的一般式方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:3ea024b2b8861e9c",
+      "canonical_name": "圆系方程",
+      "node_type": "formula",
+      "definition": "过两圆交点的圆系方程可设为x^2+y^2+D1x+E1y+F1+λ(x^2+y^2+D2x+E2y+F2)=0，其中λ≠-1。",
+      "scope": "适用于已知两个圆的方程且所求圆经过它们交点或与它们同属一个圆系的问题；λ取不同值表示圆系中的不同圆，但不包含第二个圆本身。",
+      "aliases": [
+        "过两圆交点的圆系方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:425a22faf06fec55",
+      "canonical_name": "直线过定点问题",
+      "node_type": "method",
+      "definition": "求含参数直线所过定点时，可给参数取两个特殊值解出定点，或把方程化为点斜式y-y0=k(x-x0)，或整理为A1x+B1y+C1+λ(A2x+B2y+C2)=0求两定直线交点。",
+      "scope": "适用于含参数的直线方程恒过定点的问题；整理为直线系时需确认两定直线相交，特殊值法需保证所得点对任意参数都成立。",
+      "aliases": [
+        "含参直线过定点问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:493fa2b26e8115bb",
+      "canonical_name": "直线与圆相交弦长公式",
+      "node_type": "formula",
+      "definition": "直线与圆相交所得弦AB的弦长可表示为|AB|=2√(r^2-d^2)，其中r为圆半径，d为圆心到直线的距离；也可用√(1+k^2)|x1-x2|等形式计算。",
+      "scope": "适用于直线与圆相交且能求出弦心距或交点横坐标差的情形；使用前需保证直线与圆确有两个交点。",
+      "aliases": [
+        "圆的弦长公式",
+        "弦长公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:502ce0857325ce1f",
+      "canonical_name": "直线方程的点斜式",
+      "node_type": "formula",
+      "definition": "过点(x0,y0)且斜率为k的直线方程为y-y0=k(x-x0)。",
+      "scope": "适用于不垂直于x轴的直线；当直线垂直于x轴时斜率不存在，不能直接用点斜式表示。",
+      "aliases": [
+        "点斜式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:58fe390661bd7a45",
+      "canonical_name": "点到直线的距离公式",
+      "node_type": "formula",
+      "definition": "点P(x0,y0)到直线Ax+By+C=0的距离为d=|Ax0+By0+C|/√(A^2+B^2)。",
+      "scope": "适用于直线方程已化为一般式且A、B不同时为零的情形；若方程不是一般式，可先化为一般式再代入。",
+      "aliases": [
+        "点线距离公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:5b604e6c06038ea2",
+      "canonical_name": "两圆公切线",
+      "node_type": "method",
+      "definition": "求两圆的公切线时，先判断两圆的位置关系，再设公切线方程，利用圆心到直线的距离等于相应半径建立方程，求出参数后得到公切线方程。",
+      "scope": "适用于两圆公切线条数和方程的讨论；设切线斜率时需单独考虑斜率不存在的情形。",
+      "aliases": [
+        "两圆公切线方程求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:6183184881783050",
+      "canonical_name": "利用圆的方程解决最值问题",
+      "node_type": "method",
+      "definition": "利用圆的方程求最值时，可把代数式转化为斜率、截距、距离的平方等几何意义，也可利用函数性质或圆的参数方程作三角代换。",
+      "scope": "适用于含圆上动点或与圆有关的代数式最值问题；转化时需注意代数式的几何意义及其取值范围。",
+      "aliases": [
+        "圆的最值问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:61ff5f352a6e4291",
+      "canonical_name": "两条直线垂直的判定",
+      "node_type": "theorem",
+      "definition": "两条直线斜率都存在时，l1⊥l2当且仅当k1k2=-1；若一条直线斜率不存在而另一条斜率为0，则两直线也垂直。",
+      "scope": "用于平面内两条直线垂直的判定；使用斜率乘积条件前必须确认两条直线的斜率都存在。",
+      "aliases": [
+        "两直线垂直的判定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:6c7647b0b78be43b",
+      "canonical_name": "两平行直线间的距离公式",
+      "node_type": "formula",
+      "definition": "两条平行直线Ax+By+C1=0与Ax+By+C2=0且C1≠C2间的距离为d=|C1-C2|/√(A^2+B^2)。",
+      "scope": "适用于两条直线方程中x、y的系数分别对应相同且常数项不同的平行直线；若系数不同需先化成对应相同的形式。",
+      "aliases": [
+        "平行线间距离公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:7004add7e7c3855b",
+      "canonical_name": "直线方程的一般式",
+      "node_type": "formula",
+      "definition": "形如Ax+By+C=0且A、B不同时为0的方程称为直线方程的一般式，可表示平面直角坐标系内的任何直线。",
+      "scope": "适用于平面直角坐标系中的所有直线；使用点到直线距离等公式时通常需要一般式。",
+      "aliases": [
+        "一般式",
+        "直线的一般式方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:91cca3b69a1d3ffd",
+      "canonical_name": "两圆公共弦所在直线方程",
+      "node_type": "formula",
+      "definition": "两圆的一般方程相减所得方程(D1-D2)x+(E1-E2)y+F1-F2=0，在两圆相交时就是公共弦所在直线的方程。",
+      "scope": "适用于两圆相交且方程均为一般式的情形；若两圆不相交，相减所得直线仍可能存在但不对应公共弦。",
+      "aliases": [
+        "公共弦所在直线方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:93a53cde595bfb8c",
+      "canonical_name": "切点弦所在直线方程",
+      "node_type": "formula",
+      "definition": "过圆x^2+y^2=r^2外一点P(x0,y0)作两条切线，两个切点分别为A、B时，切点弦AB所在直线方程为x0x+y0y=r^2。",
+      "scope": "适用于圆为x^2+y^2=r^2且点P在圆外的情形；其他圆心或半径的圆可平移转化后使用。",
+      "aliases": [
+        "切点弦方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:961549c9b4ad87c5",
+      "canonical_name": "圆的参数方程",
+      "node_type": "formula",
+      "definition": "圆(x-a)^2+(y-b)^2=r^2的参数方程为x=a+rcosθ，y=b+rsinθ，其中θ为参数。",
+      "scope": "适用于以(a,b)为圆心、r为半径的圆；θ通常表示圆心角，取遍实数时得到整个圆。",
+      "aliases": [
+        "圆参数方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:9c1d9f334e323ed4",
+      "canonical_name": "经过两直线交点的直线系方程",
+      "node_type": "formula",
+      "definition": "已知直线l1:A1x+B1y+C1=0与l2:A2x+B2y+C2=0相交，过其交点的直线可设为A1x+B1y+C1+λ(A2x+B2y+C2)=0，其中该形式不包含直线l2本身。",
+      "scope": "适用于求过两相交直线交点的直线方程；若所求直线恰为l2，需要单独写出，不能由该参数形式得到。",
+      "aliases": [
+        "过两直线交点的直线系方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ad41071261f5542a",
+      "canonical_name": "点关于直线的对称",
+      "node_type": "method",
+      "definition": "求点P关于已知直线的对称点P′时，设P′(x′,y′)，由PP′与对称轴垂直得斜率条件，由PP′的中点在对称轴上得方程，联立解出x′、y′。",
+      "scope": "适用于求平面内点关于直线的对称点坐标；使用斜率条件时要单独讨论对称轴斜率不存在或PP′为竖直线的情况。",
+      "aliases": [
+        "点关于直线对称的求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

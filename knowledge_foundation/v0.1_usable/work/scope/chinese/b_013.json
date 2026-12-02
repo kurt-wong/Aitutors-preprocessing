@@ -1,0 +1,432 @@
+{
+  "subject": "语文",
+  "batch": 13,
+  "request_ids": [
+    "kfch:语文:fe65200a6dfb69aa",
+    "kfch:语文:011ced3b25f58eba",
+    "kfch:语文:0a8e7669278308b2",
+    "kfch:语文:10ea679fe9adcc62",
+    "kfch:语文:1100299c75d03f92",
+    "kfch:语文:1c9f6777552bc5d7",
+    "kfch:语文:1e731634000cdd1b",
+    "kfch:语文:1ef177eb145773b4",
+    "kfch:语文:218fc5cb91e1624f",
+    "kfch:语文:2f07cd3e70b4bca1",
+    "kfch:语文:3147f3e626eac651",
+    "kfch:语文:353727154f774d39",
+    "kfch:语文:3ce508638858ffdd",
+    "kfch:语文:49b0e3abab549dc1",
+    "kfch:语文:4b960781d2cbad04",
+    "kfch:语文:4c8b1890bad3e12c",
+    "kfch:语文:4ddb486610c4444e",
+    "kfch:语文:4e1b5e96711f61bb",
+    "kfch:语文:4e474b235b08667d",
+    "kfch:语文:54f876611bd03d14",
+    "kfch:语文:55bdbbe86d4ac14c",
+    "kfch:语文:564b5df0ab9bdc9c",
+    "kfch:语文:5c0b88c72b3af41f",
+    "kfch:语文:60ab9ba18b6d4879",
+    "kfch:语文:7033a36afbbdf963",
+    "kfch:语文:722dcab83af3a165",
+    "kfch:语文:7294d8748d5960b0",
+    "kfch:语文:79e80ea45ae8cc74",
+    "kfch:语文:841ef34ce364e907",
+    "kfch:语文:893fe1198c09b489"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:fe65200a6dfb69aa",
+      "canonical_name": "小说人物形象鉴赏",
+      "node_type": "skill",
+      "definition": "小说人物形象鉴赏是文学类文本阅读中的分析技能，依据正面描写、侧面描写、人物身份经历教养、情节冲突和社会历史背景等把握人物性格与形象意义。",
+      "scope": "适用于小说阅读中分析人物形象及作用；与情节鉴赏、环境鉴赏、主题鉴赏并列，不用于非文学类文本。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:011ced3b25f58eba",
+      "canonical_name": "读（观）后感——引议联结式",
+      "node_type": "method",
+      "definition": "读（观）后感是阅读书文或观看影视作品后谈感受和启示的文体，通常按引述材料、提炼感点、联系实际、收束全文的引议联结结构展开。",
+      "scope": "适用于写读后感或观后感；必须依托所读所观对象，不能脱离材料写成一般议论文。",
+      "aliases": [
+        "读后感",
+        "观后感"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:0a8e7669278308b2",
+      "canonical_name": "对照式",
+      "node_type": "method",
+      "definition": "对照式是议论文本论展开的一种结构，把两种事物、意见或论据加以对比或映衬，可正反对比，也可破立结合。",
+      "scope": "用于议论文写作中形成鲜明论证；要求中心论点明确、对比点具体，且与并列式、层进式等结构区分。",
+      "aliases": [
+        "对比式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:10ea679fe9adcc62",
+      "canonical_name": "寻章摘句法",
+      "node_type": "method",
+      "definition": "寻章摘句法是根据写作任务从经典素材中搜寻、摘抄片段语句，并在写作中直接套用或化用的引证方法。",
+      "scope": "适用于议论文或议论性散文引用名言警句；要求引用准确恰当，并与中心观点形成分析关联。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:1100299c75d03f92",
+      "canonical_name": "伟大复兴",
+      "node_type": "concept",
+      "definition": "伟大复兴是作文素材主题，围绕中华民族从站起来、富起来到强起来的历史飞跃以及时代担当展开。",
+      "scope": "适用于民族复兴、家国担当类作文；与青春激扬、时代镜像等主题可交叉，但侧重民族复兴的历史进程。",
+      "aliases": [
+        "民族复兴"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:1c9f6777552bc5d7",
+      "canonical_name": "四字短语",
+      "node_type": "method",
+      "definition": "四字短语是连用四个字构成的短语形式，具有短小精悍、概括性强、结构工丽的特点，可增强语言气势和表达张力。",
+      "scope": "适用于作文语言美化，尤用于开头、排比或总结句；不等同于成语，也需避免生硬堆砌。",
+      "aliases": [
+        "四字格"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:1e731634000cdd1b",
+      "canonical_name": "记叙文常见结构模式",
+      "node_type": "concept",
+      "definition": "记叙文常见结构模式是记叙文在记叙顺序和情节安排上的组织方式总称，常见有一线串珠式、画面组合式、诗文连缀式。",
+      "scope": "适用于记叙文谋篇布局；讨论的是结构模式而非具体记叙顺序，和议论文的并列式、层进式、对照式相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:1ef177eb145773b4",
+      "canonical_name": "观察与批判",
+      "node_type": "concept",
+      "definition": "观察与批判是作文素材主题，围绕对社会人生的细致观察、对封建礼教或人物性格弱点等的揭示与批判展开。",
+      "scope": "适用于观察批判、典型人物塑造类作文；与求真求实、媒介素养等主题相邻，但核心在观察后的批判性揭示。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:218fc5cb91e1624f",
+      "canonical_name": "美化语言",
+      "node_type": "method",
+      "definition": "美化语言是通过锤炼词语、运用修辞、调整句式和引用诗文等手段，使文章生动有文采、增强表达效果的写作方法体系。",
+      "scope": "适用于作文语言升格，涵盖三比之法、四字短语、对称句式、引诗入文等具体方法；不替代立意和结构训练。",
+      "aliases": [
+        "语言升格"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:2f07cd3e70b4bca1",
+      "canonical_name": "一材多用法",
+      "node_type": "method",
+      "definition": "一材多用法是针对同一则立体、多元的素材，从不同立意角度挖掘多个论证角度的素材运用方法。",
+      "scope": "适用于议论文素材积累与考场快速立意；前提是材料内涵丰富，且每次使用都须与具体论点准确对接。",
+      "aliases": [
+        "一材多用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:3147f3e626eac651",
+      "canonical_name": "学习之道",
+      "node_type": "concept",
+      "definition": "学习之道是作文素材主题，围绕持续学习、从师问道、博览与专精、去糟取精等学习态度和方法展开。",
+      "scope": "适用于学习、读书、教养类作文；与语言家园、自然情怀等主题相邻，但聚焦学习目的、方法与态度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:353727154f774d39",
+      "canonical_name": "画面组合式",
+      "node_type": "method",
+      "definition": "画面组合式是把不同时间、地点的生活片段巧妙连接起来表现主题的记叙文结构方法。",
+      "scope": "适用于记叙文写作，片段可相对独立但须围绕同一主题并从不同层面排列；不等同于一线串珠式的线索贯穿。",
+      "aliases": [
+        "镜头组合式",
+        "片段组合式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:3ce508638858ffdd",
+      "canonical_name": "热点素材",
+      "node_type": "concept",
+      "definition": "热点素材是作文素材的一类，指来源于社会热点事件、热点人物或热点现象的材料。",
+      "scope": "适用于议论文联系现实、增强时代感；与经典素材相对，使用时须核实事实并紧扣立意，避免堆砌新闻。",
+      "aliases": [
+        "时事素材"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:49b0e3abab549dc1",
+      "canonical_name": "媒介素养",
+      "node_type": "concept",
+      "definition": "媒介素养是作文素材主题，围绕未成年人媒介接触的双面性、信息时代搜商以及信息辨别和社会责任展开。",
+      "scope": "适用于媒介使用、信息辨别、网络责任类作文；与观察与批判、求真求实等主题相邻，但聚焦媒介接触能力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:4b960781d2cbad04",
+      "canonical_name": "语言家园",
+      "node_type": "concept",
+      "definition": "语言家园是作文素材主题，围绕汉语母语的意蕴与音调之美、语言选择锤炼和词语语义延伸展开。",
+      "scope": "适用于母语学习、语言表达、文化传承类作文；与中华文明之光相邻，但侧重语言本身及其表达魅力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:4c8b1890bad3e12c",
+      "canonical_name": "百家争鸣",
+      "node_type": "concept",
+      "definition": "百家争鸣是作文素材主题，围绕老子、孔子、孟子、庄子等诸子思想及安贫乐道、无用之用等观念展开。",
+      "scope": "适用于诸子思想、传统文化类作文；与中华文明之光有交叉，但侧重诸子学说和思想争鸣。",
+      "aliases": [
+        "诸子百家"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:4ddb486610c4444e",
+      "canonical_name": "比喻出彩",
+      "node_type": "method",
+      "definition": "比喻出彩是运用比喻来摹写难绘之景、抒发难抒之情、说明难明之理的写作方法，使语言形象具体可感。",
+      "scope": "适用于作文语言美化中的说理、抒情和写景；强调比喻贴切新颖，不等同于一般比喻论证。",
+      "aliases": [
+        "巧用比喻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:4e1b5e96711f61bb",
+      "canonical_name": "自然情怀",
+      "node_type": "concept",
+      "definition": "自然情怀是作文素材主题，围绕郁达夫故都秋味、史铁生地坛、朱自清荷塘月色等自然风物与心灵感受展开。",
+      "scope": "适用于自然审美、心灵安顿类作文；与丰富的心灵相邻，但侧重人与自然景物之间的情感联结。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:4e474b235b08667d",
+      "canonical_name": "经典作文素材积累",
+      "node_type": "concept",
+      "definition": "经典作文素材积累是作文素材章节，按教材人文主题汇总28个人文主题的经典素材，每个主题下以若干素材示例呈现。",
+      "scope": "作为素材索引和章节框架使用，不单独作为可考查知识点；下辖各人文主题条目。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为章节汇总条目，实际包含28个人文主题素材，不应作为一个单一知识点处理。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:54f876611bd03d14",
+      "canonical_name": "层进式",
+      "node_type": "method",
+      "definition": "层进式是议论文本论逐层展开的结构，按由浅入深、由表及里的顺序层层推进，通常包含三个或以上层次。",
+      "scope": "适用于议论文论证结构安排，包括层层推进、逐层分析、步步深入；层次顺序有严格要求，不能随意调换。",
+      "aliases": [
+        "递进式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:55bdbbe86d4ac14c",
+      "canonical_name": "演说体——环环相扣式",
+      "node_type": "method",
+      "definition": "演说体——环环相扣式是演讲稿、发言稿、主持词、辩论词等演说类文体的写作方法，讲述时一环紧扣一环并保持现场交流感。",
+      "scope": "适用于演说类文体写作；与一般议论文不同，须体现口头表达情境和交流对象，其中演讲稿更强调感染力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称统摄演讲稿、发言稿、主持词、辩论词等演说类文体，本条作为总类方法，各文体可另设独立条目。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:564b5df0ab9bdc9c",
+      "canonical_name": "求真求实",
+      "node_type": "concept",
+      "definition": "求真求实是作文素材主题，围绕达尔文环球考察、浑盖之争、《石钟山记》质疑等求真求实精神及其认识局限展开。",
+      "scope": "适用于科学探索、质疑求证类作文；与观察与批判相邻，但侧重追求真实和实证。",
+      "aliases": [
+        "求真务实"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:5c0b88c72b3af41f",
+      "canonical_name": "丰富的心灵",
+      "node_type": "concept",
+      "definition": "丰富的心灵是作文素材主题，围绕外国文学对社会风貌和心灵世界的展现、娜拉出走及诗歌抒情想象展开。",
+      "scope": "适用于外国文学、心灵审美类作文；与自然情怀相邻，但侧重文学对内心世界的滋养和审美感受。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:60ab9ba18b6d4879",
+      "canonical_name": "中华文明之光",
+      "node_type": "concept",
+      "definition": "中华文明之光是作文素材主题，围绕孔子仁爱忠恕、先秦至宋明诸子学说、烛之武退秦师等思想与人格光辉展开。",
+      "scope": "适用于中华优秀传统文化、文明传承类作文；与百家争鸣相邻，但侧重中华文明整体思想与人格光辉。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:7033a36afbbdf963",
+      "canonical_name": "妙引诗文",
+      "node_type": "method",
+      "definition": "妙引诗文是把诗文名句巧妙引入自己文章的写作方法，用以增加诗情画意和表达的文化底蕴。",
+      "scope": "适用于作文语言美化中的引用；要求引用与语境贴合，避免为引用而引用。",
+      "aliases": [
+        "引诗入文"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:722dcab83af3a165",
+      "canonical_name": "对称开头",
+      "node_type": "method",
+      "definition": "对称开头是借鉴骈文写法，用对句入题并浓缩材料的开头方法，使文章开头具有均衡和谐之美。",
+      "scope": "适用于考场作文开头设计；强调形式整齐和内容入题，不等同于全文使用骈体。",
+      "aliases": [
+        "对句开头"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:7294d8748d5960b0",
+      "canonical_name": "时代镜像",
+      "node_type": "concept",
+      "definition": "时代镜像是作文素材主题，围绕中国现当代文学反映社会近百年变迁、鲁迅沈从文的不同观察及《茶馆》人物命运展开。",
+      "scope": "适用于文学与时代关系类作文；与伟大复兴相邻，但侧重文学作为时代镜像的功能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:79e80ea45ae8cc74",
+      "canonical_name": "并列式",
+      "node_type": "method",
+      "definition": "并列式是议论文本论从不同方面平行阐述问题的结构，可并列若干分论点，或并列若干论据从不同角度论证。",
+      "scope": "适用于议论文写作，分论点须紧扣中心、意义相对独立且不交叉；与层进式、对照式相区别。",
+      "aliases": [
+        "平行式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:841ef34ce364e907",
+      "canonical_name": "乡土中国",
+      "node_type": "concept",
+      "definition": "乡土中国是作文素材主题，围绕费孝通《乡土中国》所论乡土性、不流动性、熟人社会以及传统村落消失和乡愁展开。",
+      "scope": "适用于乡土文化、乡村振兴、乡愁类作文；与自然情怀相邻，但侧重乡土社会结构与文化特点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:893fe1198c09b489",
+      "canonical_name": "青春激扬",
+      "node_type": "concept",
+      "definition": "青春激扬是作文素材主题，围绕毛泽东重游橘子洲的青春意气、闻一多红烛式奉献、香雪与台儿沟的追求展开。",
+      "scope": "适用于青春理想、奉献追求类作文；与伟大复兴相邻，但侧重青年意气、理想和成长追求。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

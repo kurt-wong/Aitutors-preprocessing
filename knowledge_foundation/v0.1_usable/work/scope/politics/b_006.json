@@ -1,0 +1,436 @@
+{
+  "subject": "思想政治",
+  "batch": 6,
+  "request_ids": [
+    "kfch:思想政治:92e639e5d4157ac2",
+    "kfch:思想政治:97c464887ac6a66f",
+    "kfch:思想政治:9a5c88adfa9f552c",
+    "kfch:思想政治:a074d0097c2b995e",
+    "kfch:思想政治:a1aef9d6eddc042d",
+    "kfch:思想政治:a3f37a025dab9cae",
+    "kfch:思想政治:b5e5618e40a78ffb",
+    "kfch:思想政治:b7af778f6aecd4a8",
+    "kfch:思想政治:bf599d1dac29938c",
+    "kfch:思想政治:c81de0d76f3452b9",
+    "kfch:思想政治:cb391018123d9790",
+    "kfch:思想政治:d5a9b64f0877022b",
+    "kfch:思想政治:d5d3a0fd1440b991",
+    "kfch:思想政治:d87c8522082ed1f7",
+    "kfch:思想政治:dec4582609325548",
+    "kfch:思想政治:e877eb0c12e5e321",
+    "kfch:思想政治:e8f155f7e83c148c",
+    "kfch:思想政治:ead658622cc2912d",
+    "kfch:思想政治:f56cf9b06818881e",
+    "kfch:思想政治:f84a69fe339736f9",
+    "kfch:思想政治:09a09491e5393eda",
+    "kfch:思想政治:0e30fb98b4301e2e",
+    "kfch:思想政治:1272f3c1a81425a4",
+    "kfch:思想政治:1853fd87d91829d2",
+    "kfch:思想政治:190fa5d0594230dd",
+    "kfch:思想政治:1b5712ccaa8e217c",
+    "kfch:思想政治:224b0ac9d25ada91",
+    "kfch:思想政治:2885eb3dd4a740b4",
+    "kfch:思想政治:2d8a13ee4dd9d22c",
+    "kfch:思想政治:37d0cf883ae5f58c"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:92e639e5d4157ac2",
+      "canonical_name": "半殖民地半封建社会",
+      "node_type": "concept",
+      "definition": "近代中国的基本社会性质，是帝国主义入侵后中国形式独立而实际受列强控制、封建经济仍占主导而资本主义有所发展的社会形态。",
+      "scope": "用于分析鸦片战争后至新中国成立前的近代中国基本国情，是认识和解决近代中国社会问题的基本依据；不适用于新中国建立后的社会性质判断。",
+      "aliases": [
+        "半殖民地半封建"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:97c464887ac6a66f",
+      "canonical_name": "科学执政",
+      "node_type": "concept",
+      "definition": "中国共产党坚持以马克思主义为指导，探索和遵循共产党执政规律、社会主义建设规律、人类社会发展规律，按客观规律执好政、掌好权的执政方式。",
+      "scope": "与民主执政、依法执政并列，用于说明党的执政方式；强调尊重和运用客观规律，不等同于民主执政或依法执政。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:9a5c88adfa9f552c",
+      "canonical_name": "共产党员的先锋模范作用",
+      "node_type": "concept",
+      "definition": "共产党员坚定马克思主义信仰、践行全心全意为人民服务根本宗旨，通过骨干、带头和桥梁作用影响和带动身边群众贯彻党的理论路线方略。",
+      "scope": "由党的先锋队性质决定，是党的先进性直接而具体的体现；适用于说明党员个体行为要求，不等同于党的整体领导核心地位。",
+      "aliases": [
+        "党员先锋模范作用",
+        "党员的先锋模范作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:a074d0097c2b995e",
+      "canonical_name": "新民主主义革命胜利",
+      "node_type": "event",
+      "definition": "中国共产党领导人民推翻帝国主义、封建主义、官僚资本主义三座大山，结束旧中国半殖民地半封建社会历史并建立新中国的历史事件。",
+      "scope": "以1949年新中国成立为标志，表明新民主主义革命取得基本胜利；为实现中华民族伟大复兴创造根本社会条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:a1aef9d6eddc042d",
+      "canonical_name": "四个意识",
+      "node_type": "concept",
+      "definition": "政治意识、大局意识、核心意识、看齐意识，是党员干部在政治方向、全局观念、维护核心和向党中央看齐方面的要求。",
+      "scope": "属于党的政治建设要求，用于说明维护党中央权威和集中统一领导；与四个自信、两个维护相邻但内涵不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:a3f37a025dab9cae",
+      "canonical_name": "近代中国两大历史任务",
+      "node_type": "principle",
+      "definition": "近代中国争取民族独立、人民解放和实现国家富强、人民幸福的两项历史任务。",
+      "scope": "由近代中国半殖民地半封建社会基本国情和主要矛盾决定；前者是后者的前提，贯穿近代以来民族复兴进程。",
+      "aliases": [
+        "两大历史任务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b5e5618e40a78ffb",
+      "canonical_name": "新民主主义革命道路",
+      "node_type": "principle",
+      "definition": "把马克思列宁主义同中国革命具体实际相结合，走农村包围城市、武装夺取政权的革命道路。",
+      "scope": "适用于新民主主义革命时期，区别于照搬俄国十月革命城市中心道路；回答中国革命走什么路的问题。",
+      "aliases": [
+        "农村包围城市、武装夺取政权的道路",
+        "农村包围城市道路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b7af778f6aecd4a8",
+      "canonical_name": "全面建设社会主义时期",
+      "node_type": "event",
+      "definition": "社会主义制度确立后，中国共产党领导人民探索社会主义建设道路的历史时期，通常指1956年至1966年。",
+      "scope": "上承社会主义改造基本完成，下接改革开放前；用于说明社会主义建设初步探索的成就与经验。",
+      "aliases": [
+        "全面建设社会主义的十年"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:bf599d1dac29938c",
+      "canonical_name": "两个确立",
+      "node_type": "concept",
+      "definition": "确立习近平同志党中央的核心、全党的核心地位，确立习近平新时代中国特色社会主义思想的指导地位。",
+      "scope": "是新时代党和国家事业发展的根本政治保证和思想保证；用于说明维护党中央权威和集中统一领导。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:c81de0d76f3452b9",
+      "canonical_name": "中国共产党是中国特色社会主义事业的领导核心",
+      "node_type": "concept",
+      "definition": "中国共产党在中国特色社会主义事业中居于领导核心地位，党的领导是中国特色社会主义最本质的特征和最大制度优势。",
+      "scope": "说明党与国家事业全局的关系；是坚持和发展中国特色社会主义、全面建设社会主义现代化国家的根本保证。",
+      "aliases": [
+        "党的领导核心地位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:cb391018123d9790",
+      "canonical_name": "党的执政理念",
+      "node_type": "principle",
+      "definition": "立党为公、执政为民是中国共产党的执政理念，要求党的全部工作以中国最广大人民根本利益为根本出发点和落脚点。",
+      "scope": "回答党为谁执政、靠谁执政；与党的根本宗旨、根本立场相联系但侧重执政活动的价值取向。",
+      "aliases": [
+        "立党为公、执政为民"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:d5a9b64f0877022b",
+      "canonical_name": "过渡时期总路线",
+      "node_type": "institution",
+      "definition": "中国共产党在过渡时期提出的逐步实现国家社会主义工业化，并逐步实现国家对农业、手工业和资本主义工商业社会主义改造的总路线。",
+      "scope": "适用于1953年至1956年社会主义改造时期；核心是一化三改，回答由新民主主义向社会主义过渡的任务和途径。",
+      "aliases": [
+        "一化三改"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:d5d3a0fd1440b991",
+      "canonical_name": "全面从严治党",
+      "node_type": "concept",
+      "definition": "中国共产党坚持党要管党、从严治党，以严的标准和措施全面加强党的建设、推进自我革命的战略举措。",
+      "scope": "覆盖党的政治、思想、组织、作风、纪律、制度建设和反腐败斗争；是推进党的建设新的伟大工程的必然要求。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d87c8522082ed1f7",
+      "canonical_name": "近代中国各阶级在民主革命中的地位",
+      "node_type": "concept",
+      "definition": "近代中国民主革命中农民阶级是主力军，资产阶级是同盟军，工人阶级是领导核心，各自具有不同优点和局限性。",
+      "scope": "用于分析旧民主主义革命和新民主主义革命中的阶级力量对比；中国共产党成立前各阶级斗争存在未认清革命对象和未广泛发动群众等根本弱点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:dec4582609325548",
+      "canonical_name": "党的指导思想",
+      "node_type": "principle",
+      "definition": "中国共产党以马克思列宁主义、毛泽东思想、邓小平理论、三个代表重要思想、科学发展观、习近平新时代中国特色社会主义思想为行动指南。",
+      "scope": "是党立党立国、兴党兴国的根本指导思想体系，既一脉相承又与时俱进；用于说明党的理论旗帜和思想基础。",
+      "aliases": [
+        "中国共产党的指导思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e877eb0c12e5e321",
+      "canonical_name": "运用党的知识分析问题的方法",
+      "node_type": "method",
+      "definition": "以中国共产党为主体命题时，从党的地位、性质、宗旨、立场、执政理念、初心使命、指导思想、党员作用、党的领导和全面从严治党等角度分析材料的方法。",
+      "scope": "适用于政治试题中党为主体、要求体现或说明党的知识的主观题；需结合材料选取角度，不能机械罗列。",
+      "aliases": [
+        "运用党的知识分析问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:e8f155f7e83c148c",
+      "canonical_name": "中国共产党的先进性",
+      "node_type": "concept",
+      "definition": "中国共产党在性质、宗旨、指导思想等方面具有优于其他政党的特质，并在历史发展不同阶段发挥引领作用。",
+      "scope": "是认识党的性质宗旨、指导思想、思想路线和党员先锋模范作用等内容的统摄性概念；衡量先进性要看性质宗旨指导思想及历史引领作用。",
+      "aliases": [
+        "党的先进性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:ead658622cc2912d",
+      "canonical_name": "没有共产党就没有新中国",
+      "node_type": "concept",
+      "definition": "近代以来中国人民斗争经验的历史总结和共同确认的历史真理，说明中国共产党执政是历史的选择、人民的选择。",
+      "scope": "用于论证中国共产党领导新中国建立的历史必然性；不等同于党在社会主义事业中的领导核心地位这一现实命题，但二者相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:f56cf9b06818881e",
+      "canonical_name": "中国共产党处理与人民关系的思考维度",
+      "node_type": "concept",
+      "definition": "分析党与人民关系时，从初心使命、性质、根本立场、根本宗旨、人民力量、执政理念、奋斗目标、群众观点和群众路线、执政方式等维度展开的框架。",
+      "scope": "适用于党与人民关系类主观题的分析；提供思考角度而非单一知识点结论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:f84a69fe339736f9",
+      "canonical_name": "党的根本立场",
+      "node_type": "principle",
+      "definition": "人民立场是中国共产党的根本立场，要求党始终站在人民一边、维护人民利益。",
+      "scope": "与党的根本宗旨、执政理念、群众路线相联系但层次不同，回答党立足何处的问题。",
+      "aliases": [
+        "人民立场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:09a09491e5393eda",
+      "canonical_name": "我国现阶段的人民的范围",
+      "node_type": "concept",
+      "definition": "在我国现阶段，人民包括工人、农民、知识分子、干部、解放军指战员和其他社会主义劳动者、社会主义事业建设者、拥护社会主义的爱国者、拥护祖国统一和致力于中华民族伟大复兴的爱国者。",
+      "scope": "用于界定我国人民民主专政中民主主体的范围；人民是政治概念，与公民在法律上的范围不同。",
+      "aliases": [
+        "现阶段人民的范围"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:0e30fb98b4301e2e",
+      "canonical_name": "政治统治",
+      "node_type": "concept",
+      "definition": "国家维护阶级统治和政治稳定的活动，可表现为对被统治阶级的专政，也可表现为统治阶级内部的民主活动。",
+      "scope": "属于国家职能和阶级统治范畴；与人民民主专政的民主与专政两方面相联系但更一般。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:1272f3c1a81425a4",
+      "canonical_name": "坚持人民民主专政",
+      "node_type": "concept",
+      "definition": "坚持我国人民民主专政的国家政权，对广大人民实行民主、对极少数敌人实行专政。",
+      "scope": "人民民主专政是我国的国体，在社会主义制度中具有根本性意义；坚持它要求发展社会主义民主并依法打击敌对势力。",
+      "aliases": [
+        "人民民主专政"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:1853fd87d91829d2",
+      "canonical_name": "党的主张上升为国家意志",
+      "node_type": "process",
+      "definition": "党的主张通过人民代表大会依法审议、通过等法定程序转化为国家意志的过程，是党依法执政的具体体现。",
+      "scope": "适用于说明党的领导、人民当家作主、依法治国有机统一；党的主张不直接等于国家意志，须经法定程序。",
+      "aliases": [
+        "党的主张通过法定程序上升为国家意志"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:190fa5d0594230dd",
+      "canonical_name": "我国的国家机关",
+      "node_type": "concept",
+      "definition": "我国按民主集中制原则组织起来的国家权力机关、行政机关、监察机关、审判机关、检察机关和国家主席等构成的国家机构体系。",
+      "scope": "可按层级分为中央和地方国家机关；其中人民代表大会作为国家权力机关在国家机构体系中居于核心地位。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:1b5712ccaa8e217c",
+      "canonical_name": "人民代表大会制度",
+      "node_type": "concept",
+      "definition": "我国的根本政治制度和政权组织形式，由人民定期选出代表组成各级人民代表大会，并由人民代表大会产生其他国家机关，以实现人民民主专政历史任务。",
+      "scope": "以民主集中制为组织和活动原则；是政体，区别于作为国体的人民民主专政。",
+      "aliases": [
+        "人大制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:224b0ac9d25ada91",
+      "canonical_name": "对内职能",
+      "node_type": "concept",
+      "definition": "国家在内政方面所承担的职能，主要包括维护国家稳定和促进社会发展。",
+      "scope": "与对外职能相对；我国对内职能通过依法打击破坏活动和犯罪活动、推动经济社会发展等体现。",
+      "aliases": [
+        "国家的对内职能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:2885eb3dd4a740b4",
+      "canonical_name": "对广大人民实行民主",
+      "node_type": "concept",
+      "definition": "人民民主专政的一个方面，保证人民当家作主，充分发扬社会主义民主，尊重和保障人权。",
+      "scope": "与对极少数敌人实行专政共同构成人民民主专政；适用于说明民主主体的权利保障和调动人民积极性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2d8a13ee4dd9d22c",
+      "canonical_name": "最管用的民主",
+      "node_type": "concept",
+      "definition": "全过程人民民主既发扬民主又正确集中，能把党的主张、国家意志、人民意愿紧密融合，实现团结一致。",
+      "scope": "是我国社会主义民主的特点之一，与最广泛、最真实并列说明全过程人民民主的优势；不等同于全部民主制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:37d0cf883ae5f58c",
+      "canonical_name": "工农联盟",
+      "node_type": "concept",
+      "definition": "工人阶级同农民阶级的联盟，是我国国家政权以工人阶级为领导、以工农联盟为基础中的阶级基础。",
+      "scope": "是夺取新民主主义革命胜利和社会主义事业发展的重要保证；与统一战线、群众路线相联系但不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

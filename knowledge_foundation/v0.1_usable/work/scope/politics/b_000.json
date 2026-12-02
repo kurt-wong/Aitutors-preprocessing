@@ -1,0 +1,433 @@
+{
+  "subject": "思想政治",
+  "batch": 0,
+  "request_ids": [
+    "kfch:思想政治:1b6dd852b1558878",
+    "kfch:思想政治:1c1a8cb223edb812",
+    "kfch:思想政治:20b046e657eb38b9",
+    "kfch:思想政治:3cab232a629cb2b9",
+    "kfch:思想政治:3cec8e7df62ddff8",
+    "kfch:思想政治:3fa3d800bfbf22ad",
+    "kfch:思想政治:4d15d169d0ec3262",
+    "kfch:思想政治:7f70652a280bee2d",
+    "kfch:思想政治:91ba11091430a9c8",
+    "kfch:思想政治:b1b11ecdb959cc81",
+    "kfch:思想政治:b3a623065f2854dc",
+    "kfch:思想政治:c13e0f318817e05e",
+    "kfch:思想政治:c520708410211ba4",
+    "kfch:思想政治:c65b1a9f7c7728ac",
+    "kfch:思想政治:ce194591d7f6da94",
+    "kfch:思想政治:cf1a3a19be4aa1ef",
+    "kfch:思想政治:d620ec924ee07934",
+    "kfch:思想政治:dcecab334f61e312",
+    "kfch:思想政治:e56713f2e6ad0d5c",
+    "kfch:思想政治:ede7400562b43597",
+    "kfch:思想政治:f4ebfc973c3d7e7e",
+    "kfch:思想政治:fab54da1a79a812d",
+    "kfch:思想政治:ff88601b3ebd6481",
+    "kfch:思想政治:0e5a8e3a33468ca4",
+    "kfch:思想政治:16f92259b7aba17f",
+    "kfch:思想政治:20e77fcb082f8257",
+    "kfch:思想政治:27c6394ff6e7e21c",
+    "kfch:思想政治:313cc39141535603",
+    "kfch:思想政治:47535d86b968cb6c",
+    "kfch:思想政治:4b6dfcd47bd71e98"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:1b6dd852b1558878",
+      "canonical_name": "国家",
+      "node_type": "concept",
+      "definition": "国家是阶级矛盾不可调和的产物和表现，是阶级统治的工具。国家是一种历史现象，在原始社会瓦解、私有制出现和阶级形成以后产生。",
+      "scope": "用于分析阶级社会中国家的起源、本质和职能；原始社会尚无国家，国家并非从来就有。国家与阶级、私有制相联系但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:1c1a8cb223edb812",
+      "canonical_name": "十月革命",
+      "node_type": "event",
+      "definition": "1917年俄国爆发的十月革命推翻资产阶级统治，建立无产阶级政权，确立社会主义生产关系。它建立世界上第一个社会主义国家，实现社会主义从理论、运动到实践、制度的伟大跨越。",
+      "scope": "用于说明科学社会主义从理论到实践的制度性突破以及社会主义国家的产生；与《共产党宣言》发表相区别。",
+      "aliases": [
+        "俄国十月革命",
+        "十月社会主义革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:20b046e657eb38b9",
+      "canonical_name": "工人运动",
+      "node_type": "concept",
+      "definition": "工人运动是工人阶级争取自身利益和社会变革的实践活动。以三大工人运动为标志，工人阶级开始作为独立的政治力量登上历史舞台。",
+      "scope": "用于说明科学社会主义产生的阶级基础以及马克思主义与工人运动结合的必要性；不等同于某一具体工人运动事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:3cab232a629cb2b9",
+      "canonical_name": "社会形态更替",
+      "node_type": "concept",
+      "definition": "社会形态更替指不同社会形态依次形成和替代的过程。社会基本矛盾规律决定社会形态的依次形成和更替，推动人类社会向前发展。",
+      "scope": "用于说明人类社会发展的一般进程和历史进程统一性；不能把某一国家或地区的具体道路等同于一般进程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:3cec8e7df62ddff8",
+      "canonical_name": "生产关系一定要适应生产力状况的规律",
+      "node_type": "principle",
+      "definition": "这是生产力与生产关系矛盾运动中贯穿的历史发展根本规律，要求生产关系适应生产力状况。它不以人的意志为转移。",
+      "scope": "适用于分析社会形态变迁和社会改革中的生产关系调整；与上层建筑一定要适应经济基础状况的规律相区别又相联系。",
+      "aliases": [
+        "生产关系适应生产力状况的规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:3fa3d800bfbf22ad",
+      "canonical_name": "社会基本矛盾",
+      "node_type": "concept",
+      "definition": "社会基本矛盾是生产力与生产关系、经济基础与上层建筑之间的矛盾。这两对矛盾相互作用、相互影响，贯穿人类社会始终。",
+      "scope": "用于分析社会发展的根本动力和社会形态更替；它包含两对矛盾，不等同于某一对具体矛盾。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:4d15d169d0ec3262",
+      "canonical_name": "资本主义经济危机",
+      "node_type": "concept",
+      "definition": "资本主义经济危机是以生产过剩为基本特征的经济危机，这种生产过剩是相对于劳动人民有支付能力需求的相对过剩。其根本原因是生产社会化和生产资料资本主义私人占有之间的矛盾。",
+      "scope": "用于分析资本主义基本矛盾的表现和资本主义运行的周期性危机；不能把生产过剩理解为绝对过剩。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:7f70652a280bee2d",
+      "canonical_name": "社会主义生产关系",
+      "node_type": "concept",
+      "definition": "社会主义生产关系以劳动者共同占有生产资料为基础，消灭人剥削人的制度，人们在生产过程中建立互助合作关系，个人消费品实行按劳分配。",
+      "scope": "用于说明社会主义社会经济制度的基本特征；其互助合作与原始社会平等互助有本质区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:91ba11091430a9c8",
+      "canonical_name": "唯物史观",
+      "node_type": "principle",
+      "definition": "唯物史观是揭示人类社会发展一般规律、人民群众历史主体作用和阶级斗争在阶级社会发展中巨大作用的理论。",
+      "scope": "用于分析社会历史发展动力和人民群众地位；与剩余价值学说共同构成科学社会主义的理论基石。",
+      "aliases": [
+        "历史唯物主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b1b11ecdb959cc81",
+      "canonical_name": "资本主义基本矛盾",
+      "node_type": "concept",
+      "definition": "资本主义基本矛盾是生产社会化和生产资料资本主义私人占有之间的矛盾。它是资本主义社会一切矛盾和冲突的总根源。",
+      "scope": "用于分析资本主义经济危机、社会冲突和资本主义历史趋势；它是生产力与生产关系矛盾在资本主义社会的体现。",
+      "aliases": [
+        "资本主义社会基本矛盾"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:b3a623065f2854dc",
+      "canonical_name": "生产力与生产关系",
+      "node_type": "concept",
+      "definition": "生产力与生产关系是社会生产不可分割的两个方面，二者相互作用、相互影响，构成社会基本矛盾的一对矛盾。生产关系一定要适应生产力状况。",
+      "scope": "用于研究每个社会形态的生产方式及社会发展根本动力；与上层建筑和经济基础这一对矛盾相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:c13e0f318817e05e",
+      "canonical_name": "空想社会主义",
+      "node_type": "principle",
+      "definition": "空想社会主义是科学社会主义的思想来源，它揭露批判资本主义弊端并表达对未来理想社会的诉求。其局限在于主张阶级调和、反对阶级斗争，看不到人民群众特别是无产阶级的力量。",
+      "scope": "用于说明科学社会主义的思想来源及其与科学社会主义的区别；不能与科学社会主义等同。",
+      "aliases": [
+        "乌托邦社会主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:c520708410211ba4",
+      "canonical_name": "人类社会发展历史进程的统一性",
+      "node_type": "concept",
+      "definition": "人类社会发展历史进程的统一性指社会基本矛盾及其规律决定社会形态依次形成和更替，从而体现人类社会发展的一般进程。它通过各国、各地区、各民族历史发展的多样性表现出来。",
+      "scope": "用于把握人类社会发展的普遍规律和一般趋势；不否认不同国家发展道路的多样性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:c65b1a9f7c7728ac",
+      "canonical_name": "经济基础与上层建筑",
+      "node_type": "principle",
+      "definition": "生产关系的总和构成社会的经济基础。经济基础决定上层建筑，上层建筑对经济基础具有反作用。",
+      "scope": "用于分析社会形态的结构和社会基本矛盾中的一对矛盾；与生产力与生产关系的矛盾相区别又相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:ce194591d7f6da94",
+      "canonical_name": "《共产党宣言》",
+      "node_type": "concept",
+      "definition": "《共产党宣言》于1848年2月发表，标志着科学社会主义的诞生。它分析资本主义生产方式的内在矛盾与人类社会发展规律，科学论证资本主义必然灭亡和社会主义必然胜利的历史必然性。",
+      "scope": "用于说明科学社会主义诞生和无产阶级政党理论；作为文献名称与科学社会主义理论体系相区别。",
+      "aliases": [
+        "共产党宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:cf1a3a19be4aa1ef",
+      "canonical_name": "人类社会发展道路的多样性",
+      "node_type": "concept",
+      "definition": "人类社会发展道路的多样性指受地理环境、文化传统、外部因素等影响，各国、各地区、各民族的发展道路有不同表现。人类社会发展的一般进程由这种多样性反映出来。",
+      "scope": "用于说明一般规律与具体道路的关系；不能以多样性否定社会发展的统一性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d620ec924ee07934",
+      "canonical_name": "社会主义从一国到多国实践",
+      "node_type": "process",
+      "definition": "社会主义从一国到多国实践指二战后社会主义在世界范围内大发展，实现从一国实践到多国实践的历史性飞跃。20世纪80年代末90年代初苏联解体、东欧剧变使世界社会主义运动出现严重曲折。",
+      "scope": "用于说明社会主义实践的历史进程及其曲折性；不等同于某一国社会主义建设的全部经验。",
+      "aliases": [
+        "社会主义从一国实践到多国实践"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:dcecab334f61e312",
+      "canonical_name": "剩余价值学说",
+      "node_type": "principle",
+      "definition": "剩余价值学说揭示资本主义运行的特殊规律、剩余价值的来源以及资本家剥削工人的秘密。",
+      "scope": "用于分析资本主义剥削关系和资本主义经济运行；与唯物史观共同构成科学社会主义的理论基石。",
+      "aliases": [
+        "剩余价值理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:e56713f2e6ad0d5c",
+      "canonical_name": "中国特色社会主义",
+      "node_type": "concept",
+      "definition": "中国特色社会主义是科学社会主义在中国的实践与发展，体现科学社会主义的强大生命力。1982年党的十二大提出走自己的道路，建设有中国特色的社会主义。",
+      "scope": "用于说明科学社会主义与中国实际结合的道路、理论、制度、文化；不等同于一般社会主义模式。",
+      "aliases": [
+        "有中国特色的社会主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:ede7400562b43597",
+      "canonical_name": "比较原始社会、奴隶社会、封建社会和资本主义社会",
+      "node_type": "concept",
+      "definition": "这是一个比较原始社会、奴隶社会、封建社会和资本主义社会的学习主题，不是单一概念；给定材料未展开具体比较维度与结论。",
+      "scope": "用于梳理四种社会形态在生产关系、阶级关系等方面的异同；不能替代对各社会形态的独立定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含原始社会、奴隶社会、封建社会和资本主义社会四个可独立界定的对象，并指向比较任务。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:f4ebfc973c3d7e7e",
+      "canonical_name": "私有制",
+      "node_type": "concept",
+      "definition": "私有制是生产资料由私人占有的制度。原始社会后期，生产资料由氏族公有转归家庭私有，土地变为私有财产标志着私有制的确立。",
+      "scope": "用于说明阶级、国家产生的经济根源和所有制形式；与公有制相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:fab54da1a79a812d",
+      "canonical_name": "共产主义社会",
+      "node_type": "concept",
+      "definition": "共产主义社会是未来社会的理想目标，追求人的自由发展，人们将摆脱传统分工的束缚。",
+      "scope": "用于说明马克思主义关于未来社会理想目标和人类解放的方向；与社会主义社会相区别又相联系。",
+      "aliases": [
+        "共产主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ff88601b3ebd6481",
+      "canonical_name": "阶级",
+      "node_type": "concept",
+      "definition": "阶级是在一定生产关系中处于不同地位的集团。阶级的形成与私有制出现相联系，国家是阶级矛盾不可调和的产物。",
+      "scope": "用于分析阶级社会的社会结构和国家本质；不能把阶级简单等同于职业或收入群体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:0e5a8e3a33468ca4",
+      "canonical_name": "中国共产党第八次全国代表大会",
+      "node_type": "concept",
+      "definition": "中国共产党第八次全国代表大会正确分析了国内形势和国内主要矛盾的变化，明确提出了党和全国人民在新形势下的主要任务，为社会主义事业发展指明方向。社会主义改造基本完成后，我国社会主要矛盾是人民对于建立先进的工业国的要求同落后的农业国的现实之间的矛盾，是人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾。",
+      "scope": "用于说明社会主义改造基本完成后党对主要矛盾和主要任务的认识；与新时代社会主要矛盾相区别。",
+      "aliases": [
+        "中共八大",
+        "党的八大"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:16f92259b7aba17f",
+      "canonical_name": "新民主主义革命",
+      "node_type": "concept",
+      "definition": "新民主主义革命是无产阶级领导的、工农联盟为基础的、人民大众的、反对帝国主义、封建主义和官僚资本主义的民主革命。中国共产党领导人民经过大革命、土地革命战争、抗日战争和解放战争，于1949年夺取伟大胜利并建立中华人民共和国。",
+      "scope": "用于说明中国革命的性质、对象、领导力量和胜利进程；与旧民主主义革命相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:20e77fcb082f8257",
+      "canonical_name": "五四运动",
+      "node_type": "event",
+      "definition": "五四运动是中国旧民主主义革命走向新民主主义革命的转折点。它促进马克思主义在中国的传播及其同中国工人运动的结合，为中国共产党成立做了思想上干部上的准备。",
+      "scope": "用于说明新民主主义革命开端和中国共产党成立的思想干部准备；不等同于中国共产党成立本身。",
+      "aliases": [
+        "五四爱国运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:27c6394ff6e7e21c",
+      "canonical_name": "中国共产党的成立",
+      "node_type": "event",
+      "definition": "1921年，在马克思列宁主义同中国工人运动的紧密结合中，中国共产党应运而生。从此中国人民谋求民族独立、人民解放和国家富强、人民幸福的斗争有了主心骨。",
+      "scope": "用于说明中国革命领导力量的形成和开天辟地的大事变；与五四运动相区别又相联系。",
+      "aliases": [
+        "中国共产党成立",
+        "中共成立"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:313cc39141535603",
+      "canonical_name": "三个法宝",
+      "node_type": "concept",
+      "definition": "三个法宝指统一战线、武装斗争、党的建设，是中国共产党在中国革命中战胜敌人的三个法宝。统一战线和武装斗争是战胜敌人的两个基本武器，党的组织是掌握这两个武器以实行对敌冲锋陷阵的英勇战士。",
+      "scope": "用于总结中国革命胜利的基本经验；三个法宝相互联系，不等同于三项彼此孤立的任务。",
+      "aliases": [
+        "三大法宝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:47535d86b968cb6c",
+      "canonical_name": "近代中国的基本国情",
+      "node_type": "concept",
+      "definition": "近代中国的基本国情是鸦片战争后中国逐步成为半殖民地半封建社会。社会性质决定社会主要矛盾，社会主要矛盾决定历史任务。",
+      "scope": "用于分析近代中国革命任务和道路；与近代中国社会主要矛盾、历史任务相区别又联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:4b6dfcd47bd71e98",
+      "canonical_name": "社会主义改造",
+      "node_type": "event",
+      "definition": "社会主义改造是对生产资料私有制的社会主义改造。1956年取得决定性胜利，标志着我国实现从新民主主义向社会主义的转变，进入社会主义社会。",
+      "scope": "用于说明中国建立社会主义制度的途径和意义；与社会主义改革相区别。",
+      "aliases": [
+        "三大改造"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

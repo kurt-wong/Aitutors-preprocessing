@@ -1,0 +1,437 @@
+{
+  "subject": "思想政治",
+  "batch": 20,
+  "request_ids": [
+    "kfch:思想政治:a42936b33fe94db3",
+    "kfch:思想政治:aa6a95f8d038f906",
+    "kfch:思想政治:ab8392ee58a593b1",
+    "kfch:思想政治:af1cef575e75d302",
+    "kfch:思想政治:b3d00b2d1e5fe835",
+    "kfch:思想政治:bb7b6d3f6c6a2fa3",
+    "kfch:思想政治:c2ca9595854ed240",
+    "kfch:思想政治:d3e737e45810d1d2",
+    "kfch:思想政治:d7ed6fb5abece3ca",
+    "kfch:思想政治:dc9d0016246a0278",
+    "kfch:思想政治:e215f51feabcbcce",
+    "kfch:思想政治:e3ddc0c78d817587",
+    "kfch:思想政治:f6d99ae4aa98a6f3",
+    "kfch:思想政治:fe281200f8035a79",
+    "kfch:思想政治:ff8c3cfa2fbf1fc2",
+    "kfch:思想政治:2ccf685b08a9a117",
+    "kfch:思想政治:2d22737b4379f4e7",
+    "kfch:思想政治:2d65bc67a2bbffb9",
+    "kfch:思想政治:3ac49218dbce9ede",
+    "kfch:思想政治:3c7629fc2a1cd6e9",
+    "kfch:思想政治:3fc8f15710eb4396",
+    "kfch:思想政治:3fd4a6ba83cbab02",
+    "kfch:思想政治:43c4b2f9092ea386",
+    "kfch:思想政治:44a08930407908db",
+    "kfch:思想政治:4adb93621a93d13c",
+    "kfch:思想政治:4b554c6872047e21",
+    "kfch:思想政治:4c72506e12a87f3a",
+    "kfch:思想政治:4cc98684ff5b4536",
+    "kfch:思想政治:55f903074ac2fdee",
+    "kfch:思想政治:5945e84c3f469581"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:a42936b33fe94db3",
+      "canonical_name": "世界经济发展不平衡",
+      "node_type": "concept",
+      "definition": "经济全球化进程中各国从国际分工和价值链中获益不均的现象，发达国家多处于价值链高端并获取大部分收益，发展中国家多处于低端并获取较少收益。",
+      "scope": "用于分析经济全球化的负面影响和利益分配格局，不等同于一般国家间发展差距，也不等同于经济全球化本身。",
+      "aliases": [
+        "经济全球化中的发展不平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:aa6a95f8d038f906",
+      "canonical_name": "跨国公司",
+      "node_type": "concept",
+      "definition": "以母国为基地，通过对外直接投资在两个或两个以上国家设立分支机构或子公司，从事国际化生产、销售和其他经营活动的大型国际企业。",
+      "scope": "是经济全球化的重要载体；判断时看是否跨国直接投资和设立分支经营，区别于仅从事进出口贸易的国内企业。",
+      "aliases": [
+        "跨国企业",
+        "多国公司"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:ab8392ee58a593b1",
+      "canonical_name": "经济全球化的机遇",
+      "node_type": "concept",
+      "definition": "经济全球化符合经济规律和各方利益，能促进资源配置效率提高、科技进步、产业转移与结构升级，为世界经济发展提供动力，并使发展中国家可利用两种资源、两个市场。",
+      "scope": "聚焦经济全球化的积极影响和有利条件，与风险全球化等消极影响相区分；对发展中国家总体利大于弊但并非只有利。",
+      "aliases": [
+        "经济全球化带来的机遇"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:af1cef575e75d302",
+      "canonical_name": "推动经济全球化发展",
+      "node_type": "concept",
+      "definition": "中国以更加开放姿态做全球发展贡献者和国际秩序维护者，奉行多边贸易体制，坚持建设开放型世界经济，以共建“一带一路”为重点推动共同繁荣。",
+      "scope": "描述中国推动经济全球化发展的态度和主张，不等于中国主导或决定全球经济规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:b3d00b2d1e5fe835",
+      "canonical_name": "包容型世界经济",
+      "node_type": "concept",
+      "definition": "以夯实共赢基础为目的，要求经济全球化好处惠及所有国家、所有阶层、所有人群特别是欠发达国家和弱势群体的世界经济形态。",
+      "scope": "属于建设世界经济的方向之一，与创新型、开放型、联动型世界经济并列，强调包容性而非仅追求增长效率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:bb7b6d3f6c6a2fa3",
+      "canonical_name": "中国知名展会",
+      "node_type": "concept",
+      "definition": "指消博会、服贸会、进博会、广交会等国家级展会平台，各自具有消费品、服务贸易、进口和对外贸易等不同定位。",
+      "scope": "用于说明中国对外开放的平台和窗口，不等同于一般商业展览。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含消博会、服贸会、进博会、广交会等多个独立展会对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:c2ca9595854ed240",
+      "canonical_name": "创新型世界经济",
+      "node_type": "concept",
+      "definition": "以开辟增长源泉为目的，要求抓住新一轮科技革命机遇、促进世界经济增长的世界经济发展方向。",
+      "scope": "与开放型、联动型、包容型世界经济并列，侧重科技创新和增长动力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:d3e737e45810d1d2",
+      "canonical_name": "风险全球化",
+      "node_type": "concept",
+      "definition": "经济全球化背景下，一国的经济波动可能殃及他国甚至影响全世界，酿成国际性经济危机或金融危机的现象。",
+      "scope": "用于说明经济全球化的风险传导和消极影响，与机遇全球化相对。",
+      "aliases": [
+        "经济风险全球化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:d7ed6fb5abece3ca",
+      "canonical_name": "让经济全球化更有活力",
+      "node_type": "concept",
+      "definition": "坚持经济全球化正确方向，推动其朝着开放、包容、普惠、平衡、共赢方向发展，建设创新型、开放型、联动型、包容型世界经济并完善全球治理。",
+      "scope": "是应对经济全球化问题的方向性要求，涵盖动力、格局和治理等方面，不等同于某一具体展会或组织。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:dc9d0016246a0278",
+      "canonical_name": "对外开放与自力更生",
+      "node_type": "concept",
+      "definition": "我国对外开放中坚持独立自主、自力更生原则，立足自身发展实行对外开放，增强自主创新能力并实现关键核心技术自主可控。",
+      "scope": "说明对外开放与自力更生的关系；自力更生不是闭关自守或盲目排外，而是对外开放的立足点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:e215f51feabcbcce",
+      "canonical_name": "经济全球化",
+      "node_type": "concept",
+      "definition": "商品、服务及技术、资金、劳务等要素通过日益频繁的国际贸易、国际金融在全球范围内迅速流动和广泛配置，使世界经济高度融合的局面。",
+      "scope": "主要表现包括生产全球化、贸易全球化和金融全球化；不等同于经济一体化或某一国际经济组织。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:e3ddc0c78d817587",
+      "canonical_name": "经济图表类试题分析方法",
+      "node_type": "method",
+      "definition": "分析表格、折线图、柱状图、函数图、饼状图等经济图表的解题方法，强调分类比较、分段与总体结合、区分横纵轴和自变量因变量、比较比例，并关注多图表联系、特殊时间节点和“注”。",
+      "scope": "适用于思想政治经济图表类试题的信息读取与论证，不等同于一般数学函数题解法。",
+      "aliases": [
+        "经济图表题解题方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f6d99ae4aa98a6f3",
+      "canonical_name": "发展中国家参与经济全球化",
+      "node_type": "concept",
+      "definition": "发展中国家参与经济全球化可充分利用国际国内两种资源、两个市场，在资源引进、扩大就业、开拓国际市场和推动企业走出去等方面获得积极影响。",
+      "scope": "聚焦发展中国家参与经济全球化的收益和路径，与发达国家受益最大及风险全球化等判断相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:fe281200f8035a79",
+      "canonical_name": "影响经济全球化的主要因素",
+      "node_type": "concept",
+      "definition": "推动经济全球化形成和发展的多种因素，包括社会生产力发展、交通运输网络和信息网络发展、各国对本国本民族利益的追求、市场经济体制和跨国公司等。",
+      "scope": "用于解释经济全球化的动因和物质技术基础；根本因素是生产力发展，重要载体是跨国公司。",
+      "aliases": [
+        "经济全球化的影响因素",
+        "经济全球化的主要动因"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:ff8c3cfa2fbf1fc2",
+      "canonical_name": "三大国际经济组织",
+      "node_type": "concept",
+      "definition": "指世界贸易组织、世界银行集团和国际货币基金组织等主要国际经济组织，分别承担贸易规则与争端解决、全球发展合作、国际货币合作与磋商等职能。",
+      "scope": "用于说明国际经济治理的组织载体，不等同于区域性国际组织或新兴国际组织。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含世界贸易组织、世界银行集团、国际货币基金组织三个独立对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:2ccf685b08a9a117",
+      "canonical_name": "欧洲联盟",
+      "node_type": "concept",
+      "definition": "当今世界一体化程度最高的区域性国际组织，由欧洲共同体发展而来，宗旨包括促进和平、追求公民富裕生活、实现社会经济可持续发展和加强国际合作。",
+      "scope": "具有超国家性质，主要机构包括欧洲理事会、欧盟理事会、欧盟委员会、欧洲议会和欧盟对外行动署；区别于一般政府间合作机制。",
+      "aliases": [
+        "欧盟"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:2d22737b4379f4e7",
+      "canonical_name": "国际组织的特征",
+      "node_type": "concept",
+      "definition": "国际组织一般具有国际性、目的性、组织性和自主性，即由两个以上国家的政府、民间团体或个人建立，有特定宗旨和多层次机构，并能在一定程度上自主开展活动。",
+      "scope": "用于判断某一实体是否属于国际组织，区别于主权国家和一般国内组织。",
+      "aliases": [
+        "国际组织的基本特征"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2d65bc67a2bbffb9",
+      "canonical_name": "区域性国际组织比较",
+      "node_type": "concept",
+      "definition": "对欧盟、亚太经合组织、东盟、非盟等区域性国际组织在性质、作用及与中国关系等方面进行比较的知识内容。",
+      "scope": "用于辨析不同区域性国际组织的一体化程度、合作方式和国际影响，不等同于单个组织的具体介绍。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含欧盟、亚太经合组织、东盟、非盟等多个独立对象的比较。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:3ac49218dbce9ede",
+      "canonical_name": "亚洲基础设施投资银行",
+      "node_type": "concept",
+      "definition": "中国倡议成立的多边金融机构，总部设在北京，致力于亚洲地区基础设施投资并为能源、交通、通信、农业基建等项目提供资金支持。",
+      "scope": "运作原则为公开、透明、独立、问责，目标为精简、廉洁、绿色；区别于世界银行集团等传统多边开发机构。",
+      "aliases": [
+        "亚投行"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:3c7629fc2a1cd6e9",
+      "canonical_name": "国际组织的机构",
+      "node_type": "concept",
+      "definition": "国际组织为实现宗旨而设置的议事和决策机构、执行机构、秘书处、司法机构等组织架构。",
+      "scope": "用于分析国际组织的运行机制，不同机构分别承担决策、执行、日常事务和争端解决等职能。",
+      "aliases": [
+        "国际组织的主要机构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:3fc8f15710eb4396",
+      "canonical_name": "国际视野及国际人才",
+      "node_type": "concept",
+      "definition": "指中国参与全球治理所需的认识国际社会发展规律、提出全球治理理念政策的能力视野，以及具有国际素养、有理想有担当的国际人才。",
+      "scope": "侧重中国参与全球治理的人才培养和观念准备，包含国际视野与国际人才两个相关方面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含国际视野与国际人才两个相关方面，可作为同一育人目标处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:3fd4a6ba83cbab02",
+      "canonical_name": "金砖国家",
+      "node_type": "concept",
+      "definition": "新兴市场和发展中国家加强团结合作、维护共同利益的重要平台，秉持开放包容、合作共赢的金砖精神，以对话合作、共谋发展为宗旨的“金砖+”合作理念。",
+      "scope": "不是封闭俱乐部，历次领导人会晤邀请非金砖国家对话交流；区别于二十国集团等机制。",
+      "aliases": [
+        "金砖国家合作机制",
+        "BRICS"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:43c4b2f9092ea386",
+      "canonical_name": "亚太经合组织",
+      "node_type": "concept",
+      "definition": "亚太地区层级最高、领域最广、最具影响力的经济合作机制，通过承认多样性、强调灵活性渐进性开放性、遵循协商一致和自主自愿原则等方式推进成员合作。",
+      "scope": "属于区域性经济合作机制，不是具有超国家性质的一体化组织；区别于欧盟和东盟。",
+      "aliases": [
+        "APEC",
+        "亚太经济合作组织"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:44a08930407908db",
+      "canonical_name": "联合国",
+      "node_type": "concept",
+      "definition": "当今世界最具普遍性、代表性和权威性的政府间国际组织，是反法西斯斗争胜利的产物和各国促进和平发展长期努力的结果。",
+      "scope": "承载国际社会共同促进经济社会发展的理想，主要机构包括联合国大会、安全理事会等；区别于区域性国际组织。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:4adb93621a93d13c",
+      "canonical_name": "中国开展主场外交",
+      "node_type": "concept",
+      "definition": "中国通过确定主题、设置议程、促进合作等方式主办国际活动，提高国际话语权和影响力，把中国理念、中国倡议、中国方案转化为国际共识和国际行动。",
+      "scope": "用于分析中国主场外交的优势、机遇和挑战，不等同于一般双边外交或所有多边外交。",
+      "aliases": [
+        "主场外交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:4b554c6872047e21",
+      "canonical_name": "中国与联合国",
+      "node_type": "concept",
+      "definition": "中国与联合国关系的历史演变、中国在联合国的地位和作用以及联合国对中国影响等内容的概括性知识主题。",
+      "scope": "作为关系类主题统领中国恢复联合国合法席位、中国在联合国作用等具体知识点，不等同于联合国本身的介绍。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:4c72506e12a87f3a",
+      "canonical_name": "中国恢复联合国合法席位",
+      "node_type": "concept",
+      "definition": "1971年第26届联合国大会通过第2758号决议，恢复中华人民共和国在联合国的一切合法权利，从政治、法律和组织上彻底解决中国在联合国的席位问题。",
+      "scope": "标志中国与联合国关系步入正轨，是中国与广大主持正义国家的重大胜利；不等同于中国加入联合国。",
+      "aliases": [
+        "恢复中国在联合国的合法席位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:4cc98684ff5b4536",
+      "canonical_name": "中国与新兴国际组织",
+      "node_type": "concept",
+      "definition": "中国与二十国集团、金砖国家、上海合作组织、亚洲基础设施投资银行等新兴国际组织关系的概括性知识主题。",
+      "scope": "统领中国与多个新兴国际组织的具体关系，不等同于单个新兴国际组织的介绍。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该主题实际包含中国与二十国集团、金砖国家、上海合作组织、亚洲基础设施投资银行等多个关系对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:55f903074ac2fdee",
+      "canonical_name": "联合国安全理事会",
+      "node_type": "institution",
+      "definition": "联合国中负有维护国际和平与安全主要责任、唯一有权采取行动维护国际和平与安全的机构，由5个常任理事国和10个非常任理事国组成。",
+      "scope": "程序问题至少9个理事国同意票通过，实质性问题需9票且无任何常任理事国反对，体现大国一致原则；区别于联合国大会。",
+      "aliases": [
+        "安理会",
+        "联合国安理会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:5945e84c3f469581",
+      "canonical_name": "上海合作组织",
+      "node_type": "concept",
+      "definition": "第一个在中国境内宣布成立、第一个以中国城市命名的国际组织，是综合性区域合作组织，以“上海精神”为灵魂并重视打击“三股势力”和维护地区安全稳定。",
+      "scope": "由“上海五国”会晤机制发展而来，2001年乌兹别克斯坦加入后六国签署成立宣言；区别于东盟等区域性组织。",
+      "aliases": [
+        "上合组织"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

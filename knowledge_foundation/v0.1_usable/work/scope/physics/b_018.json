@@ -1,0 +1,451 @@
+{
+  "subject": "物理",
+  "batch": 18,
+  "request_ids": [
+    "kfch2:物理:7e3e37a9912a1001",
+    "kfch2:物理:899aaff7b8b75dce",
+    "kfch2:物理:8ef0260da2748c9a",
+    "kfch2:物理:9045eb8ee49fd7a7",
+    "kfch2:物理:969a4e569c4c2d45",
+    "kfch2:物理:9d5704f61a5ddd6f",
+    "kfch2:物理:a12d4ae1468b253d",
+    "kfch2:物理:a54cc3db8994f32e",
+    "kfch2:物理:b37c5248e8324a7a",
+    "kfch2:物理:ba822cc99968a773",
+    "kfch2:物理:bb6bc3ae103a1350",
+    "kfch2:物理:bc741ed7d85f1884",
+    "kfch2:物理:dbc3c72eba17eeab",
+    "kfch2:物理:e3245452190ad246",
+    "kfch2:物理:e4a2613fb18b511f",
+    "kfch2:物理:ea79bf35a993af40",
+    "kfch2:物理:f12fe5cae6a68592",
+    "kfch2:物理:04a9f4af60fe75ae",
+    "kfch2:物理:0554eaab39289b11",
+    "kfch2:物理:1230c3350c7630ce",
+    "kfch2:物理:127f2937799e649a",
+    "kfch2:物理:180d9d55951085ef",
+    "kfch2:物理:195bf5b823ac6937",
+    "kfch2:物理:214144014997ab2d",
+    "kfch2:物理:27ef131b62b7d5d2",
+    "kfch2:物理:2becaec96e724fb4",
+    "kfch2:物理:2ced25f824bbf7ba",
+    "kfch2:物理:332f23dfff561931",
+    "kfch2:物理:37db72fda745d0ed",
+    "kfch2:物理:40592ac99912854a"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:7e3e37a9912a1001",
+      "canonical_name": "轨迹圆心的确定方法",
+      "node_type": "method",
+      "definition": "在带电粒子圆周运动轨迹分析中，利用速度垂线、弦的中垂线、两速度夹角平分线或半径条件确定轨迹圆心的方法。",
+      "scope": "适用于已知粒子在磁场中运动的速度方向、轨迹上两点或弦等几何信息，用于进一步求半径、圆心角和运动时间；不直接适用于非圆周运动。",
+      "aliases": [
+        "定圆心法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:899aaff7b8b75dce",
+      "canonical_name": "磁聚焦",
+      "node_type": "model",
+      "definition": "带电粒子平行射入圆形有界匀强磁场且轨迹半径等于磁场区域半径时，各粒子从边界同一点射出，出射点切线与入射方向平行的模型。",
+      "scope": "针对圆形有界匀强磁场、粒子速度平行入射且轨迹半径与磁场半径相等的条件；用于解释磁聚焦和设计聚焦装置。",
+      "aliases": [
+        "磁聚焦现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8ef0260da2748c9a",
+      "canonical_name": "有界磁场中的临界极值问题",
+      "node_type": "method",
+      "definition": "分析带电粒子在有界磁场中恰好穿出、速度最大、时间最短等临界状态的方法，常以轨迹与边界相切等作为临界条件。",
+      "scope": "用于有界磁场中带电粒子圆周运动的临界、极值判断；需结合边界几何和提示词“恰好”“至少”等。",
+      "aliases": [
+        "有界磁场临界问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:9045eb8ee49fd7a7",
+      "canonical_name": "轨迹半径的确定方法",
+      "node_type": "method",
+      "definition": "求带电粒子在匀强磁场中圆周运动轨迹半径的方法，可由 R=mv/qB 或由弦长、弦切角、几何关系确定。",
+      "scope": "适用于洛伦兹力提供向心力的匀速圆周运动；几何法需已知弦长、弦高或角度等轨迹几何量。",
+      "aliases": [
+        "半径确定法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:969a4e569c4c2d45",
+      "canonical_name": "安培力中的有效长度",
+      "node_type": "property",
+      "definition": "在匀强磁场中计算安培力时，导体有效长度是导体两端点连线在垂直于磁场方向上的投影长度；闭合线圈有效长度为零。",
+      "scope": "仅用于匀强磁场中安培力 F=BIL 的 L 取值；与动生电动势中的有效长度含义不同。",
+      "aliases": [
+        "安培力有效长度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:9d5704f61a5ddd6f",
+      "canonical_name": "电磁组合场",
+      "node_type": "model",
+      "definition": "带电粒子依次通过电场区、磁场区等不同区域，运动由各区域中的加速、偏转或圆周运动阶段组合而成的模型。",
+      "scope": "适用于空间分区、粒子逐区运动的电磁场问题；分析时需注意前一区域末速度是后一区域初速度。",
+      "aliases": [
+        "组合场模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a12d4ae1468b253d",
+      "canonical_name": "电磁复合场",
+      "node_type": "model",
+      "definition": "电场、磁场和重力场等同时存在于同一区域的场模型，粒子运动需综合受力、运动和能量分析。",
+      "scope": "适用于同一空间内多场并存的带电粒子运动；与分区依次通过的组合场不同。",
+      "aliases": [
+        "复合场模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a54cc3db8994f32e",
+      "canonical_name": "磁偏转",
+      "node_type": "process",
+      "definition": "带电粒子垂直射入匀强磁场时，因洛伦兹力始终垂直于速度而做匀速圆周运动的过程。",
+      "scope": "适用于粒子速度与匀强磁场垂直且只受洛伦兹力或洛伦兹力主导的情形；属于变加速曲线运动。",
+      "aliases": [
+        "磁场偏转"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b37c5248e8324a7a",
+      "canonical_name": "视觉暂留",
+      "node_type": "concept",
+      "definition": "光信号作用结束后视觉形象不会立即消失而短暂残留的现象；中等亮度光刺激的视觉暂留时间约为0.1至0.4秒。",
+      "scope": "属于人眼视觉生理现象，用于解释频闪、电影和显示中的连续影像；不是电磁学规律。",
+      "aliases": [
+        "视觉残留"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:ba822cc99968a773",
+      "canonical_name": "涉及洛伦兹力的动力学问题处理方法",
+      "node_type": "method",
+      "definition": "处理洛伦兹力大小和方向随速度变化的问题时，综合运动对受力、受力对运动的影响并分析临界状态的方法。",
+      "scope": "适用于带电体在磁场中运动且洛伦兹力随速度变化、不能简单按恒力处理的动力学问题；常需结合牛顿第二定律和临界条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:bb6bc3ae103a1350",
+      "canonical_name": "安培力与洛伦兹力的关系",
+      "node_type": "principle",
+      "definition": "安培力是导体中所有定向移动电荷所受洛伦兹力的宏观表现，洛伦兹力是安培力的微观本质。",
+      "scope": "用于说明通电导体在磁场中受力的微观机制；只适用于载流导体中自由电荷定向移动形成电流的情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:bc741ed7d85f1884",
+      "canonical_name": "旋转圆法",
+      "node_type": "method",
+      "definition": "当粒子速度大小一定而方向不同时，以入射点为圆心旋转半径 R=mv0/qB 的轨迹圆来寻找临界条件的方法。",
+      "scope": "适用于同速率、不同方向入射的有界磁场临界问题；旋转的是轨迹圆，不是粒子实际轨迹。",
+      "aliases": [
+        "旋转圆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:dbc3c72eba17eeab",
+      "canonical_name": "平移圆法",
+      "node_type": "method",
+      "definition": "当粒子速度大小和方向一定而入射点沿同一直线不同时，平移半径 R=mv0/qB 的轨迹圆来寻找临界条件的方法。",
+      "scope": "适用于同速率、同方向、不同入射点的有界磁场临界问题；与旋转圆法适用条件不同。",
+      "aliases": [
+        "平移圆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e3245452190ad246",
+      "canonical_name": "交变电磁场中的运动问题",
+      "node_type": "method",
+      "definition": "处理电场或磁场随时间交替变化时带电粒子运动问题的方法，按读图、受力分析、过程分析、找衔接点和选规律进行。",
+      "scope": "适用于场强随时间周期性或分段变化、粒子运动需分阶段衔接的问题；需关注场变化时刻与粒子运动状态的对应。",
+      "aliases": [
+        "交变场运动分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:e4a2613fb18b511f",
+      "canonical_name": "洛伦兹力与电场力的比较",
+      "node_type": "concept",
+      "definition": "从产生条件、方向、大小和做功情况比较洛伦兹力与电场力异同的概念性知识；洛伦兹力一定不做功，电场力可能做功。",
+      "scope": "用于区分两种场力：洛伦兹力要求电荷运动且速度不与磁场平行，电场力存在于电场中；比较不涉及重力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:ea79bf35a993af40",
+      "canonical_name": "带电粒子运动的多解性",
+      "node_type": "property",
+      "definition": "带电粒子在磁场中的运动因电性、磁场方向、临界状态不唯一或运动往复性等而可能出现多组解的性质。",
+      "scope": "适用于有界磁场中圆周运动问题的解集判断；分析时需逐一考虑不确定因素。",
+      "aliases": [
+        "多解问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f12fe5cae6a68592",
+      "canonical_name": "带电粒子在磁场中运动时间的求解方法",
+      "node_type": "method",
+      "definition": "利用粒子速度方向旋转角度求时间 t=θ/ω=θ/2π·T 或利用弧长求时间 t=θr/v 的方法。",
+      "scope": "适用于匀强磁场中匀速圆周运动的时间计算；角度制时用 t=θ/360°·T。",
+      "aliases": [
+        "磁场运动时间求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:04a9f4af60fe75ae",
+      "canonical_name": "自感系数",
+      "node_type": "property",
+      "definition": "表征线圈产生自感电动势本领大小的物理量，由线圈大小、形状、匝数及是否有铁芯等因素决定。",
+      "scope": "用于描述自感元件本身属性；与自感电动势和电流变化率不同。",
+      "aliases": [
+        "电感",
+        "L"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0554eaab39289b11",
+      "canonical_name": "电磁感应中动力学问题求解方法",
+      "node_type": "method",
+      "definition": "以感应电流和切割速度作为力学与电学桥梁，按平衡态或非平衡态列动力学方程分析电磁感应运动问题的方法。",
+      "scope": "适用于导体棒或线框在磁场中运动伴随感应电流的动力学问题；平衡态用平衡条件，非平衡态用牛顿第二定律结合运动学。",
+      "aliases": [
+        "电磁感应动力学分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:1230c3350c7630ce",
+      "canonical_name": "焦耳热求解方法",
+      "node_type": "method",
+      "definition": "求电磁感应过程中产生的焦耳热的方法，可用焦耳定律 Q=I²Rt、克服安培力做功或其他能减少量计算。",
+      "scope": "适用于闭合回路中感应电流产生热量的定量计算；三种方法需根据已知量和过程选择。",
+      "aliases": [
+        "焦耳热求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:127f2937799e649a",
+      "canonical_name": "感生电场",
+      "node_type": "concept",
+      "definition": "由变化的磁场产生的电场，其电场线是与变化磁场正交的闭合曲线，能对电荷产生力的作用。",
+      "scope": "用于解释感生电动势的非静电力来源；与静电场不同，场源是变化的磁场。",
+      "aliases": [
+        "涡旋电场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:180d9d55951085ef",
+      "canonical_name": "过山车磁力刹车",
+      "node_type": "application",
+      "definition": "利用金属片相对磁体运动产生电磁阻尼，使过山车受到阻碍运动的力而制动的应用。",
+      "scope": "属于电磁阻尼的具体应用；制动过程中感应电流的磁场阻碍相对运动并使金属片发热。",
+      "aliases": [
+        "电磁阻尼刹车"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:195bf5b823ac6937",
+      "canonical_name": "楞次定律中的因果关系",
+      "node_type": "principle",
+      "definition": "磁通量变化产生感应电流，感应电流的磁场又阻碍引起感应电流的磁通量变化。",
+      "scope": "用于判断感应电流方向和理解楞次定律的阻碍关系；强调变化是原因、感应电流的磁场是结果并起阻碍作用。",
+      "aliases": [
+        "楞次定律因果链"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:214144014997ab2d",
+      "canonical_name": "转动切割电动势公式",
+      "node_type": "formula",
+      "definition": "导体棒绕一端点转动切割磁感线时 E=1/2Bl²ω 的公式族；绕连线上某点或中点转动有相应表达式。",
+      "scope": "适用于导体棒在匀强磁场中绕固定轴转动且速度与磁场垂直的动生电动势计算；不同转轴位置对应不同有效长度。",
+      "aliases": [
+        "转动切割公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:27ef131b62b7d5d2",
+      "canonical_name": "有效长度",
+      "node_type": "concept",
+      "definition": "动生电动势公式 E=Blv 中的 l 是导体切割磁感线的有效长度，按导体形状、回路接入部分或有界磁场情形确定。",
+      "scope": "仅用于动生电动势的电动势或电流计算；与安培力中的有效长度不同。",
+      "aliases": [
+        "切割有效长度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2becaec96e724fb4",
+      "canonical_name": "电磁感应中能量问题求解方法",
+      "node_type": "method",
+      "definition": "从能量转化入手分析电磁感应过程，并用焦耳定律、克服安培力做功或其他能减少量求焦耳热的方法。",
+      "scope": "适用于电磁感应中机械能与电能、内能相互转化的定量分析；核心是能量守恒和功能关系。",
+      "aliases": [
+        "电磁感应能量分析法"
+      ],
+      "duplicate_of": "kfch2:物理:1230c3350c7630ce",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.8
+    },
+    {
+      "id": "kfch2:物理:2ced25f824bbf7ba",
+      "canonical_name": "单杆模型",
+      "node_type": "model",
+      "definition": "导轨上单根导体杆切割磁感线或接入电路的模型，包括无外力、有外力、电容串联和电源串联等情形。",
+      "scope": "属于导轨滑杆类问题中的单杆情形；需分情形分析速度、电流、动力学和能量关系。",
+      "aliases": [
+        "单杆导轨模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:332f23dfff561931",
+      "canonical_name": "自感电动势",
+      "node_type": "concept",
+      "definition": "自感现象中在线圈自身产生的感应电动势，总是阻碍线圈中原电流的变化。",
+      "scope": "用于描述自感对电流变化的延迟作用；其大小与自感系数和电流变化率有关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:37db72fda745d0ed",
+      "canonical_name": "导轨滑杆类问题",
+      "node_type": "model",
+      "definition": "电磁感应中导轨与滑杆组合的综合模型，分单杆和双杆等情形，需综合动力学、电学、动量和能量方程分析。",
+      "scope": "适用于导体杆在导轨上运动并切割磁感线的综合问题；与单独单杆模型是包含关系。",
+      "aliases": [
+        "导轨滑杆模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:40592ac99912854a",
+      "canonical_name": "感生电动势",
+      "node_type": "concept",
+      "definition": "由感生电场产生的电动势叫感生电动势。",
+      "scope": "适用于磁场变化引起电磁感应时非静电力来源为感生电场的情形；与动生电动势的成因不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

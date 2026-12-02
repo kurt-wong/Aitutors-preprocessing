@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge Foundation V0.1-usable Knowledge Content",
+  "type": "object",
+  "required": ["content_id", "subject", "content_type", "title", "body", "related_node_ids", "source_refs", "content_origin", "origin_verified", "evidence_level", "consumer_tier", "status", "confidence"],
+  "properties": {
+    "content_id": {"type": "string"},
+    "subject": {"type": "string"},
+    "content_type": {"type": "string"},
+    "title": {"type": "string"},
+    "body": {"type": "string", "minLength": 1},
+    "related_node_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "source_refs": {"type": "array", "items": {"type": "object"}},
+    "content_origin": {"enum": ["source_transcription", "normalized_explanation", "model_enrichment"]},
+    "origin_verified": {"enum": ["verbatim_on_page", "paraphrase_with_source_quote", "paraphrase_page_confirmed", "semantic_consolidation"]},
+    "evidence_level": {"enum": ["verbatim_source", "faithful_paraphrase_with_quote", "page_confirmed_explanation", "normalized_explanation", "semantic_consolidation"]},
+    "consumer_tier": {"enum": ["fact", "explanation"]},
+    "status": {"enum": ["candidate", "confirmed", "uncertain", "explanation_only"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "quality_flags": {"type": "array", "items": {"type": "string"}},
+    "provenance_verified": {"type": "boolean"}
+  }
+}

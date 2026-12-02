@@ -1,0 +1,439 @@
+{
+  "subject": "思想政治",
+  "batch": 15,
+  "request_ids": [
+    "kfch:思想政治:918b8de86f4384ef",
+    "kfch:思想政治:a317ae081d2c86ae",
+    "kfch:思想政治:a670d4cfb1bde59f",
+    "kfch:思想政治:a85e0d5be45f15e5",
+    "kfch:思想政治:b333ac21d5b92518",
+    "kfch:思想政治:cafeee725b795ff3",
+    "kfch:思想政治:cd886b0efff8fd7e",
+    "kfch:思想政治:d5b1756a76d0dca3",
+    "kfch:思想政治:e2ebde1b4810e364",
+    "kfch:思想政治:e6b5b3732ef67795",
+    "kfch:思想政治:e9946e436a1f0bea",
+    "kfch:思想政治:edb4fdf623607924",
+    "kfch:思想政治:eefc4aa96fafac52",
+    "kfch:思想政治:f06b4651f939bb1e",
+    "kfch:思想政治:f0fdace3f535e735",
+    "kfch:思想政治:fbd2c3fc9ca431ba",
+    "kfch:思想政治:ff5d6e31edb07e12",
+    "kfch:思想政治:fffd3329ec886c90",
+    "kfch:思想政治:01f21548783fea00",
+    "kfch:思想政治:14d1b66a414db137",
+    "kfch:思想政治:14db8bd7b8e811dd",
+    "kfch:思想政治:177684a51ad6bb10",
+    "kfch:思想政治:195d43ac633f1797",
+    "kfch:思想政治:1971b3c318d69e38",
+    "kfch:思想政治:24f4c16f7db2eeb5",
+    "kfch:思想政治:25e6f702a37fee51",
+    "kfch:思想政治:2612bfabdef8ff1f",
+    "kfch:思想政治:27617e59343e2ae8",
+    "kfch:思想政治:2cb6ff2c0c8045ff",
+    "kfch:思想政治:2ffe58e300efa6f3"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:918b8de86f4384ef",
+      "canonical_name": "创新性发展",
+      "node_type": "concept",
+      "definition": "按照当今时代社会生活和社会实践的进步和发展，对中华优秀传统文化内涵进行补充、拓展和完善，使之成为适合当今时代实践和社会发展要求的文化形式。",
+      "scope": "适用于中华优秀传统文化的时代化发展；与创造性转化并列，侧重对文化内涵的拓展完善而非仅改造表现形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a317ae081d2c86ae",
+      "canonical_name": "文化复古主义",
+      "node_type": "concept",
+      "definition": "彻底拒斥外来文化，固守本民族传统文化，不接受任何外来文化和新文化，属于守旧主义和封闭主义，会导致中华文化停滞不前、倒退衰落。",
+      "scope": "作为对待外来文化和传统文化的错误倾向，与全盘西化论相对；区别于辩证吸收外来文化的有益成果。",
+      "aliases": [
+        "复古主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:a670d4cfb1bde59f",
+      "canonical_name": "中华民族精神",
+      "node_type": "concept",
+      "definition": "以爱国主义为核心，团结统一、爱好和平、勤劳勇敢、自强不息的伟大民族精神；中国人民具有伟大创造、奋斗、团结、梦想精神。",
+      "scope": "是中华民族整体风貌和精神特征的集中体现，为中华民族发展和人类文明进步提供精神动力；区别于中华文化的一般概念。",
+      "aliases": [
+        "伟大民族精神"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a85e0d5be45f15e5",
+      "canonical_name": "文化事业与文化产业",
+      "node_type": "concept",
+      "definition": "文化事业以弘扬主旋律为目的、具有公益性和非营利性，保障人民基本文化权益；文化产业以营利为目的，满足多样化文化消费需求。",
+      "scope": "用于区分公益性文化服务与经营性文化生产；免票参观公共文化设施属于文化事业而非文化产业。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含文化事业与文化产业两个并列概念，需分别界定并比较其目的、性质与功能。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:b333ac21d5b92518",
+      "canonical_name": "中华传统文化",
+      "node_type": "concept",
+      "definition": "在长期历史中形成并保留至今、具有相对稳定性的文化；有优秀与落后之分；中华优秀传统文化是其精华。",
+      "scope": "不能把传统文化等同于过去的文化或全面肯定；与中华优秀传统文化是整体与精华的关系。",
+      "aliases": [
+        "中国传统文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:cafeee725b795ff3",
+      "canonical_name": "文化的功能",
+      "node_type": "principle",
+      "definition": "文化具有引领风尚、教育人民、服务社会、推动发展的功能；文化是民族的血脉和灵魂，文化兴国运兴，文化强民族强。",
+      "scope": "用于分析文化对社会和人的作用；与文化的反作用、文化软实力等相邻概念不等同。",
+      "aliases": [
+        "文化的作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:cd886b0efff8fd7e",
+      "canonical_name": "文化的世界性与民族性",
+      "node_type": "concept",
+      "definition": "一个民族的文化成就既属于本民族也属于整个世界；世界文化是世界性与民族性的统一，世界性存在于民族性之中并通过民族性表现。",
+      "scope": "可用矛盾普遍性与特殊性关系理解；世界性源于社会实践共性，民族性源于经济、政治、历史和地理等差异。",
+      "aliases": [
+        "文化的民族性和世界性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d5b1756a76d0dca3",
+      "canonical_name": "中华文化",
+      "node_type": "concept",
+      "definition": "中华民族勤劳智慧、自强不息创造，在各民族交往交流交融中发展，并在与世界文化交流碰撞交锋中吸收借鉴有益成果而发展的文化。",
+      "scope": "中华文化是各民族共同熔铸的精神标识，具有包容性；与中华优秀传统文化、革命文化、社会主义先进文化是不同层次概念。",
+      "aliases": [
+        "中华民族文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:e2ebde1b4810e364",
+      "canonical_name": "文化的世界性与民族性",
+      "node_type": "concept",
+      "definition": "中国纪录片国际传播应坚持文化的民族性和世界性的统一；只强调民族性或世界性都不全面。",
+      "scope": "适用于国际传播和文化交流情境，说明民族文化走向世界时需兼顾共性与个性。",
+      "aliases": [
+        "文化的民族性和世界性"
+      ],
+      "duplicate_of": "kfch:思想政治:cd886b0efff8fd7e",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.8
+    },
+    {
+      "id": "kfch:思想政治:e6b5b3732ef67795",
+      "canonical_name": "中华优秀传统文化的主要内容",
+      "node_type": "concept",
+      "definition": "包括核心思想理念、中华传统美德、中华人文精神。",
+      "scope": "核心思想理念如讲仁爱、重民本、守诚信、崇正义、尚和合、求大同等；中华传统美德如自强不息、敬业乐群、扶危济困、见义勇为、孝老爱亲等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:e9946e436a1f0bea",
+      "canonical_name": "中国共产党在文化发展中的作用",
+      "node_type": "concept",
+      "definition": "中国共产党为中华文化发展指明社会主义方向，肩负中华民族伟大复兴历史使命，是中国先进文化的积极引领者和践行者，也是中华优秀传统文化的忠实传承者和弘扬者。",
+      "scope": "适用于分析党在文化发展中的领导作用；与党的文化思想、习近平文化思想等相关但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:edb4fdf623607924",
+      "canonical_name": "革命文化",
+      "node_type": "concept",
+      "definition": "中国共产党领导人民在革命中创造的文化，承载着党和人民对国家独立、民族解放、人民幸福的不懈追求，是中国革命的精神标识。",
+      "scope": "是近代以来特别是五四新文化运动以来在党和人民伟大斗争中培育创造的思想理论、价值追求、精神品格；与社会主义先进文化、中华优秀传统文化相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:eefc4aa96fafac52",
+      "canonical_name": "融通不同资源，实现综合创新",
+      "node_type": "concept",
+      "definition": "发展中国特色社会主义文化要坚持以马克思主义为指导，融通古今中外各种资源，特别是中华优秀传统文化和国外优秀文化等资源，通过综合创新形成民族的科学的大众的社会主义文化。",
+      "scope": "适用于文化发展路径，强调不忘本来、吸收外来、面向未来，处理内外和前后两对关系；与以我为主、为我所用方法相关但侧重资源整合。",
+      "aliases": [
+        "综合创新"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f06b4651f939bb1e",
+      "canonical_name": "以我为主，为我所用",
+      "node_type": "method",
+      "definition": "以我为主是在汲取世界文化精华中保持民族文化的主体性和独立性；为我所用是辩证取舍、择善而从，批判吸收有用东西并结合本国国情改造、整合和创新。",
+      "scope": "作为对待外来文化的方法，强调保持民族文化主体性并批判吸收；区别于文化复古主义和全盘西化。",
+      "aliases": [
+        "以我为主、为我所用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f0fdace3f535e735",
+      "canonical_name": "习近平文化思想",
+      "node_type": "concept",
+      "definition": "新时代文化建设方面的新思想新观点新论断，是新时代党领导文化建设实践经验的理论总结，丰富和发展了马克思主义文化理论，构成习近平新时代中国特色社会主义思想的文化篇。",
+      "scope": "用于指导新时代文化建设，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴提供坚强思想保证、强大精神力量、有利文化条件；与社会主义先进文化等概念不同层次。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:fbd2c3fc9ca431ba",
+      "canonical_name": "文化载体",
+      "node_type": "concept",
+      "definition": "文化的记录、记载、标识、传承和表现的物化形式；器物、行为、制度等是文化载体，承载、表达和展现文化内容。",
+      "scope": "用于分析文化通过载体呈现和传播；载体本身不等于文化内容，区别于文化本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ff5d6e31edb07e12",
+      "canonical_name": "文化与经济政治的关系",
+      "node_type": "principle",
+      "definition": "经济是基础，政治是经济的集中表现，文化是经济和政治的反映；一定文化由一定经济、政治决定，又反作用于经济、政治；文化具有相对独立性，发展并不始终与经济发展完全同步。",
+      "scope": "用于分析文化与社会经济政治的相互作用；经济政治决定文化不等于文化是附属品，文化反作用不等于文化决定经济。",
+      "aliases": [
+        "文化与经济、政治的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:fffd3329ec886c90",
+      "canonical_name": "社会主义先进文化",
+      "node_type": "concept",
+      "definition": "以马克思主义为指导，由中国共产党引领，坚持为人民服务、为社会主义服务，坚持百花齐放、百家争鸣，面向现代化、面向世界、面向未来，民族的科学的大众的社会主义文化。",
+      "scope": "是中国特色社会主义文化的重要组成部分；与革命文化、中华优秀传统文化相区别又相贯通。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:01f21548783fea00",
+      "canonical_name": "政体",
+      "node_type": "concept",
+      "definition": "即国家政权的组织形式，也就是国家管理形式。",
+      "scope": "国体决定政体，政体具有相对独立性；同一国家政体不是一成不变，不同国家受地理环境、历史渊源、文化传统、社会习惯、发展程度等影响；与国体、国家结构形式相区别。",
+      "aliases": [
+        "国家管理形式",
+        "政权组织形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:14d1b66a414db137",
+      "canonical_name": "单一制",
+      "node_type": "concept",
+      "definition": "由若干不享有独立主权的一般行政区域单位组成统一主权国家的制度，中央享有最高权力，地方权力来自中央。",
+      "scope": "与复合制相对；国家有一部宪法、一套法律体系、一个立法机关、一个中央政府、一套司法系统，中央统一行使外交权力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:14db8bd7b8e811dd",
+      "canonical_name": "我国国家结构形式",
+      "node_type": "concept",
+      "definition": "我国是单一制国家，全国只有一个中央政权、一部宪法、一种法律体系，中央享有最高权力，地方在宪法和法律规定的权限范围内行使职权；特别行政区享有高度自治权但不改变单一制。",
+      "scope": "组成单位包括普通行政区域、自治区域和特别行政区；特别行政区不负责外交和国防事务，但享有行政管理权、地方立法权、独立司法权和终审权。与一般单一制概念是具体与一般关系。",
+      "aliases": [
+        "中华人民共和国国家结构形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:177684a51ad6bb10",
+      "canonical_name": "君主立宪制",
+      "node_type": "institution",
+      "definition": "国家元首由世袭的君主担任，但在宪法框架内君主的权力受到不同程度限制的政体。",
+      "scope": "作为政体类型，核心是世袭君主为国家元首且权力受宪法限制；区别于总统制、议会制等按立法机关与行政机关关系划分的类型。",
+      "aliases": [
+        "立宪君主制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:195d43ac633f1797",
+      "canonical_name": "国家主权",
+      "node_type": "concept",
+      "definition": "现代国家得以存在的法理依据，是统一的、不可分割的，是一个国家对其管辖区域所拥有的至高无上的、排他性的政治权力，是国家最重要的构成要素。",
+      "scope": "国家主权原则是当代国际法的基石，主权是自主自决的最高权威；区别于国家基本要素中的人口、领土、政权。",
+      "aliases": [
+        "主权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:1971b3c318d69e38",
+      "canonical_name": "总统制",
+      "node_type": "institution",
+      "definition": "总统是国家权力中心，总统既是国家元首也是政府首脑，直接行使国家最高行政权力的政体类型。",
+      "scope": "是立法机关与行政机关关系的一种类型；总统不对议会负责但权力在某些重大事务上可能受议会制约，区别于议会制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:24f4c16f7db2eeb5",
+      "canonical_name": "复合制",
+      "node_type": "concept",
+      "definition": "由若干独立的国家或政治实体通过某种协议组成联合体的制度。",
+      "scope": "与单一制相对的国家结构形式；联合体成员保留一定独立性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:25e6f702a37fee51",
+      "canonical_name": "国家基本要素",
+      "node_type": "concept",
+      "definition": "一般认为包括人口、领土、政权和主权，是国家存在和发展的基本条件，缺一不可，其中最重要的是主权。",
+      "scope": "用于判断国家构成和主权地位；与政体、国家结构形式等国家形式问题不同。",
+      "aliases": [
+        "国家构成要素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2612bfabdef8ff1f",
+      "canonical_name": "我国中央与地方关系",
+      "node_type": "institution",
+      "definition": "在中央统一领导下，既维护中央权威又赋予地方必要自主权，坚持民主集中制，发挥中央和地方两个积极性。",
+      "scope": "中央权力配置方面实行中央统一领导、维护中央权威；地方权力配置方面，中央赋予地方处理涉及区域性问题和利益的权力。与一般中央与地方关系是具体与一般关系。",
+      "aliases": [
+        "中国中央与地方关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:27617e59343e2ae8",
+      "canonical_name": "社会主义民主",
+      "node_type": "concept",
+      "definition": "体现人民民主专政，本质是人民当家作主，享有民主的主体是广大人民群众，是最广泛、最真实、最管用的民主。",
+      "scope": "适用于说明我国社会主义民主政治的本质和特点；与资本主义民主相区别。",
+      "aliases": [
+        "人民民主"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2cb6ff2c0c8045ff",
+      "canonical_name": "中央与地方关系",
+      "node_type": "institution",
+      "definition": "统一国家只能有一个中央政府，但大部分国家需通过行政区划进行管理；中央与地方各级政府各自在法定范围内行使权力，权力划分往往通过宪法规定。",
+      "scope": "适用于分析国家结构形式中的权力配置；与我国中央与地方关系是上位与具体关系。",
+      "aliases": [
+        "央地关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2ffe58e300efa6f3",
+      "canonical_name": "议会制",
+      "node_type": "institution",
+      "definition": "议会是国家权力中心，政府总揽国家行政权力并向议会负责，政府以议会为基础产生，政府首脑一般由在议会中占多数席位的政党或政党联盟领袖担任的政体类型。",
+      "scope": "是立法机关与行政机关关系的一种类型；区别于总统制下总统既是国家元首又是政府首脑。",
+      "aliases": [
+        "议会内阁制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

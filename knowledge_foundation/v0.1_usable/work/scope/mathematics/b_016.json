@@ -1,0 +1,444 @@
+{
+  "subject": "数学",
+  "batch": 16,
+  "request_ids": [
+    "kfch2:数学:b11d195dbacdcbc2",
+    "kfch2:数学:ba0669e314f1a550",
+    "kfch2:数学:c51637f6338658fb",
+    "kfch2:数学:cb56c1c703d923e6",
+    "kfch2:数学:dd005b71253050a3",
+    "kfch2:数学:e3f7d35e0cf198ac",
+    "kfch2:数学:e5361bc14dbf77d8",
+    "kfch2:数学:eb1ac8edd68b86b0",
+    "kfch2:数学:ee882f56ba30ec78",
+    "kfch2:数学:efdc59d871ba4f46",
+    "kfch2:数学:efe2b40d1775e94b",
+    "kfch2:数学:f1c8d21814a9f7b6",
+    "kfch2:数学:f2a8e805e6f1721d",
+    "kfch2:数学:ffd527869818fd9d",
+    "kfch2:数学:0158bb494f04ba02",
+    "kfch2:数学:091d61f2a9f7d072",
+    "kfch2:数学:0dde3250415e8528",
+    "kfch2:数学:133beb78ce42b00d",
+    "kfch2:数学:143c39ec81073e5e",
+    "kfch2:数学:1b2a8441f6b94f40",
+    "kfch2:数学:1c9f3f8176da9a69",
+    "kfch2:数学:25b01c8c042b1c5e",
+    "kfch2:数学:298cc4dbaa5925f6",
+    "kfch2:数学:2f80b69b358dc9a0",
+    "kfch2:数学:36e865711f99a723",
+    "kfch2:数学:38091eefa3bc7aba",
+    "kfch2:数学:3cea0144459622c0",
+    "kfch2:数学:54dad5e48e8ee310",
+    "kfch2:数学:56e74b5bbaa0da46",
+    "kfch2:数学:59de07d8f767470a"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:b11d195dbacdcbc2",
+      "canonical_name": "两点间距离公式",
+      "node_type": "formula",
+      "definition": "平面直角坐标系中，两点P1(x1,y1)与P2(x2,y2)之间的距离由公式|P1P2|=√((x2-x1)^2+(y2-y1)^2)给出。",
+      "scope": "适用于坐标平面内任意两点，对横坐标或纵坐标相等的情形同样成立；它是推导圆的方程、弦长公式等结论的基础。",
+      "aliases": [
+        "两点距离公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ba0669e314f1a550",
+      "canonical_name": "阿波罗尼斯圆",
+      "node_type": "concept",
+      "definition": "平面内到两定点A、B的距离之比|PA|/|PB|为常数λ(λ>0且λ≠1)的点P的轨迹是一个圆，即阿波罗尼斯圆，其圆心在两定点所在直线上。",
+      "scope": "必要条件为λ>0且λ≠1；当λ=1时轨迹退化为线段AB的垂直平分线，不属于阿波罗尼斯圆。",
+      "aliases": [
+        "阿氏圆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:c51637f6338658fb",
+      "canonical_name": "中点弦问题",
+      "node_type": "method",
+      "definition": "已知弦的中点坐标求弦所在直线方程（或反向求解）的一类问题的处理方法，常用韦达定理求中点、点差法求弦斜率，或利用圆心与弦中点连线垂直于弦的性质。",
+      "scope": "用于圆中非直径弦及一般曲线中已知中点的弦问题；与第三章的中点弦点差法属同类思想在不同曲线上的运用，但研究对象不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:数学:cb56c1c703d923e6",
+      "canonical_name": "以线段为直径的圆的方程",
+      "node_type": "formula",
+      "definition": "以A(x1,y1)、B(x2,y2)为直径两端点的圆的方程为(x-x1)(x-x2)+(y-y1)(y-y2)=0。",
+      "scope": "当A、B两点重合时方程退化，故要求两点不重合；该式由圆周角为直角即向量数量积为零推出。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:dd005b71253050a3",
+      "canonical_name": "切割线定理",
+      "node_type": "theorem",
+      "definition": "从圆外一点引圆的切线和割线，切线长是这点到割线与圆两交点所连两条线段长的比例中项。",
+      "scope": "前提是点位于圆外且引出的直线与圆相切或相交；它是相交弦定理在圆外情形的推广形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:e3f7d35e0cf198ac",
+      "canonical_name": "切线长公式",
+      "node_type": "formula",
+      "definition": "从圆外一点P(x0,y0)向圆(x-a)^2+(y-b)^2=r^2所作的切线，其长度为√((x0-a)^2+(y0-b)^2-r^2)。",
+      "scope": "仅当点P在圆外，即(x0-a)^2+(y0-b)^2>r^2时有意义；点P在圆上时切线长为零。",
+      "aliases": [
+        "圆的切线长公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:e5361bc14dbf77d8",
+      "canonical_name": "圆的标准方程",
+      "node_type": "formula",
+      "definition": "以点(a,b)为圆心、r为半径的圆的标准方程为(x-a)^2+(y-b)^2=r^2，其中r>0。",
+      "scope": "适用于已知圆心与半径确定圆的方程；展开后即为圆的一般方程x^2+y^2+Dx+Ey+F=0（D^2+E^2-4F>0）。",
+      "aliases": [
+        "圆的标准式方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:eb1ac8edd68b86b0",
+      "canonical_name": "倾斜角与斜率的关系",
+      "node_type": "property",
+      "definition": "直线倾斜角α=90°时斜率不存在；α≠90°时斜率k=tanα，此时0°≤α<90°或90°<α<180°。",
+      "scope": "描述倾斜角与斜率的一一对应关系，是判断直线斜率存在性及取值范围（k可正可负可零）的依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:ee882f56ba30ec78",
+      "canonical_name": "利用对称求距离最值",
+      "node_type": "method",
+      "definition": "在定直线上求一点使得到两定点距离之和最小（或距离之差最大）的方法：同侧时作一定点关于直线的对称点，连接对称点与另一定点交直线于所求点；异侧则直接连线。",
+      "scope": "前提是两定点与定直线的位置关系已知，且所求点须在给定直线上；本质是把折线距离转化为两点间线段最短。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:数学:efdc59d871ba4f46",
+      "canonical_name": "直线关于直线的对称",
+      "node_type": "method",
+      "definition": "求一条直线关于另一条直线对称的直线方程的方法：两直线相交时求交点及已知直线上一点的对称点，用两点式写出对称直线；两直线平行时利用平行直线系与距离相等求解。",
+      "scope": "以已知直线与对称轴的位置关系分相交、平行两类讨论；与点关于直线的对称问题相区别，后者只需求一个对称点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:数学:efe2b40d1775e94b",
+      "canonical_name": "两条直线平行的判定",
+      "node_type": "theorem",
+      "definition": "两条直线的斜率都存在时，l1∥l2当且仅当k1=k2；若两条直线的斜率都不存在，则l1∥l2。",
+      "scope": "须先排除两直线重合的情形；还要注意两直线斜率是否存在应分类讨论，不能只由k1=k2下结论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:f1c8d21814a9f7b6",
+      "canonical_name": "直线方程的斜截式",
+      "node_type": "formula",
+      "definition": "斜率为k、在y轴上的截距为b的直线方程为y=kx+b。",
+      "scope": "仅适用于不垂直于x轴即斜率存在的直线；垂直于x轴的直线不能用斜截式表示。",
+      "aliases": [
+        "斜截式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:f2a8e805e6f1721d",
+      "canonical_name": "直线方程的两点式",
+      "node_type": "formula",
+      "definition": "过两点(x1,y1)、(x2,y2)的直线方程为(y-y1)/(y2-y1)=(x-x1)/(x2-x1)。",
+      "scope": "使用条件为x1≠x2且y1≠y2；若两点横坐标或纵坐标相等，应改用点斜式或直接写x=x1、y=y1。",
+      "aliases": [
+        "两点式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ffd527869818fd9d",
+      "canonical_name": "直线的方向向量与斜率的关系",
+      "node_type": "property",
+      "definition": "斜率为k的直线的一个方向向量为(1,k)；若直线的方向向量为(x,y)且x≠0，则其斜率k=y/x。",
+      "scope": "当方向向量的横坐标为0时斜率不存在，对应直线垂直于x轴；该关系常用于把向量条件转化为斜率条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:0158bb494f04ba02",
+      "canonical_name": "椭圆弦长公式",
+      "node_type": "formula",
+      "definition": "直线与椭圆相交所得弦长可用斜率k与两交点横坐标表示：|AB|=√(1+k^2)|x1-x2|=√(1+k^2)·√((x1+x2)^2-4x1x2)。",
+      "scope": "斜率为k的直线与椭圆相交且有两个交点时适用；斜率不存在时需改用纵坐标形式|AB|=√(1+1/k^2)|y1-y2|。",
+      "aliases": [
+        "弦长公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:091d61f2a9f7d072",
+      "canonical_name": "椭圆焦半径公式",
+      "node_type": "formula",
+      "definition": "椭圆x^2/a^2+y^2/b^2=1(a>b>0)上一点P(x0,y0)到两焦点的距离分别为|PF1|=a+ex0、|PF2|=a-ex0，其中e=c/a为离心率。",
+      "scope": "要求焦点在x轴上且P为椭圆上的点；若焦点在y轴上，公式中的x0应换成y0。",
+      "aliases": [
+        "焦半径公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:0dde3250415e8528",
+      "canonical_name": "阿基米德三角形",
+      "node_type": "concept",
+      "definition": "抛物线的弦与抛物线在该弦两个端点处的两条切线所围成的三角形称为阿基米德三角形。",
+      "scope": "针对抛物线的弦及其端点切线构成，是研究抛物线弦、切线性质（如顶点在准线上等）的几何模型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:数学:133beb78ce42b00d",
+      "canonical_name": "椭圆通径",
+      "node_type": "formula",
+      "definition": "过椭圆的焦点且垂直于长轴的直线被椭圆截得的线段称为通径，其长度为2b^2/a。",
+      "scope": "通径是过焦点的最短弦，要求所过焦点与长轴所在直线垂直；双曲线与抛物线也有通径，但长度表达式不同。",
+      "aliases": [
+        "通径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:143c39ec81073e5e",
+      "canonical_name": "双曲线定义",
+      "node_type": "concept",
+      "definition": "平面内与两个定点F1、F2的距离之差的绝对值等于非零常数的点的轨迹叫做双曲线，该常数小于|F1F2|。",
+      "scope": "常数必须非零且小于两焦点间距离；若常数等于|F1F2|轨迹为两条射线，若大于则轨迹不存在。",
+      "aliases": [
+        "双曲线的定义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:1b2a8441f6b94f40",
+      "canonical_name": "共轭双曲线",
+      "node_type": "concept",
+      "definition": "若一个双曲线的实轴与虚轴分别是另一个双曲线的虚轴与实轴，则称这两个双曲线互为共轭双曲线。",
+      "scope": "共轭双曲线有相同的渐近线与相同的焦距，但焦点位置不同，分别在两条互相垂直的对称轴上。",
+      "aliases": [
+        "共轭的双曲线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:1c9f3f8176da9a69",
+      "canonical_name": "椭圆第二定义",
+      "node_type": "concept",
+      "definition": "平面内到定点F的距离与到定直线l（F不在l上）的距离之比为常数e且0<e<1的点的轨迹是椭圆。",
+      "scope": "其中定点为焦点、定直线为准线、常数e为离心率；e=1时为抛物线，e>1时为双曲线，构成圆锥曲线统一定义。",
+      "aliases": [
+        "椭圆的第二定义",
+        "椭圆统一定义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:25b01c8c042b1c5e",
+      "canonical_name": "椭圆的切线方程",
+      "node_type": "formula",
+      "definition": "椭圆x^2/a^2+y^2/b^2=1(a>b>0)上一点P(x0,y0)处的切线方程为x0x/a^2+y0y/b^2=1。",
+      "scope": "要求点P在椭圆上；若点在椭圆外，过该点的切线有两条，需另设切点后求解。",
+      "aliases": [
+        "椭圆在其上一点处的切线方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:298cc4dbaa5925f6",
+      "canonical_name": "双曲线焦点三角形",
+      "node_type": "property",
+      "definition": "双曲线上一点P与两焦点F1、F2构成的三角形称为焦点三角形，其面积S=b^2/tan(θ/2)=c|yP|，其中θ=∠F1PF2。",
+      "scope": "适用于P在双曲线上且不与焦点共线的情形，结论还包括焦点三角形内切圆与F1F2相切于顶点；与椭圆焦点三角形的面积公式b^2·tan(θ/2)不同。",
+      "aliases": [
+        "焦点三角形"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:数学:2f80b69b358dc9a0",
+      "canonical_name": "中点弦点差法",
+      "node_type": "method",
+      "definition": "设出弦的两端点坐标并代入曲线方程，将两式相减，构造出含中点坐标与弦斜率的关系式，从而求出中点弦的方程或斜率。",
+      "scope": "适用于椭圆、双曲线、抛物线等已知弦中点的弦问题；要求端点坐标存在且x1≠x2，否则需分类讨论。",
+      "aliases": [
+        "点差法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:36e865711f99a723",
+      "canonical_name": "抛物线焦半径与焦准距",
+      "node_type": "property",
+      "definition": "焦准距是抛物线的焦点到准线的距离，等于其标准方程中p，也等于通径长的一半。",
+      "scope": "用于抛物线标准方程中参数p的几何意义及焦半径、通径长的换算；与椭圆、双曲线的焦半径公式属于不同对象。",
+      "aliases": [
+        "焦准距"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含抛物线的焦半径公式与焦准距两个独立内容，宜分开处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.75
+    },
+    {
+      "id": "kfch2:数学:38091eefa3bc7aba",
+      "canonical_name": "双曲线第二定义",
+      "node_type": "concept",
+      "definition": "平面内到定点F的距离与到定直线l（F不在l上）的距离之比为常数e且e>1的点的轨迹是双曲线。",
+      "scope": "其中定点为焦点、定直线为相应准线、e为离心率；e=1时对应抛物线，0<e<1时对应椭圆。",
+      "aliases": [
+        "双曲线的第二定义",
+        "双曲线统一定义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:3cea0144459622c0",
+      "canonical_name": "椭圆参数方程",
+      "node_type": "formula",
+      "definition": "椭圆x^2/a^2+y^2/b^2=1(a>b>0)的参数方程为x=acosθ、y=bsinθ，其中θ为参数。",
+      "scope": "参数θ具有离心角的几何意义，取值范围通常取[0,2π)；用于把椭圆上的点坐标化为一元参数形式处理最值问题。",
+      "aliases": [
+        "椭圆的参数方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:54dad5e48e8ee310",
+      "canonical_name": "直线与双曲线的位置关系",
+      "node_type": "property",
+      "definition": "联立直线与双曲线方程后，二次项系数不为0时由判别式判断相交（两个交点）、相切与相离；二次项系数为0时直线与双曲线的一条渐近线平行，只有一个交点。",
+      "scope": "用于讨论交点个数与位置关系；注意与渐近线平行的直线虽只有一个交点但并不相切，这是与椭圆位置关系的重要区别。",
+      "aliases": [
+        "直线与双曲线的位置关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:数学:56e74b5bbaa0da46",
+      "canonical_name": "抛物线标准方程",
+      "node_type": "formula",
+      "definition": "抛物线的标准方程有y^2=2px、y^2=-2px、x^2=2py、x^2=-2py四种形式，其中p>0，分别对应开口向右、向左、向上、向下。",
+      "scope": "要求顶点在原点、焦点在坐标轴上；一次项系数的符号决定开口方向，p的绝对值表示焦准距。",
+      "aliases": [
+        "抛物线的标准方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:59de07d8f767470a",
+      "canonical_name": "椭圆的一般方程",
+      "node_type": "formula",
+      "definition": "方程Ax^2+By^2=C表示椭圆的充要条件是ABC≠0，A、B、C同号且A≠B。",
+      "scope": "用于待定系数法求椭圆方程，可避免讨论焦点位置；当A=B时该方程表示圆，不属于椭圆。",
+      "aliases": [
+        "椭圆的方程的一般形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

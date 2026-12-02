@@ -1,0 +1,428 @@
+{
+  "subject": "化学",
+  "batch": 7,
+  "request_ids": [
+    "kfch:化学:1e3bf7df23584998",
+    "kfch:化学:3153bf9fbd01d3cd",
+    "kfch:化学:32ac9f0862537e56",
+    "kfch:化学:36f22d4eb4cc7999",
+    "kfch:化学:38b6cef840cbb5a2",
+    "kfch:化学:44438742bd26813b",
+    "kfch:化学:55b3cdfd101cc058",
+    "kfch:化学:6b362b7346611c1b",
+    "kfch:化学:6f15a3dd0a78496b",
+    "kfch:化学:7dadcadfb8f2f78e",
+    "kfch:化学:94df1d0ee2d5a15c",
+    "kfch:化学:9c7399115c42e7ba",
+    "kfch:化学:9ddb5db33d990f64",
+    "kfch:化学:a1289fec93cde049",
+    "kfch:化学:b41542c7e902a2b9",
+    "kfch:化学:b41a0ac0024dc2aa",
+    "kfch:化学:b835ccce24e98b45",
+    "kfch:化学:c9402ff7921759df",
+    "kfch:化学:d4995a10a8a18fff",
+    "kfch:化学:e58001baee59a809",
+    "kfch:化学:e7e429d655f830ea",
+    "kfch:化学:e9ee3b09ea1a1162",
+    "kfch:化学:f58a8832bdbcdbf5",
+    "kfch:化学:0772c1e839bca272",
+    "kfch:化学:21badfbdbfb96692",
+    "kfch:化学:229ef526ba41ab9a",
+    "kfch:化学:30da58e6b60b9ba1",
+    "kfch:化学:30dfb2bb025fee97",
+    "kfch:化学:328f403ecfa3783e",
+    "kfch:化学:4035ffcde21e0a2d"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:1e3bf7df23584998",
+      "canonical_name": "水果电池",
+      "node_type": "experiment",
+      "definition": "以水果的汁液作为电解质溶液，插入两种活泼性不同的金属电极并用导线连接构成原电池的趣味实验。",
+      "scope": "用于探究电极材料、电极插入深度与接触面积、串联水果个数对电压的影响；仅适用于能提供电解质溶液的水果，结论不能推广为通用电源。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:3153bf9fbd01d3cd",
+      "canonical_name": "一次电池",
+      "node_type": "concept",
+      "definition": "放电后不能通过充电恢复原状的化学电源，如锌锰干电池。",
+      "scope": "以能否在充电时使放电时的氧化还原反应逆向进行、恢复放电前状态为判断依据，与二次电池相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:32ac9f0862537e56",
+      "canonical_name": "影响化学反应速率的因素",
+      "node_type": "principle",
+      "definition": "指决定或改变化学反应进行快慢的原因，分为内因即反应物本身的性质，以及外因如温度、浓度、压强和催化剂等。",
+      "scope": "讨论外因的前提是其他条件相同；其中有气体参加时压强才影响速率，固体或纯液体的用量及颗粒大小之外的浓度因素不改变速率数值。",
+      "aliases": [
+        "化学反应速率的影响因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:36f22d4eb4cc7999",
+      "canonical_name": "化学反应限度",
+      "node_type": "concept",
+      "definition": "可逆反应在给定条件下所能达到的最大进行程度，即平衡时反应物的最大转化率。",
+      "scope": "只适用于可逆反应，用转化率即已转化反应物的物质的量与初始物质的量之比来量度；温度、浓度、压强等条件改变时限度随之改变。",
+      "aliases": [
+        "反应限度",
+        "化学反应的限度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:38b6cef840cbb5a2",
+      "canonical_name": "碳达峰碳中和",
+      "node_type": "application",
+      "definition": "碳达峰指一个地区的二氧化碳排放量在某一时间点达到峰值后转降，碳中和指排放与吸收相抵实现温室气体净零排放的目标。",
+      "scope": "属本章能源利用的拓展内容，讨论碳排放控制与化学反应的关系，如研发催化剂将CO2还原为甲醇，不涉及排放量的定量计算。",
+      "aliases": [
+        "双碳"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:44438742bd26813b",
+      "canonical_name": "化学反应速率图像",
+      "node_type": "method",
+      "definition": "用坐标图表示反应速率或相关量随时间、条件变化关系，并据此分析反应历程的方法性知识。",
+      "scope": "分析对象为速率—时间、物质的量或浓度—时间等曲线，抓点、线、面及交点、极值点、转折点；不等同于化学平衡类图像的综合分析。",
+      "aliases": [
+        "速率图像"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:55b3cdfd101cc058",
+      "canonical_name": "变量控制方法",
+      "node_type": "method",
+      "definition": "在多因素共同影响的问题中，只改变一个因素而保持其他因素不变的实验研究方法。",
+      "scope": "用于分别探究浓度、温度、催化剂等对反应速率的影响；要求被控制的其余条件完全一致，实验现象才具可比性。",
+      "aliases": [
+        "控制变量法",
+        "变量控制法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:6b362b7346611c1b",
+      "canonical_name": "化学反应条件控制",
+      "node_type": "method",
+      "definition": "依据反应原理与生产目的，通过调节温度、浓度、压强、催化剂等条件促进有利反应、抑制有害反应的措施。",
+      "scope": "讨论限于实际可行且成本合理的条件选择，兼及加快速率、提高原料利用率与控制副反应、减少有害物质生成两方面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:6f15a3dd0a78496b",
+      "canonical_name": "化学反应速率",
+      "node_type": "concept",
+      "definition": "用单位时间内反应物浓度的减小量或生成物浓度的增加量表示的、衡量化学反应进行快慢的物理量，取正值。",
+      "scope": "通常用于溶液或气体反应，固体和纯液体的浓度视为常数一般不用其表示；同一反应中各物质表示的速率之比等于化学计量数之比。",
+      "aliases": [
+        "反应速率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7dadcadfb8f2f78e",
+      "canonical_name": "化学反应能量变化的原因（总能量角度）",
+      "node_type": "principle",
+      "definition": "从反应物总能量与生成物总能量的相对大小解释化学反应必然伴随能量变化的原因。",
+      "scope": "只从总能量高低判断吸热或放热，不与从化学键断裂与形成角度分析能量变化的原因混用，二者分属不同解释视角。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:94df1d0ee2d5a15c",
+      "canonical_name": "原电池构成条件",
+      "node_type": "concept",
+      "definition": "形成原电池必须同时满足的条件：自发进行的氧化还原反应、活泼性不同的两个电极、电解质溶液和闭合回路。",
+      "scope": "用于判断给定装置能否构成原电池；两个活泼性不同的金属电极用导线连接并插入电解质溶液，若无自发氧化还原反应仍不能构成原电池。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:9c7399115c42e7ba",
+      "canonical_name": "人类对能源的利用",
+      "node_type": "application",
+      "definition": "关于化石燃料等能源的使用状况及其引起的资源枯竭与环境污染问题，以及新能源开发利用的知识。",
+      "scope": "涉及煤、石油、天然气等化石燃料的燃烧排放物与太阳能、风能、地热能、海洋能、氢能的对比，不涉及具体能量转化效率的计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:9ddb5db33d990f64",
+      "canonical_name": "放热反应",
+      "node_type": "concept",
+      "definition": "释放热量、即反应物总能量高于生成物总能量的化学反应。",
+      "scope": "包括所有燃烧反应、酸碱中和反应、大多数化合反应、活泼金属与水或酸的反应、缓慢氧化和铝热反应；不能以反应是否需要加热作为判断依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:a1289fec93cde049",
+      "canonical_name": "二次电池",
+      "node_type": "concept",
+      "definition": "放电后可通过充电使放电时的氧化还原反应逆向进行而恢复原状的电池，又称充电电池。",
+      "scope": "放电时作为原电池把化学能转化为电能，充电时作为电解池把电能转化为化学能；与一次电池的区别在于能否复原。",
+      "aliases": [
+        "充电电池",
+        "可充电电池"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:b41542c7e902a2b9",
+      "canonical_name": "原电池电极反应式书写",
+      "node_type": "method",
+      "definition": "按先列物质标得失、再依电解质环境配平守恒、最后两式相加与总反应对照验证的步骤书写原电池电极反应式的方法。",
+      "scope": "适用于水溶液中的原电池，正负极反应式必须与电解质溶液中的实际微粒存在形式相匹配，合并后应与总反应式一致。",
+      "aliases": [
+        "电极反应式书写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:化学:b41a0ac0024dc2aa",
+      "canonical_name": "原电池原理的应用",
+      "node_type": "application",
+      "definition": "利用原电池中自发氧化还原反应产生电流的原理解决实际问题，如加快反应速率、比较金属活动性、金属防护和设计化学电源。",
+      "scope": "覆盖制氢时滴加硫酸铜溶液形成Cu-Zn原电池加快反应、轮船外壳镶嵌锌块作负极保护铁等情境，不涉及电解池原理的应用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:b835ccce24e98b45",
+      "canonical_name": "火力发电",
+      "node_type": "concept",
+      "definition": "以燃料燃烧产生的热量加热水生成蒸汽推动汽轮机、带动发电机发电的过程，是化学能间接转化为电能的方式。",
+      "scope": "能量转化路径为化学能到热能、机械能再到电能，其关键步骤是燃烧这一氧化还原反应，区别于原电池的化学能直接转化为电能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:化学:c9402ff7921759df",
+      "canonical_name": "化学平衡",
+      "node_type": "concept",
+      "definition": "在一定条件下的可逆反应中，正反应速率与逆反应速率相等、反应物和生成物浓度均不再改变的表观静止状态。",
+      "scope": "研究对象限于可逆反应，平衡时反应并未停止；外界条件改变时原平衡被打破，在新条件下建立新的平衡。",
+      "aliases": [
+        "化学平衡状态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d4995a10a8a18fff",
+      "canonical_name": "化学平衡状态判断",
+      "node_type": "method",
+      "definition": "利用正反应速率与逆反应速率相等这一直接标志，以及某些物理量是否保持不变这一间接标志，判断可逆反应是否达到平衡状态的方法。",
+      "scope": "适用于恒温恒容或恒温恒压等不同容器条件下的判断；若所取物理量在反应过程中本就是不变量，则其不变不能作为达到平衡的标志。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:e58001baee59a809",
+      "canonical_name": "化学平衡状态特征",
+      "node_type": "property",
+      "definition": "化学平衡状态所具有的逆、等、动、定、变五个特征，即可逆反应、正逆速率相等、动态平衡、浓度一定、条件改变则平衡移动。",
+      "scope": "用于描述平衡状态本身的性质，区别于判断是否达到平衡的方法；其中动指反应未停止，变指外界条件改变时原平衡被打破。",
+      "aliases": [
+        "逆等动定变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:e7e429d655f830ea",
+      "canonical_name": "吸热反应",
+      "node_type": "concept",
+      "definition": "吸收热量、即生成物总能量高于反应物总能量的化学反应。",
+      "scope": "包括大多数分解反应、铵盐与碱的反应以及以碳为还原剂的某些氧化还原反应如C与H2O(g)、C与CO2的反应；不能以是否需要加热来判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:e9ee3b09ea1a1162",
+      "canonical_name": "可逆反应",
+      "node_type": "concept",
+      "definition": "在同一条件下既能向正反应方向进行、又能向逆反应方向进行的化学反应。",
+      "scope": "其特征是反应物不能完全转化，达到平衡时反应物与生成物同时存在，如N2与H2合成NH3的反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f58a8832bdbcdbf5",
+      "canonical_name": "原电池",
+      "node_type": "concept",
+      "definition": "把化学能直接转化为电能的装置。",
+      "scope": "以自发进行的氧化还原反应为基础，需具备电极、电解质溶液与闭合回路；与把电能转化为化学能的电解池相反，也不等同于火力发电的间接转化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0772c1e839bca272",
+      "canonical_name": "乙醇",
+      "node_type": "concept",
+      "definition": "分子式为C2H6O、官能团为羟基的饱和一元醇，结构简式为CH3CH2OH，俗称酒精。",
+      "scope": "讨论其物理性质、与钠反应、燃烧、催化氧化及被强氧化剂氧化等性质，并作为有机溶剂和燃料使用；不含醚类同分异构体二甲醚的性质。",
+      "aliases": [
+        "酒精"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:21badfbdbfb96692",
+      "canonical_name": "酯化反应",
+      "node_type": "concept",
+      "definition": "酸与醇反应生成酯和水的反应。",
+      "scope": "通常在浓硫酸作催化剂并加热的条件下进行，反应可逆且较缓慢；以乙酸与乙醇生成乙酸乙酯为典型实例，产物经导管收集在饱和Na2CO3溶液液面上。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:229ef526ba41ab9a",
+      "canonical_name": "氨基酸",
+      "node_type": "concept",
+      "definition": "分子中同时含有氨基和羧基的化合物，组成蛋白质的氨基酸主要是α-氨基酸，结构可表示为R—CH(NH2)—COOH。",
+      "scope": "以氨基与羧基连在同一碳原子上的α-氨基酸为主要研究对象，因其兼有碱性氨基和酸性羧基而具有两性；不涉及多肽与蛋白质结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:30da58e6b60b9ba1",
+      "canonical_name": "葡萄糖",
+      "node_type": "concept",
+      "definition": "分子式为C6H12O6的单糖，是兼含醛基和多个羟基的多羟基醛，具有还原性。",
+      "scope": "特征性质是与新制Cu(OH)2共热生成砖红色Cu2O沉淀，实验要求NaOH过量且Cu(OH)2现配现用；不涉及多糖的水解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:30dfb2bb025fee97",
+      "canonical_name": "淀粉",
+      "node_type": "concept",
+      "definition": "通式为(C6H10O5)n的多糖，遇碘单质变蓝，在稀酸或酶催化下可水解，最终产物为葡萄糖。",
+      "scope": "特征反应是遇碘变蓝，用于检验淀粉；讨论范围限于其水解与在人体内缓慢氧化供能，不涉及纤维素的酯化等性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:328f403ecfa3783e",
+      "canonical_name": "乙烯",
+      "node_type": "concept",
+      "definition": "分子式为C2H4、含碳碳双键的平面形不饱和烃，是重要的基本化工原料。",
+      "scope": "性质讨论包括氧化反应、加成反应和加聚反应，结构简式CH2=CH2中双键不能省略；通常状况下为无色稍有气味的气体，难溶于水，实验室用排水法收集。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:4035ffcde21e0a2d",
+      "canonical_name": "乙酸",
+      "node_type": "concept",
+      "definition": "分子式为C2H4O2、官能团为羧基的一元羧酸，结构简式为CH3COOH，俗称醋酸。",
+      "scope": "具有酸的通性，能与乙醇在浓硫酸催化加热下发生酯化反应；普通食醋中含3%至5%的乙酸，冰醋酸为无水乙酸。",
+      "aliases": [
+        "醋酸",
+        "冰醋酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

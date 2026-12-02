@@ -1,0 +1,444 @@
+{
+  "subject": "数学",
+  "batch": 9,
+  "request_ids": [
+    "kfch2:数学:00dcdb68ca00cba4",
+    "kfch2:数学:03b00e77beaccbaa",
+    "kfch2:数学:044734dd2bfe6999",
+    "kfch2:数学:086184933a7c1253",
+    "kfch2:数学:0b3ed5762a83851a",
+    "kfch2:数学:0e4706378f730b29",
+    "kfch2:数学:1174c85811b5a7e1",
+    "kfch2:数学:267bd341501cf3fb",
+    "kfch2:数学:289abfd86a661d2e",
+    "kfch2:数学:2d1bf633c2c9a7b0",
+    "kfch2:数学:2d37c5ba9c601755",
+    "kfch2:数学:3324e6f62f602c02",
+    "kfch2:数学:3f335f498eb7a5e4",
+    "kfch2:数学:41d4bea720e921e9",
+    "kfch2:数学:4358a9d8cf4a2a06",
+    "kfch2:数学:4e2ab7ca74d08ac3",
+    "kfch2:数学:4e7584115589416c",
+    "kfch2:数学:4f598685d63496ae",
+    "kfch2:数学:508e41f898b211ef",
+    "kfch2:数学:58f35dc757bedb9d",
+    "kfch2:数学:5c25e88ca93864f9",
+    "kfch2:数学:5d1773a6aa4d5135",
+    "kfch2:数学:5d804782d2edd8a2",
+    "kfch2:数学:5e95543c571a5492",
+    "kfch2:数学:619b399354a499a7",
+    "kfch2:数学:644b14662c61712b",
+    "kfch2:数学:6612be15b5ed59b6",
+    "kfch2:数学:6a4d7ae8cb095ea7",
+    "kfch2:数学:6be38a3763405ba3",
+    "kfch2:数学:730abee3c0b4dc3c"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:00dcdb68ca00cba4",
+      "canonical_name": "斜二测画法",
+      "node_type": "method",
+      "definition": "斜二测画法是一种画空间几何体或平面图形直观图的常用方法，通过建立x轴、y轴和必要时z轴，并按规定的平行性与长度规则作图。",
+      "scope": "适用于在平面上表示空间图形或水平放置的平面图形；作图时通常取∠x'O'y'=45°或135°，平行于x轴或z轴的线段长度不变，平行于y轴的线段长度减半。",
+      "aliases": [
+        "斜二测",
+        "斜二测法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:03b00e77beaccbaa",
+      "canonical_name": "面面平行性质定理",
+      "node_type": "theorem",
+      "definition": "面面平行性质定理指出，如果两个平面平行，且另一个平面与这两个平面都相交，那么两条交线平行。",
+      "scope": "用于由两个平行平面与第三个平面的交线证明线线平行，前提是两平面平行且存在与它们相交的第三个平面。",
+      "aliases": [
+        "平面与平面平行的性质定理",
+        "两个平面平行的性质定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:044734dd2bfe6999",
+      "canonical_name": "汉堡模型",
+      "node_type": "model",
+      "definition": "汉堡模型是求直棱柱外接球的一种模型，其球心位于上、下底面外接圆圆心连线的中点。",
+      "scope": "适用于直棱柱的外接球问题；关键是先确定两底面外接圆圆心，再取连线中点作为球心。",
+      "aliases": [
+        "直棱柱外接球模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:086184933a7c1253",
+      "canonical_name": "平面与平面垂直的判定定理",
+      "node_type": "theorem",
+      "definition": "平面与平面垂直的判定定理指出，如果一个平面经过另一个平面的一条垂线，那么这两个平面互相垂直。",
+      "scope": "用于由线面垂直证明面面垂直；使用时需先找到或证明一条直线垂直于另一个平面，并包含在第一个平面内。",
+      "aliases": [
+        "面面垂直判定定理",
+        "面面垂直的判定定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:0b3ed5762a83851a",
+      "canonical_name": "直棱柱、正棱锥、正棱台的侧面积公式",
+      "node_type": "formula",
+      "definition": "该组公式给出直棱柱、正棱锥、正棱台的侧面积：直棱柱为Ch，正棱锥为(1/2)Ch'，正棱台为(1/2)(C+C')h'。",
+      "scope": "适用于直棱柱、正棱锥和正棱台的侧面积计算；其中C、C'为底面周长，h'为斜高或正棱台的斜高。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称合并了直棱柱、正棱锥、正棱台三个侧面积公式，宜作为一组公式处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:0e4706378f730b29",
+      "canonical_name": "线面垂直的证明方法",
+      "node_type": "method",
+      "definition": "线面垂直的证明方法是判断一条直线与一个平面垂直的常用思路集合，包括定义法、线面垂直判定定理、面面垂直性质、平行传递性和面面平行性质等。",
+      "scope": "适用于立体几何中证明直线与平面垂直；核心是转化为证直线垂直于平面内两条相交直线，或利用已知垂直、平行关系进行传递。",
+      "aliases": [
+        "直线与平面垂直的证明方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:1174c85811b5a7e1",
+      "canonical_name": "基本事实1",
+      "node_type": "theorem",
+      "definition": "基本事实1指出，过不在同一条直线上的三个点，有且只有一个平面。",
+      "scope": "用于确定平面的存在性与唯一性；条件是三个点不共线，可用于证明点共面或构造辅助平面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:267bd341501cf3fb",
+      "canonical_name": "空间等角定理",
+      "node_type": "theorem",
+      "definition": "空间等角定理指出，如果空间中两个角的两条边分别对应平行，那么这两个角相等或互补。",
+      "scope": "用于空间角之间的转化与比较；条件强调两个角的两边分别平行，结论可能相等也可能互补，需结合图形判断。",
+      "aliases": [
+        "等角定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:289abfd86a661d2e",
+      "canonical_name": "二面角的平面角",
+      "node_type": "concept",
+      "definition": "二面角的平面角是在二面角的棱上任取一点，在两个半平面内分别作垂直于棱的射线，这两条射线所成的角。",
+      "scope": "用于度量二面角的大小；平面角的大小与棱上点的选取无关，通常需在棱上取便于计算的垂足。",
+      "aliases": [
+        "二面角平面角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:2d1bf633c2c9a7b0",
+      "canonical_name": "等积转换法",
+      "node_type": "method",
+      "definition": "等积转换法是求三棱锥体积时更换底面的一种方法，利用同一几何体体积不变，选择底面积和高都易求的底面进行计算。",
+      "scope": "适用于三棱锥或可转化为三棱锥的体积问题；必要时也可用于求点到平面的距离。",
+      "aliases": [
+        "等体积法",
+        "等积法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:2d37c5ba9c601755",
+      "canonical_name": "球",
+      "node_type": "concept",
+      "definition": "球是由半圆以其直径所在直线为旋转轴旋转一周形成的球面所围成的旋转体。",
+      "scope": "研究球的表面积、体积及外接球等问题；球面上任意一点到球心的距离都等于半径。",
+      "aliases": [
+        "球体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:3324e6f62f602c02",
+      "canonical_name": "分割法",
+      "node_type": "method",
+      "definition": "分割法是将不规则几何体分割成若干规则小几何体，分别求体积后求和，从而得到原几何体体积的方法。",
+      "scope": "适用于可分解为柱、锥、台、球等规则几何体的体积计算；分割时需保证各部分体积可求且不重不漏。",
+      "aliases": [
+        "分割求和法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:3f335f498eb7a5e4",
+      "canonical_name": "心有所依模型",
+      "node_type": "model",
+      "definition": "心有所依模型是求圆锥、圆台或侧棱相等的棱锥外接球的一种模型，其外接球球心在几何体的高所在直线上。",
+      "scope": "适用于具有明显高线且顶点或底面外接圆圆心可确定的旋转体或棱锥；解题时通过设球心在高线上并建立方程求半径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:41d4bea720e921e9",
+      "canonical_name": "基本事实3",
+      "node_type": "theorem",
+      "definition": "基本事实3指出，如果两个不重合的平面有一个公共点，那么它们有且只有一条过该点的公共直线。",
+      "scope": "用于确定两个平面的交线及证明点共线；前提是两个平面不重合且有一个公共点。",
+      "aliases": [
+        "公理3"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:4358a9d8cf4a2a06",
+      "canonical_name": "点到平面的距离的求法",
+      "node_type": "method",
+      "definition": "点到平面的距离的求法是求平面外一点到已知平面垂线段长度的常用方法，包括定义法、面面垂直性质法、等体积法和空间向量法。",
+      "scope": "适用于立体几何中求点面距离；等体积法需构造以该点为顶点、以平面内三点为底面的三棱锥，并由V=(1/3)Sh求高。",
+      "aliases": [
+        "点面距离的求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4e2ab7ca74d08ac3",
+      "canonical_name": "面面垂直的证明方法",
+      "node_type": "method",
+      "definition": "面面垂直的证明方法是证明两个平面互相垂直的常用思路集合，包括定义法、面面垂直判定定理以及利用与垂面平行等方法。",
+      "scope": "适用于立体几何中证明平面与平面垂直；核心是寻找一个平面内垂直于另一个平面的直线，或利用已知平行、垂直关系转化。",
+      "aliases": [
+        "平面与平面垂直的证明方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:4e7584115589416c",
+      "canonical_name": "点到平面的距离",
+      "node_type": "concept",
+      "definition": "点到平面的距离是过该点作已知平面的垂线，该点与垂足之间垂线段的长度。",
+      "scope": "用于度量点与平面的相对位置；空间向量法中可由平面法向量n和向量AP按|AP·n|/|n|计算。",
+      "aliases": [
+        "点面距离"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:4f598685d63496ae",
+      "canonical_name": "简单几何体的体积公式",
+      "node_type": "formula",
+      "definition": "简单几何体的体积公式包括柱体V=Sh、锥体V=(1/3)Sh、台体V=(1/3)(S'+√(S'S)+S)h和球V=(4/3)πR^3。",
+      "scope": "适用于柱、锥、台、球等基本几何体的体积计算；台体公式在S'=S或S'=0时可分别退化为柱体或锥体公式。",
+      "aliases": [
+        "柱锥台球体积公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:508e41f898b211ef",
+      "canonical_name": "异面直线所成的角",
+      "node_type": "concept",
+      "definition": "异面直线所成的角是经过空间任一点分别作两条异面直线的平行线，这两条相交直线所成的角。",
+      "scope": "用于刻画两条异面直线的方向差异，通常取锐角或直角；其大小与所作平行线时选取的点无关。",
+      "aliases": [
+        "异面直线夹角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:58f35dc757bedb9d",
+      "canonical_name": "平面划分空间规律",
+      "node_type": "law",
+      "definition": "平面划分空间规律描述一个、两个或三个平面按平行或相交关系把空间分成若干部分的计数规律。",
+      "scope": "适用于判断多个平面分割空间的部分数；需先确定平面间的平行、相交及交线位置关系，再按相应情形计数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:5c25e88ca93864f9",
+      "canonical_name": "射影面积法",
+      "node_type": "method",
+      "definition": "射影面积法利用二面角大小为θ时，一个半平面内图形面积S与其在另一半平面内射影面积S'满足S'=S|cosθ|，来求二面角的余弦值或大小。",
+      "scope": "适用于可找到或作出一个半平面内图形在另一半平面内射影的二面角问题；使用时需注意面积比对应余弦值的绝对值，再结合图形确定角的大小。",
+      "aliases": [
+        "面积射影法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:5d1773a6aa4d5135",
+      "canonical_name": "空间几何体的直观图",
+      "node_type": "concept",
+      "definition": "空间几何体的直观图是用斜二测画法等画法在平面上表示空间几何体或平面图形的图形。",
+      "scope": "用于直观展示空间几何体的形状与位置关系；绘制时需遵循平行性保持和指定方向长度变化的规则。",
+      "aliases": [
+        "直观图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:5d804782d2edd8a2",
+      "canonical_name": "直线与平面所成的角",
+      "node_type": "concept",
+      "definition": "直线与平面所成的角是斜线与它在平面上的射影所成的角；当直线在平面内或与平面平行时为0°，当直线与平面垂直时为90°。",
+      "scope": "用于刻画直线相对于平面的倾斜程度；几何法通常按作垂线、作射影、作平面角、证明和计算进行，向量法可由sinθ=|u·n|/(|u||n|)求。",
+      "aliases": [
+        "线面角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:5e95543c571a5492",
+      "canonical_name": "圆柱",
+      "node_type": "concept",
+      "definition": "圆柱是以矩形的一边所在直线为旋转轴，其余三边旋转一周形成的面所围成的旋转体。",
+      "scope": "研究圆柱的侧面积、表面积和体积；其母线平行于轴，底面是全等的圆。",
+      "aliases": [
+        "圆柱体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:619b399354a499a7",
+      "canonical_name": "平行六面体",
+      "node_type": "concept",
+      "definition": "平行六面体是底面为平行四边形的四棱柱。",
+      "scope": "属于棱柱的特殊类型；其六个面都是平行四边形，常用于空间向量与平行关系问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:644b14662c61712b",
+      "canonical_name": "结构不良的空间角、距离问题",
+      "node_type": "text_type",
+      "definition": "结构不良的空间角、距离问题是指已知条件或所求结论开放，需要从若干备选条件中选择一个或两个补充到题设中，再按结构良好型试题进行推理与运算的问题。",
+      "scope": "适用于条件或结论不唯一、需要先选择并补充条件的空间角与空间距离问题；选择不同条件可能导致不同解法或不同结论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含空间角问题与空间距离问题两类结构不良问题。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:6612be15b5ed59b6",
+      "canonical_name": "凸多面体",
+      "node_type": "concept",
+      "definition": "凸多面体是把多面体的任意一个面延展为平面后，其余各面都在该平面同一侧的多面体。",
+      "scope": "属于多面体的特殊类型；判断时需对每一个面检查其余面是否位于同一侧。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:6a4d7ae8cb095ea7",
+      "canonical_name": "直棱柱",
+      "node_type": "concept",
+      "definition": "直棱柱是侧棱垂直于底面的棱柱。",
+      "scope": "属于棱柱的特殊类型；直棱柱的侧面都是矩形，正棱柱是底面为正多边形的直棱柱。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:6be38a3763405ba3",
+      "canonical_name": "直二面角",
+      "node_type": "concept",
+      "definition": "直二面角是平面角为直角的二面角。",
+      "scope": "用于描述两个半平面互相垂直的位置关系；其平面角为90°，与两个平面垂直的判定和性质相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:730abee3c0b4dc3c",
+      "canonical_name": "正棱柱",
+      "node_type": "concept",
+      "definition": "正棱柱是底面为正多边形的直棱柱。",
+      "scope": "属于直棱柱的特殊类型；其侧棱垂直于底面，侧面为全等矩形，底面为正多边形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

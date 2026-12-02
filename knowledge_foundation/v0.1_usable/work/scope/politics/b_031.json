@@ -1,0 +1,425 @@
+{
+  "subject": "思想政治",
+  "batch": 31,
+  "request_ids": [
+    "kfch:思想政治:94c2a90c14fabbcb",
+    "kfch:思想政治:971ba7b718bc7d72",
+    "kfch:思想政治:a1276a9d830c689d",
+    "kfch:思想政治:a1a2bd0fcfb45f2a",
+    "kfch:思想政治:a26ecc0ae8b2a62f",
+    "kfch:思想政治:a8fd7de698d1fa86",
+    "kfch:思想政治:abeb9be388bc6e42",
+    "kfch:思想政治:ad29a2db0652853a",
+    "kfch:思想政治:b24a5567811f3b59",
+    "kfch:思想政治:b2f4e17e94d2d279",
+    "kfch:思想政治:b377e0c19b11acb3",
+    "kfch:思想政治:c8d9ebdc365d5d5d",
+    "kfch:思想政治:ca51cecdf40736a4",
+    "kfch:思想政治:cab97523d7cc714f",
+    "kfch:思想政治:d232374108e6cea9",
+    "kfch:思想政治:d284dafc9042f576",
+    "kfch:思想政治:d650f35b0d938b19",
+    "kfch:思想政治:dd0f684e4c6661f4",
+    "kfch:思想政治:e1ddbb6dcb9b9324",
+    "kfch:思想政治:e1e1e20d08265f9f",
+    "kfch:思想政治:e48fa38fc280f363",
+    "kfch:思想政治:f2022d459687f71c",
+    "kfch:思想政治:f4fccb91c4fd77f5",
+    "kfch:思想政治:f76651d44c793781",
+    "kfch:思想政治:03a50e0e3e3f6f0b",
+    "kfch:思想政治:045f9f3c51fcaec4",
+    "kfch:思想政治:0bd4e28eff75e466",
+    "kfch:思想政治:0d82cc55f20a8a20",
+    "kfch:思想政治:1c0d9c413a5a7a5c",
+    "kfch:思想政治:20d457ca76239bce"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:94c2a90c14fabbcb",
+      "canonical_name": "完全归纳推理",
+      "node_type": "concept",
+      "definition": "在归纳推理中，前提考察了某类事物的全部对象，并据此得出关于该类事物一般性结论的推理。",
+      "scope": "适用于对象数量有限且能够逐一考察的类；其前提与结论之间具有必然联系，属于必然推理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:971ba7b718bc7d72",
+      "canonical_name": "概念的表达",
+      "node_type": "concept",
+      "definition": "概念借助语词这种语言形式表达出来，语词是概念的物质外壳。",
+      "scope": "说明概念与语词并非一一对应：不同语词可表达同一概念，同一语词在不同语境可表达不同概念；一般实词表达概念，虚词通常不表达概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a1276a9d830c689d",
+      "canonical_name": "概念",
+      "node_type": "concept",
+      "definition": "通过揭示事物的本质属性而反映事物的思维形式。",
+      "scope": "任何概念都是内涵与外延的统一；准确把握概念需结合定义明确内涵、结合划分明确外延。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:a1a2bd0fcfb45f2a",
+      "canonical_name": "种差加属概念",
+      "node_type": "concept",
+      "definition": "定义的一种基本方法，用被定义概念的属概念加上它与同一属概念下其他种概念的差别来揭示其内涵。",
+      "scope": "适用于能够找到邻近属概念并明确种差的定义对象；属概念包含被定义项，种差说明同一属中的特殊性。",
+      "aliases": [
+        "属加种差定义法",
+        "种差加属概念定义法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:a26ecc0ae8b2a62f",
+      "canonical_name": "复合判断真值表",
+      "node_type": "concept",
+      "definition": "用以系统列出复合判断在各种支判断真值组合下整体真值的表格方法。",
+      "scope": "覆盖联言判断、相容选言判断、不相容选言判断、充分条件假言判断、必要条件假言判断和充分必要条件假言判断等类型，用于判定复合判断真假。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a8fd7de698d1fa86",
+      "canonical_name": "全同关系",
+      "node_type": "concept",
+      "definition": "两个概念的外延完全相同的关系。",
+      "scope": "用于概念外延关系分析；具有全同关系的两个概念所指对象范围一致，但内涵可以不同。",
+      "aliases": [
+        "同一关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:abeb9be388bc6e42",
+      "canonical_name": "假言判断等值转换",
+      "node_type": "method",
+      "definition": "在保持判断真值不变的前提下，把充分条件假言判断与必要条件假言判断相互改写的方法。",
+      "scope": "依据充分条件与必要条件之间的逻辑对应关系进行转换，如如果p那么q可转换为只有非p才非q等；适用于复合判断推理和条件关系辨析。",
+      "aliases": [
+        "假言判断等值变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ad29a2db0652853a",
+      "canonical_name": "科学思维与逻辑思维、辩证思维、创新思维的关系",
+      "node_type": "concept",
+      "definition": "科学思维不是与逻辑思维、辩证思维和创新思维并列的另一种思维形态，而是对实践中遵循逻辑要求、运用辩证方法、创新性解决问题的思维方式的统称。",
+      "scope": "用于说明科学思维与三类思维形态是统称与具体表现的关系，不能理解为彼此并列或完全等同；科学思维也不意味着结论与客观实际永远一致。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b24a5567811f3b59",
+      "canonical_name": "不相容选言推理",
+      "node_type": "concept",
+      "definition": "依据不相容选言判断的逻辑性质进行的演绎推理。",
+      "scope": "其有效式包括肯定否定式和否定肯定式：肯定一部分选言支可否定其余，否定一部分选言支可肯定其余；适用于各选言支不能同时为真的情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:b2f4e17e94d2d279",
+      "canonical_name": "交叉关系",
+      "node_type": "concept",
+      "definition": "两个概念的外延之间有而且只有一部分重合的关系。",
+      "scope": "用于概念外延关系分析；交叉概念既不能简单归为全同，也不能视为全异，如中学生与共青团员。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:b377e0c19b11acb3",
+      "canonical_name": "科学思维的基本条件",
+      "node_type": "concept",
+      "definition": "科学思维所要求的两个基本条件，即思维内容真实和思维形式正确。",
+      "scope": "任何思维都是内容与形式的统一；判断科学思维需同时考察内容是否符合客观实际、形式是否符合逻辑规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:c8d9ebdc365d5d5d",
+      "canonical_name": "属性",
+      "node_type": "concept",
+      "definition": "事物的性质以及事物之间关系的统称。",
+      "scope": "属性可分为本质属性和非本质属性；概念通过揭示本质属性反映事物，而非本质属性不决定概念所反映的事物的根本区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:ca51cecdf40736a4",
+      "canonical_name": "简单枚举归纳推理",
+      "node_type": "concept",
+      "definition": "根据某类事物中部分对象多次出现某种情况且未遇到相反情况，从而推出该类事物一般性结论的不完全归纳推理。",
+      "scope": "其结论超出前提范围，前提与结论之间的联系是或然的；农谚等经验概括常体现这种推理，但不能保证结论必然正确。",
+      "aliases": [
+        "简单枚举法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:cab97523d7cc714f",
+      "canonical_name": "联言推理",
+      "node_type": "concept",
+      "definition": "依据联言判断的逻辑性质进行的演绎推理。",
+      "scope": "包括合成式和分解式等有效形式；合成式要求各联言支都真才能推出联言判断真，分解式可由联言判断真推出各联言支真。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d232374108e6cea9",
+      "canonical_name": "反对关系",
+      "node_type": "concept",
+      "definition": "两个具有全异关系的概念包含于同一属概念中，并且其外延之和小于该属概念外延的关系。",
+      "scope": "属于不相容关系的特殊情况；与矛盾关系不同，反对关系之外还可能有其他同属概念，如输与赢之外还有平局。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:d284dafc9042f576",
+      "canonical_name": "简单判断",
+      "node_type": "concept",
+      "definition": "直接由概念构成而不包含其他判断的判断。",
+      "scope": "包括性质判断和关系判断；与复合判断相区别，复合判断由其他判断通过逻辑联结词构成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:d650f35b0d938b19",
+      "canonical_name": "不完全归纳推理",
+      "node_type": "concept",
+      "definition": "前提只涉及认识的部分对象，并据此推出一般性结论的归纳推理。",
+      "scope": "由于未考察全部对象，其前提与结论之间的联系是或然的，属于或然推理；包括简单枚举归纳推理和科学归纳推理等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:dd0f684e4c6661f4",
+      "canonical_name": "性质判断换位推理",
+      "node_type": "concept",
+      "definition": "通过交换已知性质判断的主项和谓项位置而得出新判断的推理，又称换位法。",
+      "scope": "换位时不改变前提判断的联项；前提中不周延的项换位后也不能周延；适用于性质判断的变形推理。",
+      "aliases": [
+        "换位法",
+        "性质判断换位法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:e1ddbb6dcb9b9324",
+      "canonical_name": "分解",
+      "node_type": "concept",
+      "definition": "把整体分成各个部分的分析活动。",
+      "scope": "分解与划分不同：分解得到的是整体的组成部分，划分得到的是属概念下的种概念；不能把整体与部分关系混同于属种关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:e1e1e20d08265f9f",
+      "canonical_name": "必然推理与或然推理",
+      "node_type": "concept",
+      "definition": "形式逻辑从前提与结论之间是否有必然联系角度对推理所作的分类。",
+      "scope": "必然推理的前提真能保证结论真，或然推理的前提真不能保证结论真；用于分析演绎推理与归纳类比等推理的可靠性程度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e48fa38fc280f363",
+      "canonical_name": "复合判断的演绎推理方法",
+      "node_type": "concept",
+      "definition": "依据联言判断、选言判断和假言判断的逻辑性质进行演绎推理的方法总称。",
+      "scope": "包括联言推理、选言推理和假言推理；不同复合判断类型对应不同有效式与规则，不能混用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:f2022d459687f71c",
+      "canonical_name": "科学归纳推理",
+      "node_type": "concept",
+      "definition": "根据某类部分对象与某种属性之间的因果联系，推出该类对象都具有或不具有某种属性的不完全归纳推理。",
+      "scope": "其结论仍具有或然性，但因引入因果分析而比简单枚举归纳推理更可靠；适用于能够揭示部分对象与属性间因果联系的场合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:f4fccb91c4fd77f5",
+      "canonical_name": "三段论省略式",
+      "node_type": "concept",
+      "definition": "在表达中省略大前提、小前提或结论之一的三段论形式。",
+      "scope": "恢复时需先确定已有判断是前提还是结论，再依据结论中的大项和小项判断省略的是哪个前提，补全后检查前提真实性和推理结构。",
+      "aliases": [
+        "省略三段论",
+        "三段论省略推理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f76651d44c793781",
+      "canonical_name": "不相容关系",
+      "node_type": "concept",
+      "definition": "两个概念在所指范围上不具有相同部分的外延关系，又称全异关系。",
+      "scope": "包括矛盾关系和反对关系两种特殊情况；与相容关系相对，用于概念外延关系分析。",
+      "aliases": [
+        "全异关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:03a50e0e3e3f6f0b",
+      "canonical_name": "矛盾分析方法",
+      "node_type": "method",
+      "definition": "运用对立统一观点分析事物内部矛盾、把握矛盾运动并寻找解决途径的方法。",
+      "scope": "是辩证思维的实质和核心，辩证的分析与综合方法是其体现；适用于在矛盾双方的对立统一中判断事物状况和发展趋势。",
+      "aliases": [
+        "矛盾分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:045f9f3c51fcaec4",
+      "canonical_name": "定量分析",
+      "node_type": "method",
+      "definition": "确定研究对象在某个方面的数量多少的分析方法。",
+      "scope": "与定性分析相区别，侧重把握对象的量；常与定量研究、统计和测量相结合，为认识事物提供数量依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:0bd4e28eff75e466",
+      "canonical_name": "剩余法",
+      "node_type": "method",
+      "definition": "在已知复杂情况A是复杂现象a的原因，且A中某部分是a中某部分的原因时，推断A的其余部分与a的其余部分有因果联系的方法。",
+      "scope": "属于因果联系探求方法；适用于能够把复杂原因和复杂结果逐项排除、剩余部分对应分析的场合。",
+      "aliases": [
+        "残余法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:0d82cc55f20a8a20",
+      "canonical_name": "因果联系",
+      "node_type": "concept",
+      "definition": "事物或现象之间引起与被引起的关系。",
+      "scope": "因果联系是事物本身固有的、不以人的意志为转移的联系；在逻辑与辩证思维中用于分析现象产生的原因和结果。",
+      "aliases": [
+        "因果关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:1c0d9c413a5a7a5c",
+      "canonical_name": "体现说明类试题解题方法",
+      "node_type": "method",
+      "definition": "解答体现说明类主观题的三步方法，即定点审设问、联系审材料、梳理形成答案要点。",
+      "scope": "适用于要求说明材料如何体现教材原理的试题；使用时需确定知识点、分层抓关键词，并处理一材料多原理或多材料一原理的情况。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:20d457ca76239bce",
+      "canonical_name": "求异法",
+      "node_type": "method",
+      "definition": "在被考察现象出现与不出现的两个场合中，寻找唯一不同的相关因素，从而推断该因素是现象原因的方法。",
+      "scope": "特点是同中求异；属于因果联系探求方法，适用于两个场合其他条件基本相同而仅有一因素不同的比较。",
+      "aliases": [
+        "差异法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

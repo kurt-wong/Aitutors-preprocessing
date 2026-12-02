@@ -1,0 +1,1660 @@
+{
+  "subject": "数学",
+  "counts": {
+    "same_strict": 236
+  },
+  "rows": [
+    {
+      "relation_id": "kfcr2:7a63b47e6af26dd2",
+      "page": 24,
+      "quote": "不易看出元素所具有的特征，且有些集合不能用列举法表示",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:eaaedf198c2ebcb2",
+      "page": 45,
+      "quote": "常见不等式变形如下：",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:16db0fa52aad03d4",
+      "page": 52,
+      "quote": "由二元到三元再到 n 元",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9332cf0109df7e57",
+      "page": 54,
+      "quote": "二次函数与一元二次方程、不等式的解集的对应关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d02f1eaa6a0f6a45",
+      "page": 55,
+      "quote": "解含参数的一元二次不等式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ad94e512aa46b60d",
+      "page": 56,
+      "quote": "利用转化法求解不等式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:53246497c009330c",
+      "page": 57,
+      "quote": "转化为几个一元低次（一般是一次或二次）不等式（组）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f10b6b267db0a1da",
+      "page": 58,
+      "quote": "可借助二次函数的图象求解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0c2b24b5fee91ed7",
+      "page": 45,
+      "quote": "分清量与量之间的不等关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d1f90c56c2929bb6",
+      "page": 63,
+      "quote": "函数的三要素：定义域、对应关系和值域.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4a61f15e02f7d760",
+      "page": 63,
+      "quote": "函数的三要素：定义域、对应关系和值域.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4fca9b484e6e1a78",
+      "page": 63,
+      "quote": "函数的三要素：定义域、对应关系和值域.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:930ca9075c75372e",
+      "page": 63,
+      "quote": "函数的三要素：定义域、对应关系和值域.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5682584257df534d",
+      "page": 64,
+      "quote": "区间是表示数集的一种形式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7f174e0045a233de",
+      "page": 64,
+      "quote": "区间是表示数集的一种形式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:32b78a73f137df2d",
+      "page": 73,
+      "quote": "区间 I 叫做  $ y=f(x) $ 的单调区间.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ea2f2ed0297c81cc",
+      "page": 74,
+      "quote": "利用函数单调性求最值的常用结论",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2d80d44028f505c2",
+      "page": 74,
+      "quote": "利用函数单调性求最值的常用结论",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cd92b8a1f8c9d1eb",
+      "page": 90,
+      "quote": "一次函数（线性函数）模型",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b162cf4b1b828412",
+      "page": 68,
+      "quote": "可用待定系数法求函数解析式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a2c621a5937c8c21",
+      "page": 76,
+      "quote": "复合函数单调性的判断",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5fed91944110e8c5",
+      "page": 66,
+      "quote": "求函数的定义域一般转化为解不等式(组)的问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:60712b72f48c257d",
+      "page": 77,
+      "quote": "求函数最值（值域）的常用方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a7ccd61019cc9769",
+      "page": 77,
+      "quote": "求函数最值（值域）的常用方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:14c0ed4528b6e42c",
+      "page": 97,
+      "quote": "根式与分数指数幂是表示相同意义的量，只是形式不同而已",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:74b541564f7aae52",
+      "page": 98,
+      "quote": "将根式化为幂的形式, 小数指数幂化为分数指数幂, 负指数幂化为正指数幂的倒数.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f7831f6eca6b7042",
+      "page": 99,
+      "quote": "解决条件求值问题的一般方法是整体代入法。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:599ad62327411bcc",
+      "page": 101,
+      "quote": "## 2 指数函数的图象与性质",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e76692450659cdda",
+      "page": 101,
+      "quote": "## 3 底数对指数函数图象的影响",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b2537a07ad6c4cde",
+      "page": 107,
+      "quote": "## 5 指数函数在实际生活中的应用",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:14566997447a06ad",
+      "page": 108,
+      "quote": "指数与对数的互化公式:当 $a>0$, 且 $a\\neq1$ 时, $a^x=N\\Leftrightarrow x=\\log_a N$",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:04c8579b80a7dd66",
+      "page": 108,
+      "quote": "根据对数与指数间的关系得  $ b=\\log_{a}N $，将其代入  $ a^{b}=N $，得  $ a^{\\log_{a}N}=N $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e0280347cebdd2ee",
+      "page": 109,
+      "quote": "换底公式的意义在于改变对数式的底数，把不同底问题转化为同底问题，以便进行计算或证明",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a0a6760d306a0903",
+      "page": 109,
+      "quote": "## 4 对数的换底公式及其推论",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8368963201157b66",
+      "page": 109,
+      "quote": "不同底数的对数式化简求值常用换底公式.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9eb4569995ffd464",
+      "page": 112,
+      "quote": "建立对数式，在此基础上进行求值，计算时要注意指数式与对数式的互化",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2920fc84dabc596f",
+      "page": 114,
+      "quote": "互为反函数",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b0b30bf8b9985705",
+      "page": 114,
+      "quote": "互为反函数，它们的定义域与值域正好互换",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b17276b643b31cb1",
+      "page": 113,
+      "quote": "对数函数的图象与性质",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:693c5ae20327900a",
+      "page": 113,
+      "quote": "底数若是大于1，\n\n图象从下往上增；\n\n底数0到1之间，\n\n图象从上往下减",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5de97edb239111ea",
+      "page": 114,
+      "quote": "指数函数的增长速度是最快的，我们称之为“指数爆炸”。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c371d837c8ecbf08",
+      "page": 114,
+      "quote": "而它的反函数（对数函数）的增长速度是最慢的。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4ae48cf0f3f6c07b",
+      "page": 104,
+      "quote": "借助函数  $ y = a^{x} $ 的单调性求解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dc6ff08f36d94122",
+      "page": 116,
+      "quote": "再根据对数函数的单调性确定函数  $ y=\\log_{a}f(x) $ 的值域",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:36f0e16caa5b8b5c",
+      "page": 118,
+      "quote": "对数函数本身不具有奇偶性，但与有些函数复合后，就具有了奇偶性",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:75c48c8280e8356d",
+      "page": 131,
+      "quote": "在半径为  $ r $ 的圆中,弧长为  $ l $ 的弧所对的圆心角为  $ \\alpha $ rad,那么  $ |\\alpha| = \\frac{l}{r} $.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ce70fcc9d66a9bb5",
+      "page": 135,
+      "quote": "灵活运用弧长公式  $ l = \\alpha R $ 和面积公式  $ S = \\frac{1}{2} \\alpha R^{2} = \\frac{1}{2} l R $ 求解.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5ef60bdfa3331d53",
+      "page": 135,
+      "quote": "灵活运用弧长公式  $ l = \\alpha R $ 和面积公式  $ S = \\frac{1}{2} \\alpha R^{2} = \\frac{1}{2} l R $ 求解.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:afc9f2d35e3f0c24",
+      "page": 140,
+      "quote": "1) 定象限：确定角的终边所在的象限；\n\n2)定号：借助“一全正、二正弦、三正切、四余弦”来判断符号.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2bdd67db49627877",
+      "page": 141,
+      "quote": "已知  $ \\sin\\alpha\\pm\\cos\\alpha,\\sin\\alpha\\cos\\alpha $ 中的一个，则可以利用同角三角函数的平方关系求出其余两个关系式的值",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8beda0017af283c9",
+      "page": 144,
+      "quote": "诱导公式记忆口诀：奇变偶不变，符号看象限。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:33846e1a551f9884",
+      "page": 147,
+      "quote": "在 $ \\triangle ABC $中，常用到以下结论：\n\n $ \\sin(A+B)=\\sin(\\pi-C)=\\sin C; $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b97745616f0c501f",
+      "page": 149,
+      "quote": "正弦函数、余弦函数都是周期函数，周期都是  $ 2k\\pi $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:508ff0f43fbfc173",
+      "page": 151,
+      "quote": "利用正、余弦函数的图象解不等式是正、余弦函数图象很重要的一个应用",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4c96f81b65f462de",
+      "page": 152,
+      "quote": "对形如  $ y = A\\sin(\\omega x + \\varphi) $ 和  $ y = A\\cos(\\omega x + \\varphi) $ 的函数，可利用  $ T = \\frac{2\\pi}{|\\omega|} $ 来求周期",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:eab17851eae0b75a",
+      "page": 153,
+      "quote": "1) 结合正、余弦函数的图象，熟记它们的单调区间.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dfed5ea52bc6d2f2",
+      "page": 154,
+      "quote": "判断与正、余弦函数有关的函数的奇偶性时，先判断其定义域是否关于原点对称",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:138cb15754461fa7",
+      "page": 156,
+      "quote": "1. 形如  $ y = a \\sin x + b $ (或  $ y = a \\cos x + b $) 的函数，可利用正、余弦函数的有界性求解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bae9d1e5a0f2b4d2",
+      "page": 157,
+      "quote": "求三角函数的零点常用的方法是解方程.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4c88596d1abaaffc",
+      "page": 167,
+      "quote": "化简要遵循“三看”原则",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e1ca78a0648b2518",
+      "page": 169,
+      "quote": "解决给值求角问题的一般步骤：\n\n①根据所给值求待求角的某个三角函数值",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:be6178debddf95c3",
+      "page": 170,
+      "quote": "三角恒等变换是研究三角函数性质的一个重要途径",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a6f733bff081276f",
+      "page": 173,
+      "quote": "各点的纵坐标伸长或缩短为原来的A倍",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:13dff37d6d31e283",
+      "page": 174,
+      "quote": "对于两个异名三角函数图象的变换",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cb1af1653e48d6e4",
+      "page": 177,
+      "quote": "简谐运动中的物理量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8fade4f583a3979f",
+      "page": 178,
+      "quote": "应用三角函数模型解决实际问题时，首先要把实际问题抽象为数学问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f2a9f35924d5e560",
+      "page": 178,
+      "quote": "常涉及的物理学问题有单摆、光波、电流、机械波等",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2384c42ae2c7adfd",
+      "page": 176,
+      "quote": "在匀速圆周运动中，若三角函数模型已知",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9139d658c5ae7618",
+      "page": 182,
+      "quote": "相等向量一定是共线向量",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:17b47d1ae8fdc15e",
+      "page": 185,
+      "quote": "向量的加、减、数乘运算统称为向量的线性运算.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c3b23a6e6a325daf",
+      "page": 185,
+      "quote": "向量的加、减、数乘运算统称为向量的线性运算.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a92b8b5b87db7357",
+      "page": 185,
+      "quote": "向量的加、减、数乘运算统称为向量的线性运算.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:195efc866a4ca0e4",
+      "page": 184,
+      "quote": "向量加法的三角形法则可以推广为多个向量求和的多边形法则",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2c0a912fe5a46110",
+      "page": 190,
+      "quote": "2)极化恒等式(深研拓展)\n\n① $ a \\cdot b = \\frac{1}{4}[(a+b)^2-(a-b)^2] $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c39688dfece18208",
+      "page": 224,
+      "quote": "全体复数构成的集合  $ C = \\{a + bi \\mid a, b \\in \\mathbb{R}\\} $ 叫做复数集",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:433e5c558f506fcb",
+      "page": 224,
+      "quote": "两个复数相等\n\n$a+bi$ 与 $c+di$ ($a,b,c,d \\in \\mathbb{R}$) 相等当且仅当 $a=c$ 且 $b=d$",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3ad7b117a87609fe",
+      "page": 225,
+      "quote": "与复平面内的点  $ Z(a, b) $ 是一一对应的关系.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:674992efd7fb4bef",
+      "page": 225,
+      "quote": "与复平面内的向量  $ \\overrightarrow{OZ} $ 是一一对应的关系.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:03ad184d5003c713",
+      "page": 225,
+      "quote": "则  $ \\overrightarrow{OZ} $ 的模叫做复数  $ z = a + bi $ 的模或绝对值",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f7e52d80f0445ff2",
+      "page": 225,
+      "quote": "### 3. 共轭复数的性质",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:26a6c1c762231f4d",
+      "page": 228,
+      "quote": "复数的加法可以按照向量的加法来进行,这就是复数加法的几何意义.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5650feade7029b55",
+      "page": 229,
+      "quote": "再把分子与分母都乘分母的共轭复数 $ c-di $，使分母“实数化",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:25b546c955637ad5",
+      "page": 229,
+      "quote": "这两个虚数根互为共轭复数.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1f8380163968f96e",
+      "page": 230,
+      "quote": "虚数单位i的幂的周期性\n\n1)  $ i^{4n} = 1 $,  $ i^{4n+1} = i $,  $ i^{4n+2} = -1 $,  $ i^{4n+3} = -i $ ( $ n \\in \\mathbb{N} $).",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:62ef6657f9ec99f1",
+      "page": 232,
+      "quote": "$ z \\cdot \\bar{z} = |z|^2 = |\\bar{z}|^2 $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a0fdeed8bf9ea057",
+      "page": 237,
+      "quote": "通过复数相等建立关于参数的方程组，体现了方程思想.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e32008af587298f8",
+      "page": 241,
+      "quote": "底面是正多边形的直棱柱叫做正棱柱",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9cb89186e341fc41",
+      "page": 249,
+      "quote": "画直观图的方法——斜二测画法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b54876aa93e19d35",
+      "page": 251,
+      "quote": "由斜二测画法得到的直观图面积为  $ S_{直} $，则  $ S_{直}=\\frac{\\sqrt{2}}{4}S_{原} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f8096992f69f680b",
+      "page": 271,
+      "quote": "如果一个平面内的两条相交直线与另一个平面平行，那么这两个平面平行",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:16da8dc4badedca2",
+      "page": 277,
+      "quote": "直线与平面垂直的判定定理、性质定理",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:37b6f13dbccfa85a",
+      "page": 271,
+      "quote": "基本事实 4 与空间等角定理的综合应用",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7f0deca849497b6f",
+      "page": 278,
+      "quote": "这条直线上任意一点到这个平面的距离，叫做这条直线到这个平面的距离",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:754240d1d20b66e2",
+      "page": 278,
+      "quote": "其中一个平面内的任意一点到另一个平面的距离都相等",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:21c4fbeaed2adc3f",
+      "page": 248,
+      "quote": "若设正多面体的面数为 R，棱数为 E，顶点数为 V，则三者满足的关系为 R+V-E=2",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7bb61660b49256ed",
+      "page": 257,
+      "quote": "墙角”模型是指具有三条棱两两垂直或三个平面两两垂直的特征.可将原几何体补形成长方体(或正方体),则原几何体与长方体(或正方体)有共同的外接球",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cfb19dd42bd96cee",
+      "page": 258,
+      "quote": "将三棱锥放入长方体（或正方体）中",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e37f7d2098f50410",
+      "page": 258,
+      "quote": "“汉堡”模型在直棱柱中体现比较明显",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:908e40b3016818d9",
+      "page": 259,
+      "quote": "主要体现在圆锥、圆台、侧棱相等的棱锥等几何体中",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:eb622da1b411cb92",
+      "page": 255,
+      "quote": "此种方法适用于求三棱锥的体积",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c997ec03420c7c18",
+      "page": 256,
+      "quote": "求不规则几何体的体积时，可将几何体分割成若干个规则的小几何体",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:11633c84ded4f856",
+      "page": 280,
+      "quote": "利用面垂直的性质定理: 两平面垂直, 在一个平面内垂直于交线的直线必垂直于另一个平面.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ee5fba0059460dc8",
+      "page": 280,
+      "quote": "2) 利用面面垂直的判定定理：若一个平面过另一个平面的垂线，则这两个平面互相垂直.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cdc09b2023a0b07e",
+      "page": 282,
+      "quote": "求二面角的平面角的大小的步骤：\n\n作——作出平面角\n\n证——证明所作的角为所求二面角的平面角\n\n求——将作出的角放在三角形中，计算出平面角的大小",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c02f5d0bb86a0636",
+      "page": 284,
+      "quote": "过二面角的一个半平面内一点(不在棱上)作另一个半平面的垂线，从垂足出发向棱引垂线，利用三垂线定理即可找到所求二面角的平面角或其补角.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e440336a0719ad65",
+      "page": 284,
+      "quote": "因此,我们得到求二面角的另外一种方法——射影面积法.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:74ee24909a83c57f",
+      "page": 287,
+      "quote": "将线面距离、面面距离转化为点面距离。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8350748ccca0f517",
+      "page": 288,
+      "quote": "将此长方形沿  $ CC_{1} $ 折叠，使平面  $ ACC_{1}A_{1}\\perp $ 平面  $ CBB_{1}C_{1} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:887078ac15e4a41e",
+      "page": 289,
+      "quote": "使平面 PDE ⊥ 平面 PAC",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8419da319eb3b108",
+      "page": 282,
+      "quote": "点在平面内的射影位置的确定通常有以下几种常见结论",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8a840cba9cb9186e",
+      "page": 289,
+      "quote": "空间中三种垂直关系的相互转化如图.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2ff58ef5e130cdd3",
+      "page": 289,
+      "quote": "空间中三种垂直关系的相互转化如图.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c2809c0b13a67b71",
+      "page": 289,
+      "quote": "空间中三种垂直关系的相互转化如图.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cc55b227cb945dea",
+      "page": 293,
+      "quote": "## ① 全面调查与抽样调查的比较",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b0c11e31916364f8",
+      "page": 295,
+      "quote": "\\frac{样本中第n层的个体数}{总体中第n层的个体数}=\\frac{样本量}{总体中个体数}=抽样比",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2df1e75270a8e829",
+      "page": 295,
+      "quote": "## ② 总体均值与样本均值的联系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6898d94969a61ef7",
+      "page": 298,
+      "quote": "每组的频数除以样本量的商叫做该组的频率",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6929fbfc81ca7177",
+      "page": 292,
+      "quote": "一般用频率分布表、频率分布直方图表示频率分布",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8534b17d58ffe5d2",
+      "page": 298,
+      "quote": "各小长方形的面积表示相应各组的频率",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9bcadb74c7fa0bd6",
+      "page": 298,
+      "quote": "求极差：极差为一组数据中最大值与最小值的差.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ce4eca38b1ad0180",
+      "page": 300,
+      "quote": "四分位数：常用的分位数有 $ \\uwave{\\text{第25百分位数}} $，第50百分位数(即中位数)，第75百分位数.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:258a1427f0bce3ea",
+      "page": 300,
+      "quote": "第50百分位数(即中位数)",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c718ded2d5e4372b",
+      "page": 301,
+      "quote": "对方差开平方，取它的算术平方根",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8fc134cbf7807a1a",
+      "page": 301,
+      "quote": "总体标准差  $ S = \\sqrt{S^2} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a74d9c51d179e1eb",
+      "page": 301,
+      "quote": "$ s = \\sqrt{s^{2}} $ 为样本标准差",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:48d7303901962391",
+      "page": 305,
+      "quote": "频率分布直方图中的众数、中位数、平均数、方差",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:731e06c8db2f445e",
+      "page": 305,
+      "quote": "频率分布直方图中 p% 分位数的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3bab8f40a82ff341",
+      "page": 305,
+      "quote": "频率分布直方图中 p% 分位数的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:981f399c370dab00",
+      "page": 301,
+      "quote": "对一个单峰的频率分布直方图来说",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5d56a5dab1c7dee2",
+      "page": 294,
+      "quote": "抽签法与随机数法的异同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1c07156196ed5bef",
+      "page": 294,
+      "quote": "抽签法与随机数法的异同",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1b20c11055b75e36",
+      "page": 293,
+      "quote": "全面调查与抽样调查的比较",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:227f6c1d777ac90e",
+      "page": 293,
+      "quote": "全面调查与抽样调查的比较",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:55d74f551af3db12",
+      "page": 307,
+      "quote": "全体样本点的集合称为试验  $ E $ 的样本空间",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2d2c4c3633bdf16f",
+      "page": 307,
+      "quote": "样本空间  $ \\Omega $ 的子集称为随机事件",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5803eaf7f426bfe2",
+      "page": 307,
+      "quote": "只包含一个样本点的事件称为基本事件.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7e9371d52d5e34e0",
+      "page": 308,
+      "quote": "将必然事件和不可能事件作为随机事件的两个极端情形",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9daa002ac1a131a1",
+      "page": 308,
+      "quote": "将必然事件和不可能事件作为随机事件的两个极端情形",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:add5cc1508df19d4",
+      "page": 308,
+      "quote": "事件B包含A，A也包含B，则称事件A与B相等",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:18c30475ddcde43b",
+      "page": 308,
+      "quote": "若事件 A 与 B 相互对立，则 A 与 B 互斥，反之不一定成立",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:be1f669a85d07ae7",
+      "page": 306,
+      "quote": "如果事件A与事件B互斥,\n\n那么  $ P(A\\cup B)=P(A)+P(B) $.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:d9448fec22983a0b",
+      "page": 309,
+      "quote": "对立事件是特殊的互斥事件，所以性质4是性质3的特例",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dac48024d404c7c3",
+      "page": 306,
+      "quote": "如果  $ A \\subseteq B $，那么  $ P(A) \\leq P(B) $.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:36bcd6e6b7dc8345",
+      "page": 317,
+      "quote": "我们可以用频率  $ f_{n}(A) $ 估计概率  $ P(A) $.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8b6f09fdf219b0ca",
+      "page": 317,
+      "quote": "计算器或计算机产生的随机数不是真正的随机数，我们称它们为伪随机数",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e224e8130028a1f2",
+      "page": 312,
+      "quote": "有放回抽取”是指抽取物体时，每次抽取后把抽取的物体放回，搅拌均匀后再次抽取，前后两次抽取中，被抽取的物体的总数是一样的；“不放回抽取”是指抽取物体时，每次抽取后不放回，前后两次抽取中，后一次被抽取的物体总数较前一次被抽取的物体总数少",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9f4c55cabf42ceda",
+      "page": 310,
+      "quote": "样本空间中样本点的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c96bc6d1631294ec",
+      "page": 310,
+      "quote": "样本空间中样本点的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:fed4b7282c3978d8",
+      "page": 310,
+      "quote": "样本空间中样本点的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:14c30a9dc205c060",
+      "page": 319,
+      "quote": "可用样本的频率近似估计总体的概率的方法解决",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:85daa6f2ccdb506f",
+      "page": 320,
+      "quote": "概率大的事件比概率小的事件出现的可能性更大",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3f21b125e176d55c",
+      "page": 311,
+      "quote": "求互斥事件概率的方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2eb6337ce9e9621f",
+      "page": 310,
+      "quote": "若事件较复杂，通常将复杂事件表示为简单事件的和或积的形式.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:425a9fd76b6eacff",
+      "page": 306,
+      "quote": "对任意的事件A，都有 $ P(A) \\geq 0 $.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:46192b22d482b912",
+      "page": 309,
+      "quote": "必然事件的概率为1，不可能事件的概率为0",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:fee64425e2fbdc1c",
+      "page": 309,
+      "quote": "则定义事件  $ A $ 的概率  $ \\underbrace{P(A)=}_{n}=\\frac{k}{n}=\\frac{n(A)}{n(\\Omega)} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:00b69b348f13a665",
+      "page": 323,
+      "quote": "空间向量的长度（模）：空间向量的大小叫做空间向量的长度或模.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:70337d2a9188bce0",
+      "page": 323,
+      "quote": "把与向量 a 平行的非零向量称为直线 l 的方向向量.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5d1e364aecb7d628",
+      "page": 324,
+      "quote": "2) 共面向量定理: 如果两个向量  $ \\boldsymbol{a}, \\boldsymbol{b} $ 不共线, 那么向量  $ \\boldsymbol{p} $ 与向量  $ \\boldsymbol{a}, \\boldsymbol{b} $ 共面的充要条件是存在唯一的有序实数对  $ (x, y",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f7046796966fc096",
+      "page": 329,
+      "quote": "如果空间的一个基底中的三个基向量两两垂直，且长度都为1，那么这个基底叫做单位正交基底，常用 $ \\{i,j,k\\} $表示.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1d3d7571de8bec8b",
+      "page": 333,
+      "quote": "若点  $ M $ 满足  $ \\overrightarrow{AM} = \\lambda \\overrightarrow{MB} $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e2d231e0ffe1a385",
+      "page": 336,
+      "quote": "因此要证明一条直线和一个平面平行，只要证明这条直线的方向向量能够用平面内两个不共线向量线性表示即可.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b36472668822d5d4",
+      "page": 336,
+      "quote": "已知平面 $ \\alpha $的法向量为 $ \\boldsymbol{n}, \\boldsymbol{A} \\in \\alpha, \\boldsymbol{P} \\notin \\alpha $，过点P作平面 $ \\alpha $的垂线 $ l $，交平面 $ \\alpha $于点Q，则 $ \\boldsymbol{n} $是直线 $ l $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2df3a4078f775605",
+      "page": 337,
+      "quote": "直线 AB 的方向向量为 u, 平面  $ \\alpha $ 的法向量为 n",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6e85df94dfdc560f",
+      "page": 338,
+      "quote": "要求一个平面的法向量,一般要建立空间直角坐标系,如果已有直线与平面垂直,能直接得到平面的法向量;如果没有明显的直线与平面垂直,一般用待定系数法求法向量,其步骤是",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:aa20c532e0dd5115",
+      "page": 341,
+      "quote": "求异面直线所成的角常用平移法或向量法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c939b39ab891cae2",
+      "page": 342,
+      "quote": "利用向量法求线面角",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9ecf1e8b06180db5",
+      "page": 344,
+      "quote": "点到直线的距离的求法\n\n用向量法求点到直线的距离的一般步骤",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:a3da6f9daa4551da",
+      "page": 344,
+      "quote": "点到平面的距离的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:323a3f8efc8eecc9",
+      "page": 360,
+      "quote": "点  $ P(x_0,y_0) $ 到直线  $ l:Ax+By+C=0 $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5d0977a7a79b6359",
+      "page": 362,
+      "quote": "求线段  $ P_{1}P_{2} $ 的垂直平分线 l 的方程的方法如下：\n\n1. 利用两直线斜率之间的关系及中点坐标公式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2934bf73c335c826",
+      "page": 370,
+      "quote": "求以线段 AB 为直径的圆的方程，有两种方法：\n\n1) 直接法\n\n① 求线段 AB 的中点坐标",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ad3b8f2b5c0b39de",
+      "page": 378,
+      "quote": "从圆 C 外一点 P 引圆的两条切线 PA, PB (A, B 为切点)，则线段 AB 称为切点弦",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e0285d938d547372",
+      "page": 383,
+      "quote": "切线长是这点到割线与圆交点的两条线段长的比例中项",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:57551807e34262af",
+      "page": 386,
+      "quote": "我们把平面内与两个定点  $ F_{1}, F_{2} $ 的距离的和等于常数（大于  $ \\left|F_{1}F_{2}\\right| $）的点的轨迹叫做椭圆。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:14b6ba25005697e3",
+      "page": 388,
+      "quote": "通径：过椭圆的焦点且与椭圆的长轴垂直的直线被椭圆所截得的线段称为椭圆的通径",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:36fe4f8ac9eb93fc",
+      "page": 393,
+      "quote": "连接椭圆上任一点和椭圆的一个焦点的线段的长度称为焦半径.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:64a84e67cdc7cd62",
+      "page": 394,
+      "quote": "平面内与两个定点  $ F_{1}, F_{2} $ 的距离的差的绝对值等于非零常数（小于  $ \\left|F_{1}F_{2}\\right| $）的点的轨迹叫做双曲线。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:cced3ede75f51d93",
+      "page": 385,
+      "quote": "渐近线方程：焦点在x轴上时， $ y = \\pm \\frac{b}{a}x $；\n\n焦点在y轴上时， $ y = \\pm \\frac{a}{b}x $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:bbab89dc8e1e8605",
+      "page": 395,
+      "quote": "等轴双曲线的离心率 $ e=\\sqrt{2} $，渐近线方程为 $ y=\\pm x $，且两渐近线互相垂直。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2d44d322a4e52308",
+      "page": 395,
+      "quote": "过双曲线的焦点且与实轴垂直的直线被双曲线截得的线段称为双曲线的通径，其长为 $ \\frac{2b^{2}}{a} $.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c80c782e7359bf5b",
+      "page": 395,
+      "quote": "它们有共同的渐近线，其方程为  $ y = \\pm \\frac{b}{a} x $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:06852f0d7a4d48ab",
+      "page": 402,
+      "quote": "焦半径的定义：双曲线上任一点和双曲线的一个焦点所连线段的长度称为焦半径",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:635a04c529f61ec8",
+      "page": 404,
+      "quote": "平面内与一个定点 F 和一条定直线  $ l(l $ 不经过点 F $ 的距离相等的点的轨迹叫做抛物线",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5f754ad6d61715a0",
+      "page": 405,
+      "quote": "以抛物线  $ C: y^{2}=2px (p>0) $ 为例，设 AB 是 C 的过焦点的一条弦（焦点弦）",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8f70aa3b2cbcf4a5",
+      "page": 406,
+      "quote": "抛物线的弦与抛物线在该弦的端点处的两条切线所围成的三角形称为阿基米德三角形",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:244d61cee07bb57f",
+      "page": 389,
+      "quote": "用待定系数法求椭圆的标准方程的步骤",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:78a786c72900cbe5",
+      "page": 391,
+      "quote": "若已知 a, c，则可直接利用  $ e = \\frac{c}{a} $ 求解",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4342775c0f3d0ab6",
+      "page": 396,
+      "quote": "待定系数法求双曲线标准方程的步骤",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2e12af8d24c7ec30",
+      "page": 398,
+      "quote": "利用  $ e = \\frac{c}{a} = \\sqrt{1 + \\left(\\frac{b}{a}\\right)^2} = \\frac{1}{\\sqrt{1 - \\left(\\frac{b}{c}\\right)^2}} $ 求解.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:332a8f0613608e7f",
+      "page": 406,
+      "quote": "求抛物线的标准方程常用的方法是待定系数法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:df0d29ccab852028",
+      "page": 407,
+      "quote": "用抛物线的定义可以判断与定点、定直线的距离有关的动点的轨迹是不是抛物线.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:45d3e2ebda6433ef",
+      "page": 434,
+      "quote": "等差数列前 n 项和最值的求法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e800c20f6fab8fc3",
+      "page": 446,
+      "quote": "用数学归纳法证明恒等式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:50433ffe4f9e1543",
+      "page": 447,
+      "quote": "用数学归纳法证明不等式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:32e98a71fb524ce2",
+      "page": 448,
+      "quote": "用数学归纳法证明几何问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:ace9712f0662467a",
+      "page": 448,
+      "quote": "用数学归纳法证明整除问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:9ea1feb0bab7d567",
+      "page": 424,
+      "quote": "利用数列的单调性求数列的最大(或最小)项问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dd6761a99b63fc6b",
+      "page": 464,
+      "quote": "如果当  $ \\Delta x \\to 0 $ 时，平均变化率  $ \\frac{\\Delta y}{\\Delta x} $ 无限趋近于一个确定的值",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:86213cf1fb7946c7",
+      "page": 464,
+      "quote": "函数  $ y=f(x) $ 在  $ x=x_0 $ 处的导数  $ f'(x_0) $ 就是切线  $ P_0T $ 的斜率  $ k_0 $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:48ff6954d2c9acfa",
+      "page": 468,
+      "quote": "复合函数  $ y = f(g(x)) $ 的导数和函数  $ y = f(u) $,  $ u = g(x) $ 的导数间的关系为  $ y'_{x} = y'_{u} \\cdot u'_{x} $，即 y 对 x 的导数等于 y 对 u 的导数与 u 对 x 的导数的乘积.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:8e4e85161358d58e",
+      "page": 474,
+      "quote": "求可导函数在某闭区间上的最值时,不需要对导数为0的各点的函数值讨论其是极大值还是极小值,只需将导数为0的点的函数值和区间端点处的函数值进行比较.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:dc7ab4db5be47509",
+      "page": 474,
+      "quote": "函数的极值与最值的区别",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f158a95b39049ea1",
+      "page": 487,
+      "quote": "极值点偏移的判定定理",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7a2936f353c16eda",
+      "page": 487,
+      "quote": "解决极值点偏移问题的常见方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:2d7d8ebcd7f6e85b",
+      "page": 488,
+      "quote": "比值代换法：通过代数变形",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:42f0502782bc0b1a",
+      "page": 484,
+      "quote": "利用导数解决不等式问题的关键是构造函数",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1c0a5cf953ea5c6b",
+      "page": 485,
+      "quote": "存在性(有解)问题可通过参变分离转化为不等式恒成立问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:901c357e2dab5248",
+      "page": 486,
+      "quote": "双变量不等式恒成立或存在性（有解）问题\n\n主要包含以下四种基本类型",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e5d7a13ea00b72b8",
+      "page": 488,
+      "quote": "洛必达法则是在一定条件下，通过分子、分母分别求极限来确定式子的值的方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:867e50d190762cb9",
+      "page": 470,
+      "quote": "已知切线方程求参时，常通过以下几个条件列关系式",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e4518ec4f94ffc5e",
+      "page": 469,
+      "quote": "求曲线上的点到直线的最短距离，往往转化为在曲线上求与已知直线平行的切线",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:730758b182ad3996",
+      "page": 480,
+      "quote": "利用导数解决生活中的优化问题的步骤",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:f6973fb47e240624",
+      "page": 497,
+      "quote": "n 个元素的全排列数公式可以写成  $ A_{n}^{n}=n! $",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:70d4ef4cae3903b1",
+      "page": 506,
+      "quote": "通项为展开式的第 $ (k+1) $项",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:31e2ef5bee64070d",
+      "page": 506,
+      "quote": "杨辉三角——二项式系数表",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:6d7c35f13f8d9f62",
+      "page": 509,
+      "quote": "赋值法是解决二项展开式中项的系数和问题的常用方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:3dd7d9259d67f767",
+      "page": 510,
+      "quote": "利用二项式定理解决整除问题",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:141d9bd9c70efaa8",
+      "page": 511,
+      "quote": "利用二项式定理进行近似计算",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:7b19225cf7f9b9aa",
+      "page": 517,
+      "quote": "联系：随机变量与函数都是一种对应关系",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:120729977ef7fc3a",
+      "page": 536,
+      "quote": "如果两个变量的取值呈现正相关或负相关, 而且散点落在一条直线附近, 则称这两个变量线性相关.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:94e8b453bbe469f0",
+      "page": 536,
+      "quote": "当一个变量的值增加时，另一个变量的相应值也呈现增加的趋势，我们就称这两个变量正相关；当一个变量的值增加时，另一个变量的相应值呈现减小的趋势，则称这两个变量负相关.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:75a6b12eb56fc0f0",
+      "page": 536,
+      "quote": "相关关系包括线性相关和非线性相关.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b23a70477da5451f",
+      "page": 536,
+      "quote": "如果两个变量具有相关性，但不是线性相关，那么称这两个变量非线性相关或曲线相关。",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:28d60270b901cde4",
+      "page": 540,
+      "quote": "R^{2}=1-\\frac{\\sum_{i=1}^{n}(y_{i}-\\hat{y}_{i})^{2}}{\\sum_{i=1}^{n}(y_{i}-\\bar{y})^{2}}",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e0d21aee8dc303a4",
+      "page": 541,
+      "quote": "按一定规则（如最小二乘法）估计经验回归方程中的参数",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:4865a4de9bde4ff1",
+      "page": 121,
+      "quote": "1. 二分法的定义：对于在区间  $ [a, b] $ 上图象连续不断且  $ f(a) \\cdot f(b) < 0 $ 的函数  $ y = f(x) $，通过不断地把它的零点所在区间一分为二，使所得区间的两个端点逐步逼近零点，进而得到零点近似值的方法叫做二分法.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:1f36f49d7789959a",
+      "page": 120,
+      "quote": "函数  $ y = f(x) $ 的零点就是方程  $ f(x) = 0 $ 的实数解, 也就是函数  $ y = f(x) $ 的图象与 x 轴的公共点的横坐标.",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:e562a9b3b2f3cc08",
+      "page": 125,
+      "quote": "## 5 二次函数  $ y=ax^{2}+bx+c $ (a>0) 零点的分布情况",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:5f136b7ad0e1094d",
+      "page": 234,
+      "quote": "## 2 复数乘法运算的三角表示及其几何意义 ★★",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:55e8c92ce9e54d72",
+      "page": 234,
+      "quote": "## 3 复数除法运算的三角表示及其几何意义",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:95eafb28259cafbd",
+      "page": 236,
+      "quote": "r(\\cos \\theta + i\\sin \\theta)]^n = r^n (\\cos n\\theta + i\\sin n\\theta",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:76ddb34103fb1052",
+      "page": 540,
+      "quote": "将  $ \\hat{y} = \\hat{b}x + \\hat{a} $ 称为 Y 关于 x 的经验回归方程，也称经验回归函数或经验回归公式，其图形称为经验回归直线。这种求经验回归方程的方法叫做最小 $ \\uwave{\\text{二乘}} $法，求得的  $ \\hat{b}, \\hat{a} $ 叫做 b，a 的最小二乘估计",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:c6f8d8a08d28fc67",
+      "page": 540,
+      "quote": "这种求经验回归方程的方法叫做最小 $ \\uwave{\\text{二乘}} $法，求得的  $ \\hat{b}, \\hat{a} $ 叫做 b，a 的最小二乘估计",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:0abc10db1d2d818c",
+      "page": 124,
+      "quote": "1. 判断函数零点个数的常用方法",
+      "status": "same_strict",
+      "hits": []
+    },
+    {
+      "relation_id": "kfcr2:b28cbfe8c87cddca",
+      "page": 234,
+      "quote": "### 1. 复数乘法运算的三角表示\n\n已知复数  $ z_1, z_2 $ 的三角形式为",
+      "status": "same_strict",
+      "hits": []
+    }
+  ]
+}

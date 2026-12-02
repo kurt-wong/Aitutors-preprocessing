@@ -1,0 +1,433 @@
+{
+  "subject": "化学",
+  "batch": 9,
+  "request_ids": [
+    "kfch:化学:632eae15d1a06487",
+    "kfch:化学:6a2aa12e79a2a447",
+    "kfch:化学:6f69033a03d20fd6",
+    "kfch:化学:7dd5a5add3f93fbf",
+    "kfch:化学:87e55834bf6b2e74",
+    "kfch:化学:8be985b54874d1c4",
+    "kfch:化学:999583a3c2d432eb",
+    "kfch:化学:9c9aedc4dcf51c3f",
+    "kfch:化学:a11f763d85fa5fbc",
+    "kfch:化学:a22ce322a901eef9",
+    "kfch:化学:a316c317f036e270",
+    "kfch:化学:b0ca0332800bb940",
+    "kfch:化学:b88366d0f0621cf0",
+    "kfch:化学:bc511904a21ecc27",
+    "kfch:化学:c16371b6a8cfba49",
+    "kfch:化学:cd5e6f59c2f7e2f1",
+    "kfch:化学:e670d76cbf7a23d3",
+    "kfch:化学:eb6f72133f2fb649",
+    "kfch:化学:ef4dec24be957fc3",
+    "kfch:化学:f6377fb774fd8b47",
+    "kfch:化学:fccb91e14373a663",
+    "kfch:化学:2cbaba9791d6c3f3",
+    "kfch:化学:3f1fb6ae1c055d0a",
+    "kfch:化学:44a9f31850c112de",
+    "kfch:化学:5cbe3f5057965d96",
+    "kfch:化学:5d48f946ab4295f2",
+    "kfch:化学:680292e082822366",
+    "kfch:化学:6d38055fe5f1912d",
+    "kfch:化学:726955e504f217eb",
+    "kfch:化学:7547d43767471369"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:632eae15d1a06487",
+      "canonical_name": "合成高分子材料",
+      "node_type": "application",
+      "definition": "以煤、石油、天然气等为原料，经化学反应制得的塑料、合成橡胶、合成纤维等高分子材料。",
+      "scope": "属于合成材料范畴，区别于天然高分子材料；讨论其原料来源、典型品种和用途。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6a2aa12e79a2a447",
+      "canonical_name": "DDT",
+      "node_type": "concept",
+      "definition": "DDT是双对氯苯基三氯乙烷，一种有机氯杀虫剂，曾广泛用于控制疟疾等虫媒传染病。",
+      "scope": "作为农药案例讨论功过：杀虫广谱、低成本，但难降解、有致癌风险并可诱导害虫抗药性。",
+      "aliases": [
+        "滴滴涕",
+        "双对氯苯基三氯乙烷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:6f69033a03d20fd6",
+      "canonical_name": "海水制盐",
+      "node_type": "process",
+      "definition": "海水制盐是利用蒸发法使海水水分蒸发、NaCl等盐类依次结晶析出，从而获得食盐的过程。",
+      "scope": "主要适用于日照和蒸发条件适宜的海盐生产；产品NaCl可食用，也可作为烧碱、纯碱、氯气等化工原料。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7dd5a5add3f93fbf",
+      "canonical_name": "非糖甜味剂",
+      "node_type": "concept",
+      "definition": "非糖甜味剂是除糖类以外能赋予食品甜味的物质，包括木糖醇、甜蜜素、糖精、阿斯巴甜等。",
+      "scope": "用于食品增甜和低热量配方；不同品种的稳定性、甜度和适用加工条件不同，如阿斯巴甜不耐高温。",
+      "aliases": [
+        "代糖"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:87e55834bf6b2e74",
+      "canonical_name": "金属矿物的开发利用",
+      "node_type": "concept",
+      "definition": "金属矿物的开发利用是指对自然界金属矿物资源进行开采、冶炼和回收利用，以获得金属材料并减少资源浪费和环境影响的化学与社会实践。",
+      "scope": "关注提高资源利用率、开发环保高效冶炼方法、防止金属腐蚀、材料替代和废旧金属回收等措施；不等同于具体的金属冶炼反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:8be985b54874d1c4",
+      "canonical_name": "化肥的合理施用",
+      "node_type": "application",
+      "definition": "化肥的合理施用是根据土壤性质、作物营养需求和化肥特性，选择合适品种与用量施用化肥，以保障增产并减少浪费和污染。",
+      "scope": "适用于氮肥、磷肥、钾肥和复合肥的农业使用；需考虑土壤酸碱性、作物状况和化肥本身性质，避免过量导致水体富营养化等问题。",
+      "aliases": [
+        "合理施肥"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:999583a3c2d432eb",
+      "canonical_name": "海水淡化",
+      "node_type": "method",
+      "definition": "海水淡化是通过蒸馏、反渗透、电渗析等方法从海水中分离出淡水的过程。",
+      "scope": "用于获取淡水，区别于海水制盐；不同方法依据相变、膜分离或离子迁移等原理，适用条件和能耗不同。",
+      "aliases": [
+        "海水脱盐"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:9c9aedc4dcf51c3f",
+      "canonical_name": "天然气的综合利用",
+      "node_type": "concept",
+      "definition": "天然气的综合利用是指以甲烷为主要成分的天然气作为清洁化石燃料，并作为合成氨、甲醇等化工原料的加工利用。",
+      "scope": "包括燃料利用和化工原料利用；天然气水合物是其高压低温下形成的类冰状结晶物质，属于相关资源形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a11f763d85fa5fbc",
+      "canonical_name": "化学与环境保护",
+      "node_type": "concept",
+      "definition": "化学与环境保护是研究环境问题成因，并运用化学原理和方法进行环境监测、污染治理和源头控制的领域。",
+      "scope": "涉及大气污染、污水处理、固体废弃物处理等；与绿色化学相比，更侧重环境问题的监测和治理，而绿色化学强调从源头减少污染。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a22ce322a901eef9",
+      "canonical_name": "从干海带中提取碘",
+      "node_type": "experiment",
+      "definition": "从干海带中提取碘是通过灼烧干海带、溶解过滤，再用H₂O₂等氧化剂将I⁻氧化为I₂，并用CCl₄萃取碘单质的实验。",
+      "scope": "用于检验海带中碘元素并提取碘单质；操作包括灼烧、溶解、煮沸、过滤、氧化和萃取，需注意萃取剂与碘的溶解性差异。",
+      "aliases": [
+        "海带提碘"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a316c317f036e270",
+      "canonical_name": "石油的综合利用",
+      "node_type": "concept",
+      "definition": "石油的综合利用是指对以碳氢化合物为主的石油进行分馏、裂化、裂解、催化重整等加工，以获得燃料和化工原料的过程。",
+      "scope": "分馏利用各组分沸点不同进行分离；裂化和裂解改变烃的组成与碳链长度，催化重整用于改善汽油质量或生产芳烃。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b0ca0332800bb940",
+      "canonical_name": "阿司匹林",
+      "node_type": "concept",
+      "definition": "阿司匹林是乙酰水杨酸，一种具有解热镇痛作用的药物。",
+      "scope": "作为药物讨论其作用与不良反应；长期大量服用可能引起胃痛、头痛、眩晕、恶心等不适。",
+      "aliases": [
+        "乙酰水杨酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b88366d0f0621cf0",
+      "canonical_name": "金属冶炼",
+      "node_type": "process",
+      "definition": "金属冶炼是将金属从其化合物中还原出来制取金属单质的过程，实质是使化合态金属得到电子变为金属单质。",
+      "scope": "方法选择取决于金属在自然界的存在状态和活泼性；金属越活泼，通常需要越强的还原条件或电解等手段。",
+      "aliases": [
+        "冶炼"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:bc511904a21ecc27",
+      "canonical_name": "大气污染",
+      "node_type": "concept",
+      "definition": "大气污染是指化石燃料燃烧和工业生产等排放的污染物及颗粒物进入大气，在太阳辐射等作用下形成酸雨、雾霾、光化学烟雾等环境问题。",
+      "scope": "主要污染物来源包括化石燃料燃烧和工业废气；CO₂大量排放会加剧温室效应，但通常不列为大气污染物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c16371b6a8cfba49",
+      "canonical_name": "原子经济与原子利用率",
+      "node_type": "concept",
+      "definition": "原子经济与原子利用率描述化学反应中反应物原子转化为期望产物的程度；最理想的原子经济性反应中反应物原子全部转化为期望最终产物，原子利用率为100%。",
+      "scope": "原子利用率按期望产物总质量与生成物总质量之比计算；用于评价合成路线的资源利用效率，不等同于绿色化学的全部原则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:cd5e6f59c2f7e2f1",
+      "canonical_name": "绿色化学",
+      "node_type": "principle",
+      "definition": "绿色化学又称环境友好化学，是利用化学原理和技术从源头减少或消除环境污染的化学理念与实践。",
+      "scope": "核心是改变先污染后治理的做法，遵循减量化、再利用和再循环原则；与末端治理的环境保护措施相区别。",
+      "aliases": [
+        "环境友好化学"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e670d76cbf7a23d3",
+      "canonical_name": "食品添加剂",
+      "node_type": "concept",
+      "definition": "食品添加剂是为改善食品品质和色、香、味，以及为防腐、保鲜和加工工艺需要而加入食品中的人工合成或天然物质。",
+      "scope": "使用需满足不危害健康、不掩盖腐败变质和质量缺陷、不降低营养价值并尽可能降低用量等基本要求；非糖甜味剂是其中一类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:eb6f72133f2fb649",
+      "canonical_name": "污水处理",
+      "node_type": "method",
+      "definition": "污水处理是采用物理法、化学法和生物法去除水中污染物，使水质达到排放或回用要求的过程。",
+      "scope": "化学法包括中和法、氧化还原法、沉淀法等；一级处理常通过格栅除去大块物体，并用混凝剂沉淀、过滤除去细小悬浮物。",
+      "aliases": [
+        "废水处理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:ef4dec24be957fc3",
+      "canonical_name": "农药的合理施用",
+      "node_type": "application",
+      "definition": "农药的合理施用是根据防治需要安全使用农药，以控制病虫害同时减少生态破坏和残留污染。",
+      "scope": "农药发展方向为高效、低毒和低残留；不合理施用会破坏生态平衡、诱导抗药性并造成残留和污染。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f6377fb774fd8b47",
+      "canonical_name": "铝热反应",
+      "node_type": "reaction",
+      "definition": "铝热反应是铝和金属氧化物在高温下发生的剧烈放热反应，可用于冶炼难熔金属和焊接钢轨。",
+      "scope": "实验现象包括镁条剧烈燃烧、氧化铁粉末与铝粉剧烈反应并放出大量热和耀眼的光，熔融物落入细沙；反应需高温引发。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:fccb91e14373a663",
+      "canonical_name": "处理废水的常用方法",
+      "node_type": "method",
+      "definition": "处理废水的常用方法包括混凝、中和、氧化还原、电解、萃取、吸附等物理化学和生物处理方法。",
+      "scope": "混凝法通过投入电解质使胶状物质凝聚分离；中和法可用石灰、石灰石、白云石等中和酸性废水，也可用CO₂等中和碱性废水。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2cbaba9791d6c3f3",
+      "canonical_name": "焓",
+      "node_type": "concept",
+      "definition": "焓是与内能有关的物理量，用符号H表示，反映体系的能量状态。",
+      "scope": "焓H只有正值，而焓变ΔH有正负之分；常用于等压条件下讨论反应热。",
+      "aliases": [
+        "H"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:3f1fb6ae1c055d0a",
+      "canonical_name": "氢能",
+      "node_type": "concept",
+      "definition": "氢能是一种通过其他能源制取的二次能源和清洁能源，具有导热性好、发热值高、燃烧性能好、无毒和利用形式多等特点。",
+      "scope": "我国在制氢总产量、氢气提纯和液态储氢方面具有优势；车用储氢瓶是氢燃料电池储氢系统的核心。",
+      "aliases": [
+        "氢能源"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:44a9f31850c112de",
+      "canonical_name": "中和反应反应热",
+      "node_type": "concept",
+      "definition": "中和反应反应热是在25℃和101 kPa下，强酸稀溶液与强碱稀溶液发生中和反应生成1 mol H₂O时放出的热量，为57.3 kJ。",
+      "scope": "该数值针对强酸与强碱的稀溶液；弱酸或弱碱参与时因电离等过程，测得的中和热会不同。",
+      "aliases": [
+        "中和热"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:5cbe3f5057965d96",
+      "canonical_name": "燃烧热",
+      "node_type": "concept",
+      "definition": "燃烧热是在101 kPa时，1 mol纯物质完全燃烧生成指定产物时所放出的热量，单位为kJ/mol。",
+      "scope": "完全燃烧的指定产物如C→CO₂(g)、H→H₂O(l)、S→SO₂(g)、N→N₂(g)；燃烧热与参加反应的可燃物物质的量多少无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:5d48f946ab4295f2",
+      "canonical_name": "反应热",
+      "node_type": "concept",
+      "definition": "反应热是在等温条件下化学反应体系向环境释放或从环境吸收的热量，通常用符号Q表示。",
+      "scope": "任何化学反应都伴随能量变化，但能量变化不一定都表现为热量，还可能以声、光、电等形式表现；在等压且能量全部转化为热能时反应热等于焓变。",
+      "aliases": [
+        "化学反应的热效应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:680292e082822366",
+      "canonical_name": "放热反应与吸热反应",
+      "node_type": "concept",
+      "definition": "放热反应与吸热反应是按反应体系与环境热交换方向划分的两类化学反应；放热反应ΔH<0，吸热反应ΔH>0。",
+      "scope": "放热反应中体系对环境放热、焓减小；吸热反应中体系从环境吸热、焓增大。物质放出或吸收热量的物理变化不属于这两类反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "本名称并列包含放热反应和吸热反应两个独立子类，宜分别理解。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:6d38055fe5f1912d",
+      "canonical_name": "中和反应反应热的测定",
+      "node_type": "experiment",
+      "definition": "中和反应反应热的测定是用简易量热计测量盐酸与NaOH稀溶液反应前后温度差，计算生成1 mol H₂O时放出热量的实验。",
+      "scope": "通过温度差、体系比热容和质量计算热量cm(t2−t1)，并取三次温度差平均值；需使用绝热和搅拌措施减少热量损失。",
+      "aliases": [
+        "中和热测定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:726955e504f217eb",
+      "canonical_name": "量热计",
+      "node_type": "concept",
+      "definition": "量热计是用于测定反应热的仪器，简易量热计可用于中和反应反应热的测定。",
+      "scope": "简易量热计不能使用金属搅拌器代替；其保温、搅拌和温度测量条件影响测定准确性。",
+      "aliases": [
+        "热量计"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7547d43767471369",
+      "canonical_name": "内能",
+      "node_type": "concept",
+      "definition": "内能是体系内物质所含各种微观粒子所具有的能量总和，包括动能和势能，符号为U。",
+      "scope": "内能受温度、压强和物质聚集状态等影响；ΔU=U(产物)−U(反应物)，根据能量守恒ΔU=Q+W，体系没有做功时ΔU=Q。",
+      "aliases": [
+        "热力学能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,79 @@
+{
+  "subject": "生物",
+  "batch": 25,
+  "request_ids": [
+    "kfch:生物:f173aaddf5f1e4d6",
+    "kfch:生物:f4bf62fd738c391d",
+    "kfch:生物:f540384fe2ab329a",
+    "kfch:生物:fc652cac21af3c59",
+    "kfch:生物:ffb30111a5f9d1cc"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:f173aaddf5f1e4d6",
+      "canonical_name": "生殖性克隆人伦理争论",
+      "node_type": "concept",
+      "definition": "指围绕是否允许通过克隆技术产生完整人类个体的伦理争议，核心包括赞成与反对两方面的理由。",
+      "scope": "适用于生物技术伦理讨论中区分生殖性克隆与治疗性克隆的边界；争论对象是克隆人个体的产生，不涉及体细胞克隆技术本身的操作细节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:f4bf62fd738c391d",
+      "canonical_name": "实验设计变量控制",
+      "node_type": "method",
+      "definition": "指在实验设计中确定自变量、因变量并控制无关变量，以保证实验结果可归因于自变量。",
+      "scope": "适用于生物学实验方案的设计与评价；需明确变量类型，并对自变量采用加、减、换处理，对无关变量采用消除、恒定、平衡等方法控制。",
+      "aliases": [
+        "变量控制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:f540384fe2ab329a",
+      "canonical_name": "转基因成果",
+      "node_type": "concept",
+      "definition": "指转基因技术在微生物、动物和植物等领域应用后获得的具有特定性状或用途的产品、品系或研究成果。",
+      "scope": "适用于评估转基因技术应用范围与安全性的讨论；成果类型按受体生物分为微生物、动物和植物转基因成果，不等同于转基因技术本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:fc652cac21af3c59",
+      "canonical_name": "我国禁止生殖性克隆人",
+      "node_type": "principle",
+      "definition": "指中国政府反对生殖性克隆人的政策立场，明确对任何生殖性克隆人实验采取不赞成、不允许、不支持、不接受的四不原则。",
+      "scope": "适用于我国生物技术伦理与政策法规语境；针对生殖性克隆人实验，不直接涵盖治疗性克隆或基础研究中的体细胞克隆。",
+      "aliases": [
+        "四不原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ffb30111a5f9d1cc",
+      "canonical_name": "基因漂移",
+      "node_type": "concept",
+      "definition": "指一种生物的基因向附近野生近缘种自发转移并使其基因组成发生变化的现象。",
+      "scope": "适用于转基因生物环境安全评价，关注转基因向野生近缘种转移；与随机遗传漂变不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "5/5"
+}

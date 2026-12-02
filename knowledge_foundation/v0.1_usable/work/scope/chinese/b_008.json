@@ -1,0 +1,428 @@
+{
+  "subject": "语文",
+  "batch": 8,
+  "request_ids": [
+    "kfch:语文:29d44a894ce4425d",
+    "kfch:语文:2b4103e56a196344",
+    "kfch:语文:2ddfe1d36c3c604a",
+    "kfch:语文:2ecfef462eeeb2fd",
+    "kfch:语文:33ceb41c88040650",
+    "kfch:语文:362a6f584b44092f",
+    "kfch:语文:37e68bdbea5536ea",
+    "kfch:语文:3a996a68ecdf2927",
+    "kfch:语文:43a91ce0b7fd55ad",
+    "kfch:语文:4557a7455ea8309b",
+    "kfch:语文:47318f3336fdd83c",
+    "kfch:语文:473b8b6ee7671297",
+    "kfch:语文:4793f56282a69ac2",
+    "kfch:语文:479f74c124d4eee8",
+    "kfch:语文:4db7d0fe41639b6c",
+    "kfch:语文:4e57b224c4854aa1",
+    "kfch:语文:51fc65b5b4bd1ecc",
+    "kfch:语文:562291ee6d0c4e92",
+    "kfch:语文:5aa70a7df8ac48d5",
+    "kfch:语文:6145d22b1338a55f",
+    "kfch:语文:643a26e411b6ad3c",
+    "kfch:语文:6f2b6f09be164ff2",
+    "kfch:语文:72fa6496c498fcde",
+    "kfch:语文:750facccbf421aa2",
+    "kfch:语文:78a33f2e5ac3ac9f",
+    "kfch:语文:7c85be14d289c9d6",
+    "kfch:语文:80a5921d239a7724",
+    "kfch:语文:850710dba3d6f3f8",
+    "kfch:语文:8b2217ec1d38a40e",
+    "kfch:语文:8e0edf0ba49936c1"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:29d44a894ce4425d",
+      "canonical_name": "抓住结构特征",
+      "node_type": "concept",
+      "definition": "一种名句默写解题方法，指句意不明时依据过渡句、总写句、引用句等结构特征判断应填写的句子。",
+      "scope": "适用于默写题中语义线索不足、需借助上下文结构定位答案的句子；不涉及字词书写正误的判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:2b4103e56a196344",
+      "canonical_name": "声声慢",
+      "node_type": "concept",
+      "definition": "李清照的词作，属宋代婉约词，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，通常指教材所选《声声慢·寻寻觅觅》全词；与同词牌其他作品相区别。",
+      "aliases": [
+        "声声慢·寻寻觅觅"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:2ddfe1d36c3c604a",
+      "canonical_name": "离骚（节选）",
+      "node_type": "concept",
+      "definition": "屈原《离骚》的节选片段，属楚辞，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，范围限于教材节选部分，不等同于《离骚》全篇。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:2ecfef462eeeb2fd",
+      "canonical_name": "菩萨蛮（温庭筠）",
+      "node_type": "concept",
+      "definition": "温庭筠的词作，属花间词，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指教材所选温庭筠《菩萨蛮》具体词作；词牌名本身不唯一对应作品。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:33ceb41c88040650",
+      "canonical_name": "谏太宗十思疏",
+      "node_type": "concept",
+      "definition": "魏征劝谏唐太宗的奏疏，属古代论说文，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，通常指教材所选全文或指定段落；与一般奏疏文体知识相区别。",
+      "aliases": [
+        "十思疏"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:362a6f584b44092f",
+      "canonical_name": "江城子·乙卯正月二十日夜记梦",
+      "node_type": "concept",
+      "definition": "苏轼的悼亡词，作于乙卯正月，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指该词牌下以乙卯正月二十日夜记梦为题的作品，不含苏轼其他《江城子》。",
+      "aliases": [
+        "江城子·十年生死两茫茫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:37e68bdbea5536ea",
+      "canonical_name": "蜀相",
+      "node_type": "concept",
+      "definition": "杜甫的七言律诗，咏怀诸葛亮，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指杜甫《蜀相》全诗；与诸葛亮相关诗文知识相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:3a996a68ecdf2927",
+      "canonical_name": "课标要求背诵的其他篇目",
+      "node_type": "concept",
+      "definition": "专题13中列出课程标准要求背诵的其他篇目的板块标题，属于目录性条目。",
+      "scope": "用于组织背诵篇目清单，不是具体作品或语文知识概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:43a91ce0b7fd55ad",
+      "canonical_name": "劝学",
+      "node_type": "concept",
+      "definition": "《荀子》中的篇名，论述学习意义、态度和方法，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，通常指教材节选的《劝学》段落；不等同于《荀子》全书。",
+      "aliases": [
+        "劝学篇"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:4557a7455ea8309b",
+      "canonical_name": "苏幕遮",
+      "node_type": "concept",
+      "definition": "《苏幕遮》是词牌名，本章将其列为背诵篇目，指教材所选该词牌的词作。",
+      "scope": "作为篇目名使用时需与具体词作对应，单称苏幕遮不等同于某一首词的全部内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:47318f3336fdd83c",
+      "canonical_name": "师说",
+      "node_type": "concept",
+      "definition": "韩愈论述从师学习道理的文章，属唐代古文，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，通常指教材所选《师说》全文或指定段落。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:473b8b6ee7671297",
+      "canonical_name": "静女",
+      "node_type": "concept",
+      "definition": "《诗经·邶风》中的篇名，写青年男女约会赠物，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指《诗经》中的《静女》一诗；与《诗经》整体知识相区别。",
+      "aliases": [
+        "《诗经·邶风·静女》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:4793f56282a69ac2",
+      "canonical_name": "答司马谏议书",
+      "node_type": "concept",
+      "definition": "王安石回复司马光谏议的书信，属古代书信体论说文，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指该书信全文或教材节选；与王安石变法相关史实知识相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:479f74c124d4eee8",
+      "canonical_name": "登泰山记",
+      "node_type": "concept",
+      "definition": "姚鼐的游记散文，记述登泰山所见，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指教材所选《登泰山记》全文或段落；与泰山地理文化知识相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:4db7d0fe41639b6c",
+      "canonical_name": "非常识记法",
+      "node_type": "concept",
+      "definition": "名句默写中的一种记忆方法，指对易受日常说法或常规语序干扰的句子，按原文特殊语序和用字进行强化识记。",
+      "scope": "适用于因常识化改动而写错的默写句子；不适用于一般语义理解题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:4e57b224c4854aa1",
+      "canonical_name": "高中教材背诵篇目",
+      "node_type": "concept",
+      "definition": "专题13中按教材分册列出高中教材背诵篇目的板块标题，属于目录性条目。",
+      "scope": "用于组织背诵篇目清单，不是具体作品或知识概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:51fc65b5b4bd1ecc",
+      "canonical_name": "礼运",
+      "node_type": "concept",
+      "definition": "《礼记》中的篇名，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，通常指教材所选《礼运》段落，常涉大同内容；不等同于《礼记》全书。",
+      "aliases": [
+        "礼运篇"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:562291ee6d0c4e92",
+      "canonical_name": "《论语》十二章",
+      "node_type": "concept",
+      "definition": "教材从《论语》中选录十二章语录组成的篇目，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，范围限于教材所选十二章；不等同于《论语》全书。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:5aa70a7df8ac48d5",
+      "canonical_name": "归园田居（其一）",
+      "node_type": "concept",
+      "definition": "陶渊明的田园诗，为《归园田居》组诗第一首，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，专指组诗其一；与《归园田居》其他各首相区别。",
+      "aliases": [
+        "归园田居·少无适俗韵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:6145d22b1338a55f",
+      "canonical_name": "五代史伶官传序",
+      "node_type": "concept",
+      "definition": "欧阳修为《新五代史·伶官传》所作的序文，属史论，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指该序文全文或教材节选；与五代史史实知识相区别。",
+      "aliases": [
+        "伶官传序"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:643a26e411b6ad3c",
+      "canonical_name": "永遇乐·京口北固亭怀古",
+      "node_type": "concept",
+      "definition": "辛弃疾的怀古词，作于京口北固亭，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指该词牌下以京口北固亭怀古为题的作品；不含辛弃疾其他怀古词。",
+      "aliases": [
+        "永遇乐·千古江山"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:6f2b6f09be164ff2",
+      "canonical_name": "意境识记法",
+      "node_type": "concept",
+      "definition": "名句默写中的一种记忆方法，指联系句子的具体语境和意境来识记字词，防止写错别字。",
+      "scope": "适用于因同音、形近或语境理解不足而写错的默写句子；不负责判断所填句子是否正确。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:72fa6496c498fcde",
+      "canonical_name": "山居秋暝",
+      "node_type": "concept",
+      "definition": "王维的山水田园诗，描绘秋日山居景色，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指王维《山居秋暝》全诗；与王维其他山水诗相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:750facccbf421aa2",
+      "canonical_name": "过秦论",
+      "node_type": "concept",
+      "definition": "贾谊总结秦朝兴亡教训的政论文，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，通常指教材节选的《过秦论》段落；不等同于原文全篇。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:78a33f2e5ac3ac9f",
+      "canonical_name": "望海潮",
+      "node_type": "concept",
+      "definition": "《望海潮》是词牌名，本章列为背诵篇目，指柳永《望海潮·东南形胜》。",
+      "scope": "作为背诵篇目，专指柳永该词；单称词牌名时也可指其他同词牌作品，需据教材语境区分。",
+      "aliases": [
+        "望海潮·东南形胜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:7c85be14d289c9d6",
+      "canonical_name": "青玉案·元夕",
+      "node_type": "concept",
+      "definition": "辛弃疾的元宵节词作，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指该词牌下以元夕为题的作品；不含辛弃疾其他《青玉案》。",
+      "aliases": [
+        "青玉案·东风夜放花千树"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:80a5921d239a7724",
+      "canonical_name": "拟行路难（其四）",
+      "node_type": "concept",
+      "definition": "鲍照的乐府诗，为《拟行路难》组诗第四首，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，专指组诗其四；与《拟行路难》其他各首相区别。",
+      "aliases": [
+        "拟行路难·泻水置平地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:850710dba3d6f3f8",
+      "canonical_name": "鹊桥仙",
+      "node_type": "concept",
+      "definition": "《鹊桥仙》是词牌名，本章列为背诵篇目，指秦观《鹊桥仙·纤云弄巧》。",
+      "scope": "作为背诵篇目，专指秦观该词；单称词牌名时也可指其他同词牌作品。",
+      "aliases": [
+        "鹊桥仙·纤云弄巧"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:8b2217ec1d38a40e",
+      "canonical_name": "项脊轩志",
+      "node_type": "concept",
+      "definition": "归有光的抒情散文，以项脊轩为线索记述家庭变故，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指教材所选《项脊轩志》全文或段落；与归有光其他散文相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:8e0edf0ba49936c1",
+      "canonical_name": "梦游天姥吟留别",
+      "node_type": "concept",
+      "definition": "李白的古体诗，以梦游天姥为内容，本章列为背诵篇目。",
+      "scope": "作为背诵篇目，指该诗全篇；与李白其他游仙诗相区别。",
+      "aliases": [
+        "梦游天姥山别东鲁诸公"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

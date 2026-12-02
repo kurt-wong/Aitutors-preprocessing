@@ -1,0 +1,430 @@
+{
+  "subject": "历史",
+  "batch": 3,
+  "request_ids": [
+    "kfch:历史:630ece608e4e8df5",
+    "kfch:历史:6522950eb3e027b1",
+    "kfch:历史:655270f60262163a",
+    "kfch:历史:7172c2ceeb6505f3",
+    "kfch:历史:7241c19a7bca0a2a",
+    "kfch:历史:73606fb19ffcac64",
+    "kfch:历史:7492a4158fba64d3",
+    "kfch:历史:76555250059c4278",
+    "kfch:历史:82ee0ea50addda55",
+    "kfch:历史:8a0de8e073cc2e39",
+    "kfch:历史:8aa75321c3b573e7",
+    "kfch:历史:9347e571190bccfe",
+    "kfch:历史:9727453e733c05e1",
+    "kfch:历史:998a1d4bb11909b5",
+    "kfch:历史:9a6fa1b851f2dc1f",
+    "kfch:历史:abfcb4da9798e96e",
+    "kfch:历史:ad3f488f1ceabbf9",
+    "kfch:历史:aef2214f2ca2a099",
+    "kfch:历史:b264529979ede5a2",
+    "kfch:历史:b465f18196654d9b",
+    "kfch:历史:b6b76b2135c083d3",
+    "kfch:历史:b74e4341f85a32c5",
+    "kfch:历史:c396b499e3e3746b",
+    "kfch:历史:cdb00918399d792d",
+    "kfch:历史:d5073496f38e282a",
+    "kfch:历史:d95ccb7ba23e8e60",
+    "kfch:历史:d99dbe721ec44ccb",
+    "kfch:历史:dae1421faeb4cca8",
+    "kfch:历史:deeef7ace6068596",
+    "kfch:历史:e38e64a2a43f34e8"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:630ece608e4e8df5",
+      "canonical_name": "大运河",
+      "node_type": "concept",
+      "definition": "隋炀帝时开通的贯通南北的水运工程，是隋朝巩固统一和促进南北经济交流的重要基础设施。",
+      "scope": "本对象指隋朝大运河工程及其历史作用，不涵盖后世京杭大运河各段的单独沿革。",
+      "aliases": [
+        "隋朝大运河"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:6522950eb3e027b1",
+      "canonical_name": "科技",
+      "node_type": "concept",
+      "definition": "魏晋南北朝至隋唐时期在数学、农学、地理、建筑、印刷术、火药、天文、医学等领域取得的一系列成就的总称。",
+      "scope": "适用于隋唐单元中科技成就的归纳，不等同于雕版印刷术、火药等某一具体技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:655270f60262163a",
+      "canonical_name": "后周世宗改革",
+      "node_type": "concept",
+      "definition": "五代十国后期后周世宗柴荣清除五代弊政、增强后周实力的改革。",
+      "scope": "指后周世宗时期为整顿内政、增强国力而推行的改革，为北宋结束分裂局面奠定基础。",
+      "aliases": [
+        "柴荣改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7172c2ceeb6505f3",
+      "canonical_name": "政事堂",
+      "node_type": "concept",
+      "definition": "唐朝宰相集体议事的场所，后改称中书门下，是三省宰相合议政务的机构。",
+      "scope": "指唐朝中央决策运行中的宰相议事机构，不等同于三省中的某一省。",
+      "aliases": [
+        "中书门下"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7241c19a7bca0a2a",
+      "canonical_name": "两税法",
+      "node_type": "concept",
+      "definition": "780年唐德宗推行的赋税制度，按人丁和资产征户税、按田亩征地税，分夏秋两次缴纳。",
+      "scope": "指唐中期取代租庸调制的赋税制度，不包含此前的租庸调制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:73606fb19ffcac64",
+      "canonical_name": "书法艺术",
+      "node_type": "concept",
+      "definition": "以汉字书写为载体的艺术形式，东汉末成为自觉艺术，魏晋南北朝书体完备，隋唐形成颜体、柳体等风格。",
+      "scope": "指魏晋至隋唐书法艺术的发展，不等同于一般文字书写或绘画艺术。",
+      "aliases": [
+        "书法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7492a4158fba64d3",
+      "canonical_name": "火药",
+      "node_type": "concept",
+      "definition": "中国古代发明的火药，唐中期书籍已有配方记载，唐末开始用于战争。",
+      "scope": "本对象指火药发明与早期军事应用，不等同于后世火器技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:76555250059c4278",
+      "canonical_name": "雕版印刷术",
+      "node_type": "concept",
+      "definition": "将文字或图像刻在版上再刷墨印制的印刷技术，唐朝已用于印制佛经、日历和书籍。",
+      "scope": "指唐代雕版印刷技术及其应用，不等同于活字印刷术。",
+      "aliases": [
+        "雕版印刷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:82ee0ea50addda55",
+      "canonical_name": "宦官专权与朋党之争",
+      "node_type": "concept",
+      "definition": "唐后期宦官掌握禁军、参与机要并操纵皇帝废立，同时牛李党争围绕官员选拔和对藩镇态度展开，二者共同加深统治危机。",
+      "scope": "名称涵盖宦官专权和朋党之争两类政治现象；宦官专权侧重宫廷权力，朋党之争侧重官僚集团斗争。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称实际包含宦官专权和朋党之争两个可独立说明的知识对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:8a0de8e073cc2e39",
+      "canonical_name": "黄巢起义",
+      "node_type": "concept",
+      "definition": "875年爆发的农民起义，由黄巢领导，横扫大半个中国并一度攻占长安，后被镇压，沉重打击唐朝统治。",
+      "scope": "指唐末黄巢领导的农民起义，不包括其他唐末民变。",
+      "aliases": [
+        "黄巢之乱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:8aa75321c3b573e7",
+      "canonical_name": "租庸调制",
+      "node_type": "concept",
+      "definition": "唐初以成年男子为征收对象的赋税制度，包括租、调，并以纳绢或布代役称为庸。",
+      "scope": "指唐前期与均田制相配套的赋税制度，不等同于后来的两税法。",
+      "aliases": [
+        "租庸调"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9347e571190bccfe",
+      "canonical_name": "赵州桥",
+      "node_type": "concept",
+      "definition": "隋朝李春设计并主持建造的石拱桥，是世界上现存最古老的石拱桥。",
+      "scope": "指河北赵县的隋代赵州桥建筑实体，不泛称所有古代桥梁。",
+      "aliases": [
+        "安济桥"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9727453e733c05e1",
+      "canonical_name": "《唐本草》",
+      "node_type": "concept",
+      "definition": "唐高宗时编修的药典，是世界上最早由国家颁行的药典。",
+      "scope": "指唐代国家颁行的药典，不涵盖后世本草著作。",
+      "aliases": [
+        "新修本草"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:998a1d4bb11909b5",
+      "canonical_name": "均田制",
+      "node_type": "concept",
+      "definition": "北魏至唐前期按人口分配无主土地的制度，以土地国有制为基础。",
+      "scope": "指北魏至唐前期与赋役征发相关的土地制度，不等同于后世土地政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9a6fa1b851f2dc1f",
+      "canonical_name": "魏晋玄学",
+      "node_type": "concept",
+      "definition": "魏晋时期崇尚老庄、以老庄思想解释儒家经典的哲学思潮，主张政治无为、生活自然和清谈。",
+      "scope": "指魏晋之际的玄学思潮，不等同于一般道教或佛教思想。",
+      "aliases": [
+        "玄学"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:abfcb4da9798e96e",
+      "canonical_name": "贞观之治",
+      "node_type": "concept",
+      "definition": "唐太宗吸取隋亡教训，轻徭薄赋、劝课农桑、戒奢从简、知人善任、虚怀纳谏，形成开明政治局面，史称贞观之治。",
+      "scope": "指唐太宗统治时期的政治局面，不等同于整个唐朝的治世。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:ad3f488f1ceabbf9",
+      "canonical_name": "隋唐文化繁荣",
+      "node_type": "concept",
+      "definition": "隋唐时期文化高度发展的历史现象，原因包括国家统一、小农经济发展、开明兼容的文化政策和继承前代文化。",
+      "scope": "指隋唐文化整体繁荣及其原因特点，不替代具体文学艺术门类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:aef2214f2ca2a099",
+      "canonical_name": "文学艺术",
+      "node_type": "concept",
+      "definition": "隋唐时期文学、书法、绘画、石窟艺术等艺术门类的总称。",
+      "scope": "作为笼统类别使用，涵盖多个具体艺术门类，不指某一单独作品或作家。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:b264529979ede5a2",
+      "canonical_name": "反佛与灭佛",
+      "node_type": "concept",
+      "definition": "面对佛教盛行耗费钱财、影响财政，范缜等思想家抨击佛教，北魏、北周及唐朝统治者几度采取灭佛措施。",
+      "scope": "名称涵盖思想上的反佛和政权主导的灭佛两类现象；佛教发展未因此从根本上受遏制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称实际包含反佛思想和灭佛措施两个可独立说明的知识对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:b465f18196654d9b",
+      "canonical_name": "唐朝",
+      "node_type": "concept",
+      "definition": "618年李渊在长安称帝建立的王朝，逐步统一全国，至907年朱温废唐称帝后灭亡。",
+      "scope": "指唐朝这一朝代整体，不涵盖唐朝某一具体制度或事件。",
+      "aliases": [
+        "李唐"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:b6b76b2135c083d3",
+      "canonical_name": "建安文学",
+      "node_type": "concept",
+      "definition": "东汉末年开始出现的文学流派，以曹操父子为代表，作品多抒发建功立业的雄心壮志。",
+      "scope": "指建安时期以曹氏父子为核心的文学创作，不等同于整个魏晋文学。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:b74e4341f85a32c5",
+      "canonical_name": "鉴真东渡",
+      "node_type": "concept",
+      "definition": "唐朝高僧鉴真东渡日本传授佛法的历史事件，对日本佛教和文化发展有重要贡献。",
+      "scope": "指鉴真赴日传法事件，不等同于一般中日文化交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:c396b499e3e3746b",
+      "canonical_name": "武则天统治",
+      "node_type": "concept",
+      "definition": "武则天废唐称帝、改国号为周并统治这一时期，社会经济持续发展，史称政启开元、治宏贞观。",
+      "scope": "指武则天当权时期的政治统治，不涵盖整个唐朝。",
+      "aliases": [
+        "武周"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:cdb00918399d792d",
+      "canonical_name": "唐长安国际大都会",
+      "node_type": "concept",
+      "definition": "唐都长安是当时国际大都会，是唐朝对外交往的重要中心，新罗、日本等受唐影响派使节和留学生。",
+      "scope": "指长安的国际都会地位及唐朝对外交往表现，不等同于全部中外文化交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d5073496f38e282a",
+      "canonical_name": "中外文化交流",
+      "node_type": "concept",
+      "definition": "隋唐时期中国与外部世界在佛教传播、人员往来和其他文化领域的交流活动。",
+      "scope": "涵盖佛教文化传入、佛教外传及其他文化交流，不等同于唐朝民族政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d95ccb7ba23e8e60",
+      "canonical_name": "唐朝开明的民族政策",
+      "node_type": "concept",
+      "definition": "唐朝处理与周边各族关系时采取灵活多样、以怀柔为主的政策，加强民族联系与交流并促进统一多民族国家发展。",
+      "scope": "指唐朝对周边民族的政策与措施，不等同于唐朝对外国文化交流。",
+      "aliases": [
+        "唐代民族政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:d99dbe721ec44ccb",
+      "canonical_name": "绘画艺术",
+      "node_type": "concept",
+      "definition": "以绘画作品和画家创作实践为核心的艺术门类，东晋顾恺之提出以形写神，隋唐题材广泛、风格多样，吴道子被尊为画圣。",
+      "scope": "指魏晋至隋唐绘画艺术发展，不等同于书法或石窟艺术等其他门类。",
+      "aliases": [
+        "绘画"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dae1421faeb4cca8",
+      "canonical_name": "藩镇割据",
+      "node_type": "concept",
+      "definition": "安史之乱期间及以后唐朝在内地增设藩镇，部分藩镇独立性很强而形成割据局面，持续一百多年。",
+      "scope": "指唐后期藩镇拥兵自重、割据地方的政治军事局面，不等同于所有藩镇设置。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:deeef7ace6068596",
+      "canonical_name": "古代中国科技发达的原因",
+      "node_type": "concept",
+      "definition": "古代中国科技长期发达的原因，包括中华文明源远流长、政治长期相对稳定、农耕经济高度繁荣和科学家的探索精神。",
+      "scope": "指对古代中国科技发展原因的归纳，不等同于具体科技成就本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:e38e64a2a43f34e8",
+      "canonical_name": "义仓",
+      "node_type": "concept",
+      "definition": "中国古代由民间出资、民间管理并用于自救的仓储形式，对赈灾救荒起到一定作用。",
+      "scope": "指民间自救性质的仓储制度，不等同于官府主导的常平仓等仓储。",
+      "aliases": [
+        "义仓制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

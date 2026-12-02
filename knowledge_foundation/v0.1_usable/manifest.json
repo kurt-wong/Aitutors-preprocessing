@@ -1,0 +1,392 @@
+{
+  "version": "V0.1-usable",
+  "status": "closure_completed_pending_mimo",
+  "generated_at": "2026-11-30T08:01:02.423522+00:00",
+  "closure": {
+    "curriculum_files": 9,
+    "math_source_evidence_disposition": "320/320",
+    "physics_source_evidence_disposition": "385/385",
+    "weak_relations": 808,
+    "domain_unique_nodes": 1120
+  },
+  "inputs": {
+    "framework": {
+      "chemistry": "bb43c16ef1ca6f7b4c26319b3774e43c9e90ec7a3a7451f12079d1607b15f356",
+      "history": "749dc56701387a5f7d5dd73aa86f3211e642ad930e22dc930344a29745b6c9d0",
+      "geography": "1c5594cb5d741559a18c18891717369dbf748303b7f0fe75c43b2e8952752846",
+      "politics": "57e48e43ba7853539b10f52f6dd91704f6468f5f35289d9f81799ee424469a42",
+      "mathematics": "1c0eaecee47c53d78fa0b20211dacf158d0db0d5e95265be81b52ee2d1c27db6",
+      "physics": "25a891a255e06739f61be33890336b9aef7539282864a1cfa4d60031c72b0346",
+      "biology": "633f857db921fe7c94ccc499d2c709d335b18afa4486176bc0c429e60bd227c0",
+      "english": "56643048d5af207841250f2690c17908cda20343151316aaede33d3008b08c4b",
+      "chinese": "c4f056b539cf978b2ec61de7794e8785c94d75352ab4385dd00eab2cf8d51fef"
+    },
+    "content_baseline": {
+      "chemistry": {
+        "knowledge_nodes": "20ded8cfc165af0a6ea1a20162bf51b575e567154952fa1af2967ee1e37d39bc",
+        "knowledge_contents": "d89177022d5b64f31cd496f3f0ce0b17ef5fc2079468261c4aa1f469c6877065",
+        "knowledge_relations": "68d89d74ac5a279625dfb1c049114f904df965cb1af21346b24f947099147158"
+      },
+      "history": {
+        "knowledge_nodes": "731ef30b2ad109547a538c0b032ae2f5dc24ae3d1e725e79e8390f3768e0d423",
+        "knowledge_contents": "887f21bdae6253db5cb86e5a2327306e921f37cd869c2ba80ce86ce5926cde44",
+        "knowledge_relations": "17fdaa1e79b39ac797130f94def2271c4bbb1a4daa765be2a45f116ee96e3e90"
+      },
+      "geography": {
+        "knowledge_nodes": "1071315d6577a9df796c01c034fbb84cec03c07d6ed4a7038c350c33751a1651",
+        "knowledge_contents": "3fff65f8ede9647e49f0a29c80ea269c4a669b4f68609e9252ebbfa16997c941",
+        "knowledge_relations": "ad818c7308691f2cadb220b8fe473fc148b66b41d03e406806356f630301a9a5"
+      },
+      "politics": {
+        "knowledge_nodes": "b8385c2cb4d49a529379487c057f3ee2df739a15661f91c56bb650eafd19a5b6",
+        "knowledge_contents": "c95689d64145bec10a644386f2ecbca8716f260ddc99dcb4af8005ecf0cf01e4",
+        "knowledge_relations": "7c5dccac6a935a3221414cb1ac27b66619adb65e8c419d44788d23c6e364d94e"
+      },
+      "mathematics": {
+        "knowledge_nodes": "2e30923209421d82f6ba09608dffb8f71139f254af0b7f6cb7b746e8b35393c1",
+        "knowledge_contents": "1efd2f0ad43f1138d959c63ba1b2ab387cae58623b4b7d90f0727b12b31cd7bf",
+        "knowledge_relations": "ab8946886aee2f739f87736e9400124cd6f1bf508204b42a448586c00ee26349"
+      },
+      "physics": {
+        "knowledge_nodes": "30dee6146333673134212e0834a9bc747a09bb76bf9be3fd583492ef905df5f8",
+        "knowledge_contents": "60180210cea54f77df04746e4248a8840c569121771591e1fb48d3fc726957ea",
+        "knowledge_relations": "52adb6a1ac0ca024817578eebf56215e11c399e18350181da54997462d3b7dcd"
+      },
+      "biology": {
+        "knowledge_nodes": "3abf5099a948c484af48f0d4d4723da91dba1fc82f46540cb966b99854ba95db",
+        "knowledge_contents": "91ac1d6043bb9be57244d8ac8af126d63efda7209f6403995ef8bf26d03fb86e",
+        "knowledge_relations": "6ef38d0c7c8acddbee4879a864dfdee251a1536fa3be63d44ddc1ff85fb7f35b"
+      },
+      "english": {
+        "knowledge_nodes": "bb0970ab0902469c5c723273f17bee9dad16374497d1314cc3448549000bdff4",
+        "knowledge_contents": "3dfcdcf405b7584906629d818d67d4178e3061d76cd57f73a795a3ac58758fd1",
+        "knowledge_relations": "1a9aeb8a7852c502858889be810252d544c4e4d3aae40da8888d36b84dbdf39c"
+      },
+      "chinese": {
+        "knowledge_nodes": "b3e9146a36a9a016434df2c6232d82fc3ea41a854efea7be81f314d25a4863cf",
+        "knowledge_contents": "a995e0049d295cd683c461245990d82c32b02db4ca04cfbd3b96aa33fed24513",
+        "knowledge_relations": "a257f1addc2b0c260680165efc62fa46b35ada8ffd4f3ec4c00ea7ea1e1c563b"
+      }
+    }
+  },
+  "model": {
+    "provider": "deepseek",
+    "name": "deepseek-flash",
+    "temperature": 0,
+    "seed": 42
+  },
+  "prompts": {
+    "build\\assemble_usable.py": "74afae6e2197561212c3243b181896d022034b58139fca1ec6f4ded24fafdb54",
+    "build\\cluster_merges.py": "f59b4043474dfe0e3b1cc3e0505c7da13e7c1990a9720a19598f9b70825e5e76",
+    "build\\consumer_tests.py": "97d7f54d0d88be3228a5adde0408054bf32489c624e47b2c1c8968c664c59542",
+    "build\\manifest.py": "b54082dfcd11c4c2c56836c8083dbaec01e4197a212f73e95319ac776472039e",
+    "build\\scope_batches.py": "840f6bbff109a3d52902072b720b518a44e9e90b01093380719eaf838e9ccc7e",
+    "build\\semantic_spotcheck.py": "d98636caa2122ac58f72fc39c1f658b7c3d8871b3d05a5d383ad2fa20e74161b",
+    "build\\subject_maps.py": "a6318cf6500c4903f62c99298e03f8d258838e087ef86452c78a7a346fcc0a70",
+    "build\\summary.py": "064e0edb03533dd6f309f851e47d3b3e4b570bacc68ce0be81933e22d9d8381e",
+    "build\\validate_usable.py": "67e6bdd298111425e29ac9b2568521adbcfe95f825ce02cddf86441106d0ff04",
+    "build\\closure\\closure_tests.py": "e883cd5a0bdafd7d5e9b28a50a68cdc13a82a1c778fb88366e37afe3b81de211",
+    "build\\closure\\fix_relations.py": "c02da97e277c2b5a3feb59e86c8b17bb4bda1d9dc53a9d50ee004bb189a0551d",
+    "build\\closure\\reconcile_stats.py": "3190138b61ac205065bb8b51bd641c97bcf40c014e11c7932304b1d3c183836e",
+    "build\\closure\\relation_dispositions.py": "6161a0b7c89860177bcbc085c57a0266ed341765e858feea1cd35ae27592286c",
+    "build\\closure\\rel_stats.py": "7429d46ca7e623028d9c75e9752cd8f98eaad83c397e3a9c091179c0ea20ea03",
+    "build\\closure\\retry_aux.py": "07adbae1f7abda608bc4c1682816c5401bce20e1182ae128b0040a0a70edff80"
+  },
+  "closure_tests": {
+    "total": 38,
+    "passed": 38,
+    "failed": 0
+  },
+  "outputs": {
+    "化学": {
+      "knowledge_nodes": {
+        "sha256": "ab15ce5fe88fc4243f7019ac15f3a748d9189abec42a892ea5063b36f505e207",
+        "rows": 714
+      },
+      "knowledge_contents": {
+        "sha256": "c295ec1d0695bee0c9a1d896bacd078896d4577b3f340ece68000b9823ac965e",
+        "rows": 1423
+      },
+      "knowledge_relations": {
+        "sha256": "cea98efa282ae480010f235669881e6f81518a2646170bd17fc9cf3d4284defc",
+        "rows": 550
+      },
+      "provenance": {
+        "sha256": "d8fe0297f094f0e324620a0e26200f0c206789181964a87a3a0b1e4d8cfa1bb5",
+        "rows": 2137
+      },
+      "quarantine": {
+        "sha256": "b792b4a4f89708f981b90d3e192d5a7bff2abdfd235bd04566fb1e12af31983f",
+        "rows": 105
+      },
+      "audit": {
+        "sha256": "f92ec9e8c72fab20b9eb0c20472564205e901a3ad00ac7aae97c809647ce748b",
+        "rows": 1722
+      },
+      "curriculum_structure": {
+        "sha256": "bb43c16ef1ca6f7b4c26319b3774e43c9e90ec7a3a7451f12079d1607b15f356",
+        "rows": 129
+      }
+    },
+    "历史": {
+      "knowledge_nodes": {
+        "sha256": "40378e3efca0355c66570d90ab362fe52447f3ab051f6080ccfa34637288eaa6",
+        "rows": 1378
+      },
+      "knowledge_contents": {
+        "sha256": "9372e04034d22a2536371ba647e4e32284b09da9149ded1d9a02cf0b17db3256",
+        "rows": 2716
+      },
+      "knowledge_relations": {
+        "sha256": "024218e71c22b3182805cee6b531567210e1d069e4be65ddbe918b3d95f3a9f6",
+        "rows": 1148
+      },
+      "provenance": {
+        "sha256": "8761a5275e0325d48b3f365d3939c787a575ab54e6c542c975a610278aa1104c",
+        "rows": 4094
+      },
+      "quarantine": {
+        "sha256": "fb6914b5a407317a3940419a7b16fccb7074b43f308a63ed2c1edebfa3922308",
+        "rows": 88
+      },
+      "audit": {
+        "sha256": "9e12fae37823703ae13f8dae9f73e619dcb7a0f7ae0f4145dbe4b29981049fd8",
+        "rows": 3383
+      },
+      "curriculum_structure": {
+        "sha256": "749dc56701387a5f7d5dd73aa86f3211e642ad930e22dc930344a29745b6c9d0",
+        "rows": 203
+      }
+    },
+    "地理": {
+      "knowledge_nodes": {
+        "sha256": "02a4d37f4ceeb4836227c5705704e3195e6e5d49f889df7495cdb75b4c06684c",
+        "rows": 723
+      },
+      "knowledge_contents": {
+        "sha256": "f6b9876c2c6cb618b9d4f0ee68a1d73fdf6e431d3e1683ed0ca46bfc0d4b43d6",
+        "rows": 1233
+      },
+      "knowledge_relations": {
+        "sha256": "9fdf0907e03c0d25f4b29c4d6760ac3bcdddc9d70f65986f7e25ff8bd8e5a820",
+        "rows": 541
+      },
+      "provenance": {
+        "sha256": "529ee45d046171e3baa8d239b5ee6b2e1236674d7a0f0b86e8a7d24a7ac8fd94",
+        "rows": 1956
+      },
+      "quarantine": {
+        "sha256": "6f0a11070728f1aa140098037cefcfdb2559cad6183d276d56a1ba3e9c400c5f",
+        "rows": 84
+      },
+      "audit": {
+        "sha256": "f9c00fa91634f03bcfb5b5c8545ee6515471a5a18cd7fd18d9006ef13cc90db8",
+        "rows": 1800
+      },
+      "curriculum_structure": {
+        "sha256": "1c5594cb5d741559a18c18891717369dbf748303b7f0fe75c43b2e8952752846",
+        "rows": 200
+      }
+    },
+    "思想政治": {
+      "knowledge_nodes": {
+        "sha256": "f0999a633733135c5f79bd2f93c0c49e96317fcaccbef12dd8a1203347379e2d",
+        "rows": 1030
+      },
+      "knowledge_contents": {
+        "sha256": "b48c21eeab2fbda9f50074205cee5b3d8dfa40ab1bcffceaab2c18b624db969c",
+        "rows": 2395
+      },
+      "knowledge_relations": {
+        "sha256": "2f038b45a9fd5afcf2d275ef110b4dca4f496394deb454b51755879382634e27",
+        "rows": 1017
+      },
+      "provenance": {
+        "sha256": "485bb305f5616c5700320e98397dc4d26b7703b63633b8f5efdb7d47f22d244f",
+        "rows": 3425
+      },
+      "quarantine": {
+        "sha256": "b76cf7a3475ea913994f9c54f65904599bed3ea8c4488b458d8d7d110be4992d",
+        "rows": 138
+      },
+      "audit": {
+        "sha256": "f10704b26ee6326ed1cd7292f500030f2459b0ab99df5bcc882d5a3b3bbbeebe",
+        "rows": 2402
+      },
+      "curriculum_structure": {
+        "sha256": "57e48e43ba7853539b10f52f6dd91704f6468f5f35289d9f81799ee424469a42",
+        "rows": 135
+      }
+    },
+    "数学": {
+      "knowledge_nodes": {
+        "sha256": "b8fd9912f3aef2275ac3ca3d299a19e944b86046535c2169ff7a19d3321c7ecd",
+        "rows": 678
+      },
+      "knowledge_contents": {
+        "sha256": "58275f806e9e061baa69eb08d71b215756e69c3b1762e7c2c5acb6d09ad5c6e7",
+        "rows": 750
+      },
+      "knowledge_relations": {
+        "sha256": "996bf373d8b105aa6cee0f7373a2591839a8b910c7773555a4448d0f68353b1c",
+        "rows": 341
+      },
+      "provenance": {
+        "sha256": "26324aeaa2a22477c1ea5b5af0ed9d720d59d633996d069781028b366bdd9f9d",
+        "rows": 1428
+      },
+      "quarantine": {
+        "sha256": "5f328de443ea6949b617b7ee4d42a65dbbc0624ec43d7443b381bf71e1ac7753",
+        "rows": 1116
+      },
+      "audit": {
+        "sha256": "658632abefc5a676cd072fa5fc7b7d32b013c8ed295f09fee2ffba8d71a709a5",
+        "rows": 1930
+      },
+      "curriculum_structure": {
+        "sha256": "1c0eaecee47c53d78fa0b20211dacf158d0db0d5e95265be81b52ee2d1c27db6",
+        "rows": 185
+      }
+    },
+    "物理": {
+      "knowledge_nodes": {
+        "sha256": "a9955e0119ba48b28d45ea04b94514a79229382f53b848392aa4f705d7bbe884",
+        "rows": 841
+      },
+      "knowledge_contents": {
+        "sha256": "84262d67a0276dac818b7684f595298570788d8c145f6d7b60cc90afbe13a4a8",
+        "rows": 1178
+      },
+      "knowledge_relations": {
+        "sha256": "56775b54af326921add2ed97a045844f108a90fe9a0f581466ad76ef7ebeaa60",
+        "rows": 411
+      },
+      "provenance": {
+        "sha256": "aafb4bc3924693bb7ddb13604f675bf50ab6eef9a203944155f0bd663c0dba53",
+        "rows": 2019
+      },
+      "quarantine": {
+        "sha256": "223c80a36078341ac154df315c2432785c1cc81b403a7340a23fb765031ce699",
+        "rows": 1070
+      },
+      "audit": {
+        "sha256": "242f2bf3cb00c32012f02d2d780bac32e7baa63c597d59a6576f23ce0294eb65",
+        "rows": 2282
+      },
+      "curriculum_structure": {
+        "sha256": "25a891a255e06739f61be33890336b9aef7539282864a1cfa4d60031c72b0346",
+        "rows": 106
+      }
+    },
+    "生物": {
+      "knowledge_nodes": {
+        "sha256": "58beb2e72e9128e9b9b94704e0099d23a9ad52ac40cb390af0636edb087dc224",
+        "rows": 754
+      },
+      "knowledge_contents": {
+        "sha256": "1ef63267810873169149f5f7efd26d12198a185c91865edf05e52f0ca5de7439",
+        "rows": 1433
+      },
+      "knowledge_relations": {
+        "sha256": "59507abf90368dfc2baff4b79eb90eeef870f15c72dac6ced7c27cd4cbe92594",
+        "rows": 603
+      },
+      "provenance": {
+        "sha256": "16768a5766540eab34c858f8ce1483560c3b62e6fcc6d7b015c072e5076b158b",
+        "rows": 2187
+      },
+      "quarantine": {
+        "sha256": "7b229eb6a195cb6c883a79c870344c9533e775b1bf31b94ad42f9cb9ba396bb0",
+        "rows": 85
+      },
+      "audit": {
+        "sha256": "034dd19848fbe9df6d09345179beffcee28ab2bc4139a19090f9cc45d4725b7d",
+        "rows": 1818
+      },
+      "curriculum_structure": {
+        "sha256": "633f857db921fe7c94ccc499d2c709d335b18afa4486176bc0c429e60bd227c0",
+        "rows": 145
+      }
+    },
+    "英语": {
+      "knowledge_nodes": {
+        "sha256": "3c69c5e29e79576a9ec94a47a2bbda1612679923046cc4808552daa2bc99cff0",
+        "rows": 456
+      },
+      "knowledge_contents": {
+        "sha256": "ff9c07e88ecf9bbaa5826077004c7d652e186403bea38d5dce750f35219df7ef",
+        "rows": 773
+      },
+      "knowledge_relations": {
+        "sha256": "7819984ef07f1d51551c96d0e5f727ca26c6804b293dad1e844d6a51bb5c42d6",
+        "rows": 192
+      },
+      "provenance": {
+        "sha256": "962362e515685db1d6ff207361a854e67a91f89ad0e38a77b8df53656071639b",
+        "rows": 1229
+      },
+      "quarantine": {
+        "sha256": "2d1a0d94ed19dde030f1915c31b92952042deec69a3f7e3ff82473da84215dcd",
+        "rows": 478
+      },
+      "audit": {
+        "sha256": "4cc5b049dfed9cde27e93d2cde9097404a98ec4e87c3ac47969d6835dd48c19d",
+        "rows": 1258
+      },
+      "curriculum_structure": {
+        "sha256": "56643048d5af207841250f2690c17908cda20343151316aaede33d3008b08c4b",
+        "rows": 172
+      }
+    },
+    "语文": {
+      "knowledge_nodes": {
+        "sha256": "fbbd291dc35caa92501e1dbac37d644d142507e006fab218ff823f903d385028",
+        "rows": 656
+      },
+      "knowledge_contents": {
+        "sha256": "11852ec3577704243e0586349353df27cc85391b8a92cc1a41c862148d81a546",
+        "rows": 843
+      },
+      "knowledge_relations": {
+        "sha256": "4676b755b4df68dd8514ec66a0e1eb8b0b389d313ed30db059565ef6d120aca0",
+        "rows": 253
+      },
+      "provenance": {
+        "sha256": "1a5eef5cf33ad12ddbf9f571c9931fe9fd63d86ae0f83f92a182117eb9544c37",
+        "rows": 1499
+      },
+      "quarantine": {
+        "sha256": "3117b4b2ee3d1bc56b52b1796a693568a3721376d076d850757fcbc34af9acf5",
+        "rows": 46
+      },
+      "audit": {
+        "sha256": "b07584155a1947d13064ae58795ba6de97dffe52a7012be52b4332144443eb99",
+        "rows": 1685
+      },
+      "curriculum_structure": {
+        "sha256": "c4f056b539cf978b2ec61de7794e8785c94d75352ab4385dd00eab2cf8d51fef",
+        "rows": 157
+      }
+    }
+  },
+  "totals": {
+    "nodes": 7230,
+    "contents": 12744,
+    "relations": 5056
+  },
+  "validation": {
+    "errors": 0,
+    "scope_missing": 0,
+    "cross_chapter": 445
+  },
+  "git": {
+    "head": "09a82c572f351c5f603f20b6670dca328ddff17b",
+    "status_porcelain_lines": 5
+  },
+  "boundaries": {
+    "qcore_writes": false,
+    "deeptutor_changes": false,
+    "ocr_rerun": false,
+    "baseline_overwritten": false
+  }
+}

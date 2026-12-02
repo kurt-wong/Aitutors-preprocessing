@@ -1,0 +1,424 @@
+{
+  "subject": "语文",
+  "batch": 21,
+  "request_ids": [
+    "kfch2:语文:8062dbc61ec9b4fd",
+    "kfch2:语文:81a025d85a14f6d2",
+    "kfch2:语文:82e5847ccacd211d",
+    "kfch2:语文:864f58bfaf215e1f",
+    "kfch2:语文:8739c9943028a0a0",
+    "kfch2:语文:88939a663bbb938b",
+    "kfch2:语文:89634de7a160c915",
+    "kfch2:语文:9465eda87d423661",
+    "kfch2:语文:9bdd8c9cfd110abf",
+    "kfch2:语文:9e41fdeb6e169a3e",
+    "kfch2:语文:b35a439288c09c9d",
+    "kfch2:语文:b429bb741a49ff6c",
+    "kfch2:语文:b4892de714b47391",
+    "kfch2:语文:b4db4e5b9bea659d",
+    "kfch2:语文:b82c95742cdcaf54",
+    "kfch2:语文:bd6539bf5e854202",
+    "kfch2:语文:c483f37dd8cb21a9",
+    "kfch2:语文:c55d23542c56c8b7",
+    "kfch2:语文:c6923ad532b50740",
+    "kfch2:语文:d0bf5b41a60be145",
+    "kfch2:语文:d1eea93cc4a8742f",
+    "kfch2:语文:d44f684094a5926b",
+    "kfch2:语文:d7747ce4be636f99",
+    "kfch2:语文:d902edfceba7b120",
+    "kfch2:语文:d97bbb7bf81f1454",
+    "kfch2:语文:e3fe217fc362e92e",
+    "kfch2:语文:e9f3fd02260b16da",
+    "kfch2:语文:ee75e513e7546de5",
+    "kfch2:语文:efb9019625e3a539",
+    "kfch2:语文:f096d6c1ff32c867"
+  ],
+  "items": [
+    {
+      "id": "kfch2:语文:8062dbc61ec9b4fd",
+      "canonical_name": "青眼",
+      "node_type": "concept",
+      "definition": "青眼指以黑眼珠正视对方，表示对人的器重、喜爱或赏识，典出《晋书·阮籍传》阮籍以青眼待嵇康。",
+      "scope": "用于描写对人的态度与评价，与表示轻视的“白眼”相对；不用于描述事物的优劣高下。",
+      "aliases": [
+        "青睐"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:81a025d85a14f6d2",
+      "canonical_name": "巴歌",
+      "node_type": "concept",
+      "definition": "巴歌指巴地（今四川一带）的民间歌曲，因俚俗而在诗文中借指鄙俗之作，多用作自谦之辞。",
+      "scope": "用于作者自谦才疏或谦称己作；不作地域音乐史意义上的专名使用。",
+      "aliases": [
+        "巴唱",
+        "巴讴",
+        "巴人之曲"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:82e5847ccacd211d",
+      "canonical_name": "折腰",
+      "node_type": "concept",
+      "definition": "折腰本指弯腰行礼，后用来喻指屈身事奉他人，典出陶渊明不愿为五斗米折腰。",
+      "scope": "多用于表达不肯屈身事人、追求人格独立的态度；与字面写身体动作的用法须凭语境区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:864f58bfaf215e1f",
+      "canonical_name": "吴钩",
+      "node_type": "concept",
+      "definition": "吴钩是古代吴地所造的弯形宝刀，在诗歌中作为兵器意象，常寄托励志报国、建功立业的豪情。",
+      "scope": "多出现于边塞、军旅题材诗词；与泛指兵器的“宝剑”“龙泉”相近，但更侧重报国豪情。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:8739c9943028a0a0",
+      "canonical_name": "班马",
+      "node_type": "concept",
+      "definition": "班马指离群的马，古诗尤其送别诗中多用来抒发惜别、孤寂之情。",
+      "scope": "本条限指离群之马这一意象；与合称班固、司马迁的“班马”同形异义，须据语境区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:88939a663bbb938b",
+      "canonical_name": "寒食",
+      "node_type": "concept",
+      "definition": "寒食是我国传统节日，在清明节前一天或两天，旧俗禁火冷食并祭扫先人。",
+      "scope": "用于确定诗中所写时令与相关习俗；与清明虽时间相邻，但习俗内容不同。",
+      "aliases": [
+        "寒食节"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:89634de7a160c915",
+      "canonical_name": "东篱",
+      "node_type": "concept",
+      "definition": "东篱典出陶渊明“采菊东篱下，悠然见南山”，后多用来表现归隐之后的田园生活或娴雅情致。",
+      "scope": "用于表达隐逸情怀与田园雅趣，常与“菊”意象配合；不泛指一般篱笆。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:9465eda87d423661",
+      "canonical_name": "楼兰",
+      "node_type": "concept",
+      "definition": "楼兰是汉代西域国名，因曾屡次与汉朝为敌，古诗中借指边境之敌或征伐对象。",
+      "scope": "多用于边塞、军旅题材，表达杀敌报国之志；与单纯指西域地名的用法须区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:9bdd8c9cfd110abf",
+      "canonical_name": "霓裳羽衣曲",
+      "node_type": "concept",
+      "definition": "霓裳羽衣曲是唐代著名乐曲名，相传为唐玄宗所制，诗中多用来表现歌舞升平的景象。",
+      "scope": "用于指称乐曲并借以写盛世享乐或盛衰对照；与同题材的舞蹈“霓裳羽衣舞”非同一对象。",
+      "aliases": [
+        "霓裳"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:9e41fdeb6e169a3e",
+      "canonical_name": "桑榆",
+      "node_type": "concept",
+      "definition": "桑榆指日落时余晖照在桑树、榆树上的景象，因以指日暮，也用来比喻人的晚年。",
+      "scope": "多用于抒写迟暮之感或老年境况；与指故乡的“桑梓”不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:b35a439288c09c9d",
+      "canonical_name": "乌鸦",
+      "node_type": "concept",
+      "definition": "乌鸦是古代诗歌中常见的禽鸟意象，因多出没于废墟、墓地等荒凉之处，常用来表现荒凉衰败之景，表达伤感、凄凉之情。",
+      "scope": "用于渲染凄凉、衰败、思归的氛围；与象征报喜的“喜鹊”意象情感色彩相反。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:b429bb741a49ff6c",
+      "canonical_name": "五柳",
+      "node_type": "concept",
+      "definition": "五柳典出陶渊明《五柳先生传》，后成为隐者或隐逸生活的代称。",
+      "scope": "用于指代隐居之人或其生活情趣；与同样出自陶诗的“东篱”各有侧重，不可互替。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:b4892de714b47391",
+      "canonical_name": "辞第",
+      "node_type": "concept",
+      "definition": "辞第典出霍去病“匈奴未灭，何以家为”而辞谢治宅之事，后用来比喻为国忘家。",
+      "scope": "用于赞颂公而忘私、以国事为重的品格；不表示一般的辞让官职或宅第。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:b4db4e5b9bea659d",
+      "canonical_name": "黍离",
+      "node_type": "concept",
+      "definition": "黍离出自《诗经·王风·黍离》，写故都荒芜、禾黍丛生，后用来代指亡国之痛或吊古伤今的感慨。",
+      "scope": "用于抒发家国兴亡、盛衰之感；与一般的怀人、思乡之作不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:b82c95742cdcaf54",
+      "canonical_name": "杜康",
+      "node_type": "concept",
+      "definition": "杜康相传是最早造酒的人，后借为酒的代称。",
+      "scope": "在诗中作“酒”的代称使用；指造酒者本人时属人名用法，须据语境区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:bd6539bf5e854202",
+      "canonical_name": "杨柳",
+      "node_type": "concept",
+      "definition": "杨柳即柳树，因“柳”与“留”谐音，古人折柳赠别，诗中常用以表达惜别、怀人之情。",
+      "scope": "多用于送别、怀人场景；与指柳絮的“杨花”不是同一对象。",
+      "aliases": [
+        "柳"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:c483f37dd8cb21a9",
+      "canonical_name": "昆山玉",
+      "node_type": "concept",
+      "definition": "昆山玉指昆仑山所产的美玉，诗文中用来比喻杰出的人才。",
+      "scope": "用于称美人才或自许才具；与单纯写珍宝器物的用法不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:c55d23542c56c8b7",
+      "canonical_name": "梅",
+      "node_type": "concept",
+      "definition": "梅是古诗中常见的花木意象，因在严寒中最先开放、孤高自赏，常象征敢为人先、不畏权贵以及正人君子的品格。",
+      "scope": "多用于咏物言志、表现高洁人格；与侧重隐逸的“菊”侧重不同，语境中也可能仅作写景。",
+      "aliases": [
+        "梅花"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:c6923ad532b50740",
+      "canonical_name": "羌笛",
+      "node_type": "concept",
+      "definition": "羌笛是古代西部羌族的管乐器，声音凄切，唐代边塞诗中常用来传达戍边思归之情。",
+      "scope": "多出现于边塞、戍边题材；与中原丝竹乐器所传达的宴乐情调不同。",
+      "aliases": [
+        "羌管"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:d0bf5b41a60be145",
+      "canonical_name": "猿",
+      "node_type": "concept",
+      "definition": "猿是古诗中常见的动物意象，其叫声凄切哀婉，常用来烘托悲凉凄清的气氛。",
+      "scope": "多出现于羁旅、贬谪、三峡行旅等题材；与写闲适情趣的禽鸟意象情感基调不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:d1eea93cc4a8742f",
+      "canonical_name": "菊",
+      "node_type": "concept",
+      "definition": "菊迎霜开放、淡雅素朴，诗文中常作为正人君子的象征，也用来表现隐士的高洁情怀。",
+      "scope": "多与隐逸、高洁人格相关，常与“东篱”“重阳”等配合使用；与象征富贵艳丽的“牡丹”不同。",
+      "aliases": [
+        "菊花"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:d44f684094a5926b",
+      "canonical_name": "桃花",
+      "node_type": "concept",
+      "definition": "桃花早春开放、色彩艳丽，是春天的象征，诗文中也常用以比喻美貌女子。",
+      "scope": "用于写春景、青春或美人；与写飘零迟暮的“落花”意象情感指向不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:d7747ce4be636f99",
+      "canonical_name": "烂柯",
+      "node_type": "concept",
+      "definition": "烂柯典出王质入山观棋、归时斧柄已朽的故事，后用来比喻世事变迁、人事沧桑。",
+      "scope": "用于感慨时光流逝、世事巨变；与一般写弈棋活动的用语不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:d902edfceba7b120",
+      "canonical_name": "劳歌",
+      "node_type": "concept",
+      "definition": "劳歌本指在劳劳亭（旧址在今南京南面）送客时所唱的歌，后成为送别歌的代称。",
+      "scope": "用于送别场合或表达离情；不泛指劳动时所唱的歌曲。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:d97bbb7bf81f1454",
+      "canonical_name": "投笔",
+      "node_type": "concept",
+      "definition": "投笔典出班超投笔从戎，后用来指弃文从武、投身军旅。",
+      "scope": "用于表达文人弃文就武的志向；与单纯写放下笔的动作无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:e3fe217fc362e92e",
+      "canonical_name": "尺素",
+      "node_type": "concept",
+      "definition": "尺素指一尺长的白色生绢，古人用以书写，后成为书信的代称。",
+      "scope": "用于指代书信、音讯；与指书信的“雁足”“双鲤”等同属代称，但取义来源不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:e9f3fd02260b16da",
+      "canonical_name": "杨花",
+      "node_type": "concept",
+      "definition": "杨花即柳絮，多在暮春漫天飞舞、飘忽不定，诗中常用来勾起离愁别绪与游子思归之情。",
+      "scope": "多用于暮春、送别题材，也可喻身世飘零；与指柳树、柳枝的“杨柳”不是同一对象。",
+      "aliases": [
+        "柳絮"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:ee75e513e7546de5",
+      "canonical_name": "后庭花",
+      "node_type": "concept",
+      "definition": "后庭花即《玉树后庭花》，为南朝陈后主陈叔宝所作乐曲，后世多视为亡国之音。",
+      "scope": "用于讥讽荒淫误国或抒发兴亡之感；不作一般花卉意象理解。",
+      "aliases": [
+        "玉树后庭花"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:efb9019625e3a539",
+      "canonical_name": "落花",
+      "node_type": "concept",
+      "definition": "落花指暮春时节凋零飘落的花，诗中常用来引发人生短暂、韶华易逝、青春难再的感触。",
+      "scope": "多用于伤春、惜时、怀人题材；与象征春天生机与美人的“桃花”情感指向不同。",
+      "aliases": [
+        "落红"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:f096d6c1ff32c867",
+      "canonical_name": "梅花落",
+      "node_type": "concept",
+      "definition": "梅花落是古代曲调名，诗中既用来表现梅花高洁不屈、凌寒傲雪的气质，也用来表达孤独落寞、怨愁离绪。",
+      "scope": "作乐曲名使用时与作为花木意象的“梅”不同，须据语境区分；多出现于边塞、闺怨、送别等题材。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,427 @@
+{
+  "subject": "英语",
+  "batch": 9,
+  "request_ids": [
+    "kfch:英语:f96e2aba36e389d3",
+    "kfch:英语:f9c3c09181aaf933",
+    "kfch:英语:fbd36b23c4357a27",
+    "kfch:英语:fd5a77e40a3a7cce",
+    "kfch:英语:fd6035860f02e2e0",
+    "kfch:英语:ff92e790031757d4",
+    "kfch:英语:0024e5c5e4855613",
+    "kfch:英语:09f0874a8473cd2c",
+    "kfch:英语:0e7669701a5e4b27",
+    "kfch:英语:0fb85ff2f56afea8",
+    "kfch:英语:1117744db93c05ad",
+    "kfch:英语:1514c2a6393e2485",
+    "kfch:英语:1b561de1cda7f4b9",
+    "kfch:英语:202cf2326f10d005",
+    "kfch:英语:20362c17b02eea4c",
+    "kfch:英语:243545b894edb031",
+    "kfch:英语:2656b1f0b76c6fb3",
+    "kfch:英语:283c82e8bd9e73b4",
+    "kfch:英语:2a0d70585b26c555",
+    "kfch:英语:2ef31ecb50cf5240",
+    "kfch:英语:2f28432c56002f60",
+    "kfch:英语:35fea2cbc852f7d1",
+    "kfch:英语:37f5425963d82ddf",
+    "kfch:英语:3a72a0c0b7f210a1",
+    "kfch:英语:3c34fec7bf08d256",
+    "kfch:英语:3d34131864bb1a8c",
+    "kfch:英语:3ebf4228f0deb4e6",
+    "kfch:英语:405d9b96debba775",
+    "kfch:英语:453143568f5787ae",
+    "kfch:英语:4d5d310c09d9626d"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:f96e2aba36e389d3",
+      "canonical_name": "省略",
+      "node_type": "concept",
+      "definition": "本章第十一节的目录条目，标示句法中的省略专题，不展开具体省略规则。",
+      "scope": "仅用于章节索引与导航，具体省略类型和用法应参见其下级知识对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:f9c3c09181aaf933",
+      "canonical_name": "家庭成员前成分的省略",
+      "node_type": "language_rule",
+      "definition": "英语中用于指自己父亲、母亲等家庭成员称谓前可省略修饰成分，并将该称谓首字母大写的省略规则。",
+      "scope": "只适用于说话人指自己家庭成员时的称谓表达，不适用于泛指他人家庭成员或普通名词短语。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:fbd36b23c4357a27",
+      "canonical_name": "虚拟语气在主语从句中的用法",
+      "node_type": "concept",
+      "definition": "虚拟语气在主语从句中的用法是指 It be + adj./名词短语 + that... 等主语从句中，从句谓语常用 should 加动词原形，should 可省略。",
+      "scope": "常见于 important、necessary、strange 等形容词或 pity、shame 等名词后的 that 主语从句，也见于 It is suggested that... 等结构。",
+      "aliases": [
+        "主语从句中的虚拟语气"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:fd5a77e40a3a7cce",
+      "canonical_name": "no sooner...than/hardly/scarcely...when部分倒装",
+      "node_type": "concept",
+      "definition": "no sooner...than 和 hardly/scarcely...when 表示刚……就……；当 no sooner、hardly 或 scarcely 位于句首时，主句用部分倒装。",
+      "scope": "主句通常用过去完成时，从句用一般过去时；适用于描述过去先后紧接发生的动作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列 no sooner...than 与 hardly/scarcely...when 两个倒装句式变体，可分别说明但共享同一倒装规则。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:fd6035860f02e2e0",
+      "canonical_name": "强调谓语",
+      "node_type": "concept",
+      "definition": "强调谓语是用 do/does/did 加动词原形来强调肯定的谓语动词，do/does/did 在句中要重读。",
+      "scope": "只用于一般现在时和一般过去时的肯定谓语，没有疑问和否定形式。",
+      "aliases": [
+        "do/does/did强调谓语"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:ff92e790031757d4",
+      "canonical_name": "谓语动词的时态",
+      "node_type": "concept",
+      "definition": "本章第五节的目录条目，标示谓语动词时态专题，不展开具体时态用法。",
+      "scope": "仅用于章节索引与导航，具体时态规则应参见其下级知识对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:0024e5c5e4855613",
+      "canonical_name": "句式线索法",
+      "node_type": "concept",
+      "definition": "句式线索法是解答语法填空或完形等题目时，根据相似句型、祈使句、疑问句、从句、连词、非谓语或固定句式等句式线索判断选项的方法。",
+      "scope": "适用于设空为完整句或句子一部分时，通过空前空后的连词、非谓语和固定句式判断应填短语、从句还是无连词句子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:09f0874a8473cd2c",
+      "canonical_name": "主旨句题",
+      "node_type": "concept",
+      "definition": "主旨句题是阅读七选五等题型中主要考查段落标题或段末结论概括的题目，要求结合结构层次概括段落内容。",
+      "scope": "标题类常独立成行或设空段首，结论概括类常设空段末并关注结果、总结类信号词。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:0e7669701a5e4b27",
+      "canonical_name": "主旨表达题",
+      "node_type": "concept",
+      "definition": "主旨表达题是要求概括段落或文章主旨并用限定词数作答的阅读表达题，考生需寻找显性或隐性主题句并提取答案。",
+      "scope": "适用于阅读表达中概括段落主旨或文章主旨的设问，作答时需围绕主要信息并注意词数限制。",
+      "aliases": [
+        "主旨概括题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:0fb85ff2f56afea8",
+      "canonical_name": "人物形象/事物特点题",
+      "node_type": "concept",
+      "definition": "人物形象/事物特点题是考查对文中人物性格、品格、感情或事物性质、特点进行推断的阅读理解题。",
+      "scope": "推断依据包括人物事迹、具体信息、说话语气、行为等，或事物细节描述；不等同于观点态度题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列人物形象题与事物特点题两个考查角度，可分述为人物推断和事物特点推断。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:1117744db93c05ad",
+      "canonical_name": "正误判断题",
+      "node_type": "concept",
+      "definition": "正误判断题是考查快速阅读、分析、理解和判断文中信息正误能力的阅读题型。",
+      "scope": "解题从选项入手，跨段落搜集答案并关注语义转换；正确选项常有替换关键词、语言简化、变化词性或语态、正话反说等特点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:1514c2a6393e2485",
+      "canonical_name": "通知",
+      "node_type": "concept",
+      "definition": "通知是用于布置工作、传达信息或宣布即将发生事情的应用文，分口头通知和书面通知。",
+      "scope": "语言要求简洁明了、条理清晰、客观准确，多用一般将来时、祈使句、简单句和被动语态；需交代活动名称、目的、时间、地点、项目、意义及参与要求。",
+      "aliases": [
+        "通知类应用文"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:1b561de1cda7f4b9",
+      "canonical_name": "文章主旨类",
+      "node_type": "concept",
+      "definition": "文章主旨类是主旨大意题的考查方式之一，要求归纳文章中心思想或故事传递的信息。",
+      "scope": "文章主旨通过段落表达，段落大意由主题句体现，识别各段落主题句是归纳文章主旨的关键。",
+      "aliases": [
+        "文章主旨题",
+        "主旨大意题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:202cf2326f10d005",
+      "canonical_name": "过渡句题",
+      "node_type": "concept",
+      "definition": "过渡句题是七选五等题型中要求选择段内或段间过渡句的题目，答案需联系上下文并起承上启下作用。",
+      "scope": "段内过渡同时联系上下句，段间过渡设于段首或段末；解题要瞻前顾后，关注衔接词或线索信号词。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:20362c17b02eea4c",
+      "canonical_name": "叙事类记叙文",
+      "node_type": "concept",
+      "definition": "叙事类记叙文是以时间线索叙述事件经过、结果和感受的记叙文。",
+      "scope": "首段简要概括事件或交代背景，主体段按时间线索详述经过和结果，尾段描写感受或评价并可升华主题。",
+      "aliases": [
+        "叙事记叙文"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:243545b894edb031",
+      "canonical_name": "标题线索法",
+      "node_type": "concept",
+      "definition": "标题线索法是文章或段落为总分结构时，利用小标题概括段落主旨来解题的方法。",
+      "scope": "可根据小标题内容选段落设空答案，也可根据其他小标题句式推测设空小标题句式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:2656b1f0b76c6fb3",
+      "canonical_name": "主题句法/标题法",
+      "node_type": "method",
+      "definition": "主题句法/标题法是根据段落主题句或小标题归纳文章标题或主旨大意的方法。",
+      "scope": "段落主题句常在段首或段尾，过渡句后主题句可能在第二句或倒数第二句；需关注 but、yet、first、then、finally 等逻辑信号词及 for example 前后位置。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列主题句法与标题法两种归纳主旨的方法，可分述为两个方法。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:283c82e8bd9e73b4",
+      "canonical_name": "问答式线索法",
+      "node_type": "concept",
+      "definition": "问答式线索法是根据问题寻找答案或根据答案寻找问题的七选五解题方法。",
+      "scope": "适用于设空处与上下文形成问答关系的语篇，通过问题与答案的对应关系缩小选项范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:2a0d70585b26c555",
+      "canonical_name": "说明文",
+      "node_type": "concept",
+      "definition": "说明文是以说明为主要表达方式，引出说明对象、分角度介绍具体信息并总结的短文。",
+      "scope": "首段引出说明对象，主体段按次序、分角度介绍具体信息，尾段总结；不等同于记叙文或议论文。",
+      "aliases": [
+        "说明性文章"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:2ef31ecb50cf5240",
+      "canonical_name": "词句理解题",
+      "node_type": "concept",
+      "definition": "词句理解题是要求理解文中句子含义或根据上下文猜测词义的阅读理解题。",
+      "scope": "理解句子含义时，根据画线部分前后的提示信息查找对应解释；与单纯词义猜测题有交叉但侧重词句语境理解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:2f28432c56002f60",
+      "canonical_name": "代词指代题",
+      "node_type": "concept",
+      "definition": "代词指代题是考查在特定上下文语境中理解、推测某个代词所指代具体内容的题型。",
+      "scope": "解题可在画线代词的上下文尤其是上文中寻找指代内容，需保证指代对象在数、性、逻辑上一致。",
+      "aliases": [
+        "指代题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:35fea2cbc852f7d1",
+      "canonical_name": "推断表达题",
+      "node_type": "concept",
+      "definition": "推断表达题是要求根据文章内容推断作者感受、态度等并用相应表达作答的阅读表达题。",
+      "scope": "答案常用形容词或描述性句子表达，需依据文章相关句子推断而非脱离文本主观发挥。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:37f5425963d82ddf",
+      "canonical_name": "道歉信",
+      "node_type": "concept",
+      "definition": "道歉信是因过失、不能赴约等向对方赔礼道歉并提出补救办法的书信。",
+      "scope": "首段表明写信目的并表达歉意，主体段说明情况、解释原因、提出补救办法，尾段再次道歉并期待谅解；语气要诚恳。",
+      "aliases": [
+        "道歉书信"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:3a72a0c0b7f210a1",
+      "canonical_name": "正误辨析题",
+      "node_type": "concept",
+      "definition": "正误辨析题是要求判断所给陈述中的错误部分、划线并解释原因的题型。",
+      "scope": "适用于阅读表达或改错类任务，需依据文章事实说明错误原因；与判断选项正误的正误判断题不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:3c34fec7bf08d256",
+      "canonical_name": "词义猜测题",
+      "node_type": "concept",
+      "definition": "词义猜测题是考查在特定语境中理解、推测某个单词、短语或句子正确含义的阅读理解题。",
+      "scope": "解题需瞻前顾后、上下联系，利用上下文线索和情景，根据语义一致和逻辑顺畅原则推测。",
+      "aliases": [
+        "猜测词义题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:3d34131864bb1a8c",
+      "canonical_name": "综合信息题",
+      "node_type": "concept",
+      "definition": "综合信息题是需要联系和综合上下文两个或多个信息进行归纳、总结的阅读理解题，有时需跨段落搜集信息。",
+      "scope": "答案通常不能由单一细节直接得出，而要综合多处具体描述后推断；与单一细节题相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:3ebf4228f0deb4e6",
+      "canonical_name": "七选五解题流程",
+      "node_type": "concept",
+      "definition": "七选五解题流程是先通读全文把握结构与大意，再细读设空处前后标记关键词或逻辑关系词，明确选项含义后找复现、看衔接、比选项，最后代入复核的解题步骤。",
+      "scope": "适用于高考英语七选五阅读填空题，强调从语篇结构、词汇复现和逻辑衔接多角度验证答案。",
+      "aliases": [
+        "七选五解题步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:405d9b96debba775",
+      "canonical_name": "邀请信",
+      "node_type": "concept",
+      "definition": "邀请信是邀请外教、朋友等参加活动或访问的信件。",
+      "scope": "首段说明写信意图并发出邀请，主体段介绍目的、时间、地点、内容、意义、参与人员等，尾段希望对方接受邀请并期盼回复。",
+      "aliases": [
+        "邀请函"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:453143568f5787ae",
+      "canonical_name": "观点态度题",
+      "node_type": "concept",
+      "definition": "观点态度题是要求识别、分析作者或文中人物对人或事件所持观点、看法和态度的阅读理解题。",
+      "scope": "需留意表达情感、态度或评价的语句，区分观点和事实；做态度题切勿用自己的观点、态度代替作者或文中人物的观点、态度。",
+      "aliases": [
+        "态度观点题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4d5d310c09d9626d",
+      "canonical_name": "结构衔接法",
+      "node_type": "concept",
+      "definition": "结构衔接法是利用结构对下文的启发、推进或引出作用，通过标题、句式、问答等结构暗示缩小答案范围的七选五解题方法。",
+      "scope": "适用于利用语篇结构关系判断设空句与上下文衔接的题目，常与词汇复现、逻辑衔接等方法配合使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

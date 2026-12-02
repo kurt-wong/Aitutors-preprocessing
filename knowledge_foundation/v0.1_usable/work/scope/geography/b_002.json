@@ -1,0 +1,437 @@
+{
+  "subject": "地理",
+  "batch": 2,
+  "request_ids": [
+    "kfch:地理:c24fd40483869f24",
+    "kfch:地理:c9d81cc4445fb983",
+    "kfch:地理:d100a5a5fabd2781",
+    "kfch:地理:d34f72561365aca4",
+    "kfch:地理:dba3bad251b3b4c4",
+    "kfch:地理:debf6ee8c40a6941",
+    "kfch:地理:e4edef2dc01d73db",
+    "kfch:地理:edc3a13afccfebd9",
+    "kfch:地理:f09666ab4b5299a5",
+    "kfch:地理:fffc25d551255b9d",
+    "kfch:地理:06ec3877aca1ab87",
+    "kfch:地理:0ec323e83e20f92b",
+    "kfch:地理:127381da34c93f84",
+    "kfch:地理:1f340b0711a869cb",
+    "kfch:地理:2261db2afad2d2e7",
+    "kfch:地理:24057f8e8953f31d",
+    "kfch:地理:2537764eb7f7143a",
+    "kfch:地理:28f1d82f868b41d6",
+    "kfch:地理:2f7f2897a35be31a",
+    "kfch:地理:3d8e2437c3376bd0",
+    "kfch:地理:477d0f4f45afe54b",
+    "kfch:地理:49dde7d12a562949",
+    "kfch:地理:49fadc8032e23fcf",
+    "kfch:地理:534f6d151b724f20",
+    "kfch:地理:59791a6ff5db19cf",
+    "kfch:地理:5f114aabb47039c2",
+    "kfch:地理:9c785b26eeda7acf",
+    "kfch:地理:c24c43c542a69593",
+    "kfch:地理:ded3e1af3eec99fa",
+    "kfch:地理:e7fa326a84b596a8"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:c24fd40483869f24",
+      "canonical_name": "水圈",
+      "node_type": "concept",
+      "definition": "水圈是地表和近地表各种形态水体的总称，由海洋水、陆地水等组成。水圈中的水体通过固、液、气三态变化相互转化，在地球表面物质迁移和能量转换中起重要作用。",
+      "scope": "研究对象为地球表层水体，与大气圈、生物圈、岩石圈相互作用；它强调各种水体的总称，不指单个水体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c9d81cc4445fb983",
+      "canonical_name": "月相",
+      "node_type": "process",
+      "definition": "月相是地球上看到的月球被太阳照亮部分的形状及可见部分随农历日期变化的周期性表现。月相具有新月、上弦月、满月、下弦月等形态和方位规律。",
+      "scope": "观测对象为月球可见面的形状和方位，变化周期约一个月；与月食等天文现象相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d100a5a5fabd2781",
+      "canonical_name": "古生代",
+      "node_type": "concept",
+      "definition": "古生代是距今约5.41亿年至2.52亿年的地质年代，海洋无脊椎动物、鱼类、两栖类、爬行类和蕨类植物等先后发展。古生代末期出现地质历史上最大的物种灭绝事件。",
+      "scope": "属于显生宙早期地质年代，与中生代、新生代相区分；是研究生物演化和重要成煤期等内容的时间范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d34f72561365aca4",
+      "canonical_name": "地球的普通性",
+      "node_type": "concept",
+      "definition": "地球的普通性指从距日远近、自身体积和公转方式等看，地球是太阳系中一颗普通行星。",
+      "scope": "用于说明地球在太阳系中并不特殊；与地球的特殊性即存在生命相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:dba3bad251b3b4c4",
+      "canonical_name": "地球内部圈层",
+      "node_type": "concept",
+      "definition": "地球内部圈层是以莫霍界面和古登堡界面为界划分出的地壳、地幔和地核三个圈层。",
+      "scope": "研究对象为地球内部结构；与大气圈、水圈、生物圈等地球外部圈层相区分。",
+      "aliases": [
+        "地球内部结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:debf6ee8c40a6941",
+      "canonical_name": "岩石圈",
+      "node_type": "concept",
+      "definition": "岩石圈是包括地壳和上地幔顶部即软流层以上的坚硬岩石圈层。",
+      "scope": "范围大于地壳，不包括软流层；与地壳、地幔等圈层存在边界差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e4edef2dc01d73db",
+      "canonical_name": "地壳",
+      "node_type": "concept",
+      "definition": "地壳是位于莫霍界面以上、由岩石组成的坚硬外壳，厚度不均，大陆地壳较厚、海洋地壳较薄。",
+      "scope": "属于地球内部圈层的最外层；与岩石圈不同，岩石圈还包括上地幔顶部。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:edc3a13afccfebd9",
+      "canonical_name": "日珥",
+      "node_type": "concept",
+      "definition": "日珥是太阳色球层喷射出的呈弧状的气体，属于剧烈的太阳活动现象。",
+      "scope": "发生在色球层，常与太阳活动有关；与耀斑、太阳黑子等其他太阳活动相区分。",
+      "aliases": [
+        "太阳日珥"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:f09666ab4b5299a5",
+      "canonical_name": "八大行星",
+      "node_type": "concept",
+      "definition": "八大行星是太阳系中围绕太阳公转的八颗行星，具有共面性、近圆性和同向公转等运动特征。",
+      "scope": "包括水星、金星、地球、火星、木星、土星、天王星、海王星；不包括矮行星、小行星和彗星。",
+      "aliases": [
+        "太阳系八大行星"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:fffc25d551255b9d",
+      "canonical_name": "地球外部圈层",
+      "node_type": "concept",
+      "definition": "地球外部圈层是包围地球表层的大气圈、水圈、生物圈等圈层的总称。",
+      "scope": "与岩石圈共同构成人类赖以生存和发展的自然环境；研究对象为地球外部而非内部圈层。",
+      "aliases": [
+        "外部圈层"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:06ec3877aca1ab87",
+      "canonical_name": "海陆风",
+      "node_type": "concept",
+      "definition": "海陆风是滨海地区因海陆比热容差异形成的昼夜方向相反的地方性风，白天吹海风、夜晚吹陆风。",
+      "scope": "发生在海陆交界附近，由海陆热力性质差异驱动；与季风的大尺度海陆热力差异相区分。",
+      "aliases": [
+        "海陆风环流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:0ec323e83e20f92b",
+      "canonical_name": "山谷风",
+      "node_type": "concept",
+      "definition": "山谷风是山区因山坡与谷底受热差异形成的昼夜方向相反的地方性风，白天吹谷风、夜晚吹山风。",
+      "scope": "发生在山谷地区，由山坡和谷底热力差异驱动；与海陆风、城市热岛环流相区分。",
+      "aliases": [
+        "山谷风环流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:127381da34c93f84",
+      "canonical_name": "逆温现象",
+      "node_type": "concept",
+      "definition": "逆温现象是对流层中气温随海拔升高而上升的反常现象。常见类型有辐射逆温、平流逆温、锋面逆温、地形逆温和下沉逆温。",
+      "scope": "逆温会抑制对流，影响天气和污染物扩散；与对流层气温随高度递减的一般情况相区分。",
+      "aliases": [
+        "逆温"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:1f340b0711a869cb",
+      "canonical_name": "对流层",
+      "node_type": "concept",
+      "definition": "对流层是大气圈最接近地面的一层，气温随高度升高而递减，对流运动强烈，天气现象复杂多变。",
+      "scope": "厚度随纬度变化，高纬约8至9千米、中纬10至12千米、低纬17至18千米；与平流层、高层大气相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2261db2afad2d2e7",
+      "canonical_name": "等压面图判读",
+      "node_type": "method",
+      "definition": "等压面图判读是依据等压面弯曲方向和气压分布规律，判断同一水平面气压高低、近地面气温、下垫面性质及天气状况的方法。",
+      "scope": "适用于同一水平面气压比较和垂直方向气压递减规律；近地面气压状况与对应高空相反。",
+      "aliases": [
+        "等压面判读"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:24057f8e8953f31d",
+      "canonical_name": "水汽",
+      "node_type": "concept",
+      "definition": "水汽是大气中含有的气态水，是成云致雨的必要条件之一，并通过相变影响地面和大气温度。",
+      "scope": "属于大气成分中的可变成分；与干洁空气相区分，含量随时间和地点变化。",
+      "aliases": [
+        "大气水汽"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2537764eb7f7143a",
+      "canonical_name": "人类活动对大气的影响",
+      "node_type": "concept",
+      "definition": "人类活动对大气的影响指人类通过排放物质等改变大气成分和含量，并引发臭氧空洞、酸雨、大气污染等现象。",
+      "scope": "关注人为因素对大气成分和大气环境的影响；与自然因素引起的大气变化相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:28f1d82f868b41d6",
+      "canonical_name": "摩擦力",
+      "node_type": "concept",
+      "definition": "摩擦力是地面与空气之间以及运动状况不同的空气层之间相互作用产生的阻力，方向与风向相反，可减小风速。",
+      "scope": "在近地面风受力分析中考虑，高空风通常忽略；与水平气压梯度力、地转偏向力共同影响近地面风。",
+      "aliases": [
+        "地面摩擦力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:2f7f2897a35be31a",
+      "canonical_name": "水平气压梯度力",
+      "node_type": "concept",
+      "definition": "水平气压梯度力是同一水平面上因气压差产生的、垂直于等压线并由高压指向低压的力。",
+      "scope": "是形成风的直接原因和原动力；与地转偏向力、摩擦力共同决定风向和风速。",
+      "aliases": [
+        "气压梯度力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:3d8e2437c3376bd0",
+      "canonical_name": "大气逆辐射",
+      "node_type": "process",
+      "definition": "大气逆辐射是大气辐射中向下射向地面的部分，方向与地面辐射相反，对地面起保温作用。",
+      "scope": "白天和夜晚均存在，白天更强，最强约在午后2时；与大气辐射、地面辐射相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:477d0f4f45afe54b",
+      "canonical_name": "干洁空气",
+      "node_type": "concept",
+      "definition": "干洁空气是大气中除去水汽和杂质后的混合气体，主要成分包括氮、氧、二氧化碳和臭氧等。",
+      "scope": "各成分作用不同，氮是生物体基本元素，氧维持生命活动，二氧化碳参与光合作用并吸收地面辐射，臭氧吸收紫外线。",
+      "aliases": [
+        "干洁大气"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:49dde7d12a562949",
+      "canonical_name": "大气热力环流",
+      "node_type": "process",
+      "definition": "大气热力环流是由地面冷热不均引起的大气运动，形成过程为冷热不均导致空气垂直运动，进而在同一水平面产生气压差并引起水平运动。",
+      "scope": "是大气运动最简单的形式，海陆风、山谷风、城市热岛环流等为其具体表现；与三圈环流等大规模环流相区分。",
+      "aliases": [
+        "热力环流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:49fadc8032e23fcf",
+      "canonical_name": "大气对地面的保温作用",
+      "node_type": "process",
+      "definition": "大气对地面的保温作用指对流层水汽、二氧化碳等吸收地面长波辐射后，通过大气逆辐射把热量还给地面，补偿地面辐射损失。",
+      "scope": "主要发生在对流层，使地面夜晚降温速度变慢；与大气对太阳辐射的削弱作用相区分。",
+      "aliases": [
+        "大气保温作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:534f6d151b724f20",
+      "canonical_name": "农田覆盖技术",
+      "node_type": "application",
+      "definition": "农田覆盖技术是利用地膜、覆草、覆砂和塑料大棚等覆盖材料，调节农田水热条件、抑制杂草和病虫害的农业生产技术。",
+      "scope": "应用于农业保温、保湿、调节地温、改善光照和防灾等；不同覆盖材料和颜色作用不同。",
+      "aliases": [
+        "农业覆盖技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:59791a6ff5db19cf",
+      "canonical_name": "大气受热过程",
+      "node_type": "process",
+      "definition": "大气受热过程是太阳辐射到达地面、地面增温并产生地面长波辐射、近地面大气吸收后增温，再通过大气逆辐射对地面保温的过程。",
+      "scope": "太阳辐射是地球大气最重要的能量来源，地面长波辐射是近地面大气主要直接热源；包括削弱、地面增温、大气增温和保温等环节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:5f114aabb47039c2",
+      "canonical_name": "地转偏向力",
+      "node_type": "concept",
+      "definition": "地转偏向力是促使水平运动物体方向发生偏转的力，北半球向右偏、南半球向左偏，赤道无此力。",
+      "scope": "只改变运动方向，不改变速度；与水平气压梯度力、摩擦力共同影响风。",
+      "aliases": [
+        "科里奥利力",
+        "科氏力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:9c785b26eeda7acf",
+      "canonical_name": "平流层",
+      "node_type": "concept",
+      "definition": "平流层是从对流层顶部到约50至55千米的大气层，气温随高度升高而升高，以平流运动为主。",
+      "scope": "含有臭氧层，利于飞机飞行；与对流层、高层大气相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c24c43c542a69593",
+      "canonical_name": "大气的水平运动",
+      "node_type": "process",
+      "definition": "大气的水平运动是同一水平面上因气压差促使空气由高压区流向低压区的运动，即风。",
+      "scope": "受水平气压梯度力、地转偏向力和摩擦力作用；高空风与等压线平行，近地面风与等压线斜交。",
+      "aliases": [
+        "风"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ded3e1af3eec99fa",
+      "canonical_name": "高层大气",
+      "node_type": "concept",
+      "definition": "高层大气是平流层顶以上、空气密度很小的大气层，在80至500千米高空存在若干电离层。",
+      "scope": "电离层能反射无线电波，利于无线电通信；与对流层、平流层相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e7fa326a84b596a8",
+      "canonical_name": "城市热岛环流",
+      "node_type": "concept",
+      "definition": "城市热岛环流是由城市温度高于周围郊区引起的地方性热力环流。",
+      "scope": "城市硬化地面吸热多、人口产业密集释放废热多；可形成城市五岛效应，与海陆风、山谷风相区分。",
+      "aliases": [
+        "热岛环流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

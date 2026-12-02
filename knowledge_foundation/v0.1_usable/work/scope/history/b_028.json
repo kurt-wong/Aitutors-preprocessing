@@ -1,0 +1,455 @@
+{
+  "subject": "历史",
+  "batch": 28,
+  "request_ids": [
+    "kfch:历史:3c15da11507f4b69",
+    "kfch:历史:3c87decfd90f6ed8",
+    "kfch:历史:3cebe4909f01b183",
+    "kfch:历史:3fbded42a64a4981",
+    "kfch:历史:4e71621f562c2bb9",
+    "kfch:历史:5225fd9d82fb6f17",
+    "kfch:历史:5465ddadba678ad2",
+    "kfch:历史:54b1f6d67b7f42e6",
+    "kfch:历史:568b04acb5a616de",
+    "kfch:历史:5ef7315a877411c2",
+    "kfch:历史:647eeebd9022006f",
+    "kfch:历史:6538035341fa53bc",
+    "kfch:历史:677472f745683fc7",
+    "kfch:历史:682f7835e0808d93",
+    "kfch:历史:778cb6eebfc0f29c",
+    "kfch:历史:7c9e9b1bb1ea253a",
+    "kfch:历史:7d6dbe920673c42a",
+    "kfch:历史:80f42bc79864465e",
+    "kfch:历史:826f48009ed6f4a4",
+    "kfch:历史:8598186b3a77d1aa",
+    "kfch:历史:8dab2775e8bfeca8",
+    "kfch:历史:8e69f935d5f2e99e",
+    "kfch:历史:930a685e375a3af3",
+    "kfch:历史:9e470e61058b20d8",
+    "kfch:历史:9e84a7fdc0669884",
+    "kfch:历史:a3572d786ac5c6c0",
+    "kfch:历史:a3f5f107f10a4e37",
+    "kfch:历史:a9fe98ab05fb63f9",
+    "kfch:历史:aa4e6ff24cdec517",
+    "kfch:历史:adac9a62570a736d"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:3c15da11507f4b69",
+      "canonical_name": "中国",
+      "node_type": "concept",
+      "definition": "当代国际关系语境中的中国，主张坚持和平发展、对外开放和互利互赢，倡导真正的多边主义，反对单边主义、霸权主义和强权政治，推动构建新型国际关系并发挥负责任大国作用。",
+      "scope": "适用于当代中国外交政策与国际关系立场，不涵盖中国古代史或中国全部国家制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3c87decfd90f6ed8",
+      "canonical_name": "欧洲联盟",
+      "node_type": "concept",
+      "definition": "1993年在欧洲共同体基础上成立的区域性国际组织，持续向经济和政治一体化迈进，到2013年成为世界上最大的区域性国际组织。",
+      "scope": "研究对象为欧洲一体化组织及其成员国合作；与欧洲共同体是继承发展关系而非同一名称。",
+      "aliases": [
+        "欧盟",
+        "EU"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:3cebe4909f01b183",
+      "canonical_name": "金砖国家",
+      "node_type": "concept",
+      "definition": "由巴西、俄罗斯、印度、中国、南非等新兴市场国家组成的合作机制；2006年四国外长会晤开启合作，2010年南非加入后影响力增强。",
+      "scope": "指新兴市场国家和发展中国家的合作平台，不等同于七国集团等发达经济体机制。",
+      "aliases": [
+        "金砖国家合作机制",
+        "BRICS"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:3fbded42a64a4981",
+      "canonical_name": "尚书台",
+      "node_type": "concept",
+      "definition": "东汉刘秀确立的新的行政中枢，源于西汉晚期中朝尚书权力增大，其确立使三公权力受到削弱。",
+      "scope": "指东汉中枢机构及尚书权力制度化，不等同于汉武帝所设中朝制度整体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:4e71621f562c2bb9",
+      "canonical_name": "商朝内外服制",
+      "node_type": "concept",
+      "definition": "商朝的国家管理制度，商王直接控制内服王畿地区，王畿四周为外服，并设有分掌内外服事务的官吏。",
+      "scope": "适用于商朝国家结构与统治方式，与西周贵族等级分封制不同。",
+      "aliases": [
+        "内外服制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:5225fd9d82fb6f17",
+      "canonical_name": "人民代表大会制度",
+      "node_type": "concept",
+      "definition": "中国根本政治制度，1954年第一届全国人大第一次会议通过的宪法以国家根本法形式规定实行，核心是保证国家一切权力属于人民并由人民通过人大行使当家作主权力。",
+      "scope": "适用于中华人民共和国国家政权组织形式；与政治协商制度、民族区域自治制度等并列为制度，但不等同。",
+      "aliases": [
+        "人大制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:5465ddadba678ad2",
+      "canonical_name": "和平、发展、合作、共赢的历史潮流",
+      "node_type": "concept",
+      "definition": "21世纪世界多极化继续发展、经济全球化不可逆转、全球和区域合作方兴未艾、各国相互依存日益紧密背景下形成的不可阻挡历史潮流。",
+      "scope": "用于概括当代国际关系总体趋势，不是具体国际组织或事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:54b1f6d67b7f42e6",
+      "canonical_name": "西周贵族等级分封制",
+      "node_type": "concept",
+      "definition": "西周以周天子为最高统治者，分封同姓贵族、异姓功臣或旧贵族建立诸侯国，诸侯再分封卿大夫、卿大夫分封士，形成贵族等级分封序列的制度。",
+      "scope": "研究对象为西周分封制及诸侯义务关系，与商朝内外服制、秦朝郡县制相区别。",
+      "aliases": [
+        "西周分封制",
+        "贵族等级分封制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:568b04acb5a616de",
+      "canonical_name": "三公九卿制",
+      "node_type": "concept",
+      "definition": "秦朝中央官制，三公为丞相、太尉、御史大夫，分掌行政、军事和监察等，三公之下设九卿分掌国家政务和皇室事务，重大事务经公卿廷议后由皇帝裁断。",
+      "scope": "适用于秦朝中央政府结构；与中朝、三省六部、二府三司等后世中枢制度不同。",
+      "aliases": [
+        "三公九卿"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:5ef7315a877411c2",
+      "canonical_name": "先秦时期政治制度",
+      "node_type": "concept",
+      "definition": "夏、商、西周及春秋战国时期政治制度的总体，包括夏朝世袭制、商朝内外服制、西周贵族等级分封制与宗法制以及原始民主遗存等。",
+      "scope": "作为先秦政治制度的集合概念，涵盖多个具体制度，不与其中任一具体制度等同。",
+      "aliases": [
+        "先秦政治制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "实际包含夏商西周及春秋战国的多种具体政治制度。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:647eeebd9022006f",
+      "canonical_name": "郡县制",
+      "node_type": "concept",
+      "definition": "秦朝地方行政制度，地方行政机构分郡、县两级，郡为地方最高行政机构，郡县主要官吏由中央直接任命。",
+      "scope": "适用于秦朝及后世中央集权地方治理，与分封制相对，标志贵族政治向官僚政治转变。",
+      "aliases": [
+        "郡县制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:6538035341fa53bc",
+      "canonical_name": "山川形便与犬牙交错",
+      "node_type": "concept",
+      "definition": "中国古代划分地方行政区的两种原则：山川形便大体依山川地形或历史传统确定边界，犬牙交错以中央军事控制为目的将自然环境差异大的地区拼成省级行政区。",
+      "scope": "用于分析地方行政区划与中央集权关系；两者是原则而非具体朝代行政机构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称实际包含山川形便和犬牙交错两种相对的地方行政区划原则。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:677472f745683fc7",
+      "canonical_name": "美国单极世界构想",
+      "node_type": "concept",
+      "definition": "冷战后美国作为唯一超级大国希望建立由美国主导的单极世界的战略构想，并通过反恐战争等行动表现其单极倾向。",
+      "scope": "适用于分析冷战后美国全球战略与国际格局；不等同于世界多极化趋势。",
+      "aliases": [
+        "美国单极世界战略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:682f7835e0808d93",
+      "canonical_name": "跨国公司",
+      "node_type": "concept",
+      "definition": "20世纪90年代迅猛发展的国际生产经营主体，把世界各国纳入新的国际生产分工体系，推动生产全球化并体现国际分工日趋成熟。",
+      "scope": "研究对象为经济全球化中的企业组织形式和生产分工，不等同于国家间区域合作组织。",
+      "aliases": [
+        "跨国企业"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:778cb6eebfc0f29c",
+      "canonical_name": "明朝内阁",
+      "node_type": "concept",
+      "definition": "明太祖废除中书省和宰相后设立的内阁，内阁大学士备皇帝顾问，内阁逐渐成为事实上的行政中枢。",
+      "scope": "适用于明朝中枢辅政机构；内阁不是法定的宰相机构，与宰相制度有边界。",
+      "aliases": [
+        "明代内阁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:7c9e9b1bb1ea253a",
+      "canonical_name": "中国古代地方行政制度演变特点",
+      "node_type": "concept",
+      "definition": "中国古代地方行政制度演变中呈现出的规律，包括地方行政层级变化主因是中央集权，改革基本方法是分权，变迁主线是沿袭变革，变化特征为下稳上动。",
+      "scope": "用于概括地方行政制度演变规律，不是某一具体朝代或具体行政机构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7d6dbe920673c42a",
+      "canonical_name": "宋朝二府三司制",
+      "node_type": "concept",
+      "definition": "宋朝中枢财政军政体制，最高行政长官是同中书门下平章事即宰相，同时设枢密院和三司分割宰相的军政和财政权力。",
+      "scope": "适用于北宋中枢权力结构；与三省六部制、明朝内阁等不同。",
+      "aliases": [
+        "二府三司制",
+        "二府三司"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:80f42bc79864465e",
+      "canonical_name": "人类发展面临的问题",
+      "node_type": "concept",
+      "definition": "当代世界发展中的问题，包括世界经济增长动力不足、发达经济体需求萎缩、经济复苏乏力影响新兴市场国家和发展中国家，南北差距和贫富分化日益严重；和平与安全方面存在地区热点、霸权主义和强权政治、非传统安全威胁、海洋权益和极地资源争夺等。",
+      "scope": "用于概括当代全球发展与安全挑战；不等同于某一具体国际事件或某一国家内部问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称下实际包含发展问题和和平与安全问题两类独立问题。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:826f48009ed6f4a4",
+      "canonical_name": "罗马帝国元首制",
+      "node_type": "concept",
+      "definition": "公元前1世纪末屋大维建立的罗马帝国政治制度，元首集军事、行政、立法、司法等大权，形成君主独裁统治。",
+      "scope": "适用于罗马帝国早期政体；与罗马共和国贵族寡头政治相区别。",
+      "aliases": [
+        "罗马元首制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:8598186b3a77d1aa",
+      "canonical_name": "古希腊城邦国家",
+      "node_type": "concept",
+      "definition": "古希腊以城市为中心形成的政治、经济共同体，公元前8至前6世纪发展起来，公民直接参与国家管理，各城邦制度差异明显。",
+      "scope": "研究对象为古希腊城邦政治共同体；不等同于现代民族国家或罗马帝国。",
+      "aliases": [
+        "希腊城邦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:8dab2775e8bfeca8",
+      "canonical_name": "古罗马政治制度",
+      "node_type": "concept",
+      "definition": "古罗马从共和国到帝国时期政治制度的总体，包括共和国时期的贵族寡头政治和帝国时期的君主独裁统治。",
+      "scope": "作为古罗马政治制度集合概念，涵盖共和国与帝国两个阶段，不与其中任一阶段政体等同。",
+      "aliases": [
+        "罗马政治制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "实际包含古罗马共和国贵族寡头政治和罗马帝国元首制两个阶段。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8e69f935d5f2e99e",
+      "canonical_name": "清朝军机处",
+      "node_type": "concept",
+      "definition": "雍正帝设立的清朝中枢机构，军机大臣直接秉承皇帝旨意处理军国大事，逐渐成为掌管处理全国军政事务的中枢。",
+      "scope": "适用于清朝君主专制强化的中枢机构；军机处不是法定宰相机构。",
+      "aliases": [
+        "军机处"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:930a685e375a3af3",
+      "canonical_name": "中国特色社会主义制度和国家治理体系",
+      "node_type": "concept",
+      "definition": "当代中国在全面深化改革中完善的制度体系与治理体系，2013年中共十八届三中全会将完善和发展中国特色社会主义制度、推进国家治理体系和治理能力现代化作为全面深化改革总目标，2019年中共十九届四中全会强调中国共产党领导是中国特色社会主义最本质的特征和最大优势。",
+      "scope": "适用于当代中国国家制度和国家治理现代化；不等同于单一具体制度如人民代表大会制度。",
+      "aliases": [
+        "中国特色社会主义制度与国家治理体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9e470e61058b20d8",
+      "canonical_name": "古罗马共和国贵族寡头政治",
+      "node_type": "concept",
+      "definition": "公元前509年至前27年罗马共和国政体，执政官、元老院、公民大会等机构运行，官职无薪金，具有浓厚贵族寡头特征。",
+      "scope": "适用于罗马共和国时期政治制度；与罗马帝国元首制相区别。",
+      "aliases": [
+        "罗马共和国寡头政治"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:9e84a7fdc0669884",
+      "canonical_name": "先秦时期政治制度特点",
+      "node_type": "concept",
+      "definition": "先秦政治制度的主要特征，包括以血缘关系为纽带形成家国一体、等级森严、地方权力较大、神权色彩浓厚和稳定延续。",
+      "scope": "用于概括先秦政治制度特征，不等同于先秦具体制度本身。",
+      "aliases": [
+        "先秦政治制度特点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:a3572d786ac5c6c0",
+      "canonical_name": "中古西欧封建制度",
+      "node_type": "concept",
+      "definition": "中世纪西欧以封君、封臣为基本特征的社会政治制度，世俗王权和基督教会权力长期并立，中世纪后期王权加强、城市兴起。",
+      "scope": "适用于中古西欧封建政治与社会结构；与古代中国分封制、中央集权郡县制不同。",
+      "aliases": [
+        "西欧封建制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:a3f5f107f10a4e37",
+      "canonical_name": "中朝制度",
+      "node_type": "concept",
+      "definition": "汉武帝为加强集权设立的中朝制度，使外朝丞相权力大大削弱。",
+      "scope": "适用于汉武帝时期及西汉中枢权力调整；与东汉尚书台、明朝内阁等不同。",
+      "aliases": [
+        "内朝制度",
+        "内朝",
+        "中朝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:a9fe98ab05fb63f9",
+      "canonical_name": "抗日民主政权建设",
+      "node_type": "concept",
+      "definition": "抗日战争时期中国共产党在抗日根据地推行抗日民主制度、设边区政府和各级参议会并实行三三制的政权建设实践，旨在巩固和扩大抗日民族统一战线。",
+      "scope": "适用于抗战时期中共根据地政权建设；不等同于新中国人民代表大会制度。",
+      "aliases": [
+        "抗日根据地民主政权建设"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:aa4e6ff24cdec517",
+      "canonical_name": "《大宪章》",
+      "node_type": "concept",
+      "definition": "13世纪初英国贵族、骑士和市民强迫国王签署的文件，肯定国王合法地位与人身神圣不可侵犯，同时保障封建主特权并适当照顾骑士和市民利益。",
+      "scope": "适用于英国宪政传统和封建政治研究；它反映国王受封建契约约束，但不等同于近代成文宪法。",
+      "aliases": [
+        "自由大宪章",
+        "Magna Carta"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:adac9a62570a736d",
+      "canonical_name": "法国共和制",
+      "node_type": "concept",
+      "definition": "法国自1792年首次建立共和国后经反复动荡形成的共和政体，1870年建立第三共和国，1875年通过新宪法逐步确立共和制。",
+      "scope": "适用于法国近代政体演变；与英国君主立宪制、美国总统共和制等不同。",
+      "aliases": [
+        "法兰西共和制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

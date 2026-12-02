@@ -1,0 +1,425 @@
+{
+  "subject": "语文",
+  "batch": 15,
+  "request_ids": [
+    "kfch:语文:ea21a8905976419b",
+    "kfch:语文:ea33e5d5b3c4eb1e",
+    "kfch:语文:eb30ddc2e40cd70d",
+    "kfch:语文:f1eba453f9558255",
+    "kfch:语文:f31ea4ded788134b",
+    "kfch:语文:f52eb9e75795a719",
+    "kfch:语文:037872265f74de4f",
+    "kfch:语文:32fedb5c31fc99bb",
+    "kfch:语文:3fbbf98144600890",
+    "kfch:语文:470ed89b4921f684",
+    "kfch:语文:5a40bb26c2460cf9",
+    "kfch:语文:613e7a7addb58457",
+    "kfch:语文:7a4f25099767cf1d",
+    "kfch:语文:9f85000058f3a804",
+    "kfch:语文:afd4cef35ddea5f8",
+    "kfch:语文:bceac782f96c5f05",
+    "kfch:语文:c3a17fc9d9c06ba6",
+    "kfch:语文:da29f72ac07b9960",
+    "kfch:语文:db0585769fc88bc6",
+    "kfch:语文:f7d0f178579304d5",
+    "kfch2:语文:0cff15809fe15dfc",
+    "kfch2:语文:0d51025029fbbee0",
+    "kfch2:语文:107c21e6b5b64f64",
+    "kfch2:语文:1128eaf7d26b610b",
+    "kfch2:语文:11416513b264abc0",
+    "kfch2:语文:1222adf78a9cfeff",
+    "kfch2:语文:14af561dcca7c89a",
+    "kfch2:语文:253025e79e2f4626",
+    "kfch2:语文:2713eea018899070",
+    "kfch2:语文:286f1522172152e7"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:ea21a8905976419b",
+      "canonical_name": "诗文连缀",
+      "node_type": "method",
+      "definition": "一种作文构思方法，将若干诗文句分散置于文章几个主要段落的段首，以形成意脉并串联全文。",
+      "scope": "适用于作文的段落组织与引用安排，必要条件是多处诗文与文章主旨、层次相互呼应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:ea33e5d5b3c4eb1e",
+      "canonical_name": "良知与悲悯",
+      "node_type": "concept",
+      "definition": "作文素材主题，围绕良知与悲悯，集合鲁迅悲剧观、培根同情说、孟子不忍人之心及《窦娥冤》《雷雨》《哈姆莱特》等悲剧和南丁格尔、国际救援队、解放军等悲悯行动。",
+      "scope": "用于作文中表现悲悯情怀与良知担当，强调对素材的主题整合，不等同于单纯罗列悲剧知识。",
+      "aliases": [
+        "主题十 良知与悲悯"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:eb30ddc2e40cd70d",
+      "canonical_name": "劳动光荣",
+      "node_type": "concept",
+      "definition": "作文素材主题，以袁隆平、张秉贵、钟扬的劳动贡献，《芣苢》采芣苢的欢快场景和《插秧歌》农忙抢插的劳动力量表现劳动创造与生活正能量。",
+      "scope": "用于作文中表现劳动价值、劳动精神与生活正能量，重点在素材与主题的关联组织。",
+      "aliases": [
+        "主题二 劳动光荣"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:f1eba453f9558255",
+      "canonical_name": "正反对比",
+      "node_type": "method",
+      "definition": "一种作文论证方法，运用正反对比相互映衬，使优劣、好坏、美丑更鲜明，从而使文章中心更明确。",
+      "scope": "适用于议论文或论述文的论证展开，需有可比的正反对象以形成映衬效果。",
+      "aliases": [
+        "对比吸睛"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:语文:f31ea4ded788134b",
+      "canonical_name": "共同家园",
+      "node_type": "concept",
+      "definition": "作文素材主题，以家乡文化的物质与非物质形态、游子乡愁以及民俗文化与乡村旅游融合形成的新业态表现家乡文化依托与家园情感。",
+      "scope": "用于作文中表现家乡文化、乡愁与家园认同，适用范围侧重文化情感类主题写作。",
+      "aliases": [
+        "主题四 共同家园"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:f52eb9e75795a719",
+      "canonical_name": "理论的价值",
+      "node_type": "concept",
+      "definition": "作文素材主题，以《共产党宣言》开篇对共产主义幽灵的宣告、理论创作与阶级斗争和科学实践的关系，以及苏格拉底式追问等素材表现理论价值与实践基础。",
+      "scope": "用于作文中讨论理论、实践及其相互关系，重点在理论价值与现实基础的主题论证。",
+      "aliases": [
+        "主题二十一 理论的价值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:037872265f74de4f",
+      "canonical_name": "团体格局",
+      "node_type": "concept",
+      "definition": "《乡土中国》概括的一种社会关系格局，以个人为本位，由若干人在权责对等并相互独立的基础上组成团体，再由团体组成社会。",
+      "scope": "主要与以己为中心的差序格局相对照，用于分析团体组织中权责对等、相互独立的关系结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:32fedb5c31fc99bb",
+      "canonical_name": "横暴权力",
+      "node_type": "concept",
+      "definition": "偏重社会冲突方面的权力，表现在社会不同团体或阶层间的主从形态里，具有压迫性和上下之别。",
+      "scope": "与同意权力、教化权力、时势权力并列，用于分析乡土社会权力结构中冲突性、压迫性的一面。",
+      "aliases": [
+        "横暴力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:语文:3fbbf98144600890",
+      "canonical_name": "同意权力",
+      "node_type": "concept",
+      "definition": "偏重社会合作方面的权力，以社会分工和社会契约为基础，由大家同意分配工作并共同授予。",
+      "scope": "适用于分析分工合作、相互监督和契约基础上的权力关系，与横暴权力的冲突压迫形成区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:470ed89b4921f684",
+      "canonical_name": "乡土社会",
+      "node_type": "concept",
+      "definition": "中国基层社会以种地为最普通谋生办法、聚村而居、相互熟悉所形成的社会结构，世代定居是常态，迁移是变态。",
+      "scope": "是《乡土中国》分析中国基层社会的基础概念，与法治社会、礼治社会等类型讨论相关，不等同于整个中国社会。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:5a40bb26c2460cf9",
+      "canonical_name": "时势权力",
+      "node_type": "concept",
+      "definition": "发生于社会变迁中的权力，当旧有社会结构不能应付新环境时，由提出办法、组织新试验并获得信任的文化英雄支配跟从群众。",
+      "scope": "与横暴权力、同意权力、教化权力并列，适用于分析社会剧变和新旧交替中的权力形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:613e7a7addb58457",
+      "canonical_name": "法治社会",
+      "node_type": "concept",
+      "definition": "与礼治社会相对照的社会类型，规范内涵为法理，维持力量为国家权力，表现为外在权力和被动受约。",
+      "scope": "用于和礼治社会、乡土社会比较，强调国家权力从外部维持规范。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:7a4f25099767cf1d",
+      "canonical_name": "教化权力",
+      "node_type": "concept",
+      "definition": "又称长老权力，发生于社会继替过程中，年长者凭经验对社会新分子进行强制管束的权力，是礼发挥功能的基础。",
+      "scope": "适用于文化稳定、变化缓慢的乡土社会，不同于横暴权力的冲突压迫和同意权力的契约合作。",
+      "aliases": [
+        "长老权力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:9f85000058f3a804",
+      "canonical_name": "差序格局",
+      "node_type": "concept",
+      "definition": "以己为中心，按亲属关系和地缘关系中的亲疏远近像水波纹一样推及开，愈推愈远、愈推愈薄，并能随自己所处时空变化形成不同私人圈子的社会关系格局。",
+      "scope": "与团体格局相对照，用于分析乡土社会以私人关系网络组织社会关系的特点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:afd4cef35ddea5f8",
+      "canonical_name": "《乡土中国》阅读方法",
+      "node_type": "method",
+      "definition": "阅读《乡土中国》的方法集合，包括精读序言目录、细抓核心概念、绘制思维导图、联系现实迁移，主张粗读与细读结合。",
+      "scope": "适用于整本书阅读的初读梳理和深读理解，关键在于把握概念、作者观念、全书结构、写法和现实意义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:bceac782f96c5f05",
+      "canonical_name": "礼治社会",
+      "node_type": "concept",
+      "definition": "以礼这种社会公认合式的行为规范来调节社会关系的社会，礼靠传统维持，从教化中养成个人敬畏，人服礼是主动的。",
+      "scope": "与法治社会相对照，适用于分析乡土社会中传统、教化与主动服礼维持秩序的方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:c3a17fc9d9c06ba6",
+      "canonical_name": "费孝通",
+      "node_type": "concept",
+      "definition": "中国社会学家、人类学家和民族学家，中国社会学和人类学的奠基人之一。",
+      "scope": "其著作《江村经济》《生育制度》《乡土中国》《乡土重建》等是理解中国乡土社会研究的重要文本，本对象指人物而非著作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:da29f72ac07b9960",
+      "canonical_name": "浮士德式",
+      "node_type": "concept",
+      "definition": "一种看待生命与冲突的模式，认为冲突是存在的基础，生命是阻碍的克服，没有阻碍生命就失去意义，并把前途看作不断改变的创造过程。",
+      "scope": "在《乡土中国》中与亚普罗式对照，用于说明变动社会对冲突、创造和不断改变的理解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:db0585769fc88bc6",
+      "canonical_name": "《乡土中国》",
+      "node_type": "concept",
+      "definition": "费孝通据20世纪40年代后期14篇分期连载文章辑录而成的社会学著作，1947年成书，研究中国乡村社会。",
+      "scope": "整本书阅读对象，内容涉及乡土社会结构、权力、礼治、差序格局等，不等同于费孝通全部著作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:f7d0f178579304d5",
+      "canonical_name": "亚普罗式",
+      "node_type": "concept",
+      "definition": "一种看待宇宙秩序的模式，认定宇宙安排有完善秩序，秩序超于人力的创造，人只能接受和维持，改变自己迎合外在秩序即克己。",
+      "scope": "与浮士德式对照，用于说明乡土社会稳定、克己和维持秩序的一面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:0cff15809fe15dfc",
+      "canonical_name": "开展主题研读",
+      "node_type": "method",
+      "definition": "围绕一个主题进行群文阅读和鉴赏，以深入探讨作品内涵的阅读活动方式。",
+      "scope": "适用于《红楼梦》整本书阅读，如以人物形象、情节、诗词、读书观等为主题组织研读。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:0d51025029fbbee0",
+      "canonical_name": "贾雨村口占联语",
+      "node_type": "text_type",
+      "definition": "《红楼梦》第一回贾雨村所吟联语“玉在椟中求善价，钗于奁内待时飞”，表达其壮志未酬与急欲飞黄腾达的心情。",
+      "scope": "该联语用于表现贾雨村的抱负与性格，并运用谐音和嵌字手法，体现按头制帽的写法。",
+      "aliases": [
+        "贾雨村联语"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:107c21e6b5b64f64",
+      "canonical_name": "黛玉焚诗",
+      "node_type": "event",
+      "definition": "《红楼梦》中黛玉得知宝玉与宝钗婚事后病重，在孤独绝望中烧掉题诗旧帕与诗稿的情节。",
+      "scope": "该事件以诗为黛玉生命、青春和爱情的象征，是宝黛爱情悲剧的高潮之一，不等同于黛玉葬花。",
+      "aliases": [
+        "黛玉焚稿"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:1128eaf7d26b610b",
+      "canonical_name": "晴雯",
+      "node_type": "concept",
+      "definition": "金陵十二钗又副册之首，宝玉房中四大丫鬟之一，风流灵巧、口齿伶俐、自尊自重，针线活尤其好，病中为宝玉补雀金裘，反抗性强，终被撵出贾府悲惨死去。",
+      "scope": "指小说人物晴雯，相关情节包括补雀金裘、被撵等，用于分析丫鬟群体和人物反抗性格，不是判词或单一情节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:语文:11416513b264abc0",
+      "canonical_name": "妙玉",
+      "node_type": "concept",
+      "definition": "金陵十二钗第六，苏州人氏，带发修行居士，原是仕宦人家姑娘，因多病入空门，入住大观园栊翠庵；美丽聪颖、心性高洁、才华馥郁、品位高雅，结局在贾母出殡后被贼人掳走。",
+      "scope": "指小说人物妙玉，适用于分析其身份、性格与结局，不等同于栊翠庵等地点或相关情节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:1222adf78a9cfeff",
+      "canonical_name": "秦可卿",
+      "node_type": "concept",
+      "definition": "金陵十二钗第十二，宁国府贾蓉之妻，秦业养女，有弟秦钟；兼具宝钗之鲜艳妩媚与黛玉之风流袅娜，行事温柔和平，且有一般女子所没有的见识，梦中托付凤姐一件未了心愿。",
+      "scope": "指小说人物秦可卿，适用于分析其身份、性格和托梦等情节，不等同于宁国府或秦业等相关对象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:14af561dcca7c89a",
+      "canonical_name": "刘姥姥",
+      "node_type": "concept",
+      "definition": "乡下老妪，女婿祖上曾与四大家族之王家同姓联宗；土里土气、善良纯朴、风趣活泼、谙于世故、大智若愚。",
+      "scope": "她前后三进荣国府，见证贾府兴衰荣辱，并在塑造人物、推动情节、揭示结局方面作用重要，是重要收场人物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:语文:253025e79e2f4626",
+      "canonical_name": "黛玉葬花",
+      "node_type": "event",
+      "definition": "《红楼梦》中黛玉因惜花而葬花并吟《葬花吟》的情节，借葬花渲染伤感气氛，抒发内心孤独伤感。",
+      "scope": "该事件用于表现黛玉多愁善感的性格，不等同于黛玉焚诗等其他悲剧情节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:2713eea018899070",
+      "canonical_name": "林黛玉",
+      "node_type": "concept",
+      "definition": "金陵十二钗之冠，林如海与贾敏之女、宝玉姑表妹，寄居荣国府；生性孤傲、不善处世、多愁善感、才思敏捷，与宝玉真心相爱，是富有诗意美和理想色彩的悲剧形象。",
+      "scope": "指小说人物林黛玉，适用于分析其性格、爱情悲剧和诗意形象，不等同于演员、判词或单一片段。",
+      "aliases": [
+        "黛玉",
+        "林妹妹",
+        "潇湘妃子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:语文:286f1522172152e7",
+      "canonical_name": "王熙凤",
+      "node_type": "concept",
+      "definition": "金陵十二钗第九，来自王家，为王夫人内侄女、贾琏之妻，称二奶奶、琏二奶奶；精明强干、圆滑周到，是荣国府管家奶奶。",
+      "scope": "她贪婪追求金钱权势，最终机关算尽、家亡人散、身败名裂，适用于分析管家权力、性格与贾府衰败。",
+      "aliases": [
+        "凤姐",
+        "琏二奶奶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

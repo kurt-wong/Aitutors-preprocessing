@@ -1,0 +1,2622 @@
+[
+  {
+    "structure_id": "cs01:政治:b07696ecbf16",
+    "subject": "政治",
+    "name": "必修1 中国特色社会主义",
+    "canonical_name": "必修1 中国特色社会主义",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "必修1模块，目录与第20页开篇均出现。",
+    "source_refs": [
+      {
+        "page": 20,
+        "evidence_quote": "目录：必修1 中国特色社会主义"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 20,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:7010b5799362",
+    "subject": "政治",
+    "name": "必修2 经济与社会",
+    "canonical_name": "必修2 经济与社会",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "必修2模块。",
+    "source_refs": [
+      {
+        "page": 53,
+        "evidence_quote": "目录：必修2 经济与社会"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 35,
+    "ocr_page": 53,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:d1461406a9c9",
+    "subject": "政治",
+    "name": "必修3 政治与法治",
+    "canonical_name": "必修3 政治与法治",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "必修3模块。",
+    "source_refs": [
+      {
+        "page": 81,
+        "evidence_quote": "目录：必修3 政治与法治"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 63,
+    "ocr_page": 81,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:cd6c63f39b7b",
+    "subject": "政治",
+    "name": "必修4 哲学与文化",
+    "canonical_name": "必修4 哲学与文化",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "必修4模块。",
+    "source_refs": [
+      {
+        "page": 146,
+        "evidence_quote": "目录：必修4 哲学与文化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 128,
+    "ocr_page": 146,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:32ac7df35dbf",
+    "subject": "政治",
+    "name": "选择性必修1 当代国际政治与经济",
+    "canonical_name": "选择性必修1 当代国际政治与经济",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "选择性必修1模块。",
+    "source_refs": [
+      {
+        "page": 218,
+        "evidence_quote": "目录：选择性必修1 当代国际政治与经济"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 200,
+    "ocr_page": 218,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:edf0aea814d6",
+    "subject": "政治",
+    "name": "选择性必修2 法律与生活",
+    "canonical_name": "选择性必修2 法律与生活",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "选择性必修2模块。",
+    "source_refs": [
+      {
+        "page": 287,
+        "evidence_quote": "目录：选择性必修2 法律与生活"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 269,
+    "ocr_page": 287,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:c4484e2aaaf5",
+    "subject": "政治",
+    "name": "选择性必修3 逻辑与思维",
+    "canonical_name": "选择性必修3 逻辑与思维",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "选择性必修3模块。",
+    "source_refs": [
+      {
+        "page": 357,
+        "evidence_quote": "目录：选择性必修3 逻辑与思维"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 339,
+    "ocr_page": 357,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:995d8aa0922f",
+    "subject": "政治",
+    "name": "第一课 社会主义从空想到科学、从理论到实践的发展",
+    "canonical_name": "第一课 社会主义从空想到科学、从理论到实践的发展",
+    "parent_id": "cs01:政治:b07696ecbf16",
+    "structure_type": "chapter",
+    "description": "围绕人类社会发展形态、科学社会主义的产生创立及社会主义实践展开。",
+    "source_refs": [
+      {
+        "page": 20,
+        "printed_page": 2,
+        "evidence_quote": "目录：第一课 社会主义从空想到科学、从理论到实践的发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 20,
+    "ocr_page_end": 27,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8f0f65e46221",
+    "subject": "政治",
+    "name": "第二课 只有社会主义才能救中国",
+    "canonical_name": "第二课 只有社会主义才能救中国",
+    "parent_id": "cs01:政治:b07696ecbf16",
+    "structure_type": "chapter",
+    "description": "围绕近代中国探索复兴、新民主主义革命、社会主义革命和社会主义建设展开。",
+    "source_refs": [
+      {
+        "page": 28,
+        "printed_page": 10,
+        "evidence_quote": "目录：第二课 只有社会主义才能救中国"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 10,
+    "ocr_page_start": 28,
+    "ocr_page_end": 33,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:38adf3bee12d",
+    "subject": "政治",
+    "name": "第三课 只有中国特色社会主义才能发展中国",
+    "canonical_name": "第三课 只有中国特色社会主义才能发展中国",
+    "parent_id": "cs01:政治:b07696ecbf16",
+    "structure_type": "chapter",
+    "description": "围绕改革开放、改革开放以来党的理论创新以及中国特色社会主义道路、理论、制度、文化展开。",
+    "source_refs": [
+      {
+        "page": 34,
+        "printed_page": 16,
+        "evidence_quote": "目录：第三课 只有中国特色社会主义才能发展中国"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 16,
+    "ocr_page_start": 34,
+    "ocr_page_end": 40,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:76a5f63d1348",
+    "subject": "政治",
+    "name": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+    "canonical_name": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+    "parent_id": "cs01:政治:b07696ecbf16",
+    "structure_type": "chapter",
+    "description": "原文显性章标题，统摄新时代、中国梦、习近平新时代中国特色社会主义思想等内容。",
+    "source_refs": [
+      {
+        "page": 41,
+        "printed_page": 23,
+        "evidence_quote": "目录：第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 23,
+    "ocr_page_start": 41,
+    "ocr_page_end": 52,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:1c125f636afb",
+    "subject": "政治",
+    "name": "第一单元 生产资料所有制与经济体制",
+    "canonical_name": "第一单元 生产资料所有制与经济体制",
+    "parent_id": "cs01:政治:7010b5799362",
+    "structure_type": "chapter",
+    "description": "原文显性单元标题，包含第一课和第二课。",
+    "source_refs": [
+      {
+        "page": 53,
+        "printed_page": 35,
+        "evidence_quote": "目录：第一单元 生产资料所有制与经济体制"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 35,
+    "ocr_page_start": 53,
+    "ocr_page_end": 65,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:c18842f95aa4",
+    "subject": "政治",
+    "name": "第二单元 经济发展与社会进步",
+    "canonical_name": "第二单元 经济发展与社会进步",
+    "parent_id": "cs01:政治:7010b5799362",
+    "structure_type": "chapter",
+    "description": "原文明确标识的第二单元，统领第三课、第四课及经济发展与社会进步主线。",
+    "source_refs": [
+      {
+        "page": 66,
+        "printed_page": 48,
+        "evidence_quote": "目录：第二单元 经济发展与社会进步"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 48,
+    "ocr_page_start": 66,
+    "ocr_page_end": 80,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:41e6742f5ab1",
+    "subject": "政治",
+    "name": "第一单元 中国共产党的领导",
+    "canonical_name": "第一单元 中国共产党的领导",
+    "parent_id": "cs01:政治:d1461406a9c9",
+    "structure_type": "chapter",
+    "description": "围绕中国共产党的历史选择、先进性和全面领导组织的单元。",
+    "source_refs": [
+      {
+        "page": 81,
+        "printed_page": 63,
+        "evidence_quote": "目录：第一单元 中国共产党的领导"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 63,
+    "ocr_page_start": 81,
+    "ocr_page_end": 100,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8e819aa9179c",
+    "subject": "政治",
+    "name": "第二单元 人民当家作主",
+    "canonical_name": "第二单元 人民当家作主",
+    "parent_id": "cs01:政治:d1461406a9c9",
+    "structure_type": "chapter",
+    "description": "本单元围绕人民当家作主，串联我国的国体、根本政治制度和基本政治制度。",
+    "source_refs": [
+      {
+        "page": 101,
+        "printed_page": 83,
+        "evidence_quote": "目录：第二单元 人民当家作主"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 83,
+    "ocr_page_start": 101,
+    "ocr_page_end": 123,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:904bf0cf5888",
+    "subject": "政治",
+    "name": "第三单元 全面依法治国",
+    "canonical_name": "第三单元 全面依法治国",
+    "parent_id": "cs01:政治:d1461406a9c9",
+    "structure_type": "chapter",
+    "description": "必修3《政治与法治》第三单元，总目标为建设中国特色社会主义法治体系、建设社会主义法治国家。",
+    "source_refs": [
+      {
+        "page": 124,
+        "printed_page": 106,
+        "evidence_quote": "目录：第三单元 全面依法治国"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 106,
+    "ocr_page_start": 124,
+    "ocr_page_end": 145,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:5601aef82afb",
+    "subject": "政治",
+    "name": "第一单元 探索世界与把握规律",
+    "canonical_name": "第一单元 探索世界与把握规律",
+    "parent_id": "cs01:政治:cd6c63f39b7b",
+    "structure_type": "chapter",
+    "description": "必修4哲学与文化中的第一单元，统摄第一课和第二课。",
+    "source_refs": [
+      {
+        "page": 146,
+        "printed_page": 128,
+        "evidence_quote": "目录：第一单元 探索世界与把握规律"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 128,
+    "ocr_page_start": 146,
+    "ocr_page_end": 172,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:bbc4105649ae",
+    "subject": "政治",
+    "name": "第二单元 认识社会与价值选择",
+    "canonical_name": "第二单元 认识社会与价值选择",
+    "parent_id": "cs01:政治:cd6c63f39b7b",
+    "structure_type": "chapter",
+    "description": "本段所属单元，导语概括社会历史、价值观、真理观、实践观等。",
+    "source_refs": [
+      {
+        "page": 173,
+        "printed_page": 155,
+        "evidence_quote": "目录：第二单元 认识社会与价值选择"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 155,
+    "ocr_page_start": 173,
+    "ocr_page_end": 193,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:ce4ff022ab90",
+    "subject": "政治",
+    "name": "第三单元 文化传承与文化创新",
+    "canonical_name": "第三单元 文化传承与文化创新",
+    "parent_id": "cs01:政治:cd6c63f39b7b",
+    "structure_type": "chapter",
+    "description": "单元名称，统摄文化传承与文化创新内容。",
+    "source_refs": [
+      {
+        "page": 194,
+        "printed_page": 176,
+        "evidence_quote": "目录：第三单元 文化传承与文化创新"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 176,
+    "ocr_page_start": 194,
+    "ocr_page_end": 217,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:1c607cf734e3",
+    "subject": "政治",
+    "name": "第一单元 各具特色的国家",
+    "canonical_name": "第一单元 各具特色的国家",
+    "parent_id": "cs01:政治:32ac7df35dbf",
+    "structure_type": "chapter",
+    "description": "原文页218出现第一单元标题，统摄国家、国体、政体等内容。",
+    "source_refs": [
+      {
+        "page": 218,
+        "printed_page": 200,
+        "evidence_quote": "目录：第一单元 各具特色的国家"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 200,
+    "ocr_page_start": 218,
+    "ocr_page_end": 233,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:86b904daa60d",
+    "subject": "政治",
+    "name": "第二单元 世界多极化",
+    "canonical_name": "第二单元 世界多极化",
+    "parent_id": "cs01:政治:32ac7df35dbf",
+    "structure_type": "chapter",
+    "description": "第二单元主题为世界多极化，包含多极化趋势与和平与发展等课。",
+    "source_refs": [
+      {
+        "page": 234,
+        "printed_page": 216,
+        "evidence_quote": "目录：第二单元 世界多极化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 216,
+    "ocr_page_start": 234,
+    "ocr_page_end": 253,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:49369fc3f71c",
+    "subject": "政治",
+    "name": "第三单元 经济全球化",
+    "canonical_name": "第三单元 经济全球化",
+    "parent_id": "cs01:政治:32ac7df35dbf",
+    "structure_type": "chapter",
+    "description": "原文明确标出的单元名称，统摄第六课经济全球化内容。",
+    "source_refs": [
+      {
+        "page": 254,
+        "printed_page": 236,
+        "evidence_quote": "目录：第三单元 经济全球化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 236,
+    "ocr_page_start": 254,
+    "ocr_page_end": 268,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e0f4af46c6d4",
+    "subject": "政治",
+    "name": "第四单元 国际组织",
+    "canonical_name": "第四单元 国际组织",
+    "parent_id": "cs01:政治:32ac7df35dbf",
+    "structure_type": "chapter",
+    "description": "涉及国际组织基本理论、联合国、区域性国际组织、中国与国际组织等内容。",
+    "source_refs": [
+      {
+        "page": 269,
+        "printed_page": 251,
+        "evidence_quote": "目录：第四单元 国际组织"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 251,
+    "ocr_page_start": 269,
+    "ocr_page_end": 286,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e57616120fdc",
+    "subject": "政治",
+    "name": "第一单元 民事权利与义务",
+    "canonical_name": "第一单元 民事权利与义务",
+    "parent_id": "cs01:政治:edf0aea814d6",
+    "structure_type": "chapter",
+    "description": "围绕人身权、财产权、合同、侵权责任等民事权利与义务展开。",
+    "source_refs": [
+      {
+        "page": 287,
+        "printed_page": 269,
+        "evidence_quote": "目录：第一单元 民事权利与义务"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 269,
+    "ocr_page_start": 287,
+    "ocr_page_end": 318,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:0f5b4f258279",
+    "subject": "政治",
+    "name": "第二单元 家庭与婚姻",
+    "canonical_name": "第二单元 家庭与婚姻",
+    "parent_id": "cs01:政治:edf0aea814d6",
+    "structure_type": "chapter",
+    "description": "围绕家庭关系、婚姻关系及继承等展开。",
+    "source_refs": [
+      {
+        "page": 319,
+        "printed_page": 301,
+        "evidence_quote": "目录：第二单元 家庭与婚姻"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 301,
+    "ocr_page_start": 319,
+    "ocr_page_end": 331,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:d7f46f068725",
+    "subject": "政治",
+    "name": "第三单元 就业与创业",
+    "canonical_name": "第三单元 就业与创业",
+    "parent_id": "cs01:政治:edf0aea814d6",
+    "structure_type": "chapter",
+    "description": "围绕劳动者保护、劳动合同、劳动争议、自主创业与诚信经营展开。",
+    "source_refs": [
+      {
+        "page": 332,
+        "printed_page": 314,
+        "evidence_quote": "目录：第三单元 就业与创业"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 314,
+    "ocr_page_start": 332,
+    "ocr_page_end": 342,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:fc94955d6a8a",
+    "subject": "政治",
+    "name": "第四单元 社会争议解决",
+    "canonical_name": "第四单元 社会争议解决",
+    "parent_id": "cs01:政治:edf0aea814d6",
+    "structure_type": "chapter",
+    "description": "本段明确标示的单元，统领第九课和第十课。",
+    "source_refs": [
+      {
+        "page": 343,
+        "printed_page": 325,
+        "evidence_quote": "目录：第四单元 社会争议解决"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 325,
+    "ocr_page_start": 343,
+    "ocr_page_end": 356,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:471d9eb8a768",
+    "subject": "政治",
+    "name": "第一单元 树立科学思维观念",
+    "canonical_name": "第一单元 树立科学思维观念",
+    "parent_id": "cs01:政治:c4484e2aaaf5",
+    "structure_type": "chapter",
+    "description": "包含走进思维世界、把握逻辑要义、领会科学思维三课。",
+    "source_refs": [
+      {
+        "page": 357,
+        "printed_page": 339,
+        "evidence_quote": "目录：第一单元 树立科学思维观念"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 339,
+    "ocr_page_start": 357,
+    "ocr_page_end": 367,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:0c460dfd00f5",
+    "subject": "政治",
+    "name": "第二单元 遵循逻辑思维规则",
+    "canonical_name": "第二单元 遵循逻辑思维规则",
+    "parent_id": "cs01:政治:c4484e2aaaf5",
+    "structure_type": "chapter",
+    "description": "包含准确把握概念、正确运用判断等内容，并导览推理。",
+    "source_refs": [
+      {
+        "page": 368,
+        "printed_page": 350,
+        "evidence_quote": "目录：第二单元 遵循逻辑思维规则"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 350,
+    "ocr_page_start": 368,
+    "ocr_page_end": 393,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:086d179c5426",
+    "subject": "政治",
+    "name": "第三单元 运用辩证思维方法",
+    "canonical_name": "第三单元 运用辩证思维方法",
+    "parent_id": "cs01:政治:c4484e2aaaf5",
+    "structure_type": "chapter",
+    "description": "本段出现的单元标题，统领第八课辩证思维内容。",
+    "source_refs": [
+      {
+        "page": 394,
+        "printed_page": 376,
+        "evidence_quote": "目录：第三单元 运用辩证思维方法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 376,
+    "ocr_page_start": 394,
+    "ocr_page_end": 409,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:caa68044272e",
+    "subject": "政治",
+    "name": "第四单元 提高创新思维能力",
+    "canonical_name": "第四单元 提高创新思维能力",
+    "parent_id": "cs01:政治:c4484e2aaaf5",
+    "structure_type": "chapter",
+    "description": "页脚出现第四单元标题，涵盖创新思维、联想思维、发散思维等内容。",
+    "source_refs": [
+      {
+        "page": 410,
+        "printed_page": 392,
+        "evidence_quote": "目录：第四单元 提高创新思维能力"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 392,
+    "ocr_page_start": 410,
+    "ocr_page_end": 430,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:9aeaa4319d03",
+    "subject": "政治",
+    "name": "必修1 主线二：中国近代以来社会发展的历程",
+    "canonical_name": "必修1 主线二：中国近代以来社会发展的历程",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "第20页必修1开篇主线之二。",
+    "source_refs": [
+      {
+        "page": 20,
+        "evidence_quote": "主线二：中国近代以来社会发展的历程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:ed85d0649ebf",
+    "subject": "政治",
+    "name": "必修1 主线一：人类社会发展的统一性与多样性",
+    "canonical_name": "必修1 主线一：人类社会发展的统一性与多样性",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "第20页必修1开篇主线之一。",
+    "source_refs": [
+      {
+        "page": 20,
+        "evidence_quote": "主线一：人类社会发展的统一性与多样性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:政治:s:33ff8695d0d5bdd9",
+    "subject": "政治",
+    "name": "第一课 社会主义从空想到科学、从理论到实践的发展",
+    "canonical_name": "第一课 社会主义从空想到科学、从理论到实践的发展",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 20,
+        "printed_page": 2,
+        "evidence_quote": "目录：第一课 社会主义从空想到科学、从理论到实践的发展"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:b584207d5045",
+    "subject": "政治",
+    "name": "原始社会",
+    "canonical_name": "原始社会",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "原始社会的地位、生产力状况、生产关系、社会组织及解体。",
+    "source_refs": [
+      {
+        "page": 21,
+        "evidence_quote": "## 原始社会 $ ^{★} $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:3ccee67681db",
+    "subject": "政治",
+    "name": "封建社会",
+    "canonical_name": "封建社会",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "封建社会生产力、封建制生产关系、主要矛盾和地主阶级剥削农民。",
+    "source_refs": [
+      {
+        "page": 22,
+        "evidence_quote": "## 3 封建社会"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e2f8af273b7d",
+    "subject": "政治",
+    "name": "奴隶社会",
+    "canonical_name": "奴隶社会",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "阶级、国家、奴隶制生产关系及奴隶社会发展。",
+    "source_refs": [
+      {
+        "page": 22,
+        "evidence_quote": "## 2 奴隶社会"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8e116fbd90c5",
+    "subject": "政治",
+    "name": "资本主义社会",
+    "canonical_name": "资本主义社会",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "资本主义生产关系的产生与特点、资本主义制度确立、经济危机和基本矛盾。",
+    "source_refs": [
+      {
+        "page": 23,
+        "evidence_quote": "## 4 资本主义社会"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:430027e841d0",
+    "subject": "政治",
+    "name": "科学社会主义的产生、创立与实践",
+    "canonical_name": "科学社会主义的产生、创立与实践",
+    "parent_id": "cs01:政治:995d8aa0922f",
+    "structure_type": "topic",
+    "description": "科学社会主义的历史条件、理论基石、《共产党宣言》和社会主义实践。",
+    "source_refs": [
+      {
+        "page": 24,
+        "evidence_quote": "## 5 科学社会主义产生的历史条件"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:政治:s:d8dfc55e7b726402",
+    "subject": "政治",
+    "name": "第二课 只有社会主义才能救中国",
+    "canonical_name": "第二课 只有社会主义才能救中国",
+    "parent_id": "cs01:政治:8f0f65e46221",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 28,
+        "printed_page": 10,
+        "evidence_quote": "目录：第二课 只有社会主义才能救中国"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:b45d1ae76d23",
+    "subject": "政治",
+    "name": "近代中国探索复兴之路",
+    "canonical_name": "近代中国探索复兴之路",
+    "parent_id": "cs01:政治:8f0f65e46221",
+    "structure_type": "topic",
+    "description": "近代中国基本国情、历史任务及资本主义道路走不通。",
+    "source_refs": [
+      {
+        "page": 29,
+        "evidence_quote": "## 1 悲怆的历程——近代中国探索复兴之路 $ ^{*} $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e29ed251a47b",
+    "subject": "政治",
+    "name": "新民主主义革命",
+    "canonical_name": "新民主主义革命",
+    "parent_id": "cs01:政治:8f0f65e46221",
+    "structure_type": "topic",
+    "description": "中国共产党领导新民主主义革命的历程、性质和中华人民共和国成立的意义。",
+    "source_refs": [
+      {
+        "page": 30,
+        "evidence_quote": "## 2 胜利的征程——新民主主义革命"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:9165189cc44e",
+    "subject": "政治",
+    "name": "社会主义革命",
+    "canonical_name": "社会主义革命",
+    "parent_id": "cs01:政治:8f0f65e46221",
+    "structure_type": "topic",
+    "description": "过渡时期总路线、社会主义改造和社会主义制度的确立。",
+    "source_refs": [
+      {
+        "page": 31,
+        "evidence_quote": "## 3 最为广泛而深刻的社会变革——社会主义革命"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:b4c6a359f561",
+    "subject": "政治",
+    "name": "社会主义建设",
+    "canonical_name": "社会主义建设",
+    "parent_id": "cs01:政治:8f0f65e46221",
+    "structure_type": "topic",
+    "description": "社会主义建设道路的艰辛探索、中共八大、重要成果和意义。",
+    "source_refs": [
+      {
+        "page": 32,
+        "evidence_quote": "## 4 在艰辛探索中前进——社会主义建设"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:政治:s:dc25e6974c8edc6f",
+    "subject": "政治",
+    "name": "第三课 只有中国特色社会主义才能发展中国 …",
+    "canonical_name": "第三课 只有中国特色社会主义才能发展中国 …",
+    "parent_id": "cs01:政治:38adf3bee12d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 34,
+        "printed_page": 16,
+        "evidence_quote": "目录：第三课 只有中国特色社会主义才能发展中国 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:722b0400eff3",
+    "subject": "政治",
+    "name": "改革开放",
+    "canonical_name": "改革开放",
+    "parent_id": "cs01:政治:38adf3bee12d",
+    "structure_type": "topic",
+    "description": "改革开放的开启、历程、意义和坚定不移推进改革开放。",
+    "source_refs": [
+      {
+        "page": 35,
+        "evidence_quote": "## 1 我国的改革开放"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:a08849e8704f",
+    "subject": "政治",
+    "name": "改革开放以来党的全部理论和实践的主题",
+    "canonical_name": "改革开放以来党的全部理论和实践的主题",
+    "parent_id": "cs01:政治:38adf3bee12d",
+    "structure_type": "topic",
+    "description": "中国特色社会主义主题及邓小平理论、“三个代表”重要思想、科学发展观、习近平新时代中国特色社会主义思想。",
+    "source_refs": [
+      {
+        "page": 37,
+        "evidence_quote": "## 2 改革开放以来党的全部理论和实践的主题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:037e94d06e4c",
+    "subject": "政治",
+    "name": "中国特色社会主义道路、理论、制度、文化",
+    "canonical_name": "中国特色社会主义道路、理论、制度、文化",
+    "parent_id": "cs01:政治:38adf3bee12d",
+    "structure_type": "topic",
+    "description": "中国特色社会主义道路、理论体系、制度、文化的内涵、地位和关系。",
+    "source_refs": [
+      {
+        "page": 39,
+        "evidence_quote": "## 3 中国特色社会主义道路、理论、制度、文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:政治:s:f7b411cdbd25fa5e",
+    "subject": "政治",
+    "name": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+    "canonical_name": "第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴",
+    "parent_id": "cs01:政治:76a5f63d1348",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 41,
+        "printed_page": 23,
+        "evidence_quote": "目录：第四课 只有坚持和发展中国特色社会主义才能实现中华民族伟大复兴"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:0afe98e3850d",
+    "subject": "政治",
+    "name": "第一课 我国的生产资料所有制",
+    "canonical_name": "第一课 我国的生产资料所有制",
+    "parent_id": "cs01:政治:1c125f636afb",
+    "structure_type": "section",
+    "description": "原文显性课标题，讲生产资料所有制、公有制与非公有制经济。",
+    "source_refs": [
+      {
+        "page": 54,
+        "evidence_quote": "第一课 我国的生产资料所有制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:03ee4eb5d189",
+    "subject": "政治",
+    "name": "第二课 我国的社会主义市场经济体制",
+    "canonical_name": "第二课 我国的社会主义市场经济体制",
+    "parent_id": "cs01:政治:1c125f636afb",
+    "structure_type": "section",
+    "description": "原文显性课标题，讲资源配置、市场调节、市场体系等。",
+    "source_refs": [
+      {
+        "page": 59,
+        "evidence_quote": "第二课 我国的社会主义市场经济体制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e534d1c2fd2e",
+    "subject": "政治",
+    "name": "更好发挥政府作用",
+    "canonical_name": "更好发挥政府作用",
+    "parent_id": "cs01:政治:1c125f636afb",
+    "structure_type": "topic",
+    "description": "原文页码61起出现的框题，含社会主义市场经济体制、政府经济职能、宏观调控等；原文未在本段给出其上位单元全名，暂不挂接。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "## 3 更好发挥政府作用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e2f923cd3952",
+    "subject": "政治",
+    "name": "构建高水平社会主义市场经济体制",
+    "canonical_name": "构建高水平社会主义市场经济体制",
+    "parent_id": "cs01:政治:1c125f636afb",
+    "structure_type": "topic",
+    "description": "原文页码62出现的框题，核心是处理好政府与市场关系、有效市场和有为政府更好结合。",
+    "source_refs": [
+      {
+        "page": 62,
+        "evidence_quote": "## 4 构建高水平社会主义市场经济体制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:c9f070dec6d5",
+    "subject": "政治",
+    "name": "第三课 我国的经济发展",
+    "canonical_name": "第三课 我国的经济发展",
+    "parent_id": "cs01:政治:c18842f95aa4",
+    "structure_type": "section",
+    "description": "围绕新发展理念、高质量发展、新发展格局、现代化经济体系等组织。",
+    "source_refs": [
+      {
+        "page": 67,
+        "evidence_quote": "第三课 我国的经济发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:政治:s:4fcaf19adb16e7d5",
+    "subject": "政治",
+    "name": "第四课 我国的个人收入分配与社会保障 …",
+    "canonical_name": "第四课 我国的个人收入分配与社会保障 …",
+    "parent_id": "cs01:政治:c18842f95aa4",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 72,
+        "printed_page": 54,
+        "evidence_quote": "目录：第四课 我国的个人收入分配与社会保障 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8bbab7f4e517",
+    "subject": "政治",
+    "name": "第四课 我国的个人收入分配与社会保障",
+    "canonical_name": "第四课 我国的个人收入分配与社会保障",
+    "parent_id": "cs01:政治:c18842f95aa4",
+    "structure_type": "section",
+    "description": "围绕个人收入分配、社会保障及商业保险等组织。",
+    "source_refs": [
+      {
+        "page": 73,
+        "evidence_quote": "第四课 我国的个人收入分配与社会保障"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:61d21236c591",
+    "subject": "政治",
+    "name": "第一课 历史和人民的选择",
+    "canonical_name": "第一课 历史和人民的选择",
+    "parent_id": "cs01:政治:41e6742f5ab1",
+    "structure_type": "section",
+    "description": "说明近代中国国情、各种政治力量方案及中国共产党领导人民站起来、富起来、强起来的历史进程。",
+    "source_refs": [
+      {
+        "page": 82,
+        "evidence_quote": "第一课 历史和人民的选择"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:6339fa382337",
+    "subject": "政治",
+    "name": "第二课 中国共产党的先进性",
+    "canonical_name": "第二课 中国共产党的先进性",
+    "parent_id": "cs01:政治:41e6742f5ab1",
+    "structure_type": "section",
+    "description": "围绕党的性质、宗旨、执政理念、指导思想、思想路线和党员先锋模范作用说明党的先进性。",
+    "source_refs": [
+      {
+        "page": 88,
+        "evidence_quote": "第二课 中国共产党的先进性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:7b1821ad3c02",
+    "subject": "政治",
+    "name": "第三课 坚持和加强党的全面领导",
+    "canonical_name": "第三课 坚持和加强党的全面领导",
+    "parent_id": "cs01:政治:41e6742f5ab1",
+    "structure_type": "section",
+    "description": "说明党的领导核心地位、新时代坚持和加强党的全面领导、全面从严治党及党的执政方式。",
+    "source_refs": [
+      {
+        "page": 95,
+        "evidence_quote": "第三课 坚持和加强党的全面领导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:f80911901788",
+    "subject": "政治",
+    "name": "第四课 人民民主专政的社会主义国家",
+    "canonical_name": "第四课 人民民主专政的社会主义国家",
+    "parent_id": "cs01:政治:8e819aa9179c",
+    "structure_type": "section",
+    "description": "本课讲解我国国体、全过程人民民主、人民民主专政和国家职能。",
+    "source_refs": [
+      {
+        "page": 102,
+        "evidence_quote": "## 第四课 人民民主专政的社会主义国家"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:babacf0a6787",
+    "subject": "政治",
+    "name": "第五课 我国的根本政治制度",
+    "canonical_name": "第五课 我国的根本政治制度",
+    "parent_id": "cs01:政治:8e819aa9179c",
+    "structure_type": "section",
+    "description": "本课讲解人民代表大会、人大代表和人民代表大会制度。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "## 第五课 我国的根本政治制度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:f07940305ec4",
+    "subject": "政治",
+    "name": "第六课 我国的基本政治制度",
+    "canonical_name": "第六课 我国的基本政治制度",
+    "parent_id": "cs01:政治:8e819aa9179c",
+    "structure_type": "section",
+    "description": "本课讲解政党制度、人民政协、民族区域自治制度、宗教政策和基层群众自治制度。",
+    "source_refs": [
+      {
+        "page": 113,
+        "evidence_quote": "## 第六课 我国的基本政治制度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:6d358c365e61",
+    "subject": "政治",
+    "name": "第七课 治国理政的基本方式",
+    "canonical_name": "第七课 治国理政的基本方式",
+    "parent_id": "cs01:政治:904bf0cf5888",
+    "structure_type": "section",
+    "description": "围绕我国法律发展历史、马克思主义法治理论、新中国法治建设成就、全面推进依法治国的总目标与原则展开。",
+    "source_refs": [
+      {
+        "page": 125,
+        "evidence_quote": "第七课 治国理政的基本方式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:c61afdf80919",
+    "subject": "政治",
+    "name": "第八课 法治中国建设",
+    "canonical_name": "第八课 法治中国建设",
+    "parent_id": "cs01:政治:904bf0cf5888",
+    "structure_type": "section",
+    "description": "围绕法治国家、法治政府、法治社会一体建设展开。",
+    "source_refs": [
+      {
+        "page": 130,
+        "evidence_quote": "第八课 法治中国建设"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:6ad6a91d9883",
+    "subject": "政治",
+    "name": "第九课 全面推进依法治国的基本要求",
+    "canonical_name": "第九课 全面推进依法治国的基本要求",
+    "parent_id": "cs01:政治:904bf0cf5888",
+    "structure_type": "section",
+    "description": "围绕科学立法、严格执法、公正司法等全面推进依法治国的基本要求展开。",
+    "source_refs": [
+      {
+        "page": 138,
+        "evidence_quote": "第九课 全面推进依法治国的基本要求"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:1fdb9f400abb",
+    "subject": "政治",
+    "name": "全面推进依法治国的基本要求",
+    "canonical_name": "全面推进依法治国的基本要求",
+    "parent_id": "cs01:政治:904bf0cf5888",
+    "structure_type": "topic",
+    "description": "原文页141—145围绕全民守法、科学立法、严格执法、公正司法、法治政府、公检法及三者有机统一等依法治国基本要求展开。",
+    "source_refs": [
+      {
+        "page": 144,
+        "evidence_quote": "## 全面推进依法治国的基本要求"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e7d9222e5144",
+    "subject": "政治",
+    "name": "第一课 时代精神的精华",
+    "canonical_name": "第一课 时代精神的精华",
+    "parent_id": "cs01:政治:5601aef82afb",
+    "structure_type": "section",
+    "description": "围绕哲学本义、哲学含义、哲学基本问题、唯物主义和唯心主义、马克思主义哲学等展开。",
+    "source_refs": [
+      {
+        "page": 147,
+        "evidence_quote": "## 第一课 时代精神的精华"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:d5101072debe",
+    "subject": "政治",
+    "name": "第二课 探究世界的本质",
+    "canonical_name": "第二课 探究世界的本质",
+    "parent_id": "cs01:政治:5601aef82afb",
+    "structure_type": "section",
+    "description": "围绕自然界物质性、人类社会物质性、意识、世界物质统一性、运动、规律、主观能动性等展开。",
+    "source_refs": [
+      {
+        "page": 154,
+        "evidence_quote": "## 第二课 探究世界的本质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:f3d1ab7be7ac",
+    "subject": "政治",
+    "name": "第三课 把握世界的规律",
+    "canonical_name": "第三课 把握世界的规律",
+    "parent_id": "cs01:政治:5601aef82afb",
+    "structure_type": "section",
+    "description": "本段主要章节之一，涵盖联系观、发展观、矛盾观等。",
+    "source_refs": [
+      {
+        "page": 162,
+        "evidence_quote": "## 第三课 把握世界的规律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:a436c1662573",
+    "subject": "政治",
+    "name": "第四课 探索认识的奥秘",
+    "canonical_name": "第四课 探索认识的奥秘",
+    "parent_id": "cs01:政治:bbc4105649ae",
+    "structure_type": "section",
+    "description": "本段主要章节之一，涵盖认识、实践、真理等认识论内容。",
+    "source_refs": [
+      {
+        "page": 174,
+        "evidence_quote": "## 第四课 探索认识的奥秘"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:d9e894eb3d1e",
+    "subject": "政治",
+    "name": "第五课 寻觅社会的真谛",
+    "canonical_name": "第五课 寻觅社会的真谛",
+    "parent_id": "cs01:政治:bbc4105649ae",
+    "structure_type": "section",
+    "description": "第五课标题，原文未标明其所属单元。",
+    "source_refs": [
+      {
+        "page": 181,
+        "evidence_quote": "第五课 寻觅社会的真谛"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:2e2def544ff9",
+    "subject": "政治",
+    "name": "第六课 实现人生的价值",
+    "canonical_name": "第六课 实现人生的价值",
+    "parent_id": "cs01:政治:bbc4105649ae",
+    "structure_type": "section",
+    "description": "第六课标题，原文未标明其所属单元。",
+    "source_refs": [
+      {
+        "page": 187,
+        "evidence_quote": "第六课 实现人生的价值"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:b93e5eb8f9f9",
+    "subject": "政治",
+    "name": "第七课 继承发展中华优秀传统文化",
+    "canonical_name": "第七课 继承发展中华优秀传统文化",
+    "parent_id": "cs01:政治:ce4ff022ab90",
+    "structure_type": "section",
+    "description": "第七课标题，位于第三单元导语之后。",
+    "source_refs": [
+      {
+        "page": 195,
+        "evidence_quote": "第七课 继承发展中华优秀传统文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:6ed3584ded8d",
+    "subject": "政治",
+    "name": "第八课 学习借鉴外来文化的有益成果",
+    "canonical_name": "第八课 学习借鉴外来文化的有益成果",
+    "parent_id": "cs01:政治:ce4ff022ab90",
+    "structure_type": "section",
+    "description": "原文页204明确出现第八课标题，讨论文化民族性、多样性、交流交融及对待外来文化。",
+    "source_refs": [
+      {
+        "page": 204,
+        "evidence_quote": "第八课 学习借鉴外来文化的有益成果"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8b3f6ab0fb7b",
+    "subject": "政治",
+    "name": "第九课 发展中国特色社会主义文化",
+    "canonical_name": "第九课 发展中国特色社会主义文化",
+    "parent_id": "cs01:政治:ce4ff022ab90",
+    "structure_type": "section",
+    "description": "原文页209明确出现第九课标题，讨论文化发展道路、基本路径、文化强国与文化自信。",
+    "source_refs": [
+      {
+        "page": 209,
+        "evidence_quote": "第九课 发展中国特色社会主义文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:09269372197a",
+    "subject": "政治",
+    "name": "第一课 国体与政体",
+    "canonical_name": "第一课 国体与政体",
+    "parent_id": "cs01:政治:1c607cf734e3",
+    "structure_type": "section",
+    "description": "原文页219出现第一课标题，讨论国家是什么、国体与政体。",
+    "source_refs": [
+      {
+        "page": 219,
+        "evidence_quote": "第一课 国体与政体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:82e1bd09da43",
+    "subject": "政治",
+    "name": "国家的政权组织形式",
+    "canonical_name": "国家的政权组织形式",
+    "parent_id": "cs01:政治:1c607cf734e3",
+    "structure_type": "topic",
+    "description": "原文以节标题形式出现，涵盖国体与政体、代议制、人民代表大会制度、政党和利益集团等知识。",
+    "source_refs": [
+      {
+        "page": 221,
+        "evidence_quote": "3 国家的政权组织形式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:a9b34e4561d2",
+    "subject": "政治",
+    "name": "第二课 国家的结构形式",
+    "canonical_name": "第二课 国家的结构形式",
+    "parent_id": "cs01:政治:1c607cf734e3",
+    "structure_type": "section",
+    "description": "讲述国家主权、中央与地方关系、单一制与复合制、国家安全与核心利益。原文未显式给出其所属单元名称。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "第二课 国家的结构形式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:3097f6991485",
+    "subject": "政治",
+    "name": "第三课 多极化趋势",
+    "canonical_name": "第三课 多极化趋势",
+    "parent_id": "cs01:政治:86b904daa60d",
+    "structure_type": "section",
+    "description": "围绕世界多极化深入发展、世界主要力量、国际关系等展开。",
+    "source_refs": [
+      {
+        "page": 235,
+        "evidence_quote": "第三课 多极化趋势"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e6bf44c3bd26",
+    "subject": "政治",
+    "name": "第四课 和平与发展",
+    "canonical_name": "第四课 和平与发展",
+    "parent_id": "cs01:政治:86b904daa60d",
+    "structure_type": "section",
+    "description": "围绕当今时代主题和平与发展展开。",
+    "source_refs": [
+      {
+        "page": 240,
+        "evidence_quote": "第四课 和平与发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:9117038b3959",
+    "subject": "政治",
+    "name": "和平与发展",
+    "canonical_name": "和平与发展",
+    "parent_id": "cs01:政治:86b904daa60d",
+    "structure_type": "topic",
+    "description": "原文在第五课之前围绕时代主题、和平与发展的关系、主要障碍及国际关系民主化展开，但未显示其所属课名，故作为待归属主题列出。",
+    "source_refs": [
+      {
+        "page": 241,
+        "evidence_quote": "发展成为时代主题的原因"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:9faa763021fe",
+    "subject": "政治",
+    "name": "第五课 中国的外交",
+    "canonical_name": "第五课 中国的外交",
+    "parent_id": "cs01:政治:86b904daa60d",
+    "structure_type": "section",
+    "description": "原文明确标出的课名，包含独立自主的和平外交政策、中国特色大国外交、构建人类命运共同体等内容。",
+    "source_refs": [
+      {
+        "page": 246,
+        "evidence_quote": "第五课 中国的外交"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:ad197df32e06",
+    "subject": "政治",
+    "name": "第六课 走进经济全球化",
+    "canonical_name": "第六课 走进经济全球化",
+    "parent_id": "cs01:政治:49369fc3f71c",
+    "structure_type": "section",
+    "description": "原文明确标出的课名，包含经济全球化含义、表现、影响因素、跨国公司、机遇挑战与全球治理等内容。",
+    "source_refs": [
+      {
+        "page": 255,
+        "evidence_quote": "第六课 走进经济全球化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:69dc3484ec31",
+    "subject": "政治",
+    "name": "第七课 经济全球化与中国",
+    "canonical_name": "第七课 经济全球化与中国",
+    "parent_id": "cs01:政治:49369fc3f71c",
+    "structure_type": "section",
+    "description": "涉及经济全球化影响、中国对外开放、中国与经济全球化关系及全球治理等内容。",
+    "source_refs": [
+      {
+        "page": 262,
+        "evidence_quote": "第七课 经济全球化与中国"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:5b64770af4c4",
+    "subject": "政治",
+    "name": "第八课 主要的国际组织",
+    "canonical_name": "第八课 主要的国际组织",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "section",
+    "description": "涉及国际组织一般理论、联合国、区域性国际组织等。",
+    "source_refs": [
+      {
+        "page": 270,
+        "evidence_quote": "第八课 主要的国际组织"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:d79fe9a158a6",
+    "subject": "政治",
+    "name": "第九课 中国与国际组织",
+    "canonical_name": "第九课 中国与国际组织",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "section",
+    "description": "涉及中国与联合国、中国与新兴国际组织。",
+    "source_refs": [
+      {
+        "page": 279,
+        "evidence_quote": "第九课 中国与国际组织"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:250f8a7e3a39",
+    "subject": "政治",
+    "name": "金砖国家",
+    "canonical_name": "金砖国家",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "topic",
+    "description": "新兴市场和发展中国家加强团结合作、维护共同利益的重要平台。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "2. 金砖国家"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:aa9354bd758e",
+    "subject": "政治",
+    "name": "二十国集团",
+    "canonical_name": "二十国集团",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "topic",
+    "description": "讨论全球重大经济金融热点问题的新的全球经济治理平台。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "二十国集团因此成为新的全球经济治理平台"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:cd43a3f50284",
+    "subject": "政治",
+    "name": "上海合作组织",
+    "canonical_name": "上海合作组织",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "topic",
+    "description": "第一个在中国境内宣布成立、第一个以中国城市命名的国际组织。",
+    "source_refs": [
+      {
+        "page": 282,
+        "evidence_quote": "3. 上海合作组织"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:ab744bb84aab",
+    "subject": "政治",
+    "name": "亚洲基础设施投资银行",
+    "canonical_name": "亚洲基础设施投资银行",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "topic",
+    "description": "中国倡议成立的多边金融机构。",
+    "source_refs": [
+      {
+        "page": 283,
+        "evidence_quote": "4. 亚洲基础设施投资银行"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:c02a834e39f4",
+    "subject": "政治",
+    "name": "中国与国际组织",
+    "canonical_name": "中国与国际组织",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "topic",
+    "description": "中国与国际组织关系演变、综合国力提升与国际化人才培养。",
+    "source_refs": [
+      {
+        "page": 283,
+        "evidence_quote": "5. 国际视野及国际人才"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:4fd92ce56404",
+    "subject": "政治",
+    "name": "中国开展主场外交",
+    "canonical_name": "中国开展主场外交",
+    "parent_id": "cs01:政治:e0f4af46c6d4",
+    "structure_type": "topic",
+    "description": "主场外交的意义、机遇、挑战与未来要求。",
+    "source_refs": [
+      {
+        "page": 286,
+        "evidence_quote": "5 中国开展主场外交（深化剖析）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:政治:s:8224d2b81fd9a39d",
+    "subject": "政治",
+    "name": "第一课 在生活中学民法用法法",
+    "canonical_name": "第一课 在生活中学民法用法法",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 287,
+        "printed_page": 269,
+        "evidence_quote": "目录：第一课 在生活中学民法用法法"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:527885e499f2",
+    "subject": "政治",
+    "name": "第一课 在生活中学民法用民法",
+    "canonical_name": "第一课 在生活中学民法用民法",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "section",
+    "description": "学习民法与民法典、民事法律关系、民法基本原则及人身权。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "第一课 在生活中学民法用民法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:b43908f31c15",
+    "subject": "政治",
+    "name": "认真对待民事权利与义务",
+    "canonical_name": "认真对待民事权利与义务",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "民法与民法典、民事法律关系、民法基本原则。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "认真对待民事权利与义务"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:66810ced8e9d",
+    "subject": "政治",
+    "name": "积极维护人身权利",
+    "canonical_name": "积极维护人身权利",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "人身权以及生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权、个人信息保护。",
+    "source_refs": [
+      {
+        "page": 290,
+        "evidence_quote": "2 积极维护人身权利"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:2c307c849501",
+    "subject": "政治",
+    "name": "保障各类物权",
+    "canonical_name": "保障各类物权",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "财产权、物权、所有权、用益物权、担保物权。",
+    "source_refs": [
+      {
+        "page": 295,
+        "evidence_quote": "1 保障各类物权"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:a49ce40a678b",
+    "subject": "政治",
+    "name": "第二课 依法有效保护财产权",
+    "canonical_name": "第二课 依法有效保护财产权",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "section",
+    "description": "保障各类物权与尊重知识产权。",
+    "source_refs": [
+      {
+        "page": 295,
+        "evidence_quote": "第二课 依法有效保护财产权"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:4ec8787d7631",
+    "subject": "政治",
+    "name": "尊重知识产权",
+    "canonical_name": "尊重知识产权",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "著作权、专利权、商标权等知识产权。",
+    "source_refs": [
+      {
+        "page": 298,
+        "evidence_quote": "2 尊重知识产权"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:2fa36cee1c48",
+    "subject": "政治",
+    "name": "第三课 订约履约 诚信为本",
+    "canonical_name": "第三课 订约履约 诚信为本",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "section",
+    "description": "教材第三课，围绕合同订立、合同履行与违约责任展开。",
+    "source_refs": [
+      {
+        "page": 304,
+        "evidence_quote": "第三课 订约履约 诚信为本"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8260f0451882",
+    "subject": "政治",
+    "name": "订立合同",
+    "canonical_name": "订立合同",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "第三课下的框题，包含合同、要约、承诺、合同生效、合同形式等内容。",
+    "source_refs": [
+      {
+        "page": 305,
+        "evidence_quote": "订立合同 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8228a00252be",
+    "subject": "政治",
+    "name": "合同履行与违约责任",
+    "canonical_name": "合同履行与违约责任",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "第三课下的框题，包含合同履行原则、合同变更或解除、违约责任、违约免责等内容。",
+    "source_refs": [
+      {
+        "page": 306,
+        "evidence_quote": "## 2 合同履行与违约责任"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:0a01263ad53c",
+    "subject": "政治",
+    "name": "第四课 侵权责任与权利界限",
+    "canonical_name": "第四课 侵权责任与权利界限",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "section",
+    "description": "教材第四课，围绕侵权责任与民事权利界限展开。",
+    "source_refs": [
+      {
+        "page": 313,
+        "evidence_quote": "第四课 侵权责任与权利界限"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:87988adbc110",
+    "subject": "政治",
+    "name": "侵权责任",
+    "canonical_name": "侵权责任",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "第四课下的框题，包含侵权责任承担方式、一般侵权责任、过错推定责任、无过错侵权责任等。",
+    "source_refs": [
+      {
+        "page": 314,
+        "evidence_quote": "## 侵权责任"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:0caa825a83ab",
+    "subject": "政治",
+    "name": "权利界限",
+    "canonical_name": "权利界限",
+    "parent_id": "cs01:政治:e57616120fdc",
+    "structure_type": "topic",
+    "description": "第四课下的框题，包含民事权利有限制、相邻关系等内容。",
+    "source_refs": [
+      {
+        "page": 315,
+        "evidence_quote": "## 权利界限"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:f7f00b62b40d",
+    "subject": "政治",
+    "name": "第五课 在和睦家庭中成长",
+    "canonical_name": "第五课 在和睦家庭中成长",
+    "parent_id": "cs01:政治:0f5b4f258279",
+    "structure_type": "section",
+    "description": "涉及父母子女关系、赡养、成年意定监护、继承制度等内容。",
+    "source_refs": [
+      {
+        "page": 322,
+        "evidence_quote": "第五课 在和睦家庭中成长"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:19780b663cec",
+    "subject": "政治",
+    "name": "第六课 珍惜婚姻关系",
+    "canonical_name": "第六课 珍惜婚姻关系",
+    "parent_id": "cs01:政治:0f5b4f258279",
+    "structure_type": "section",
+    "description": "涉及结婚条件与登记、离婚方式、夫妻地位平等与夫妻财产关系。",
+    "source_refs": [
+      {
+        "page": 328,
+        "evidence_quote": "第六课 珍惜婚姻关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:95fbfd2de52c",
+    "subject": "政治",
+    "name": "第七课 做个明白的劳动者",
+    "canonical_name": "第七课 做个明白的劳动者",
+    "parent_id": "cs01:政治:d7f46f068725",
+    "structure_type": "section",
+    "description": "涉及劳动法、劳动合同、劳动者权利义务与劳动争议解决。",
+    "source_refs": [
+      {
+        "page": 335,
+        "evidence_quote": "第七课 做个明白的劳动者"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:f45fe9dd84ee",
+    "subject": "政治",
+    "name": "第八课 自主创业与诚信经营",
+    "canonical_name": "第八课 自主创业与诚信经营",
+    "parent_id": "cs01:政治:d7f46f068725",
+    "structure_type": "section",
+    "description": "涉及创业准备、企业登记、公平竞争、诚信经营与依法纳税。",
+    "source_refs": [
+      {
+        "page": 340,
+        "evidence_quote": "第八课 自主创业与诚信经营"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:27313b6358d8",
+    "subject": "政治",
+    "name": "认识调解与仲裁",
+    "canonical_name": "认识调解与仲裁",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "topic",
+    "description": "第九课下的目，涉及调解、人民调解、仲裁、商事仲裁与劳动仲裁等。",
+    "source_refs": [
+      {
+        "page": 348,
+        "evidence_quote": "## 1 认识调解与仲裁 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:2f78a5418ae6",
+    "subject": "政治",
+    "name": "第九课 纠纷的多元解决方式",
+    "canonical_name": "第九课 纠纷的多元解决方式",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "section",
+    "description": "第九课，内容包括认识调解与仲裁、解析三大诉讼。",
+    "source_refs": [
+      {
+        "page": 348,
+        "evidence_quote": "## 第九课 纠纷的多元解决方式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:5d42f4be6ea0",
+    "subject": "政治",
+    "name": "解析三大诉讼",
+    "canonical_name": "解析三大诉讼",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "topic",
+    "description": "第九课下的目，涉及诉讼含义、特点及民事诉讼、行政诉讼、刑事诉讼。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "## 2 解析三大诉讼"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:3af21400ceb7",
+    "subject": "政治",
+    "name": "第十课 诉讼实现公平正义",
+    "canonical_name": "第十课 诉讼实现公平正义",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "section",
+    "description": "第十课，内容包括诉讼权利、法律援助、诉讼程序、证据与举证。",
+    "source_refs": [
+      {
+        "page": 353,
+        "evidence_quote": "## 第十课 诉讼实现公平正义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:dd9c6e7c2a1e",
+    "subject": "政治",
+    "name": "正确行使诉讼权利",
+    "canonical_name": "正确行使诉讼权利",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "topic",
+    "description": "第十课下的目，涉及委托诉讼代理人或辩护人、申请回避、上诉等诉讼权利。",
+    "source_refs": [
+      {
+        "page": 353,
+        "evidence_quote": "## 1 正确行使诉讼权利"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:46a40efe4017",
+    "subject": "政治",
+    "name": "法律援助制度",
+    "canonical_name": "法律援助制度",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "topic",
+    "description": "第十课下的目，介绍法律援助的原因、内涵、适用情况与程序。",
+    "source_refs": [
+      {
+        "page": 354,
+        "evidence_quote": "## 2 法律援助制度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:9fe61119d72c",
+    "subject": "政治",
+    "name": "严格遵守诉讼程序",
+    "canonical_name": "严格遵守诉讼程序",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "topic",
+    "description": "第十课下的目，涉及起诉、立案、应诉、开庭审理、二审与审判监督程序。",
+    "source_refs": [
+      {
+        "page": 355,
+        "evidence_quote": "## 3 严格遵守诉讼程序"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:fac4cf29229c",
+    "subject": "政治",
+    "name": "依法收集运用证据",
+    "canonical_name": "依法收集运用证据",
+    "parent_id": "cs01:政治:fc94955d6a8a",
+    "structure_type": "topic",
+    "description": "第十课下的目，涉及证据含义、种类、重要性、举证责任和证据裁判规则。",
+    "source_refs": [
+      {
+        "page": 356,
+        "evidence_quote": "## 4 依法收集运用证据 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:4d10d7ffa37e",
+    "subject": "政治",
+    "name": "第一课 走进思维世界",
+    "canonical_name": "第一课 走进思维世界",
+    "parent_id": "cs01:政治:471d9eb8a768",
+    "structure_type": "section",
+    "description": "学习思维的含义、特征、形态及抽象思维与形象思维。",
+    "source_refs": [
+      {
+        "page": 362,
+        "evidence_quote": "第一课 走进思维世界"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:c6a4a5807dc8",
+    "subject": "政治",
+    "name": "第二课 把握逻辑要义",
+    "canonical_name": "第二课 把握逻辑要义",
+    "parent_id": "cs01:政治:471d9eb8a768",
+    "structure_type": "section",
+    "description": "学习逻辑的不同用法、形式逻辑及同一律、矛盾律、排中律。",
+    "source_refs": [
+      {
+        "page": 365,
+        "evidence_quote": "第二课 把握逻辑要义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:19947edef69d",
+    "subject": "政治",
+    "name": "第三课 领会科学思维",
+    "canonical_name": "第三课 领会科学思维",
+    "parent_id": "cs01:政治:0c460dfd00f5",
+    "structure_type": "section",
+    "description": "学习科学思维的含义、特征与学习意义。",
+    "source_refs": [
+      {
+        "page": 369,
+        "evidence_quote": "第三课 领会科学思维"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e7c6da35fde5",
+    "subject": "政治",
+    "name": "第四课 准确把握概念",
+    "canonical_name": "第四课 准确把握概念",
+    "parent_id": "cs01:政治:0c460dfd00f5",
+    "structure_type": "section",
+    "description": "学习概念的含义、基本特征、定义与划分。",
+    "source_refs": [
+      {
+        "page": 373,
+        "evidence_quote": "第四课 准确把握概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:eca907a03a30",
+    "subject": "政治",
+    "name": "第五课 正确运用判断",
+    "canonical_name": "第五课 正确运用判断",
+    "parent_id": "cs01:政治:0c460dfd00f5",
+    "structure_type": "section",
+    "description": "学习判断的基本特征、简单判断和复合判断。",
+    "source_refs": [
+      {
+        "page": 377,
+        "evidence_quote": "第五课 正确运用判断"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:8bf8654bb355",
+    "subject": "政治",
+    "name": "第六课 掌握演绎推理方法",
+    "canonical_name": "第六课 掌握演绎推理方法",
+    "parent_id": "cs01:政治:0c460dfd00f5",
+    "structure_type": "section",
+    "description": "本段明确出现的课标题，包含推理、换质位推理、三段论和复合判断演绎推理。",
+    "source_refs": [
+      {
+        "page": 384,
+        "evidence_quote": "第六课 掌握演绎推理方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:4c96809b4627",
+    "subject": "政治",
+    "name": "第七课 学会归纳与类比推理",
+    "canonical_name": "第七课 学会归纳与类比推理",
+    "parent_id": "cs01:政治:0c460dfd00f5",
+    "structure_type": "section",
+    "description": "本段明确出现的课标题，包含归纳推理、因果联系方法和类比推理。",
+    "source_refs": [
+      {
+        "page": 392,
+        "evidence_quote": "第七课 学会归纳与类比推理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:f186d444ae10",
+    "subject": "政治",
+    "name": "第八课 把握辩证分合",
+    "canonical_name": "第八课 把握辩证分合",
+    "parent_id": "cs01:政治:086d179c5426",
+    "structure_type": "section",
+    "description": "本段明确出现的课标题，包含辩证思维含义与特征。",
+    "source_refs": [
+      {
+        "page": 399,
+        "evidence_quote": "第八课 把握辩证分合"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:77ee2f1d8624",
+    "subject": "政治",
+    "name": "第九课 理解质量互变",
+    "canonical_name": "第九课 理解质量互变",
+    "parent_id": "cs01:政治:086d179c5426",
+    "structure_type": "section",
+    "description": "原文明确标出第九课，讲质与量、量变与质变、度与适度原则。",
+    "source_refs": [
+      {
+        "page": 404,
+        "evidence_quote": "第九课 理解质量互变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:5a43fcb782d7",
+    "subject": "政治",
+    "name": "第十课 推动认识发展",
+    "canonical_name": "第十课 推动认识发展",
+    "parent_id": "cs01:政治:086d179c5426",
+    "structure_type": "section",
+    "description": "原文明确标出第十课，讲肯定与否定、辩证否定观、感性具体—思维抽象—思维具体。",
+    "source_refs": [
+      {
+        "page": 408,
+        "evidence_quote": "第十课 推动认识发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:e8db7bbf8c61",
+    "subject": "政治",
+    "name": "第十一课 创新思维要善于联想",
+    "canonical_name": "第十一课 创新思维要善于联想",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "section",
+    "description": "原文明确标出第十一课，讲创新思维与联想思维、迁移和想象。",
+    "source_refs": [
+      {
+        "page": 415,
+        "evidence_quote": "第十一课 创新思维要善于联想"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:139897764047",
+    "subject": "政治",
+    "name": "第十二课 创新思维要多路探索",
+    "canonical_name": "第十二课 创新思维要多路探索",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "section",
+    "description": "原文明确标出第十二课，本段只展开到发散思维及其技法。",
+    "source_refs": [
+      {
+        "page": 420,
+        "evidence_quote": "第十二课 创新思维要多路探索"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:161d1f9084c0",
+    "subject": "政治",
+    "name": "发散思维与聚合思维的联系",
+    "canonical_name": "发散思维与聚合思维的联系",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "topic",
+    "description": "教材节标题，阐述发散思维与聚合思维的辩证联系。",
+    "source_refs": [
+      {
+        "page": 421,
+        "evidence_quote": "## 3 发散思维与聚合思维的联系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:49d5885d2758",
+    "subject": "政治",
+    "name": "聚合思维",
+    "canonical_name": "聚合思维",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "topic",
+    "description": "教材节标题，讲解聚合思维的含义、特点、客观基础和方法。",
+    "source_refs": [
+      {
+        "page": 421,
+        "evidence_quote": "## 2 聚合思维"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:21b961c0def5",
+    "subject": "政治",
+    "name": "发挥思维正逆互补的作用",
+    "canonical_name": "发挥思维正逆互补的作用",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "topic",
+    "description": "教材节标题，阐述正向思维与逆向思维的辩证互补。",
+    "source_refs": [
+      {
+        "page": 422,
+        "evidence_quote": "## 5 发挥思维正逆互补的作用 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:67e740d58aba",
+    "subject": "政治",
+    "name": "第十三课 创新思维要力求超前",
+    "canonical_name": "第十三课 创新思维要力求超前",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "section",
+    "description": "本课集中阐述超前思维的含义、特征、方法与意义，属于创新思维要力求超前的课程内容。",
+    "source_refs": [
+      {
+        "page": 425,
+        "evidence_quote": "## 第十三课 创新思维要力求超前"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:9f3d816c240a",
+    "subject": "政治",
+    "name": "超前思维的含义与特征",
+    "canonical_name": "超前思维的含义与特征",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "topic",
+    "description": "教材节标题，讲解超前思维的客观依据、含义、表现、主观条件和特征。",
+    "source_refs": [
+      {
+        "page": 425,
+        "evidence_quote": "## 1 超前思维的含义与特征"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:政治:4251e407a7c2",
+    "subject": "政治",
+    "name": "超前思维的方法与意义",
+    "canonical_name": "超前思维的方法与意义",
+    "parent_id": "cs01:政治:caa68044272e",
+    "structure_type": "topic",
+    "description": "教材节标题，讲解超前思维的方法（矛盾分析方法、推理和想象、调查研究）及其意义。",
+    "source_refs": [
+      {
+        "page": 426,
+        "evidence_quote": "## 2 超前思维的方法与意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

@@ -1,0 +1,424 @@
+{
+  "subject": "历史",
+  "batch": 10,
+  "request_ids": [
+    "kfch:历史:7cab2fbe261270c7",
+    "kfch:历史:7db55eeecf142447",
+    "kfch:历史:85e9c04ef15f2f21",
+    "kfch:历史:bad22e30d8424f31",
+    "kfch:历史:bf09c285a7cd0e52",
+    "kfch:历史:ccf0aead59300af6",
+    "kfch:历史:e527eb8d06933e68",
+    "kfch:历史:e8f3adbd2007ed0a",
+    "kfch:历史:eac881c39057917e",
+    "kfch:历史:f37336d1d1e6cd7b",
+    "kfch:历史:f7aa1fd05f581c5b",
+    "kfch:历史:f8622b82dbe70b73",
+    "kfch:历史:fddec0ebb14e3bb0",
+    "kfch:历史:ff4ae40753e96ed0",
+    "kfch:历史:007beaf089325912",
+    "kfch:历史:04e41caf5653f6cf",
+    "kfch:历史:0570fd9091c7c889",
+    "kfch:历史:06c1a25c78e7290f",
+    "kfch:历史:0770b6415af442fe",
+    "kfch:历史:077385bd20500c77",
+    "kfch:历史:07df8fe9cab44f24",
+    "kfch:历史:141cd89f64e3feee",
+    "kfch:历史:145603ed8c8756df",
+    "kfch:历史:15da8e2d15592451",
+    "kfch:历史:1881da0963a25e59",
+    "kfch:历史:19ce89ba95f379cd",
+    "kfch:历史:1a8c035487b7707e",
+    "kfch:历史:22dd321347554a7b",
+    "kfch:历史:23cada8a078048aa",
+    "kfch:历史:34d5497b5dd6e0a0"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:7cab2fbe261270c7",
+      "canonical_name": "八七会议",
+      "node_type": "event",
+      "definition": "1927年8月7日中共中央在汉口召开的紧急会议，总结国民革命失败教训，纠正陈独秀右倾机会主义错误，确定土地革命和武装反抗国民党反动派的总方针。",
+      "scope": "属于中共在国民革命失败后调整革命方针的会议；区别于遵义会议对军事和组织问题的解决。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:7db55eeecf142447",
+      "canonical_name": "遵义会议",
+      "node_type": "event",
+      "definition": "1935年1月中共中央在遵义召开的政治局扩大会议，集中解决军事和组织问题，改组中央领导机构，增选毛泽东为政治局常委。",
+      "scope": "是长征途中党的生死攸关转折点，开始确立毛泽东在党中央的领导地位；不同于八七会议对右倾错误的纠正。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:85e9c04ef15f2f21",
+      "canonical_name": "五四精神",
+      "node_type": "concept",
+      "definition": "五四精神是以爱国主义为核心，以爱国、进步、民主、科学为主要内容的精神传统。",
+      "scope": "属于新民主主义革命兴起时期的革命精神，强调爱国主义、民主科学和解放思想、开拓创新；与五四运动本身是精神与事件的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:bad22e30d8424f31",
+      "canonical_name": "民族工业发展",
+      "node_type": "concept",
+      "definition": "民族工业发展指南京国民政府时期民族资本主义工业获得一定发展，除原有纺织、面粉等行业外，化学、橡胶、搪瓷等新兴部门也有发展。",
+      "scope": "指1927年后南京国民政府时期民族资本主义工业的阶段性发展，区别于晚清和民国初年民族工业发展。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:bf09c285a7cd0e52",
+      "canonical_name": "国民革命",
+      "node_type": "process",
+      "definition": "国民革命是1924至1927年以国共合作为基础、以打倒列强除军阀为目标的革命运动。",
+      "scope": "包括建立革命统一战线和1926年北伐等；因国民党右派叛变而失败，区别于土地革命战争。",
+      "aliases": [
+        "大革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:ccf0aead59300af6",
+      "canonical_name": "长征精神",
+      "node_type": "concept",
+      "definition": "长征精神是红军长征中形成的革命精神，集中表现为坚定革命理想信念、不怕牺牲、顾全大局、严守纪律、密切联系群众和艰苦奋斗。",
+      "scope": "属于长征这一历史事件的精神成果，与红军长征的军事行动进程相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:e527eb8d06933e68",
+      "canonical_name": "井冈山革命根据地",
+      "node_type": "concept",
+      "definition": "1927年10月毛泽东率秋收起义部队到达井冈山后创建的农村革命根据地，开展游击战争、土地革命和红色政权建设。",
+      "scope": "是中国第一个农村革命根据地，标志工农武装割据道路的开端；不同于井冈山会师等具体事件。",
+      "aliases": [
+        "井冈山根据地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:e8f3adbd2007ed0a",
+      "canonical_name": "宁汉合流",
+      "node_type": "event",
+      "definition": "1927年秋武汉国民政府与南京国民政府合并的事件，标志国民党专制统治的确立。",
+      "scope": "属于国民革命失败后国民党政权整合的过程；区别于国共合作和国民革命本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:eac881c39057917e",
+      "canonical_name": "红军长征",
+      "node_type": "event",
+      "definition": "红军长征是1934年10月至1936年10月中央红军等主力红军因第五次反“围剿”失利而进行的战略转移，1936年10月三大主力会宁会师标志胜利结束。",
+      "scope": "涵盖红军战略转移和会师全过程；与长征精神是事件与精神的关系。",
+      "aliases": [
+        "长征"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:f37336d1d1e6cd7b",
+      "canonical_name": "马克思主义的广泛传播",
+      "node_type": "process",
+      "definition": "俄国十月革命后马克思主义在中国广泛传播，北京、上海成为宣传中心，李大钊发表《我的马克思主义观》系统介绍马克思主义。",
+      "scope": "属于新文化运动后期和建党准备阶段的思想传播过程；与中国共产党成立是思想准备与组织成立的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:f7aa1fd05f581c5b",
+      "canonical_name": "秋收起义",
+      "node_type": "event",
+      "definition": "八七会议后毛泽东赴湖南领导湘赣边界秋收起义，进攻长沙受挫后改向敌人统治力量薄弱的山区进军。",
+      "scope": "是中共独立领导武装斗争和创建农村革命根据地的重要实践；与南昌起义、广州起义同属城市中心革命道路的实践。",
+      "aliases": [
+        "湘赣边界秋收起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:f8622b82dbe70b73",
+      "canonical_name": "城市中心革命论",
+      "node_type": "concept",
+      "definition": "城市中心革命论是以大城市为中心、通过攻打大城市夺取政权的革命道路主张。",
+      "scope": "在国民革命失败后由南昌起义、秋收起义、广州起义等实践检验，因与中国国情不符而逐步被农村包围城市道路取代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:fddec0ebb14e3bb0",
+      "canonical_name": "官僚资本",
+      "node_type": "concept",
+      "definition": "官僚资本是半殖民地半封建国家中垄断性资本与国家政权相结合、依附外国资本主义而形成的资本形式。",
+      "scope": "以国家权力聚敛财富，四大银行是重要工具；区别于一般民族资本。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ff4ae40753e96ed0",
+      "canonical_name": "中国共产党第二次全国代表大会",
+      "node_type": "event",
+      "definition": "1922年7月在上海召开的中共二大，提出党的最低纲领和最高纲领。",
+      "scope": "其最低纲领明确反帝反封建民主革命任务；区别于中共一大确定建党。",
+      "aliases": [
+        "中共二大"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:007beaf089325912",
+      "canonical_name": "七七事变",
+      "node_type": "event",
+      "definition": "1937年7月7日日军炮轰卢沟桥、中国守军奋起还击的事件，又称卢沟桥事变，标志全国抗战开始。",
+      "scope": "是日本全面侵华和中国全民族抗战的起点；区别于九一八事变等局部侵华事件。",
+      "aliases": [
+        "卢沟桥事变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:04e41caf5653f6cf",
+      "canonical_name": "重庆大轰炸",
+      "node_type": "concept",
+      "definition": "重庆大轰炸是1938年2月至1943年8月日军对战时陪都重庆进行的长达五年半的战略轰炸和无差别轰炸。",
+      "scope": "属于日军侵华暴行和抗战时期后方遭受空袭的典型事件；与重庆谈判等政治事件无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0570fd9091c7c889",
+      "canonical_name": "正面战场",
+      "node_type": "concept",
+      "definition": "正面战场是全民族抗战前期由国民政府组织军队进行大规模会战的主战场。",
+      "scope": "与共产党领导的敌后战场相对；在抗战前期起重要作用，进入相持阶段后地位变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:06c1a25c78e7290f",
+      "canonical_name": "重庆政治协商会议",
+      "node_type": "concept",
+      "definition": "1946年1月在重庆召开的由国民党、共产党、民主同盟、青年党和无党派人士代表参加的政治协商会议，通过和平建国纲领案等五项协议。",
+      "scope": "是抗战胜利后争取和平民主的政治活动；协议后被国民党六届二中全会否决，区别于1949年中国人民政治协商会议。",
+      "aliases": [
+        "旧政协"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0770b6415af442fe",
+      "canonical_name": "抗日民族统一战线的特点",
+      "node_type": "concept",
+      "definition": "抗日民族统一战线具有空前的广泛性，国共两党分别领导的两种政权和军队在总目标下合作，但没有正式固定的组织形式和共同纲领。",
+      "scope": "是在民族危机加深和复杂国际环境中形成的统一战线特点；区别于一般革命统一战线的组织与纲领形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:077385bd20500c77",
+      "canonical_name": "以华制华",
+      "node_type": "institution",
+      "definition": "以华制华是日军在占领区扶植傀儡政权、利用中国人实行殖民统治的政策，如1940年汪精卫在南京成立伪国民政府。",
+      "scope": "属于日本侵华统治策略；与三光政策等军事镇压手段相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:07df8fe9cab44f24",
+      "canonical_name": "解放区土地改革",
+      "node_type": "event",
+      "definition": "解放区土地改革是1947年夏全国土地会议后各解放区依据《中国土地法大纲》掀起的土地改革群众运动，使农民在政治经济上获得解放。",
+      "scope": "属于解放战争时期中共在解放区实行的社会改革；区别于抗战时期减租减息政策。",
+      "aliases": [
+        "解放区土改"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:141cd89f64e3feee",
+      "canonical_name": "中共七大",
+      "node_type": "concept",
+      "definition": "1945年4至6月在延安召开的中共七大，毛泽东作《论联合政府》政治报告，确立毛泽东思想为党的指导思想。",
+      "scope": "使全党在马克思列宁主义、毛泽东思想基础上达到空前团结；区别于1949年中共七届二中全会。",
+      "aliases": [
+        "中国共产党第七次全国代表大会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:145603ed8c8756df",
+      "canonical_name": "重庆谈判",
+      "node_type": "event",
+      "definition": "重庆谈判是1945年8月至10月国共两党在重庆举行的谈判，签署“双十协定”。",
+      "scope": "是抗战胜利后争取和平民主、揭露蒋介石假和平真内战阴谋的政治事件；与重庆政治协商会议不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:15da8e2d15592451",
+      "canonical_name": "淞沪会战",
+      "node_type": "event",
+      "definition": "淞沪会战是1937年8月至11月中旬中国军队在上海地区抗击日军的会战，日军占领上海，中国军队粉碎了日军三个月亡华的狂妄企图。",
+      "scope": "属于抗战初期正面战场的大规模会战；与台儿庄战役等其他会战相区别。",
+      "aliases": [
+        "八一三淞沪会战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:1881da0963a25e59",
+      "canonical_name": "持久战",
+      "node_type": "concept",
+      "definition": "持久战是中国共产党提出的抗日战争战略总方针，主张通过持久作战和人民战争逐步消耗敌人、夺取胜利。",
+      "scope": "与速胜论和亡国论相对，指导全民族抗战；区别于具体战役战术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:19ce89ba95f379cd",
+      "canonical_name": "《中国土地法大纲》",
+      "node_type": "concept",
+      "definition": "《中国土地法大纲》是1947年夏全国土地会议制定的土地法文件，规定废除封建性及半封建性剥削制度。",
+      "scope": "是解放区土地改革的基本依据；区别于抗战时期减租减息政策。",
+      "aliases": [
+        "中国土地法大纲"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:1a8c035487b7707e",
+      "canonical_name": "向大后方迁移",
+      "node_type": "process",
+      "definition": "向大后方迁移是抗战时期东部沿海工业大规模向西南迁移，以及华北、华东高校师生带着书籍和实验设备迁往西南、西北大后方的过程。",
+      "scope": "属于抗战时期经济文化重心内迁；鼓舞抗战决心并为抗战胜利奠定物质和精神基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:22dd321347554a7b",
+      "canonical_name": "国民党政权统治危机",
+      "node_type": "concept",
+      "definition": "国民党政权统治危机是解放战争时期国民党坚持独裁内战、官僚资本巧取豪夺、财政经济崩溃和第二条战线兴起等造成的统治困境。",
+      "scope": "主要发生在国统区，与解放区土地改革和军事战场相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:23cada8a078048aa",
+      "canonical_name": "皖南事变",
+      "node_type": "event",
+      "definition": "皖南事变是1941年1月国民党顽固派突袭围剿新四军、制造震惊中外的事件。",
+      "scope": "是抗战相持阶段国民党反共高潮的典型事件；中共坚持抗战、团结、进步方针并打退反共高潮。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:34d5497b5dd6e0a0",
+      "canonical_name": "三光政策",
+      "node_type": "institution",
+      "definition": "三光政策是日军在敌后抗日根据地实施的烧光、杀光、抢光政策，并配合治安强化运动和扫荡。",
+      "scope": "属于日军侵华暴行和敌后根据地遭受的军事镇压；与以华制华的政治统治策略相区别。",
+      "aliases": [
+        "烧光杀光抢光政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,452 @@
+{
+  "subject": "历史",
+  "batch": 29,
+  "request_ids": [
+    "kfch:历史:b0108ff8af78eb49",
+    "kfch:历史:b2b8503fbe00988f",
+    "kfch:历史:b8fd22db84c3d4d6",
+    "kfch:历史:bac2558bb2fa5997",
+    "kfch:历史:bb061027576d4988",
+    "kfch:历史:c1209e588934d7e7",
+    "kfch:历史:c4eccc6be58eb9b0",
+    "kfch:历史:d448d09ee0e10bed",
+    "kfch:历史:d69995bff4ebb368",
+    "kfch:历史:d7a2344286b8aafb",
+    "kfch:历史:d8b3f86c5f1ee5e5",
+    "kfch:历史:da74a3b869f52ca5",
+    "kfch:历史:dc222983be62126c",
+    "kfch:历史:dd3136437dc24c04",
+    "kfch:历史:f001ebe303f9116b",
+    "kfch:历史:f0ee89d946736e19",
+    "kfch:历史:f12266d12e39ee9d",
+    "kfch:历史:f20de1d9e9c15d77",
+    "kfch:历史:f2468d780fbf7b2b",
+    "kfch:历史:f99577a0211b42a5",
+    "kfch:历史:fd047e225bca419e",
+    "kfch:历史:17dda30cbfa9ee3e",
+    "kfch:历史:2e5ff92149cd8ab8",
+    "kfch:历史:353d50782cfee3aa",
+    "kfch:历史:3ed235bf28f1663c",
+    "kfch:历史:40a2c80d962d9c2f",
+    "kfch:历史:46bebe4277d79ebc",
+    "kfch:历史:6768252c3a8b2a1f",
+    "kfch:历史:8ac58b4e4f26f2ee",
+    "kfch:历史:a09660d9ae3de10f"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:b0108ff8af78eb49",
+      "canonical_name": "文化多样性",
+      "node_type": "concept",
+      "definition": "文化多样性指不同民族和国家文化在价值观念、生活方式和表现形式上存在差异并共同构成世界文化的基本特征。",
+      "scope": "适用于当代世界文化领域，讨论全球化与信息化背景下各国维护文化特性、开展文明交流的问题；不等同于文化同质化或文化冲突。",
+      "aliases": [
+        "文化多元性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b2b8503fbe00988f",
+      "canonical_name": "一超多强",
+      "node_type": "concept",
+      "definition": "一超多强指冷战结束、两极格局瓦解后，美国成为唯一超级大国，同时多个力量中心并存的世界格局态势。",
+      "scope": "用于描述20世纪90年代以来国际格局，强调美国优势与多极化趋势并存；不等同于已经形成的多极格局。",
+      "aliases": [
+        "一超多强格局"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b8fd22db84c3d4d6",
+      "canonical_name": "南北问题",
+      "node_type": "concept",
+      "definition": "南北问题指主要位于北半球的发达国家与主要位于南半球的发展中国家之间经济发展不平衡、经济关系不平等的问题，核心是发展问题。",
+      "scope": "用于国际经济与政治关系分析，覆盖发达国家与发展中国家的差距和不平等；不等同于一般的地域南北差异。",
+      "aliases": [
+        "南北发展问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:bac2558bb2fa5997",
+      "canonical_name": "亚洲基础设施投资银行",
+      "node_type": "concept",
+      "definition": "亚洲基础设施投资银行是中国倡议设立的多边开发金融机构，2015年成立，为亚洲基础设施互联互通提供融资，是构建人类命运共同体的具体措施之一。",
+      "scope": "适用于亚洲及全球基础设施投融资合作领域；与世界银行、亚洲开发银行等多边开发机构并存，不等同于新开发银行。",
+      "aliases": [
+        "亚投行",
+        "AIIB"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:bb061027576d4988",
+      "canonical_name": "推恩令",
+      "node_type": "concept",
+      "definition": "推恩令是汉武帝颁布的削弱诸侯王势力的政令，规定诸侯王死后由嫡长子继承王位，其他子弟分割部分王国土地为列侯，列侯归郡统辖。",
+      "scope": "适用于西汉解决王国问题、加强中央集权的政策；不等同于郡县制本身。",
+      "aliases": [
+        "推恩诏"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c1209e588934d7e7",
+      "canonical_name": "近现代西方民主政治",
+      "node_type": "concept",
+      "definition": "近现代西方民主政治是以代议制为核心的间接民主，较古代雅典直接民主参与范围更广，并在制约机制、治理机制和程序上更为完善。",
+      "scope": "适用于近代以来欧美资本主义国家的民主制度比较；不等同于古代雅典直接民主，也不能涵盖所有非西方国家政治制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c4eccc6be58eb9b0",
+      "canonical_name": "日本",
+      "node_type": "concept",
+      "definition": "本对象指二战后日本在保持经济大国地位的同时，把追求政治乃至军事大国作为国家长远战略目标的外交与安全取向。",
+      "scope": "特指二战后尤其是20世纪80年代以来的日本国家战略，不涵盖日本古代、近代全部历史。",
+      "aliases": [
+        "日本国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:历史:d448d09ee0e10bed",
+      "canonical_name": "英国议会君主制",
+      "node_type": "concept",
+      "definition": "英国议会君主制是中古英国在《大宪章》和议会发展基础上形成的君主立宪制度，国王通过议会寻求政策支持，议会要求国王改善统治。",
+      "scope": "适用于英国从中古议会传统到近代君主立宪制的政治制度演变；不等同于一般议会制或所有君主立宪制。",
+      "aliases": [
+        "英国君主立宪制",
+        "英国议会制君主立宪制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:d69995bff4ebb368",
+      "canonical_name": "东南亚国家联盟",
+      "node_type": "concept",
+      "definition": "东南亚国家联盟是东南亚地区以经济合作为基础的政治、经济、安全一体化合作组织。",
+      "scope": "覆盖东南亚国家区域合作，是区域经济集团化的重要表现；不等同于亚太经合组织或欧盟。",
+      "aliases": [
+        "东盟"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d7a2344286b8aafb",
+      "canonical_name": "政党政治",
+      "node_type": "concept",
+      "definition": "政党政治通常指一个国家通过政党行使国家政权的形式，广义上包括各国政党为实现纲领和主张而展开的政治活动与斗争。",
+      "scope": "用于分析近现代政党在国家政治生活中的地位和作用；不等同于某一具体政党制度或选举制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d8b3f86c5f1ee5e5",
+      "canonical_name": "清代“冲繁疲难”制度",
+      "node_type": "institution",
+      "definition": "清代冲繁疲难制度是清雍正年间创设的政区等级划分制度，以冲、繁、疲、难四要素综合确定州县等第，并与最要、要、中、简缺选官任官制度相对应。",
+      "scope": "适用于清代地方行政等级划分与官员选任，涉及交通、政务、赋税和治安；不等同于科举制度或一般地方行政区划。",
+      "aliases": [
+        "冲繁疲难制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:da74a3b869f52ca5",
+      "canonical_name": "元朝中书省制度",
+      "node_type": "concept",
+      "definition": "元朝中书省制度是元朝以中书省总理全国政务的中央中枢制度。",
+      "scope": "适用于元朝中央行政体制，与地方行省制度相区别；不等同于隋唐三省六部制中的中书省。",
+      "aliases": [
+        "元代中书省制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:dc222983be62126c",
+      "canonical_name": "国民政府“训政”和“宪政”",
+      "node_type": "concept",
+      "definition": "国民政府训政和宪政指1928年国民党宣布训政开始，以一党专政剥夺人民权利；1948年又召开国民大会、建立总统府，以宪政外衣维持独裁统治。",
+      "scope": "适用于1928年至1949年国民党统治时期政治制度演变；不等同于孙中山民权主义中的宪政理想。",
+      "aliases": [
+        "训政与宪政"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称包含训政和宪政两个阶段概念，本条目合并叙述其制度演变。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:dd3136437dc24c04",
+      "canonical_name": "经济全球化",
+      "node_type": "concept",
+      "definition": "经济全球化指商品、资本、技术、劳动力等生产要素和市场经济规则在全球范围扩展，使各国经济联系日益紧密的过程，具有双刃剑效应。",
+      "scope": "涵盖新航路开辟以来特别是20世纪90年代以来的全球经济联系加强；不等同于区域经济集团化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:f001ebe303f9116b",
+      "canonical_name": "夏朝世袭制",
+      "node_type": "concept",
+      "definition": "夏朝世袭制指约公元前2070年禹建立夏后，其子启继位，王位在一家一姓中传承，世袭制代替禅让制的制度变化。",
+      "scope": "适用于中国早期国家形成阶段，标志血缘政治开端和宗法观念萌芽；不等同于后世完备的宗法制或分封制。",
+      "aliases": [
+        "王位世袭制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:f0ee89d946736e19",
+      "canonical_name": "新开发银行",
+      "node_type": "concept",
+      "definition": "新开发银行是金砖国家倡议建立的多边开发银行，2012年提出构建、2015年成立，旨在为金砖国家等新兴经济体基础设施和可持续发展项目融资，并构筑共同金融安全网。",
+      "scope": "适用于金砖国家合作与全球金融治理领域；不等同于亚洲基础设施投资银行或世界银行。",
+      "aliases": [
+        "金砖国家新开发银行",
+        "金砖银行"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:f12266d12e39ee9d",
+      "canonical_name": "现代中国民主政治的本质和特点",
+      "node_type": "concept",
+      "definition": "现代中国民主政治的本质是国家一切权力属于人民、人民当家作主；其主要特点包括以人民代表大会制度为主要形式、实行中国共产党领导的多党合作和政治协商制度、建立平等社会关系、实行民族区域自治等。",
+      "scope": "适用于中华人民共和国社会主义民主政治，重点说明其本质与制度特点；不等同于西方代议制民主。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:f20de1d9e9c15d77",
+      "canonical_name": "俄罗斯联邦",
+      "node_type": "concept",
+      "definition": "俄罗斯联邦是苏联解体后取代苏联在联合国地位的国家，拥有可与美国匹敌的军事力量，推行多极化外交，在国际事务中作用举足轻重。",
+      "scope": "适用于冷战后俄罗斯的国际地位与外交取向；不等同于苏联或独联体。",
+      "aliases": [
+        "俄罗斯",
+        "俄联邦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:f2468d780fbf7b2b",
+      "canonical_name": "秦朝政治制度",
+      "node_type": "concept",
+      "definition": "秦朝政治制度是以皇帝制度为核心、中央实行三公九卿制、地方推行郡县制并以文书制度保障行政管理的中央集权制度。",
+      "scope": "适用于秦朝统一后确立的中央与地方政治体制；不等同于汉朝在秦制基础上的调整。",
+      "aliases": [
+        "秦制",
+        "秦朝中央集权制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f99577a0211b42a5",
+      "canonical_name": "近代西方政治制度",
+      "node_type": "concept",
+      "definition": "近代西方政治制度是近代资产阶级通过革命和改革确立的资本主义政治制度，包括英国君主立宪制、美国联邦共和制和法国共和制等。",
+      "scope": "适用于17至19世纪欧美主要国家政治制度的确立与比较；不等同于古代雅典民主或现代中国政治制度。",
+      "aliases": [
+        "近代西方资本主义政治制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:fd047e225bca419e",
+      "canonical_name": "区域经济集团化",
+      "node_type": "concept",
+      "definition": "区域经济集团化指一定区域内的国家通过协定和组织安排加强经济合作，推动贸易投资自由化与政策协调的过程，表现为欧盟、北美自由贸易区、东盟、亚太经合组织等组织的发展。",
+      "scope": "适用于战后区域经济合作组织的发展；不等同于经济全球化，二者既联系又区别。",
+      "aliases": [
+        "区域经济一体化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:17dda30cbfa9ee3e",
+      "canonical_name": "北魏孝文帝改革",
+      "node_type": "concept",
+      "definition": "北魏孝文帝改革是北魏时期推行俸禄制、均田制、三长制，并迁都洛阳、易服装、改汉姓、说汉话、通婚姻的制度改革。",
+      "scope": "适用于北魏中后期政治、经济与社会改革，重点在促进北方民族交融；不等同于商鞅变法或王安石变法。",
+      "aliases": [
+        "孝文帝改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2e5ff92149cd8ab8",
+      "canonical_name": "商鞅变法",
+      "node_type": "concept",
+      "definition": "商鞅变法是战国时期秦国以富国强兵为目的的变法，废除井田制、奖励耕织、奖励军功、实行什伍连坐、建立县制，为秦统一奠定基础。",
+      "scope": "适用于战国时期秦国制度变革；不等同于北魏孝文帝改革或清末新政。",
+      "aliases": [
+        "商君变法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:353d50782cfee3aa",
+      "canonical_name": "改革开放",
+      "node_type": "institution",
+      "definition": "改革开放是中共十一届三中全会作出的把全党工作着重点转移到社会主义现代化建设上来、实行改革开放的历史性决策及其后的实践。",
+      "scope": "适用于1978年以来中国社会主义现代化建设进程；不等同于一般意义上的所有改革或清末新政。",
+      "aliases": [
+        "改革开放政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3ed235bf28f1663c",
+      "canonical_name": "戊戌变法",
+      "node_type": "concept",
+      "definition": "戊戌变法是1898年光绪帝颁布变法诏令、维新派推动的政治经济军事文化教育改革，触犯守旧势力，慈禧政变后大部分措施被废除，具有思想启蒙作用。",
+      "scope": "适用于1898年清末维新运动；不等同于清末新政或辛亥革命。",
+      "aliases": [
+        "百日维新",
+        "维新变法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:40a2c80d962d9c2f",
+      "canonical_name": "张居正改革",
+      "node_type": "concept",
+      "definition": "张居正改革是明朝中后期整肃吏治、加强官吏考核、裁减开支、清丈土地、改革税制的改革，其中一条鞭法最为著名。",
+      "scope": "适用于明万历初年张居正主持的财政与行政改革；不等同于王安石变法或一条鞭法本身。",
+      "aliases": [
+        "万历新政"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:46bebe4277d79ebc",
+      "canonical_name": "一条鞭法",
+      "node_type": "institution",
+      "definition": "一条鞭法是明朝后期张居正在全国推行的赋役制度改革，实行赋役合并、一概折银，役由丁、田共同承担并折成银两统一征收。",
+      "scope": "适用于明代赋役制度变革，是张居正改革的重要内容；不等同于清代摊丁入亩。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6768252c3a8b2a1f",
+      "canonical_name": "中国古代变法与改革",
+      "node_type": "concept",
+      "definition": "中国古代变法与改革是统摄商鞅变法、北魏孝文帝改革、王安石变法、张居正改革等中国古代重要变法和改革的知识主题。",
+      "scope": "时间限于中国古代，用于比较不同时期改革背景、内容与影响；不含戊戌变法、清末新政等近现代改革。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:历史:8ac58b4e4f26f2ee",
+      "canonical_name": "清末新政",
+      "node_type": "concept",
+      "definition": "清末新政是1901年开始的清政府改革，涉及改革教育、派遣留学生、编练新军、振兴商务、奖励实业等，客观上促进民族资本主义发展但未使清政府摆脱困境。",
+      "scope": "适用于20世纪初清末统治者的自救改革；不等同于戊戌变法或辛亥革命。",
+      "aliases": [
+        "庚子新政"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:a09660d9ae3de10f",
+      "canonical_name": "中国近现代改革",
+      "node_type": "concept",
+      "definition": "中国近现代改革是统摄戊戌变法、清末新政、中华民国时期改革及新中国成立以来改革探索的知识主题。",
+      "scope": "时间限于中国近现代，用于梳理改革与制度变革的延续和转型；不含商鞅变法等中国古代改革。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

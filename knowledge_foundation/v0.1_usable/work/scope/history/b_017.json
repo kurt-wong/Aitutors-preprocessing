@@ -1,0 +1,441 @@
+{
+  "subject": "历史",
+  "batch": 17,
+  "request_ids": [
+    "kfch:历史:f2d9a6b2ec8ae758",
+    "kfch:历史:f728e91692e55c48",
+    "kfch:历史:f83073aa6d744607",
+    "kfch:历史:fc22d727b13f9b22",
+    "kfch:历史:01eb2125c73e6747",
+    "kfch:历史:04f035b86faa33f0",
+    "kfch:历史:09eef3889b63cff9",
+    "kfch:历史:155b7ef84a5961ef",
+    "kfch:历史:1861f4bfc923941b",
+    "kfch:历史:19874b1282c39cb7",
+    "kfch:历史:22a8743f954b4ea5",
+    "kfch:历史:2cab9bdd7b3475db",
+    "kfch:历史:2d5a8643167bb9b9",
+    "kfch:历史:2e5e3d2801dd9a50",
+    "kfch:历史:2e8e22eb0d53b7c0",
+    "kfch:历史:2ed84a820ae608cb",
+    "kfch:历史:333e439b0d051d2d",
+    "kfch:历史:343f25db96bb2eb2",
+    "kfch:历史:34fe58d2009d95f1",
+    "kfch:历史:35c421fb8bcc27b4",
+    "kfch:历史:3735035048e31fa8",
+    "kfch:历史:377a06b26f96256d",
+    "kfch:历史:3796b21cea02fdf8",
+    "kfch:历史:37e5a09ddae65a2b",
+    "kfch:历史:3aaedc52d41b7cfd",
+    "kfch:历史:44082f4daf97f896",
+    "kfch:历史:505bfee02acd194a",
+    "kfch:历史:54a01b0808bbb75d",
+    "kfch:历史:55463bd59371d71a",
+    "kfch:历史:57062215f54884e9"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:f2d9a6b2ec8ae758",
+      "canonical_name": "国家的形成",
+      "node_type": "process",
+      "definition": "国家形成是在阶级矛盾和部落战争作用下，逐步出现政府、军队、监狱等强制机关，部落首领演变为统治者，人类进入奴隶社会的过程；它是文明产生的标志之一。",
+      "scope": "适用于早期文明起源阶段，重点说明国家机器产生与阶级社会形成；与文明产生相关但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f728e91692e55c48",
+      "canonical_name": "波斯帝国",
+      "node_type": "concept",
+      "definition": "公元前6世纪兴起于伊朗高原的古代帝国，扩张为地跨亚非欧三大洲；实行君主专制、行省制、官僚体系和税收系统，发行官方货币；公元前4世纪晚期因亚历山大入侵而灭亡。",
+      "scope": "对象为阿契美尼德波斯帝国，时间以公元前6世纪至前4世纪晚期为限；与后来的波斯政权区分。",
+      "aliases": [
+        "阿契美尼德帝国",
+        "阿契美尼德王朝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f83073aa6d744607",
+      "canonical_name": "古巴比伦文明",
+      "node_type": "concept",
+      "definition": "两河流域的古代文明，约公元前3500年产生最初文明，约公元前18世纪汉谟拉比基本统一两河流域；以君主专制、《汉谟拉比法典》、楔形文字等为重要成果。",
+      "scope": "地理范围主要在幼发拉底河和底格里斯河流域，时间涵盖苏美尔城市国家到古巴比伦统一；与整个两河流域文明不完全等同。",
+      "aliases": [
+        "巴比伦文明"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:fc22d727b13f9b22",
+      "canonical_name": "古埃及文明",
+      "node_type": "concept",
+      "definition": "尼罗河流域兴起的古代文明，约公元前3500年兴起，公元前3100年左右初步统一；有官僚系统、法老、象形文字、太阳历、金字塔和莎草纸等成果。",
+      "scope": "以尼罗河流域及上下埃及统一国家为核心，时间从文明兴起到古代埃及被征服前；与尼罗河文明可互称但需注意地域范围。",
+      "aliases": [
+        "埃及文明"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:01eb2125c73e6747",
+      "canonical_name": "阿兹特克文明",
+      "node_type": "concept",
+      "definition": "14世纪兴起于今墨西哥地区、16世纪初进入鼎盛的古代美洲文明；上层垄断官职和军队，被征服者缴纳贡赋，经济以农业为基础并发明浮动园地，都城特诺奇蒂特兰。",
+      "scope": "适用于墨西哥中部阿兹特克人国家及其文化，时间约14至16世纪初；与玛雅、印加文明并列而非包含。",
+      "aliases": [
+        "阿兹特克"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:04f035b86faa33f0",
+      "canonical_name": "玛雅金字塔",
+      "node_type": "concept",
+      "definition": "玛雅城市中用于祭祀的金字塔形神庙，不是国王陵墓；形状与埃及金字塔相似但功能不同，被视为神降临人世的地方。",
+      "scope": "指玛雅文明宗教建筑中的金字塔庙宇，区别于埃及金字塔和玛雅王陵；功能判定以祭祀神庙为核心。",
+      "aliases": [
+        "玛雅神庙"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:09eef3889b63cff9",
+      "canonical_name": "班图人",
+      "node_type": "concept",
+      "definition": "非洲班图语系人群，培育甜高粱、西瓜和棉花，驯养牛并引进绵羊和山羊，掌握冶铁技术；到11世纪成为撒哈拉以南非洲主要居民并传播农业、畜牧业和冶铁技术。",
+      "scope": "以撒哈拉沙漠以南非洲的班图迁徙与农业技术传播为范围；不等同于所有非洲黑人群体。",
+      "aliases": [
+        "班图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:155b7ef84a5961ef",
+      "canonical_name": "庄园与农奴制度",
+      "node_type": "institution",
+      "definition": "西欧封建社会经济方面的基本制度，包括庄园组织和农奴制度，构成中古西欧乡村经济与社会关系的基础。",
+      "scope": "适用于中古西欧封建社会经济结构，重点在庄园经营与农奴人身依附关系；与单独“庄园”对象是整体制度与具体组织的边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含庄园组织和农奴制度两个可分别展开的制度。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:1861f4bfc923941b",
+      "canonical_name": "笈多帝国",
+      "node_type": "concept",
+      "definition": "4世纪初几乎征服北印度的古代印度帝国，政局稳定、经济繁荣但政令不够统一；印度教在这一时期逐渐发展为印度主要宗教。",
+      "scope": "时间以4世纪起至笈多帝国衰落，地理以印度北部为主；与孔雀帝国、德里苏丹国等区分。",
+      "aliases": [
+        "笈多王朝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:19874b1282c39cb7",
+      "canonical_name": "阿克苏姆王国",
+      "node_type": "concept",
+      "definition": "公元前后兴起于今埃塞俄比亚地区的古代国家，4世纪进入鼎盛并一度成为地区强国。",
+      "scope": "地理范围以埃塞俄比亚高原及红海沿岸影响区为主，时间约公元前后至盛期；与东非沿海城邦国家区分。",
+      "aliases": [
+        "阿克苏姆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:22a8743f954b4ea5",
+      "canonical_name": "古代非洲文明发展的特点",
+      "node_type": "concept",
+      "definition": "对撒哈拉以南古代非洲文明整体特征的概括，包括世界最早文明起源地之一、地理环境影响大、农业受限而对外贸易发达、区域延续性与自南向北扩散性以及发展进程缓慢。",
+      "scope": "用于归纳古代非洲文明的整体趋势，不替代具体国家或遗址的个案知识；与“古代非洲文明”对象是特点概括与实体集合的边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:2cab9bdd7b3475db",
+      "canonical_name": "大津巴布韦遗址",
+      "node_type": "concept",
+      "definition": "由花岗石砌造、石块连接未用黏合物的南部非洲古代建筑遗址，体现班图人利用热胀冷缩原理及几何学、力学知识，是南部非洲文明的代表。",
+      "scope": "指津巴布韦的石头城遗址及其建筑技术，不等同于津巴布韦国家；适用于南部非洲文明考古与建筑成就。",
+      "aliases": [
+        "大津巴布韦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2d5a8643167bb9b9",
+      "canonical_name": "庄园",
+      "node_type": "concept",
+      "definition": "中古西欧基本的农业经济组织，耕地分为领主自营地和农民份地，具有自给自足特征；领主自营地由领主直接经营、农奴耕种，收入归领主。",
+      "scope": "适用于中古西欧乡村经济组织层面，重点在土地经营与自给自足；与“庄园与农奴制度”的整体制度及“庄园法庭”的司法机构区分。",
+      "aliases": [
+        "封建庄园"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2e5e3d2801dd9a50",
+      "canonical_name": "庄园法庭",
+      "node_type": "institution",
+      "definition": "由领主或其管家主持、审理庄园内各种案件并维护庄园秩序的基层司法机构，属于基层治理。",
+      "scope": "适用于中古西欧庄园内部的司法与秩序维护，既维护领主利益，也在一定条件下被佃户利用；与庄园经济组织区分。",
+      "aliases": [
+        "领主法庭"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:2e8e22eb0d53b7c0",
+      "canonical_name": "印度教",
+      "node_type": "concept",
+      "definition": "由婆罗门教演变而来、逐渐发展为印度主要宗教的宗教体系；不是由某一创始人创立，而是在长期社会发展中吸收婆罗门教教义、民间信仰、风俗习惯和哲学思想等形成。",
+      "scope": "适用于印度及受印度文化影响地区的宗教与社会生活，重点区别于佛教、耆那教和婆罗门教早期形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2ed84a820ae608cb",
+      "canonical_name": "古代美洲文明",
+      "node_type": "concept",
+      "definition": "印第安人创造的古代美洲文明集合，独立培育马铃薯、玉米、番茄和花生等农作物，代表有玛雅文明、阿兹特克文明和印加文明。",
+      "scope": "地理范围覆盖美洲前哥伦布时期文明，重点在农作物培育与三大代表文明；与“古代美洲文明发展的特点”是实体集合与特征概括的边界。",
+      "aliases": [
+        "印第安文明"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:333e439b0d051d2d",
+      "canonical_name": "中古西欧城市",
+      "node_type": "concept",
+      "definition": "10—11世纪起在西欧兴起的城市，居民主要是手工业者和商人，以工商业为基本谋生手段；其兴起与封建经济恢复、耕地增加和工商业复兴有关。",
+      "scope": "适用于中古西欧城市经济与社会，时间约10—11世纪起；与古代城市、城市自治运动区分。",
+      "aliases": [
+        "西欧中世纪城市"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:343f25db96bb2eb2",
+      "canonical_name": "加纳",
+      "node_type": "concept",
+      "definition": "8—15世纪西非先后兴起的早期国家之一，拥有丰富黄金资源，后被马里征服。",
+      "scope": "指西非加纳王国，地理在西非内陆贸易区，时间以8—15世纪为限；与今加纳共和国区分。",
+      "aliases": [
+        "加纳王国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:34fe58d2009d95f1",
+      "canonical_name": "幕府",
+      "node_type": "institution",
+      "definition": "12世纪末源赖朝在镰仓建立的军事机构，日本由此进入幕府政治时期，以将军为首的幕府掌握实权，天皇朝廷只保有名义上的中央政府称号。",
+      "scope": "适用于日本中世至近世的武家政权形态，重点在将军与武士的主从关系；与天皇朝廷、单个幕府政权名称区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:35c421fb8bcc27b4",
+      "canonical_name": "拜占庭帝国",
+      "node_type": "concept",
+      "definition": "即东罗马帝国，工商业发达，都城君士坦丁堡是当时欧洲最大最重要的城市和沟通东西方的桥梁；6世纪查士丁尼在位时一度扩张并编订法典，1453年灭亡。",
+      "scope": "适用于东罗马帝国历史，时间自帝国分治延续至1453年；与西罗马帝国及后来的奥斯曼帝国区分。",
+      "aliases": [
+        "东罗马帝国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:3735035048e31fa8",
+      "canonical_name": "阿拉伯文化",
+      "node_type": "concept",
+      "definition": "阿拉伯人继承和融合从伊比利亚半岛到印度北部广大地区文化遗产，把古代埃及、西亚、希腊、罗马及印度文化典籍翻译成阿拉伯语，并结合自身风俗、语言和传统创造的文化。",
+      "scope": "适用于中古阿拉伯帝国及阿拉伯语文化圈，重点在东西方文化融合与传播；不等同于伊斯兰宗教文化全部。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:377a06b26f96256d",
+      "canonical_name": "城市自治",
+      "node_type": "process",
+      "definition": "一些西欧城市通过谈判、金钱赎买或武装暴动从封建主处赢得一定自治权的过程；自治有利于城市经济发展、兴办大学并以金钱和人力支持王权。",
+      "scope": "适用于中古西欧城市争取自治的斗争与权利安排，时间主要在中古后期；与城市兴起、行会等区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3796b21cea02fdf8",
+      "canonical_name": "古代美洲文明发展的特点",
+      "node_type": "concept",
+      "definition": "对古代美洲文明整体特征的概括，包括地理上孤立封闭、发展缓慢，经济上农作物多但工具简陋，科技畸形发展，社会演进落后、结构脆弱并在外来冲击下迅速瓦解。",
+      "scope": "用于归纳前哥伦布时期美洲文明的整体局限与特征，不替代玛雅、阿兹特克、印加等具体文明知识；与“古代美洲文明”实体集合区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:37e5a09ddae65a2b",
+      "canonical_name": "东非沿海地区的国家",
+      "node_type": "concept",
+      "definition": "10—15世纪因农业进步、环印度洋贸易发展和伊斯兰教传入而在东非沿海产生的一系列国家，代表有桑给巴尔、蒙巴萨和摩加迪沙；以园艺业为主，对外贸易发达、城市繁荣。",
+      "scope": "地理范围限定东非沿海及岛屿城邦，时间约10—15世纪；与西非加纳、马里、桑海等区分。",
+      "aliases": [
+        "东非沿海城邦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3aaedc52d41b7cfd",
+      "canonical_name": "苏丹",
+      "node_type": "concept",
+      "definition": "奥斯曼帝国最高统治者的称号，政教合一，既是宗教领袖又是国家和军队主宰及全国土地最高所有者；德里苏丹国最高统治者也称苏丹，握有最高行政、立法、司法和军事权力。",
+      "scope": "作为统治者称号适用于奥斯曼帝国和德里苏丹国等政权，需结合具体政权判定权限；不等同于某一帝国。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:44082f4daf97f896",
+      "canonical_name": "古代非洲文明",
+      "node_type": "concept",
+      "definition": "主要指撒哈拉沙漠以南广大非洲地区的古代文明，包括班图人、东非文明、西非文明和南非津巴布韦等；北非更多被视为亚欧大陆的一部分。",
+      "scope": "研究对象为撒哈拉以南非洲古代文明，地理边界明确；与“古代非洲文明发展的特点”是实体集合与特征概括的边界。",
+      "aliases": [
+        "撒哈拉以南非洲古代文明"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:505bfee02acd194a",
+      "canonical_name": "新罗",
+      "node_type": "concept",
+      "definition": "7世纪末初步统一朝鲜半岛的古代朝鲜国家，模仿中国建立中央集权国家。",
+      "scope": "适用于朝鲜半岛三国时代后期至统一新罗时期，重点在统一与中央集权；与高丽、朝鲜王朝区分。",
+      "aliases": [
+        "统一新罗"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:54a01b0808bbb75d",
+      "canonical_name": "津巴布韦",
+      "node_type": "concept",
+      "definition": "11世纪末班图人建立的南部非洲国家，14—15世纪进入鼎盛时期；大津巴布韦遗址是其文明代表。",
+      "scope": "指古代津巴布韦国家，时间以11世纪末至15世纪鼎盛为限；与“大津巴布韦遗址”考古实体区分。",
+      "aliases": [
+        "津巴布韦国家"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:55463bd59371d71a",
+      "canonical_name": "桑海",
+      "node_type": "concept",
+      "definition": "原为马里属国，后乘马里内乱崛起并击败马里，确立在西非的霸主地位，16世纪达于极盛；政治上实行中央集权，经济上扩大对外贸易，文化教育上兴建学校；16世纪末因外来入侵衰落。",
+      "scope": "适用于西非桑海帝国，时间约15—16世纪；与马里、加纳等西非早期国家区分。",
+      "aliases": [
+        "桑海帝国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:57062215f54884e9",
+      "canonical_name": "古代文明的多元性特点",
+      "node_type": "concept",
+      "definition": "指不同地区人类可能独立创造文明，且因自然环境不同，文明在出现时间和特点上存在差别。",
+      "scope": "用于概括早期文明起源格局，强调独立性与差异性；不替代各具体文明知识。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

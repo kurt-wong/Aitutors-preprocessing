@@ -1,0 +1,426 @@
+{
+  "subject": "思想政治",
+  "batch": 12,
+  "request_ids": [
+    "kfch:思想政治:de2d40f1e89fbdc5",
+    "kfch:思想政治:dfc96308ad76adba",
+    "kfch:思想政治:e67f7a131f609747",
+    "kfch:思想政治:e8965b0d717f1e18",
+    "kfch:思想政治:ea817afd8d455172",
+    "kfch:思想政治:f41fb014bc5e9942",
+    "kfch:思想政治:f62899e171474d08",
+    "kfch:思想政治:09c80638992c48d2",
+    "kfch:思想政治:0afca5dcb2116bae",
+    "kfch:思想政治:102e48f21a3dba73",
+    "kfch:思想政治:16e2e7c721f0a89b",
+    "kfch:思想政治:1e1195676359a369",
+    "kfch:思想政治:234960e85a8d17a7",
+    "kfch:思想政治:3149c17f7aa6bec9",
+    "kfch:思想政治:33dac806bac7fc5e",
+    "kfch:思想政治:3596ea7bf3dde16a",
+    "kfch:思想政治:3cd6fe430ef9877c",
+    "kfch:思想政治:41e9dc57ae00ca26",
+    "kfch:思想政治:43a3007a6febbfc7",
+    "kfch:思想政治:45d4a718b1e69594",
+    "kfch:思想政治:46180b8d522990fc",
+    "kfch:思想政治:47afb9a42c0260b8",
+    "kfch:思想政治:4e310e19e7ecb4c2",
+    "kfch:思想政治:525a207b1c97211f",
+    "kfch:思想政治:571bceb1eef76025",
+    "kfch:思想政治:5e996709761bd326",
+    "kfch:思想政治:5f48dc9dffdda518",
+    "kfch:思想政治:5fa6ac5661f25467",
+    "kfch:思想政治:74d3f77119da5f90",
+    "kfch:思想政治:8012227e59c4c7c8"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:de2d40f1e89fbdc5",
+      "canonical_name": "马克思主义哲学的科学性",
+      "node_type": "principle",
+      "definition": "指马克思主义哲学以社会实践为基础，在产生条件、理论内容、历史使命和发展品质上符合科学发展要求，成为科学的世界观和方法论。",
+      "scope": "用于说明马克思主义哲学与旧哲学及非科学世界观的区别，评价其科学性的依据包括阶级基础、自然科学前提、社会科学前提和理论品质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:dfc96308ad76adba",
+      "canonical_name": "客观唯心主义",
+      "node_type": "concept",
+      "definition": "客观唯心主义是把某种脱离人的客观精神如理念、绝对精神、天理等当作世界本原，认为物质世界是这种客观精神外化和表现的唯心主义形态。",
+      "scope": "适用于判断把客观精神而非人的主观意识或物质作为世界本原的哲学观点，与主观唯心主义相区别。",
+      "aliases": [
+        "客观唯心论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:e67f7a131f609747",
+      "canonical_name": "唯心主义",
+      "node_type": "concept",
+      "definition": "唯心主义是主张意识第一性、物质第二性，认为意识是本原、物质依赖于意识并由意识决定的哲学派别。",
+      "scope": "用于划分哲学基本派别，与唯物主义相对；包括主观唯心主义和客观唯心主义等形态。",
+      "aliases": [
+        "唯心论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e8965b0d717f1e18",
+      "canonical_name": "世界观",
+      "node_type": "concept",
+      "definition": "世界观是人们对整个世界的总体看法和根本观点，涉及世界本质、人与世界关系等根本问题。",
+      "scope": "人人都有世界观，但自发形成的世界观不等同于系统化的哲学；哲学是世界观和方法论的统一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:ea817afd8d455172",
+      "canonical_name": "意识",
+      "node_type": "concept",
+      "definition": "意识是物质世界长期发展的产物，是人脑特有的机能，是对客观存在的主观反映。",
+      "scope": "说明意识起源包括自然界长期发展和社会劳动交往，内容来自客观世界而形式表现主观性；与物质相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:f41fb014bc5e9942",
+      "canonical_name": "物质与意识的辩证关系",
+      "node_type": "concept",
+      "definition": "物质与意识的辩证关系指物质决定意识，意识是客观存在的反映，同时意识对物质具有能动反作用。",
+      "scope": "用于分析客观现实与思想观念、行为选择之间的关系，要求坚持一切从实际出发又重视正确意识的指导作用。",
+      "aliases": [
+        "物质和意识的辩证关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:f62899e171474d08",
+      "canonical_name": "二元论",
+      "node_type": "concept",
+      "definition": "二元论是认为思维与存在、精神与物质是两个平行本原的哲学观点。",
+      "scope": "用于说明哲学基本问题的非一元论回答；彻底二元论难以成立，最终常滑向唯心主义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:09c80638992c48d2",
+      "canonical_name": "谬误",
+      "node_type": "concept",
+      "definition": "谬误是与客观事物及其规律不相符合的认识，是真理的对立面。",
+      "scope": "用于认识论中区分正确反映与错误反映；谬误与真理在一定条件下可以相互转化。",
+      "aliases": [
+        "错误认识"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:0afca5dcb2116bae",
+      "canonical_name": "生产关系",
+      "node_type": "concept",
+      "definition": "生产关系是人们在物质资料生产过程中形成的不以人的意志为转移的社会关系。",
+      "scope": "包括生产资料所有制关系、生产中人与人的关系和产品分配关系；由生产力决定并反作用于生产力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:102e48f21a3dba73",
+      "canonical_name": "真理",
+      "node_type": "concept",
+      "definition": "真理是标志主观同客观相符合的哲学范畴，是人们对客观事物及其规律的正确反映。",
+      "scope": "真理是具体的、有条件的，与谬误相比较而存在；检验真理的唯一标准是实践。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:16e2e7c721f0a89b",
+      "canonical_name": "历史唯物主义",
+      "node_type": "principle",
+      "definition": "历史唯物主义是承认社会存在决定社会意识、社会历史具有客观规律、人民群众创造历史的唯物主义历史观。",
+      "scope": "用于分析社会历史领域的物质根源和基本矛盾运动；与历史唯心主义相对，是马克思主义哲学的重要组成部分。",
+      "aliases": [
+        "唯物史观"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:1e1195676359a369",
+      "canonical_name": "价值观",
+      "node_type": "concept",
+      "definition": "价值观是人们在认识各种具体事物价值的基础上形成的对事物价值的总的看法和根本观点。",
+      "scope": "价值观属于社会意识，对人们认识改造世界、行为选择、人生道路和民族国家发展具有导向作用。",
+      "aliases": [
+        "价值观念"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:234960e85a8d17a7",
+      "canonical_name": "社会生活在本质上是实践的",
+      "node_type": "principle",
+      "definition": "该命题指全部社会生活在本质上由实践构成，实践生成社会生活的全部领域、全部社会关系并推动社会发展。",
+      "scope": "用于理解社会历史的实践基础，说明研究历史规律即研究人的社会实践活动的运动规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:3149c17f7aa6bec9",
+      "canonical_name": "实践是认识的基础",
+      "node_type": "concept",
+      "definition": "实践是认识的基础，指实践决定认识，是认识的来源、发展动力、检验真理的唯一标准和目的。",
+      "scope": "用于说明认识依赖于实践；不能把实践是来源理解为每个认识都必须直接来自个人实践，间接经验也源于他人实践。",
+      "aliases": [
+        "实践决定认识"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:33dac806bac7fc5e",
+      "canonical_name": "哲学上的价值",
+      "node_type": "concept",
+      "definition": "哲学上的价值是客体对主体的积极意义，即事物能够满足主体需要的积极功能和属性。",
+      "scope": "它概括各领域具体价值的共同本质，具有高度概括性和普遍性；区别于具体学科中的经济价值、道德价值等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:3596ea7bf3dde16a",
+      "canonical_name": "实践是检验认识的真理性的唯一标准",
+      "node_type": "concept",
+      "definition": "这一标准指实践处在主观和客观的交汇点上，能把指导实践的认识同实践结果相对照，从而检验认识是否正确地反映客观事物。",
+      "scope": "适用于判定认识的真理性；逻辑证明等不能替代实践作为唯一标准。",
+      "aliases": [
+        "实践是检验真理的唯一标准"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:3cd6fe430ef9877c",
+      "canonical_name": "追求真理是一个过程",
+      "node_type": "concept",
+      "definition": "追求真理是一个过程，指认识具有反复性、无限性和上升性，对真理的追求永无止境。",
+      "scope": "用于说明正确认识往往经过实践到认识、再认识到实践的多次反复，并随实践发展不断深化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:41e9dc57ae00ca26",
+      "canonical_name": "实践",
+      "node_type": "concept",
+      "definition": "实践是人们改造客观世界的物质性活动，以人为主体、以客观事物为对象。",
+      "scope": "具有客观物质性、主观能动性和社会历史性；基本形式包括生产实践、变革社会关系的实践和科学实验。",
+      "aliases": [
+        "社会实践"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:43a3007a6febbfc7",
+      "canonical_name": "社会历史发展总趋势",
+      "node_type": "principle",
+      "definition": "社会历史发展总趋势是指社会发展总体方向前进、上升，但发展过程具有曲折性。",
+      "scope": "通过社会基本矛盾运动实现，不能理解为社会历史每一次运动都向前。",
+      "aliases": [
+        "社会发展的总趋势"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:45d4a718b1e69594",
+      "canonical_name": "认识",
+      "node_type": "concept",
+      "definition": "认识是人们在实践基础上对客观事物的反映，包括感性认识和理性认识两种形式。",
+      "scope": "认识源于实践并在实践中发展；与意识从不同角度阐述，意识侧重物质与意识关系，认识侧重实践与认识关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:46180b8d522990fc",
+      "canonical_name": "生产力与生产关系的辩证关系",
+      "node_type": "principle",
+      "definition": "生产力与生产关系的辩证关系指生产力决定生产关系，生产关系对生产力具有反作用。",
+      "scope": "用于分析社会生产方式内部矛盾运动；生产关系适合生产力状况时推动生产力发展，不适合时阻碍生产力发展。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:47afb9a42c0260b8",
+      "canonical_name": "经济基础",
+      "node_type": "concept",
+      "definition": "经济基础是由一定发展阶段的生产力所决定的占统治地位的生产关系总和。",
+      "scope": "包括生产资料所有制、分配制度、市场经济体制等经济制度安排；它决定上层建筑并受上层建筑反作用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:4e310e19e7ecb4c2",
+      "canonical_name": "社会意识",
+      "node_type": "concept",
+      "definition": "社会意识是社会的精神生活过程，包括政治法律哲学道德艺术宗教等社会意识形式以及社会心理和风俗习惯。",
+      "scope": "由社会存在决定并具有相对独立性和能动反作用；其内容是客观的，形式是主观的。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:525a207b1c97211f",
+      "canonical_name": "劳动",
+      "node_type": "concept",
+      "definition": "劳动是人以自身的活动调整和控制人与自然之间物质变换的过程，是社会历史的起点。",
+      "scope": "劳动在人类意识产生中起决定作用，劳动创造人并推动人类社会产生和发展；劳动发展史是理解社会历史奥秘的钥匙。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:571bceb1eef76025",
+      "canonical_name": "经济基础与上层建筑的辩证关系",
+      "node_type": "principle",
+      "definition": "经济基础与上层建筑的辩证关系指经济基础决定上层建筑，上层建筑对经济基础具有反作用。",
+      "scope": "用于分析社会形态的基本矛盾运动；上层建筑适合经济基础状况时促进其巩固发展，不适合时阻碍其变革发展。",
+      "aliases": [
+        "经济基础和上层建筑的辩证关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:5e996709761bd326",
+      "canonical_name": "社会存在",
+      "node_type": "concept",
+      "definition": "社会存在是社会的物质生活过程，主要指物质资料生产方式，也包括地理环境和人口等社会生活的物质方面。",
+      "scope": "社会存在决定社会意识；用于区分社会物质生活条件与社会精神生活过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:5f48dc9dffdda518",
+      "canonical_name": "人民群众是历史的创造者",
+      "node_type": "principle",
+      "definition": "该原理指人民群众是社会历史的主体，是社会物质财富和精神财富的创造者，是社会变革的决定力量。",
+      "scope": "用于坚持群众观点和群众路线；承认杰出人物作用但不把其作用夸大为决定性。",
+      "aliases": [
+        "人民群众创造历史"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:5fa6ac5661f25467",
+      "canonical_name": "理性认识",
+      "node_type": "concept",
+      "definition": "理性认识是人们借助抽象思维在概括整理感性材料基础上达到的关于事物本质、全体、内部联系和规律性的认识。",
+      "scope": "形式包括概念、判断和推理，是认识的高级阶段；与感性认识相互依赖并在实践基础上统一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:74d3f77119da5f90",
+      "canonical_name": "上层建筑",
+      "node_type": "concept",
+      "definition": "上层建筑是建立在一定经济基础之上的意识形态以及相应的制度、组织和设施。",
+      "scope": "包括政治法律制度、国家机器、政党组织和社会组织等政治上层建筑，以及意识形态等观念上层建筑；由经济基础决定并反作用于经济基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:8012227e59c4c7c8",
+      "canonical_name": "真理的具体性",
+      "node_type": "concept",
+      "definition": "真理的具体性指任何真理都是相对于特定过程而言，是主观与客观、理论与实践的具体的历史的统一。",
+      "scope": "用于说明真理有条件、有范围，超出适用条件就会转化为谬误；与真理的客观性、条件性相联系。",
+      "aliases": [
+        "真理是具体的"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

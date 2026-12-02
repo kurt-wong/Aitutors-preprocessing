@@ -1,0 +1,427 @@
+{
+  "subject": "生物",
+  "batch": 22,
+  "request_ids": [
+    "kfch2:生物:dd9c20daf014bac9",
+    "kfch2:生物:e44ffe44d302d5cb",
+    "kfch2:生物:e530f58ca17a2bc9",
+    "kfch2:生物:e72ea2aff2dfba40",
+    "kfch2:生物:eb65f444f72ac425",
+    "kfch2:生物:f1eaaa98926699ad",
+    "kfch2:生物:f8c5bba158851c2a",
+    "kfch:生物:0cd98a972afb16a7",
+    "kfch:生物:141bf63015538e9d",
+    "kfch:生物:1511cc4ce0e17b35",
+    "kfch:生物:1faa5e14dbbed97a",
+    "kfch:生物:3a1b815cd51fb315",
+    "kfch:生物:3b2975e389f3138f",
+    "kfch:生物:3e1a50e18c1d4526",
+    "kfch:生物:3f1881bbdbc057e8",
+    "kfch:生物:40a10166b3334a57",
+    "kfch:生物:4dda5e08339e1232",
+    "kfch:生物:575eb97e147a48cd",
+    "kfch:生物:5cbefdca4c4cd670",
+    "kfch:生物:7039354b66559d61",
+    "kfch:生物:7cdc1f9864d9f7e3",
+    "kfch:生物:811f5b836c0c3747",
+    "kfch:生物:88d343a107fc58e0",
+    "kfch:生物:8daf629210ee877f",
+    "kfch:生物:8fe8b0fe262d7a29",
+    "kfch:生物:96a45233f3a5cdd3",
+    "kfch:生物:96eb3d107231ec61",
+    "kfch:生物:96f0fe6dfde16d6b",
+    "kfch:生物:9c38b81a72c7ee4c",
+    "kfch:生物:a7846e08827e71a8"
+  ],
+  "items": [
+    {
+      "id": "kfch2:生物:dd9c20daf014bac9",
+      "canonical_name": "纯培养",
+      "node_type": "concept",
+      "definition": "纯培养是获得由单一个体繁殖而来的纯培养物的过程。纯培养物是由单一微生物个体繁殖形成的微生物群体。",
+      "scope": "强调培养物来源于单一微生物个体，用于获得遗传组成一致的微生物群体；与混合培养相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:e44ffe44d302d5cb",
+      "canonical_name": "毛霉",
+      "node_type": "concept",
+      "definition": "毛霉是腐乳制作中的主要微生物菌种，属于真菌，能产生蛋白酶和脂肪酶等酶类。",
+      "scope": "在腐乳制作中，毛霉可来自空气中的毛霉孢子，也可人工接种，并与酵母、曲霉等共同参与发酵。",
+      "aliases": [
+        "毛霉菌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:生物:e530f58ca17a2bc9",
+      "canonical_name": "培养基",
+      "node_type": "concept",
+      "definition": "培养基是按照微生物对营养物质的不同需求配制出的、供其生长繁殖的营养基质。",
+      "scope": "可按物理性质分为固体、半固体和液体培养基，按化学组成分为合成培养基和天然培养基，按用途分为鉴别培养基和选择培养基等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:生物:e72ea2aff2dfba40",
+      "canonical_name": "腐乳制作",
+      "node_type": "process",
+      "definition": "腐乳制作是利用毛霉等微生物发酵豆腐，使蛋白质和脂肪分解，形成味道鲜美、易于消化吸收且便于保存的腐乳的食品发酵过程。",
+      "scope": "主要菌种为毛霉，也可有酵母和曲霉等；核心变化是蛋白酶分解蛋白质、脂肪酶分解脂肪。",
+      "aliases": [
+        "腐乳发酵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:生物:eb65f444f72ac425",
+      "canonical_name": "酵母菌",
+      "node_type": "concept",
+      "definition": "酵母菌是单细胞真菌，属于真核生物，代谢类型为异养兼性厌氧型，多以出芽方式进行无性生殖。",
+      "scope": "在发酵工程中可用于酒精发酵等；与细菌相比具有细胞核，与霉菌等在形态和生殖方式上有差异。",
+      "aliases": [
+        "酵母"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:生物:f1eaaa98926699ad",
+      "canonical_name": "选择培养基",
+      "node_type": "concept",
+      "definition": "选择培养基是允许特定种类微生物生长，同时抑制或阻止其他种类微生物生长的培养基。",
+      "scope": "主要通过满足某些微生物的特殊营养需求或利用其对某些化学物质的抗性进行选择；与鉴别培养基的区分目的不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:生物:f8c5bba158851c2a",
+      "canonical_name": "亚硝酸盐含量测定",
+      "node_type": "method",
+      "definition": "亚硝酸盐含量测定是利用显色反应和比色法估算样品中亚硝酸盐含量的方法。",
+      "scope": "常用于泡菜等发酵食品的检测；需将显色后的样品与已知浓度的标准显色液对比，属于估算而非精确定量。",
+      "aliases": [
+        "亚硝酸盐比色法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:0cd98a972afb16a7",
+      "canonical_name": "试管动物",
+      "node_type": "concept",
+      "definition": "试管动物是通过人工操作使卵子在体外受精，经早期胚胎培养和移植后产生的动物个体。",
+      "scope": "属于有性生殖；与克隆动物不同，其核遗传物质来自双亲。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:141bf63015538e9d",
+      "canonical_name": "抗体-药物偶联物",
+      "node_type": "application",
+      "definition": "抗体-药物偶联物是由抗体、接头和药物如细胞毒素组成的靶向治疗药物。",
+      "scope": "抗体发挥靶向运输作用，药物发挥杀伤靶细胞等治疗效应；具有靶点清楚、毒副作用较小等优点。",
+      "aliases": [
+        "ADC"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:1511cc4ce0e17b35",
+      "canonical_name": "植物体细胞杂交技术",
+      "node_type": "concept",
+      "definition": "植物体细胞杂交技术是将不同来源的植物体细胞融合成杂种细胞，并培育成新植物体的技术。",
+      "scope": "先去除细胞壁获得原生质体，诱导融合后经组织培养形成杂种植株；依据细胞膜流动性和植物细胞全能性。",
+      "aliases": [
+        "植物体细胞融合技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:1faa5e14dbbed97a",
+      "canonical_name": "快速繁殖技术",
+      "node_type": "application",
+      "definition": "快速繁殖技术是利用植物组织培养快速繁殖优良品种的技术，又称微型繁殖技术。",
+      "scope": "用于种苗大量繁殖并保持优良品种遗传特性；与作物脱毒不同，后者主要目的是获得无病毒植株。",
+      "aliases": [
+        "微型繁殖技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3a1b815cd51fb315",
+      "canonical_name": "动物体细胞核移植技术",
+      "node_type": "concept",
+      "definition": "动物体细胞核移植技术是将动物体细胞的细胞核移入去核卵母细胞，使重组细胞发育为新胚胎并最终发育为动物个体的技术。",
+      "scope": "包括胚胎细胞核移植和体细胞核移植；属于无性生殖，与体外受精产生试管动物不同。",
+      "aliases": [
+        "体细胞核移植技术",
+        "动物克隆技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3b2975e389f3138f",
+      "canonical_name": "传代培养",
+      "node_type": "process",
+      "definition": "传代培养是原代培养后分瓶继续进行的细胞培养过程。",
+      "scope": "贴壁细胞出现接触抑制后，常用胰蛋白酶处理使细胞脱离瓶壁再分瓶；与原代培养以是否分瓶区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3e1a50e18c1d4526",
+      "canonical_name": "脱分化",
+      "node_type": "process",
+      "definition": "脱分化是已分化细胞在组织培养中失去原有分化状态、转变为未分化状态并形成愈伤组织的过程。",
+      "scope": "是植物组织培养的一个阶段，通常需要适宜激素等条件；与再分化方向相反。",
+      "aliases": [
+        "去分化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3f1881bbdbc057e8",
+      "canonical_name": "重构胚",
+      "node_type": "concept",
+      "definition": "重构胚是核移植过程中由供体核与去核卵母细胞重组形成的人工胚胎。",
+      "scope": "具有发育成完整个体的潜能，需经物理或化学方法激活后才能继续发育；不等同于自然受精形成的胚胎。",
+      "aliases": [
+        "重组胚"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:40a10166b3334a57",
+      "canonical_name": "植物细胞全能性",
+      "node_type": "principle",
+      "definition": "植物细胞全能性是植物细胞经分裂和分化后仍具有产生完整植株或分化成其他各种细胞的潜能。",
+      "scope": "体细胞含全套遗传信息，但已分化细胞因基因选择性表达通常不表现全能性；是植物组织培养的理论基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:4dda5e08339e1232",
+      "canonical_name": "动物细胞培养",
+      "node_type": "concept",
+      "definition": "动物细胞培养是从动物体取出组织、分散成单个细胞，在适宜培养条件下使其生长和增殖的技术。",
+      "scope": "是动物细胞工程的基础；需要营养、无菌无毒、适宜温度pH渗透压和气体环境，与原代培养和传代培养是阶段关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:575eb97e147a48cd",
+      "canonical_name": "胚胎移植",
+      "node_type": "concept",
+      "definition": "胚胎移植是将体外受精及其他方式获得的胚胎移植到同种且生理状态相同的雌性动物体内，使其继续发育为新个体的技术。",
+      "scope": "是胚胎工程的最终技术环节；要求受体与供体同种、生理状态相同，早期胚胎在一定时间内处于游离状态便于收集。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:5cbefdca4c4cd670",
+      "canonical_name": "愈伤组织",
+      "node_type": "concept",
+      "definition": "愈伤组织是植物组织培养中脱分化形成的未分化细胞团。",
+      "scope": "可转接到诱导生芽、生根的培养基上进一步发育为试管苗；与再分化形成的器官不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7039354b66559d61",
+      "canonical_name": "克隆动物",
+      "node_type": "concept",
+      "definition": "克隆动物是通过动物体细胞核移植产生的动物，其核内遗传物质全部来自供体细胞。",
+      "scope": "属于无性生殖；受细胞质遗传物质和环境等影响，性状与供体基本相同而非完全相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7cdc1f9864d9f7e3",
+      "canonical_name": "动物细胞工程",
+      "node_type": "concept",
+      "definition": "动物细胞工程是以动物细胞为对象，在细胞水平上进行操作，以获得特定细胞、组织、器官或动物个体及其产品的技术领域。",
+      "scope": "常用技术包括动物细胞培养、动物细胞融合和动物体细胞核移植；与植物细胞工程在对象和具体技术上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:811f5b836c0c3747",
+      "canonical_name": "受精",
+      "node_type": "process",
+      "definition": "受精是精子与卵子结合形成合子即受精卵的过程。",
+      "scope": "哺乳动物受精场所在输卵管，需精子获能、卵子发育到MⅡ期，并由透明带反应和卵细胞膜反应防止多精入卵。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:88d343a107fc58e0",
+      "canonical_name": "原代培养",
+      "node_type": "process",
+      "definition": "原代培养是动物组织经处理分散成单个细胞后的初次细胞培养，即分瓶之前的培养。",
+      "scope": "与传代培养以是否分瓶区分；原代培养的细胞常贴壁生长，出现接触抑制后需传代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8daf629210ee877f",
+      "canonical_name": "再分化",
+      "node_type": "process",
+      "definition": "再分化是未分化的愈伤组织细胞在组织培养中重新分化形成芽、根等器官或完整植株的过程。",
+      "scope": "是植物组织培养中继脱分化之后的阶段，需调整培养基中激素种类和比例；方向与脱分化相反。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8fe8b0fe262d7a29",
+      "canonical_name": "杂交瘤细胞",
+      "node_type": "concept",
+      "definition": "杂交瘤细胞是由B淋巴细胞与骨髓瘤细胞融合形成的杂交细胞。",
+      "scope": "既能大量增殖又能产生足够数量的特定抗体，是单克隆抗体生产中的关键细胞；需经筛选获得。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:96a45233f3a5cdd3",
+      "canonical_name": "作物脱毒",
+      "node_type": "application",
+      "definition": "作物脱毒是切取植物顶端分生区附近如茎尖进行组织培养，获得可能不带病毒的脱毒苗的技术。",
+      "scope": "利用茎尖病毒少或带毒率低；与快速繁殖不同，主要目的是去除病毒而非单纯扩繁。",
+      "aliases": [
+        "植物脱毒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:96eb3d107231ec61",
+      "canonical_name": "动物细胞融合技术",
+      "node_type": "concept",
+      "definition": "动物细胞融合技术是使两个或多个动物细胞结合形成一个细胞的技术。",
+      "scope": "依据细胞膜流动性，可用PEG融合法、电融合法和灭活病毒诱导法等；融合结果可形成具有原来细胞遗传信息的杂交细胞。",
+      "aliases": [
+        "动物细胞杂交技术"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:96f0fe6dfde16d6b",
+      "canonical_name": "植物细胞工程",
+      "node_type": "concept",
+      "definition": "植物细胞工程是以植物细胞为对象，在细胞水平上进行操作，以获得特定细胞、组织、器官或植株及其产品的技术领域。",
+      "scope": "主要包括植物组织培养、植物体细胞杂交，以及快速繁殖、作物脱毒和细胞产物工厂化生产等应用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9c38b81a72c7ee4c",
+      "canonical_name": "细胞产物工厂化生产",
+      "node_type": "application",
+      "definition": "细胞产物工厂化生产是利用植物细胞培养获得次生代谢物等目标产物的生产过程。",
+      "scope": "具有不占用耕地、几乎不受季节和天气限制等优点；实例包括生产紫草宁、紫杉醇和人参皂苷。",
+      "aliases": [
+        "细胞产物的工厂化生产"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:a7846e08827e71a8",
+      "canonical_name": "细胞工程",
+      "node_type": "concept",
+      "definition": "细胞工程是以细胞生物学、分子生物学和发育生物学等为原理和方法，在细胞器、细胞或组织水平上操作，以获得特定细胞、组织、器官、个体或其产品的技术领域。",
+      "scope": "分为植物细胞工程和动物细胞工程等；与基因工程、发酵工程等在操作层次和侧重点上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

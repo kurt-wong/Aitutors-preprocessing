@@ -1,0 +1,416 @@
+{
+  "subject": "历史",
+  "batch": 7,
+  "request_ids": [
+    "kfch:历史:fcce11581057c8fe",
+    "kfch:历史:ffac19694f12401b",
+    "kfch:历史:02f0811e8f352ae3",
+    "kfch:历史:0403533948465399",
+    "kfch:历史:06e4a1e0604d4d8c",
+    "kfch:历史:0c9c1e0b6ebbba9b",
+    "kfch:历史:125ff44f14cbb64d",
+    "kfch:历史:1950825b3c6c4316",
+    "kfch:历史:26e81b385c0be60f",
+    "kfch:历史:306223bfb5afd850",
+    "kfch:历史:344e86215e927b20",
+    "kfch:历史:3a12b2cfdd98527a",
+    "kfch:历史:3dac144fed9e3900",
+    "kfch:历史:3deb1f75f2654322",
+    "kfch:历史:4275785765dc94f8",
+    "kfch:历史:4caa9934e10372f3",
+    "kfch:历史:515a7c2e0d037b9a",
+    "kfch:历史:530c534ddabc7909",
+    "kfch:历史:5e9cf37c99cbf571",
+    "kfch:历史:6ac2476647b813e2",
+    "kfch:历史:7289be143a90abe5",
+    "kfch:历史:729b45f97761ec02",
+    "kfch:历史:75138aa099605745",
+    "kfch:历史:7cfb6f0e9e5dfb25",
+    "kfch:历史:86a5f7bad5ef6205",
+    "kfch:历史:8789788d11072e00",
+    "kfch:历史:8ec8dfeaad573172",
+    "kfch:历史:90f7b275e04d5c2c",
+    "kfch:历史:963d79a6d5d9bdd9",
+    "kfch:历史:9688344296ba53f0"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:fcce11581057c8fe",
+      "canonical_name": "宋元城市兴盛",
+      "node_type": "concept",
+      "definition": "指北宋东京、南宋临安以及元朝大都和杭州等城市繁华发展，城市经济功能增强、管理放松并打破时空限制的现象。",
+      "scope": "适用于宋元时期城市发展与城市管理变化的考查；与明清工商业市镇不同，侧重城市经济功能和管理制度变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ffac19694f12401b",
+      "canonical_name": "儒学复兴运动",
+      "node_type": "concept",
+      "definition": "北宋中期起一批学者为挖掘儒家经书思想内涵、强调学术为现实服务而掀起的儒学复兴运动。",
+      "scope": "适用于北宋中期以后儒家思想发展；背景是儒家学说日益僵化、社会影响总体不及佛教和道教。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:02f0811e8f352ae3",
+      "canonical_name": "商业繁荣与商帮市镇",
+      "node_type": "concept",
+      "definition": "明清时期白银大量流入推动长途和大额贸易发展、商业资本集聚，并在地域商帮和工商业市镇兴起的背景下形成的商业繁荣现象。",
+      "scope": "适用于明清商业发展；工商业市镇以经济功能为主，成为地区贸易网络核心。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:0403533948465399",
+      "canonical_name": "海禁政策",
+      "node_type": "institution",
+      "definition": "明朝前期严厉禁止海外贸易的政策，隆庆元年解除海禁；它严格禁止民间对外往来，但政府有限进行海外贸易并鼓励官方贸易。",
+      "scope": "适用于明前期至隆庆年间海外贸易管理；不能理解为禁绝一切海外贸易。",
+      "aliases": [
+        "海禁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:06e4a1e0604d4d8c",
+      "canonical_name": "台湾府",
+      "node_type": "concept",
+      "definition": "1684年清朝在台湾设立的地方行政府，隶属福建省。",
+      "scope": "适用于清朝对台湾行政管辖；与1662年郑成功收复台湾、1683年清军渡海远征等事件相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0c9c1e0b6ebbba9b",
+      "canonical_name": "批红",
+      "node_type": "concept",
+      "definition": "皇帝在票拟基础上用红笔正式批复奏章的机制。",
+      "scope": "适用于明朝内阁票拟后的皇帝决策环节；与票拟相对，体现皇权对政务的最终裁决。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:125ff44f14cbb64d",
+      "canonical_name": "奴儿干都司",
+      "node_type": "concept",
+      "definition": "明朝前期在黑龙江流域设立的地方军政管辖机构，并对东北女真各部落首领封授官号。",
+      "scope": "是明代管辖黑龙江、乌苏里江流域等地区的最高地方军政管辖机构；与清朝理藩院等中央机构不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1950825b3c6c4316",
+      "canonical_name": "明朝对外关系",
+      "node_type": "concept",
+      "definition": "指明朝前期以郑和下西洋等为代表的主动和平友好交往，以及后期因倭寇入侵和欧洲殖民者东来而被迫自卫、对外关系开始处于被动地位的变化。",
+      "scope": "适用于明朝对外交往与海防形势；涵盖前期主动交往和后期被动自卫两个阶段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:26e81b385c0be60f",
+      "canonical_name": "康乾盛世",
+      "node_type": "concept",
+      "definition": "清朝康熙、雍正、乾隆在位期间出现的100多年鼎盛局面，政局稳定、经济繁荣、疆域开拓并巩固，后期出现由盛转衰迹象。",
+      "scope": "适用于清朝前期统治状况评价；时间上限定于康雍乾时期，并注意后期转衰。",
+      "aliases": [
+        "康雍乾盛世"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:306223bfb5afd850",
+      "canonical_name": "明朝与蒙古关系",
+      "node_type": "process",
+      "definition": "元亡后蒙古形成鞑靼、瓦剌两大集团，明朝修长城防御；明中期双方冲突，1571年俺答汗与明朝和议并接受册封，恢复扩大贸易并基本维持和平。",
+      "scope": "适用于明朝与北方蒙古势力的关系演变；包括防御、冲突与和议贸易等阶段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:344e86215e927b20",
+      "canonical_name": "明清戏曲",
+      "node_type": "concept",
+      "definition": "明清时期戏曲创作趋向长篇化、情节更曲折复杂，称为传奇，昆曲长期流行；清朝道光年间形成京剧并逐渐成为全国最流行剧种。",
+      "scope": "适用于明清戏曲文学与剧种发展；涵盖传奇、昆曲和京剧形成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3a12b2cfdd98527a",
+      "canonical_name": "戚继光抗倭",
+      "node_type": "event",
+      "definition": "戚继光率戚家军在浙江台州九战九捷，又在福建、广州与俞大猷合作重创倭寇，使东南沿海形势稳定的事件。",
+      "scope": "适用于明朝后期东南沿海抗倭斗争；其结果推动朝廷放松对私人海外贸易的限制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3dac144fed9e3900",
+      "canonical_name": "钦定藏内善后章程",
+      "node_type": "concept",
+      "definition": "1793年清政府颁布的《钦定藏内善后章程》29条，以法律形式明确和落实中央政府对西藏地方的管辖权。",
+      "scope": "适用于清朝对西藏管辖的制度化与法律化；与册封达赖、班禅和金瓶掣签制度相关但不等同。",
+      "aliases": [
+        "《钦定藏内善后章程》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3deb1f75f2654322",
+      "canonical_name": "金瓶掣签制度",
+      "node_type": "institution",
+      "definition": "决定达赖或班禅继承人的仪式由驻藏大臣主持，通过掣签决定并需朝廷批准的西藏活佛转世制度。",
+      "scope": "目的是防止蒙藏贵族操纵转世灵童，加强中央政府对蒙藏地区控制；与册封制度相区别。",
+      "aliases": [
+        "金瓶掣签"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4275785765dc94f8",
+      "canonical_name": "十三行",
+      "node_type": "concept",
+      "definition": "由官府特许、代为管理对外贸易事务的商人组织，清朝在广州设置公行统揽对外贸易事务。",
+      "scope": "适用于清朝广州对外贸易管理；1757年后通商口岸限定广州，对外贸易由十三行行商代理。",
+      "aliases": [
+        "广州十三行"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4caa9934e10372f3",
+      "canonical_name": "欧洲殖民者侵略",
+      "node_type": "event",
+      "definition": "明朝中后期新航路开辟后欧洲殖民者在中国沿海活动频繁，葡萄牙获得濠镜澳租住权，荷兰和西班牙分别占据台湾南部和北部，明末西班牙被荷兰击败退出台湾。",
+      "scope": "适用于明朝中后期西方殖民者东来对中国沿海的侵扰；与倭寇问题同属对外关系变化背景但主体不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:515a7c2e0d037b9a",
+      "canonical_name": "清朝前期边疆治理历史评价",
+      "node_type": "concept",
+      "definition": "对清朝前期边疆治理特点与意义的评价，特点包括注重民族交融、以政治目的为主、方式多样、注重立法保障、因地制宜和因俗而治。",
+      "scope": "意义在于有利于边疆地区开发和民族交融，加强边疆与内地经济文化交流，促进统一多民族国家巩固发展并奠定现代中国版图基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:530c534ddabc7909",
+      "canonical_name": "统一多民族国家巩固与发展的意义",
+      "node_type": "concept",
+      "definition": "指维护国家统一，促进边疆地区开发及边疆与内地经济文化交流，并奠定今天我国多民族国家疆域版图的意义。",
+      "scope": "适用于评价明清时期统一多民族国家巩固发展的历史作用；与具体边疆治理措施的评价角度有交叉但不合并。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:5e9cf37c99cbf571",
+      "canonical_name": "明清手工业新经营方式",
+      "node_type": "concept",
+      "definition": "明朝后期南方一些地区丝织、榨油、制瓷等行业出现开设工场、使用自由雇佣劳动进行较大规模生产的新经营方式，有学者称为“资本主义萌芽”。",
+      "scope": "适用于明清手工业经营方式变化；其形式特征是自由雇佣劳动和工场生产，不等同于近代机器工业。",
+      "aliases": [
+        "资本主义萌芽"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:6ac2476647b813e2",
+      "canonical_name": "盟旗制度",
+      "node_type": "institution",
+      "definition": "清朝在蒙古族地区设立盟、旗进行统治，并任命蒙古王公为盟长、旗长的制度。",
+      "scope": "适用于清朝对蒙古族地区的行政统治；与理藩院等中央民族事务机构相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7289be143a90abe5",
+      "canonical_name": "理藩院",
+      "node_type": "institution",
+      "definition": "清朝设立的掌管蒙古族、藏族等民族事务的中央机构。",
+      "scope": "适用于清朝中央民族事务管理；不应与元朝掌管全国佛教事宜和藏族地区军政事务的宣政院混淆。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:729b45f97761ec02",
+      "canonical_name": "明清易代",
+      "node_type": "process",
+      "definition": "明朝政治黑暗、天灾不断、农民起义蜂起，1644年明朝灭亡，清军入关迁都北京，又经20多年激战清朝确立全国统治的过程。",
+      "scope": "适用于明清政权更替；包括明朝灭亡、清军入关和清朝确立全国统治等阶段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:75138aa099605745",
+      "canonical_name": "明末清初进步思想家",
+      "node_type": "concept",
+      "definition": "指李贽、黄宗羲、顾炎武、王夫之等明末清初思想家，他们提倡个性自由、批判君主专制和高度集权制度。",
+      "scope": "适用于明末清初思想界变化；黄宗羲抨击君主专制并提出“工商皆本”，李贽等提倡个性自由、蔑视权威和教条。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7cfb6f0e9e5dfb25",
+      "canonical_name": "册封达赖、班禅制度",
+      "node_type": "concept",
+      "definition": "清朝册封五世达赖“达赖喇嘛”尊号、康熙赐予五世班禅“班禅额尔德尼”尊号，此后历世达赖和班禅都经由中央政府册封的制度。",
+      "scope": "适用于清朝对西藏宗教首领的册封管理；与金瓶掣签制度相关但不同，后者解决继承人认定程序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:86a5f7bad5ef6205",
+      "canonical_name": "人口急剧增长",
+      "node_type": "concept",
+      "definition": "清朝内部经济危机的一种表现，指人口急剧增长、资源危机日益显露，并与高产作物引进有一定关系。",
+      "scope": "适用于清朝前期社会经济危机分析；注意与高产作物引进相关，但不是唯一原因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:8789788d11072e00",
+      "canonical_name": "废除宰相制度",
+      "node_type": "event",
+      "definition": "明太祖为加强皇权废除自秦以来一直实行的宰相制度，并严令子孙永远不许设立宰相的事件。",
+      "scope": "适用于明朝初年中枢政治制度变革；根本原因是加强皇权，对以后五百余年政治制度产生深远影响。",
+      "aliases": [
+        "明太祖废丞相"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8ec8dfeaad573172",
+      "canonical_name": "收复台湾",
+      "node_type": "concept",
+      "definition": "1662年郑成功驱逐荷兰殖民者收复台湾，1683年清军渡海远征、郑氏后裔战败投降的事件。",
+      "scope": "适用于明末清初台湾收复与清朝统一台湾；与1684年设台湾府相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:90f7b275e04d5c2c",
+      "canonical_name": "明朝对西藏管辖",
+      "node_type": "institution",
+      "definition": "明廷封授西藏僧俗首领法王、王等称号，设行都指挥使司等机构管理西藏军民事务，并任用藏族上层人士管理的制度。",
+      "scope": "适用于明朝对西藏地区的管辖；与清朝册封达赖、班禅、金瓶掣签和钦定藏内善后章程等制度相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:963d79a6d5d9bdd9",
+      "canonical_name": "尼布楚条约",
+      "node_type": "concept",
+      "definition": "1689年中俄签订的条约，从法律上确定黑龙江、乌苏里江流域包括库页岛在内的广大地区都是中国领土。",
+      "scope": "是中国与其他国家签订的具有现代国际法水准的正式条约；适用于清朝前期中俄东段边界关系。",
+      "aliases": [
+        "《尼布楚条约》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:9688344296ba53f0",
+      "canonical_name": "伊犁将军",
+      "node_type": "institution",
+      "definition": "1762年清朝在新疆设立的军政长官，总领军政事务。",
+      "scope": "适用于清朝对新疆地区的军政管辖；与盟旗制度、理藩院等民族事务制度相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

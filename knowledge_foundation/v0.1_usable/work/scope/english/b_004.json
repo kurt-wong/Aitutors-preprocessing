@@ -1,0 +1,434 @@
+{
+  "subject": "英语",
+  "batch": 4,
+  "request_ids": [
+    "kfch:英语:b124476d21723d68",
+    "kfch:英语:b6323886555ca681",
+    "kfch:英语:b82622f9d9a87fe3",
+    "kfch:英语:b837e847f189caae",
+    "kfch:英语:bfbe55aea296c0a8",
+    "kfch:英语:c163dd0bfb839e06",
+    "kfch:英语:d864d5ae49513dea",
+    "kfch:英语:e60cd2ad1229328a",
+    "kfch:英语:ec0c4fdc7afa1a16",
+    "kfch:英语:f2f4515cc7be188b",
+    "kfch:英语:033d9ab218748fb2",
+    "kfch:英语:072f5e99def9a887",
+    "kfch:英语:08c141cbe3f1dca7",
+    "kfch:英语:08fd8d8d9d105351",
+    "kfch:英语:0d5f79f97cdcecaf",
+    "kfch:英语:1131c7f03515d82d",
+    "kfch:英语:121995e0994fa00a",
+    "kfch:英语:126e025cbd5b6c79",
+    "kfch:英语:134128980176d423",
+    "kfch:英语:144650a27ed1e968",
+    "kfch:英语:18624209295c6f4f",
+    "kfch:英语:1d157e388f709de8",
+    "kfch:英语:1e30633c27c35e45",
+    "kfch:英语:213731f06d751887",
+    "kfch:英语:2193c5899cf24bba",
+    "kfch:英语:23738fc6de94dbbf",
+    "kfch:英语:2493cc5d483a2862",
+    "kfch:英语:25485bc51df83a86",
+    "kfch:英语:28f4decfc63ebddb",
+    "kfch:英语:29c2037e5ab5b648"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:b124476d21723d68",
+      "canonical_name": "后缀",
+      "node_type": "concept",
+      "definition": "加在词根后、常改变词性的词缀，是构词法中的派生手段。",
+      "scope": "本章按动词派生名词、形容词派生副词等七类讨论后缀的构词功能；与只表语法意义或屈折变化的词尾不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:b6323886555ca681",
+      "canonical_name": "首字母缩略法",
+      "node_type": "method",
+      "definition": "取词组中每个词的首字母构成缩略形式的方法。",
+      "scope": "适用于多词专名或固定词组，如 Very Important Person 到 VIP、World Trade Organization 到 WTO；与截短法截取原词一部分不同。",
+      "aliases": [
+        "首字母缩略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:b82622f9d9a87fe3",
+      "canonical_name": "合成副词",
+      "node_type": "concept",
+      "definition": "由两个或以上词组合构成的副词，如 however、maybe、somewhat、anyhow。",
+      "scope": "属于合成法构成的副词，区别于通过后缀派生的副词。",
+      "aliases": [
+        "复合副词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:b837e847f189caae",
+      "canonical_name": "特殊意义前缀",
+      "node_type": "concept",
+      "definition": "表示特定附加意义而非单纯否定或方向意义的前缀，如 a-、auto-、eco-、en-、inter-、be-、super-、under- 等。",
+      "scope": "用于说明处于某种状态、自动、生态、使成为、相互、超或上、低于或不足等特殊语义；与其他按语义类别划分的前缀对象并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:bfbe55aea296c0a8",
+      "canonical_name": "时间序列位置关系前缀",
+      "node_type": "concept",
+      "definition": "表示时间先后、序列或位置关系的前缀，如 fore-、pre-、ex-、post-、re- 等。",
+      "scope": "覆盖先于、在前、前任、后、重新等语义，区别于距离关系前缀。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c163dd0bfb839e06",
+      "canonical_name": "距离关系前缀",
+      "node_type": "concept",
+      "definition": "表示距离或空间关系的前缀，如 tele-、trans-。",
+      "scope": "表示远程、远距离、横穿、到另一边、变化等语义；与时间序列位置关系前缀按语义类别区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:d864d5ae49513dea",
+      "canonical_name": "形容词派生名词后缀",
+      "node_type": "concept",
+      "definition": "把形容词派生为名词的后缀，如 -ance/-ence、-ness、-th、-dom、-ity/-ty 等。",
+      "scope": "说明这些后缀表行动、状况、性质或特点等，并可在高考语法填空中构成抽象名词；与动词派生名词后缀相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:e60cd2ad1229328a",
+      "canonical_name": "截短法",
+      "node_type": "method",
+      "definition": "通过截去原词的一部分构成缩略形式的方法，如 examination 到 exam、telephone 到 phone。",
+      "scope": "适用于较长单词的口语或常用缩略形式；与首字母缩略法取首字母不同。",
+      "aliases": [
+        "截短构词法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:ec0c4fdc7afa1a16",
+      "canonical_name": "合成代词",
+      "node_type": "concept",
+      "definition": "由两个或以上词组合构成的代词，如 something、somebody、ourselves。",
+      "scope": "属于合成法构成的代词，包括不定代词和反身代词等；区别于单一词根代词。",
+      "aliases": [
+        "复合代词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:f2f4515cc7be188b",
+      "canonical_name": "合成动词",
+      "node_type": "concept",
+      "definition": "由两个或以上词组合构成的动词，如 sunbathe、sleepwalk、understand。",
+      "scope": "属于合成法构成的动词，常由名词、副词、介词等与动词性语素组合；区别于加前缀或后缀派生的动词。",
+      "aliases": [
+        "复合动词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:033d9ab218748fb2",
+      "canonical_name": "such...as...与such...that...的区别",
+      "node_type": "concept",
+      "definition": "辨析 such...as... 与 such...that... 两种结构：前者中 as 引导定语从句并在从句中作成分，后者中 that 引导结果状语从句且不作成分。",
+      "scope": "用于判断 such 后接 as 或 that 时从句性质及关系词功能；与单纯 so...that... 结构相邻但不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:072f5e99def9a887",
+      "canonical_name": "同位语",
+      "node_type": "concept",
+      "definition": "对前面的名词或代词作进一步解释说明的句子成分，可由名词短语、代词、数词或从句等充当。",
+      "scope": "研究同位语与先行成分的指称关系；与同位语从句的解释说明功能相关但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:08c141cbe3f1dca7",
+      "canonical_name": "固定结构法",
+      "node_type": "concept",
+      "definition": "指某些固定句型或固定搭配要求使用倒装，需要熟记结构以快速识别答案的方法性知识。",
+      "scope": "适用于倒装句考查中由固定结构触发的倒装识别；不涵盖所有倒装类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:08fd8d8d9d105351",
+      "canonical_name": "way后面的定语从句",
+      "node_type": "concept",
+      "definition": "way 后接定语从句时，关系词选择取决于 way 在从句中作主语、宾语还是方式状语。",
+      "scope": "作主语用 that 或 which；作宾语用 that 或 which 或省略；作方式状语用 that 或 in which 或省略。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:0d5f79f97cdcecaf",
+      "canonical_name": "意义一致原则",
+      "node_type": "principle",
+      "definition": "谓语动词与主语在意义上的单复数保持一致，而不仅看主语形式。",
+      "scope": "适用于主语形式为单数但意义为复数或反之的主谓一致判断；与语法一致原则、就近一致原则并列。",
+      "aliases": [
+        "意义一致"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1131c7f03515d82d",
+      "canonical_name": "宾语从句的否定转移",
+      "node_type": "principle",
+      "definition": "当主句主语为第一人称、谓语为一般现在时的 think、believe、suppose 等且宾语从句表否定时，常把否定形式转移到主句。",
+      "scope": "有例外条件，如 think 前有副词或强调用 do、与其他词构成并列谓语、或 think 不是一般现在时，通常不转移。",
+      "aliases": [
+        "否定转移"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:121995e0994fa00a",
+      "canonical_name": "虚拟条件句的倒装",
+      "node_type": "concept",
+      "definition": "虚拟条件句中省略 if 后，将 were、should 或 had 置于句首构成的倒装。",
+      "scope": "从句为否定意义时不能用缩略式；had 为实义动词时不能倒装。",
+      "aliases": [
+        "虚拟条件句倒装"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:126e025cbd5b6c79",
+      "canonical_name": "名词性从句",
+      "node_type": "concept",
+      "definition": "在句子中起名词作用、可作主语、宾语、表语或同位语的从句。",
+      "scope": "按句法功能分为主语从句、宾语从句、表语从句和同位语从句；与定语从句、状语从句并列。",
+      "aliases": [
+        "名词从句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:134128980176d423",
+      "canonical_name": "the+比较级..., the+比较级...形式倒装",
+      "node_type": "concept",
+      "definition": "由 the 加比较级分句重复构成的形式倒装结构，表示越……就越……。",
+      "scope": "第一个 the 分句相当于条件状语从句，第二个相当于主句；属于形式倒装而非语法倒装。",
+      "aliases": [
+        "越……越……结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:英语:144650a27ed1e968",
+      "canonical_name": "结果状语从句",
+      "node_type": "concept",
+      "definition": "在句中作结果状语、说明主句行为所产生结果的从句，常置于句尾。",
+      "scope": "常用 so that、so...that...、such...that... 等引导；与目的状语从句、原因状语从句相区别。",
+      "aliases": [
+        "结果从句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:18624209295c6f4f",
+      "canonical_name": "同位语从句与定语从句的区别",
+      "node_type": "concept",
+      "definition": "辨析同位语从句和定语从句在从句作用、被说明或修饰的词、that 的功能及可用引导词等方面的差异。",
+      "scope": "同位语从句进一步解释说明抽象名词，定语从句修饰或限定先行词；用于两类从句的识别与选择。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1d157e388f709de8",
+      "canonical_name": "because与so/although与but不连用",
+      "node_type": "concept",
+      "definition": "英语中 because 与 so、although 或 though 与 but 一般不能同时出现在同一个句子中。",
+      "scope": "because 引导原因状语从句，so 连接并列分句；although 或 though 引导让步状语从句，but 连接并列分句，二者句法地位不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1e30633c27c35e45",
+      "canonical_name": "连词和从句引导词的省略",
+      "node_type": "language_rule",
+      "definition": "说明英语中某些连词和从句引导词在特定句法条件下可以省略的规则。",
+      "scope": "包括宾语从句 that、作宾语且前无介词的关系代词、the way 后引导词以及 not only...but(also) 等连词词组中某些词的省略；不适用于作主语或前有介词的关系代词。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:213731f06d751887",
+      "canonical_name": "并列连词",
+      "node_type": "concept",
+      "definition": "连接两个地位等同的词、短语或分句的连词，可表转折、因果、选择等关系。",
+      "scope": "包括 for、so、or、either...or...、not...but...、but、yet 等；when 或 while 也可作并列连词表这时或对比。",
+      "aliases": [
+        "等立连词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:2193c5899cf24bba",
+      "canonical_name": "not...until...的强调句式",
+      "node_type": "concept",
+      "definition": "对 not...until... 结构进行强调的句式，结构为 It is/was not until + 被强调部分 + that + 句子剩余部分。",
+      "scope": "用于强调 until 时间或条件成分；与普通 not...until... 句和强调句判断方法相关但不等同。",
+      "aliases": [
+        "not until 强调句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:23738fc6de94dbbf",
+      "canonical_name": "so/neither/nor置于句首的部分倒装",
+      "node_type": "concept",
+      "definition": "so、neither 或 nor 置于句首，表示前面所说情况也适用于后者时构成的部分倒装。",
+      "scope": "句型为 so 或 neither 或 nor + be 或助动词或情态动词 + 主语；so 呼应肯定句，neither 或 nor 呼应否定句。",
+      "aliases": [
+        "so neither nor 倒装"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:2493cc5d483a2862",
+      "canonical_name": "强调",
+      "node_type": "concept",
+      "definition": "为突出一定语境下的部分内容而采用的修辞或语法手段，可通过句式、词汇等方式实现。",
+      "scope": "涵盖强调句式、强调词等多种方式；与具体的判断强调句方法、not...until...强调句式构成上下位关系。",
+      "aliases": [
+        "强调手段"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:25485bc51df83a86",
+      "canonical_name": "判断强调句的方法",
+      "node_type": "method",
+      "definition": "去掉 It is/was 和 that/who 并稍作语序调整后，若句子结构和意义仍完整，则可判断为强调句。",
+      "scope": "用于区分强调句与其他含 it 的句型；不用于判断所有强调手段。",
+      "aliases": [
+        "强调句判断法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:28f4decfc63ebddb",
+      "canonical_name": "基本句型",
+      "node_type": "concept",
+      "definition": "本章第四节的知识条目，指英语基本句型相关内容；给定材料未展开具体内容。",
+      "scope": "属于句法章节的目录性条目，需依据具体教材正文确定五种基本句型等细节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:29c2037e5ab5b648",
+      "canonical_name": "句子按结构分类",
+      "node_type": "concept",
+      "definition": "按照句子结构把句子分为简单句、并列复合句和主从复合句的分类方式。",
+      "scope": "主从复合句涉及名词性从句、状语从句和定语从句三大从句；与按用途分类的句子分类相区别。",
+      "aliases": [
+        "句子结构分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

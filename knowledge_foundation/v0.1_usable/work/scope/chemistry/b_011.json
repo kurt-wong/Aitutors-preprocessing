@@ -1,0 +1,433 @@
+{
+  "subject": "化学",
+  "batch": 11,
+  "request_ids": [
+    "kfch:化学:aea544ffd7139c4c",
+    "kfch:化学:ba7a0bf233572159",
+    "kfch:化学:c28690dd1aed9086",
+    "kfch:化学:d3bc4d62650cb196",
+    "kfch:化学:d83be159965252fc",
+    "kfch:化学:d9586811227a967a",
+    "kfch:化学:db1a47a5a14e2a58",
+    "kfch:化学:dfd0e3a439915c90",
+    "kfch:化学:e0bb354f1b121a4c",
+    "kfch:化学:e72c5a8441a70c24",
+    "kfch:化学:eff7875ebaa418e8",
+    "kfch:化学:f2f32899d9b7f660",
+    "kfch:化学:fed249c47a823939",
+    "kfch:化学:01d9502a172448e0",
+    "kfch:化学:02cdaf7a4e00239c",
+    "kfch:化学:044f6eb36b21d475",
+    "kfch:化学:0873757b1f3abdea",
+    "kfch:化学:0d509af7eca32608",
+    "kfch:化学:0e471934ee0e12c0",
+    "kfch:化学:11146f90f5acb481",
+    "kfch:化学:1d64bd393b15beb8",
+    "kfch:化学:1deca98aff2a4fb3",
+    "kfch:化学:314630db6a861d74",
+    "kfch:化学:3d7983893a1723d7",
+    "kfch:化学:4051460d80319f38",
+    "kfch:化学:47065f123c400e49",
+    "kfch:化学:4774591be92afd4a",
+    "kfch:化学:52fbcea24efd4f96",
+    "kfch:化学:588353fdf77204ed",
+    "kfch:化学:5a971c79c0afdab5"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:aea544ffd7139c4c",
+      "canonical_name": "催化剂",
+      "node_type": "concept",
+      "definition": "能改变化学反应速率，而本身的质量和化学性质在反应前后都没有改变的物质。",
+      "scope": "催化剂通过参与反应改变反应历程、降低活化能来加快反应速率，但不改变反应物和生成物的相对能量，即不改变反应热。",
+      "aliases": [
+        "触媒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:ba7a0bf233572159",
+      "canonical_name": "速率常数",
+      "node_type": "concept",
+      "definition": "速率方程中的比例常数k，表示单位浓度下的化学反应速率。",
+      "scope": "速率常数不因反应物浓度的改变而变化，但受温度、催化剂、固体表面性质等因素影响；通常k越大，反应进行得越快。",
+      "aliases": [
+        "反应速率常数",
+        "k"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:c28690dd1aed9086",
+      "canonical_name": "血红蛋白平衡移动",
+      "node_type": "application",
+      "definition": "用血红蛋白与O2、CO结合的平衡移动解释氧气运输和CO中毒急救的实例。",
+      "scope": "涉及Hb+O2⇌Hb(O2)和Hb+CO⇌Hb(CO)两个平衡；吸入新鲜空气或高压氧可改变O2、CO浓度，使相关平衡发生移动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:d3bc4d62650cb196",
+      "canonical_name": "熵判据",
+      "node_type": "concept",
+      "definition": "用体系熵变ΔS判断反应自发倾向的判据，熵增有利于反应自发进行。",
+      "scope": "熵S度量体系混乱程度，同一物质S(高温)>S(低温)，S(g)>S(l)>S(s)；但熵变不是判断反应方向的唯一因素，熵减反应在一定条件下也能自发。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:d83be159965252fc",
+      "canonical_name": "复合判据",
+      "node_type": "concept",
+      "definition": "恒温恒压下用ΔH-TΔS判断反应自发方向的判据：小于0自发，等于0平衡，大于0不能自发。",
+      "scope": "适用于恒温恒压条件；需同时考虑焓变ΔH和熵变ΔS，不能仅凭放热或熵增单独判断。",
+      "aliases": [
+        "ΔH-TΔS判据"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:d9586811227a967a",
+      "canonical_name": "压强平衡常数Kp",
+      "node_type": "concept",
+      "definition": "气相反应达到平衡时，气态生成物分压幂之积与气态反应物分压幂之积的比值。",
+      "scope": "用于气相反应平衡的定量表示；可由总压和各组分体积分数或物质的量分数计算，分压比等于物质的量比。",
+      "aliases": [
+        "Kp",
+        "压力平衡常数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:db1a47a5a14e2a58",
+      "canonical_name": "压强对化学平衡的影响",
+      "node_type": "principle",
+      "definition": "在其他条件不变时，改变体系压强会使已达平衡的可逆反应发生移动，移动方向取决于反应前后气体分子数变化。",
+      "scope": "适用于有气体参与且反应前后气体分子数改变的可逆反应；增大压强平衡向气体体积减小方向移动，减小压强向气体体积增大方向移动，气体分子数不变的反应平衡不移动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:dfd0e3a439915c90",
+      "canonical_name": "化学平衡状态的判断",
+      "node_type": "method",
+      "definition": "通过正逆反应速率关系或体系各组分含量是否随时间变化来判断可逆反应是否达到化学平衡的方法。",
+      "scope": "需区分随反应进行而变化的变量与始终不变的不变量，只有变量保持不变才可作为达到平衡的标志；动态标志为v正=v逆≠0。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:e0bb354f1b121a4c",
+      "canonical_name": "有效碰撞",
+      "node_type": "concept",
+      "definition": "能导致反应物分子内化学键断裂并发生化学反应的分子间碰撞。",
+      "scope": "只有具有足够能量且取向合适的活化分子之间的碰撞才可能是有效碰撞；普通碰撞不引发化学反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:e72c5a8441a70c24",
+      "canonical_name": "勒夏特列原理",
+      "node_type": "principle",
+      "definition": "如果改变影响平衡的一个条件，平衡将向能够减弱这种改变的方向移动。",
+      "scope": "只适用于已经达到平衡的体系，且一次只改变一个条件；不能用于判断未达平衡体系或反应速率大小。",
+      "aliases": [
+        "平衡移动原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:eff7875ebaa418e8",
+      "canonical_name": "化学平衡状态",
+      "node_type": "concept",
+      "definition": "在一定条件下，可逆反应的正反应速率与逆反应速率相等，反应物和生成物浓度不再随时间改变的状态。",
+      "scope": "研究对象是可逆反应；平衡是动态的、相对的、暂时的，条件改变时平衡可发生移动。",
+      "aliases": [
+        "化学平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:f2f32899d9b7f660",
+      "canonical_name": "合成氨反应条件",
+      "node_type": "concept",
+      "definition": "合成氨反应N2(g)+3H2(g)⇌2NH3(g)是放热、气体体积减小的可逆反应，工业上需综合考虑速率和平衡选择温度、压强、投料比和催化剂。",
+      "scope": "工业条件通常为400~500℃、10~30 MPa、铁触媒，并控制N2与H2投料比；高温主要提高反应速率，高压有利于平衡正向移动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:fed249c47a823939",
+      "canonical_name": "温度对化学平衡的影响",
+      "node_type": "principle",
+      "definition": "在其他条件不变时，升高温度平衡向吸热反应方向移动，降低温度平衡向放热反应方向移动。",
+      "scope": "适用于已达平衡的可逆反应；其本质是温度改变平衡常数，吸热方向K随温度升高而增大，放热方向相反。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:01d9502a172448e0",
+      "canonical_name": "沉淀的生成",
+      "node_type": "application",
+      "definition": "通过加入沉淀剂或调节pH使溶液中目标离子形成难溶物而从溶液中分离出来的过程。",
+      "scope": "用于分离或除去杂质离子；需使相关离子浓度商Q大于溶度积Ksp，并考虑沉淀是否完全及杂质共沉淀。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:02cdaf7a4e00239c",
+      "canonical_name": "盐类水解离子方程式书写",
+      "node_type": "method",
+      "definition": "用离子方程式表示盐的离子与水反应生成弱酸或弱碱及H+或OH-的方法。",
+      "scope": "一般用⇌连接，不标↑↓；多元弱酸根分步书写并以第一步为主，相互促进的水解程度大时可用=并标↑↓。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:044f6eb36b21d475",
+      "canonical_name": "弱电解质电离平衡",
+      "node_type": "principle",
+      "definition": "在一定条件下，弱电解质分子电离成离子的速率与离子结合成分子的速率相等时的动态平衡。",
+      "scope": "研究对象是弱电解质的水溶液；电离通常吸热且程度微弱，溶液中同时存在未电离分子和离子。",
+      "aliases": [
+        "电离平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:0873757b1f3abdea",
+      "canonical_name": "水的电离",
+      "node_type": "process",
+      "definition": "水作为极弱电解质，部分电离生成H+（或H3O+）和OH-的过程。",
+      "scope": "任何水溶液中都存在水的电离；由水电离出的c(H+)与c(OH-)总是相等，但溶液中的c(H+)和c(OH-)不一定相等。",
+      "aliases": [
+        "水的电离平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:0d509af7eca32608",
+      "canonical_name": "沉淀的溶解",
+      "node_type": "application",
+      "definition": "通过消耗或移去沉淀溶解平衡体系中的相应离子，使难溶物继续溶解的过程。",
+      "scope": "适用于使沉淀溶解或减少沉淀量；常用酸溶、盐溶液溶解或生成配合物等方法，需使离子浓度商Q小于Ksp。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0e471934ee0e12c0",
+      "canonical_name": "酸碱中和滴定",
+      "node_type": "method",
+      "definition": "利用酸碱中和反应，用已知浓度的酸或碱标准溶液测定未知浓度碱或酸溶液的定量分析方法。",
+      "scope": "核心计量关系为n(H+)=n(OH-)，需使用滴定管、锥形瓶和合适指示剂判断滴定终点；适用于能发生明确中和反应且终点可指示的体系。",
+      "aliases": [
+        "中和滴定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:11146f90f5acb481",
+      "canonical_name": "沉淀的转化",
+      "node_type": "application",
+      "definition": "一种难溶物在适当条件下转化为另一种更难溶物的过程。",
+      "scope": "实质是沉淀溶解平衡的移动，通常由溶解度较大的沉淀向溶解度更小的沉淀转化；可用于锅炉除垢和矿物转化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:1d64bd393b15beb8",
+      "canonical_name": "电离度",
+      "node_type": "concept",
+      "definition": "弱电解质达到电离平衡时，已电离的弱电解质分子数占原弱电解质分子总数的百分率。",
+      "scope": "用于衡量弱电解质的电离程度；同一弱电解质浓度越小电离度越大，温度升高通常电离度增大。",
+      "aliases": [
+        "电离百分率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:1deca98aff2a4fb3",
+      "canonical_name": "盐溶液蒸干产物判断",
+      "node_type": "method",
+      "definition": "根据盐的水解性、酸根挥发性及灼烧条件判断盐溶液蒸干后所得固体产物的方法。",
+      "scope": "需区分易水解挥发性强酸盐、难挥发性强酸盐、强碱弱酸盐及阴阳离子均易水解的盐；灼烧可能使氢氧化物进一步分解为氧化物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:314630db6a861d74",
+      "canonical_name": "强电解质与弱电解质",
+      "node_type": "concept",
+      "definition": "强电解质是在水溶液中能完全电离的化合物，弱电解质是在水溶液中只有部分电离的化合物。",
+      "scope": "分类依据是物质在水溶液中的电离程度，由物质内部结构决定；与溶液导电能力、溶解度无必然联系，二者均属于化合物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:3d7983893a1723d7",
+      "canonical_name": "沉淀滴定",
+      "node_type": "method",
+      "definition": "利用沉淀反应，以沉淀剂标准溶液滴定待测离子，并根据指示剂终点确定待测物含量的分析方法。",
+      "scope": "常用银量法测定Cl-、Br-、I-等；要求滴定剂与待测物生成的沉淀比与指示剂生成的沉淀更难溶，且终点颜色变化可观察。",
+      "aliases": [
+        "沉淀滴定法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:4051460d80319f38",
+      "canonical_name": "水解平衡常数",
+      "node_type": "concept",
+      "definition": "盐类水解反应达到平衡时的平衡常数，用Kh表示，反映盐的水解趋势。",
+      "scope": "强碱弱酸盐Kh=Kw/Ka，强酸弱碱盐Kh=Kw/Kb；Kh越大，水解趋势越大，受温度影响。",
+      "aliases": [
+        "水解常数",
+        "Kh"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:47065f123c400e49",
+      "canonical_name": "溶度积常数",
+      "node_type": "concept",
+      "definition": "难溶电解质AmBn达到沉淀溶解平衡时，其离子浓度幂之积的平衡常数，Ksp=c^m(A^n+)·c^n(B^m-)。",
+      "scope": "Ksp只与难溶电解质的性质和温度有关；通过比较离子积Q与Ksp可判断溶液是否饱和、有无沉淀生成或溶解。",
+      "aliases": [
+        "溶度积",
+        "Ksp"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:4774591be92afd4a",
+      "canonical_name": "电离平衡常数",
+      "node_type": "concept",
+      "definition": "弱电解质电离达到平衡时，生成离子浓度幂之积与未电离分子浓度之比表示的平衡常数。",
+      "scope": "一元弱酸用Ka、一元弱碱用Kb表示；一定温度下其数值越大，弱电解质电离程度越大，并受温度影响。",
+      "aliases": [
+        "电离常数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:52fbcea24efd4f96",
+      "canonical_name": "酸碱稀释与混合规律",
+      "node_type": "method",
+      "definition": "描述强酸、弱酸、强碱、弱碱稀释后pH变化以及酸碱混合后溶液酸碱性判断的规律。",
+      "scope": "适用于一元强酸或强碱及弱酸或弱碱的稀释和等浓度等体积混合判断；强酸稀释10^n倍pH=a+n，弱酸稀释后a<pH<a+n，强碱相应为b-n，弱碱介于b-n与b之间。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:588353fdf77204ed",
+      "canonical_name": "电离方程式书写",
+      "node_type": "method",
+      "definition": "用化学式和离子符号表示电解质电离过程的书写方法。",
+      "scope": "先判断强弱电解质确定连接符号：强电解质完全电离用=，弱电解质部分电离用⇌；多元弱酸分步写，多元弱碱可一步写，酸式盐按酸式根是否完全电离处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:5a971c79c0afdab5",
+      "canonical_name": "溶液中的三个守恒关系",
+      "node_type": "method",
+      "definition": "电解质溶液中普遍存在的电荷守恒、元素守恒和质子守恒三种定量关系。",
+      "scope": "用于书写离子浓度等式并比较溶液中粒子浓度大小；电荷守恒依据电中性，元素守恒依据投料与反应中元素守恒，质子守恒依据得失质子数相等。",
+      "aliases": [
+        "三大守恒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null
+}

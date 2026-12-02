@@ -1,0 +1,421 @@
+{
+  "subject": "数学",
+  "batch": 14,
+  "request_ids": [
+    "kfch2:数学:bc8e31bdb9e8bb21",
+    "kfch2:数学:bdae61bbaae3d9a4",
+    "kfch2:数学:bed32f4ab255e122",
+    "kfch2:数学:d86d243d6590b335",
+    "kfch2:数学:e206f2aa79df3417",
+    "kfch2:数学:e66f11caad9fc671",
+    "kfch2:数学:eae17f6e954a74d0",
+    "kfch2:数学:f0cca016d6efde07",
+    "kfch2:数学:f100ef8be306f627",
+    "kfch2:数学:fcaa44b326ae3de4",
+    "kfch2:数学:12b9237749a5b275",
+    "kfch2:数学:15c7ac910bf3413a",
+    "kfch2:数学:2004cabf16d74d27",
+    "kfch2:数学:21764b3a245b3d58",
+    "kfch2:数学:2c8b70ad1e8b2483",
+    "kfch2:数学:2d7acf31dd777fa8",
+    "kfch2:数学:3599a606c9a842b4",
+    "kfch2:数学:36a0af23c2cc5f9a",
+    "kfch2:数学:41dd400ca00d811e",
+    "kfch2:数学:431a624ff764b697",
+    "kfch2:数学:4a3e0fdbfc348adb",
+    "kfch2:数学:4f935aab4ee905fd",
+    "kfch2:数学:618368432ef3e65d",
+    "kfch2:数学:6194d594f67bfaaf",
+    "kfch2:数学:6d22d183035c01ab",
+    "kfch2:数学:73b5df7d2dbb06e2",
+    "kfch2:数学:7e4bd025cf0351f7",
+    "kfch2:数学:8385bca458870124",
+    "kfch2:数学:870f82a99c3a1533",
+    "kfch2:数学:ad3fc94b0654f873"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:bc8e31bdb9e8bb21",
+      "canonical_name": "基本事件",
+      "node_type": "concept",
+      "definition": "在随机试验的样本空间中，只包含一个样本点的事件称为基本事件。",
+      "scope": "基本事件用于描述试验的单个可能结果；任意两个不同基本事件互斥，所有基本事件构成样本空间。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:bdae61bbaae3d9a4",
+      "canonical_name": "古典概型概率公式",
+      "node_type": "formula",
+      "definition": "在古典概型中，若样本空间Ω包含n个等可能样本点，事件A包含k个样本点，则P(A)=k/n=n(A)/n(Ω)。",
+      "scope": "适用于样本点个数有限且每个样本点发生等可能的试验；不适用于非等可能或无限样本空间。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:bed32f4ab255e122",
+      "canonical_name": "概率的加法公式",
+      "node_type": "formula",
+      "definition": "对同一随机试验中的两个事件A和B，有P(A∪B)=P(A)+P(B)-P(A∩B)。",
+      "scope": "适用于任意两个事件；当A与B互斥时可化为P(A∪B)=P(A)+P(B)。",
+      "aliases": [
+        "概率加法公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d86d243d6590b335",
+      "canonical_name": "随机模拟法步骤",
+      "node_type": "process",
+      "definition": "随机模拟法是通过建立概率模型、进行模拟试验并统计试验结果来估计概率的方法。其步骤包括建立概率模型、用计算器或计算机进行模拟试验、统计试验结果。",
+      "scope": "用于不便直接计算或试验次数较大的概率问题，本质上用频率估计概率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:e206f2aa79df3417",
+      "canonical_name": "必然事件",
+      "node_type": "concept",
+      "definition": "在随机试验中，每次都一定会发生的事件称为必然事件，通常记为Ω。",
+      "scope": "必然事件是样本空间作为事件时的称谓；其概率为1，但概率为1的事件不一定是必然事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:e66f11caad9fc671",
+      "canonical_name": "必然事件与不可能事件的概率",
+      "node_type": "property",
+      "definition": "必然事件的概率为1，不可能事件的概率为0，即P(Ω)=1，P(∅)=0。",
+      "scope": "该性质针对必然事件和不可能事件；不能反推概率为1或0的事件分别为必然或不可能事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:eae17f6e954a74d0",
+      "canonical_name": "概率的非负性",
+      "node_type": "property",
+      "definition": "对任意事件A，都有P(A)≥0；结合P(Ω)=1可得0≤P(A)≤1。",
+      "scope": "非负性说明概率的下界；概率上界1由规范性等性质给出。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:f0cca016d6efde07",
+      "canonical_name": "互斥事件的概率加法公式",
+      "node_type": "formula",
+      "definition": "若事件A与事件B互斥，即A∩B=∅，则P(A∪B)=P(A)+P(B)。",
+      "scope": "该公式适用于互斥事件；对两两互斥的多个事件，可推广为P(A1∪…∪Am)=P(A1)+…+P(Am)。",
+      "aliases": [
+        "互斥事件概率加法公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:f100ef8be306f627",
+      "canonical_name": "频率估计概率",
+      "node_type": "method",
+      "definition": "在大量重复试验中，事件A发生的频率m/n会稳定在某个常数附近，可用该稳定值估计事件A的概率。",
+      "scope": "适用于试验次数较大且频率趋于稳定的情形；频率本身随试验变化，不等同于概率。",
+      "aliases": [
+        "用频率估计概率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:fcaa44b326ae3de4",
+      "canonical_name": "有放回抽取",
+      "node_type": "concept",
+      "definition": "有放回抽取是指每次抽取后把抽到的对象放回并搅匀，再进行下一次抽取的方式。",
+      "scope": "在有放回抽取中，各次抽取的对象总数和概率分布保持不变，常对应独立重复抽取；与不放回抽取相对。",
+      "aliases": [
+        "有放回抽样"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:12b9237749a5b275",
+      "canonical_name": "空间向量加法运算律",
+      "node_type": "law",
+      "definition": "空间向量的加法满足交换律a+b=b+a和结合律(a+b)+c=a+(b+c)，数乘还满足相应的分配律与结合律。",
+      "scope": "这些运算律对任意空间向量及实数成立，是空间向量线性运算的基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:15c7ac910bf3413a",
+      "canonical_name": "空间向量模长坐标公式",
+      "node_type": "formula",
+      "definition": "若空间向量a=(x,y,z)，则其模长|a|=√(x²+y²+z²)。",
+      "scope": "用于由坐标计算空间向量长度；公式由a·a=|a|²及数量积坐标表示得到。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:2004cabf16d74d27",
+      "canonical_name": "坐标法证明垂直关系",
+      "node_type": "method",
+      "definition": "坐标法证明垂直关系是建立空间直角坐标系，求出方向向量或法向量，再用数量积为零或向量平行来证明线线、线面、面面垂直的方法。",
+      "scope": "适用于便于建系并表示方向向量或法向量的立体几何垂直问题；线面垂直可转化为方向向量与法向量平行。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:21764b3a245b3d58",
+      "canonical_name": "等体积法求点面距离",
+      "node_type": "method",
+      "definition": "等体积法求点面距离是把点到平面的距离视为某个三棱锥的高，通过同一三棱锥换底并令体积相等建立方程求解的方法。",
+      "scope": "适用于能构造以该距离为高、且另选底面体积易求的点面距离问题；核心是同一几何体体积不变。",
+      "aliases": [
+        "等体积法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:2c8b70ad1e8b2483",
+      "canonical_name": "空间向量夹角坐标公式",
+      "node_type": "formula",
+      "definition": "设a=(x1,y1,z1)，b=(x2,y2,z2)，则cos⟨a,b⟩=(x1x2+y1y2+z1z2)/(√(x1²+y1²+z1²)√(x2²+y2²+z2²))。",
+      "scope": "用于由坐标求两个非零空间向量的夹角余弦；夹角范围为0到π，分母为两向量模长之积。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:2d7acf31dd777fa8",
+      "canonical_name": "空间向量坐标运算",
+      "node_type": "formula",
+      "definition": "设a=(x1,y1,z1)，b=(x2,y2,z2)，则a+b=(x1+x2,y1+y2,z1+z2)，a-b=(x1-x2,y1-y2,z1-z2)，λa=(λx1,λy1,λz1)，a·b=x1x2+y1y2+z1z2。",
+      "scope": "这些坐标运算对应空间向量的加法、减法、数乘和数量积；使用前提是两向量在同一单位正交基底下的坐标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:3599a606c9a842b4",
+      "canonical_name": "坐标法证明平行关系",
+      "node_type": "method",
+      "definition": "坐标法证明平行关系是建立空间直角坐标系，求出方向向量或法向量，再通过向量共线或数量积为零证明线线、线面、面面平行的方法。",
+      "scope": "适用于便于建系并表示方向向量或法向量的平行问题；需注意线面平行时还要排除直线在平面内等位置情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:36a0af23c2cc5f9a",
+      "canonical_name": "空间线面位置关系的向量判定",
+      "node_type": "law",
+      "definition": "空间线面位置关系的向量判定是用直线的方向向量和平面的法向量之间的平行或垂直关系，判定线线、线面、面面平行与垂直的规则。",
+      "scope": "适用于空间直线与平面位置关系的判定；线面平行需结合直线不在平面内，面面平行需结合两平面不重合等条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:41dd400ca00d811e",
+      "canonical_name": "共线向量",
+      "node_type": "concept",
+      "definition": "若表示若干个空间向量的有向线段所在直线互相平行或重合，则这些向量称为共线向量，也称平行向量。",
+      "scope": "共线向量只要求方向相同或相反，不要求起点相同；零向量与任意向量共线，但向量共线关系不具有传递性。",
+      "aliases": [
+        "平行向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:431a624ff764b697",
+      "canonical_name": "空间向量的模",
+      "node_type": "concept",
+      "definition": "空间向量的大小称为空间向量的长度或模，记作|a|。",
+      "scope": "模是非负实数，表示有向线段长度；模相等不能推出向量相等，还需方向相同。",
+      "aliases": [
+        "空间向量的长度",
+        "模"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4a3e0fdbfc348adb",
+      "canonical_name": "空间向量",
+      "node_type": "concept",
+      "definition": "空间向量是在空间中具有大小和方向的量。",
+      "scope": "空间向量可用有向线段表示，与起点位置无关；其坐标表示依赖于单位正交基底。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:4f935aab4ee905fd",
+      "canonical_name": "空间向量坐标",
+      "node_type": "concept",
+      "definition": "若空间向量a=xi+yj+zk，其中{i,j,k}为单位正交基底，则有序实数组(x,y,z)称为向量a在该基底下的坐标，记作a=(x,y,z)。",
+      "scope": "空间向量坐标由选定基底确定；同一向量在不同基底下的坐标一般不同。",
+      "aliases": [
+        "空间向量的坐标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:618368432ef3e65d",
+      "canonical_name": "探索性问题向量法",
+      "node_type": "method",
+      "definition": "探索性问题向量法是建立空间直角坐标系，设参数表示相关点或向量，通过向量关系列方程求参数，从而判断存在性或求比值的方法。",
+      "scope": "适用于存在性、比值、位置确定等探索性立体几何问题；需合理设参并检验所得参数是否符合几何条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:6194d594f67bfaaf",
+      "canonical_name": "空间向量的夹角",
+      "node_type": "concept",
+      "definition": "两个非零空间向量a和b的夹角是平移后以同一起点所作两有向线段之间的角，记作⟨a,b⟩，范围为0到π。",
+      "scope": "夹角只对非零向量定义；夹角为0表示同向共线，为π表示反向共线，为π/2表示两向量垂直。",
+      "aliases": [
+        "空间向量夹角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:6d22d183035c01ab",
+      "canonical_name": "点到直线的距离",
+      "node_type": "formula",
+      "definition": "已知直线l的单位方向向量为u，A为l上定点，P为l外一点，AP=a，则点P到直线l的距离为√(|a|²-(a·u)²)。",
+      "scope": "用于空间或平面中由向量求点到直线距离；公式中u必须是单位方向向量，A可在直线上任取。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:73b5df7d2dbb06e2",
+      "canonical_name": "共面向量定理",
+      "node_type": "theorem",
+      "definition": "若两个向量a和b不共线，则向量p与a和b共面的充要条件是存在唯一的有序实数对(x,y)，使p=xa+yb。",
+      "scope": "定理要求a与b不共线；它给出平面向量基本定理在空间中的共面判定形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:7e4bd025cf0351f7",
+      "canonical_name": "空间向量的正交分解",
+      "node_type": "process",
+      "definition": "空间向量的正交分解是把一个空间向量a表示为xi+yj+zk的过程，其中i,j,k是两两垂直的单位向量。",
+      "scope": "正交分解依赖于选定的单位正交基底；分解得到的三个向量两两垂直。",
+      "aliases": [
+        "正交分解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:8385bca458870124",
+      "canonical_name": "坐标法求空间角",
+      "node_type": "method",
+      "definition": "坐标法求空间角是建立空间直角坐标系，求出方向向量或法向量，再用向量夹角公式求异面直线所成角、线面角、二面角或平面夹角的方法。",
+      "scope": "适用于便于建系并表示方向向量或法向量的空间角问题；异面直线角与平面夹角取余弦绝对值，线面角用正弦绝对值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:870f82a99c3a1533",
+      "canonical_name": "共面向量",
+      "node_type": "concept",
+      "definition": "平行于同一个平面的空间向量称为共面向量。",
+      "scope": "共面向量不一定在同一平面内，而是可平移到同一平面；判定三个向量共面常借助共面向量定理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:ad3fc94b0654f873",
+      "canonical_name": "平面与平面的夹角",
+      "node_type": "formula",
+      "definition": "两个相交平面所形成的不大于90°的二面角称为这两个平面的夹角；若两平面法向量为n1和n2，则cosθ=|n1·n2|/(|n1||n2|)。",
+      "scope": "用于求两个平面的夹角，结果范围为0到90°；当两平面平行或重合时需另行说明或按0°处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

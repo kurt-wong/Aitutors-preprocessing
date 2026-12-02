@@ -1,0 +1,456 @@
+{
+  "subject": "物理",
+  "batch": 5,
+  "request_ids": [
+    "kfch2:物理:39b3cfffeab0bf25",
+    "kfch2:物理:42b8f8c577cb05af",
+    "kfch2:物理:461a3e2323cb02d9",
+    "kfch2:物理:47b541263b5a9fee",
+    "kfch2:物理:5bbe905702f8c6a0",
+    "kfch2:物理:5f8b2c2a0dce5331",
+    "kfch2:物理:60e80c9f4a08a3ae",
+    "kfch2:物理:631fc20093ec0af8",
+    "kfch2:物理:738466558c698873",
+    "kfch2:物理:9e26dc4af575ee7d",
+    "kfch2:物理:a2e986aac130e0cd",
+    "kfch2:物理:a34399d31a68862c",
+    "kfch2:物理:b3f1e5f52a0aece0",
+    "kfch2:物理:b88c3e4e0580765a",
+    "kfch2:物理:b8f0b0f4461110f4",
+    "kfch2:物理:bf143ed6962f7c23",
+    "kfch2:物理:c73d7956318f9e15",
+    "kfch2:物理:cc0db86eb414efa7",
+    "kfch2:物理:d1e40325609421a7",
+    "kfch2:物理:d5b0d3db443b6f42",
+    "kfch2:物理:db5c20f499a20d41",
+    "kfch2:物理:de633ee94e701028",
+    "kfch2:物理:f1680a824d86a258",
+    "kfch2:物理:f40e8844b3f18970",
+    "kfch2:物理:f454cf0244e0711c",
+    "kfch2:物理:fbeb2a6855d827b1",
+    "kfch2:物理:fdc61e5e7ec638c3",
+    "kfch2:物理:0ae48679a7d01622",
+    "kfch2:物理:10534759ca195ce5",
+    "kfch2:物理:15d9cd4a6e520910"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:39b3cfffeab0bf25",
+      "canonical_name": "曲线运动的轨迹、速度方向、合力方向关系",
+      "node_type": "property",
+      "definition": "做曲线运动的物体，其轨迹曲线必位于合力方向与速度方向之间，合力（加速度）总指向轨迹的凹侧，速度方向随运动逐渐靠近合力方向。",
+      "scope": "适用于合力不为零且与速度方向不共线的一切曲线运动，对恒力与变力情形均成立。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:42b8f8c577cb05af",
+      "canonical_name": "平抛运动规律",
+      "node_type": "formula",
+      "definition": "平抛运动是水平方向匀速直线运动与竖直方向自由落体运动的合运动，其分速度为 vx=v0、vy=gt，分位移为 x=v0t、y=½gt²，轨迹方程为 y=(g/2v0²)x²。",
+      "scope": "只适用于初速度水平、仅受重力（忽略空气阻力）的抛体运动，在落地前的整个运动过程中成立。",
+      "aliases": [
+        "平抛运动公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:461a3e2323cb02d9",
+      "canonical_name": "平抛运动轨迹判定方法",
+      "node_type": "method",
+      "definition": "在平抛轨迹上取若干点，把坐标代入 y=ax² 分别求出 a，若各 a 值在误差允许范围内相等，则判定该轨迹为抛物线。",
+      "scope": "用于实验数据处理阶段检验轨迹形状，前提是已测得多点坐标并以抛出点为坐标原点；不用于求解运动时间或速度。",
+      "aliases": [
+        "公式法判定平抛轨迹"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:47b541263b5a9fee",
+      "canonical_name": "合运动与分运动",
+      "node_type": "concept",
+      "definition": "物体同时参与几个运动时，实际发生的运动称为这几个运动的合运动，所参与的各个运动称为该实际运动的分运动。",
+      "scope": "合运动与分运动具有等时性和独立性；该概念用于把复杂运动等效替换为若干简单运动，不涉及具体运动规律的形式。",
+      "aliases": [
+        "分运动与合运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:5bbe905702f8c6a0",
+      "canonical_name": "平抛运动临界与极值问题",
+      "node_type": "method",
+      "definition": "依据题中“刚好”“恰好”“最大”“最小”等表述确定运动过程中的临界点或极值点，再结合平抛运动规律列方程求解的解题方法。",
+      "scope": "适用于带速度、位移或界面限制的平抛（类平抛）问题；无临界或极值条件的普通平抛问题无需此方法。",
+      "aliases": [
+        "平抛临界问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch2:物理:5f8b2c2a0dce5331",
+      "canonical_name": "平抛运动速度反向延长线推论",
+      "node_type": "theorem",
+      "definition": "平抛运动中某位置速度方向的反向延长线与过抛出点的水平轴（x轴）的交点，恰好是该段时间水平位移的中点。",
+      "scope": "仅对初速度水平、竖直初速度为零的抛体运动成立，且以抛出点为坐标原点；用于由速度方向快速确定水平位置关系。",
+      "aliases": [
+        "速度反向延长线过水平位移中点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:60e80c9f4a08a3ae",
+      "canonical_name": "平抛运动飞行时间",
+      "node_type": "formula",
+      "definition": "平抛运动的飞行时间由下落高度 h 和重力加速度 g 决定，t=√(2h/g)，与初速度 v0 无关。",
+      "scope": "只适用于竖直分运动为自由落体（竖直初速度为零）的平抛运动；落向斜面等受界面约束时不能直接套用。",
+      "aliases": [
+        "平抛运动时间"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:631fc20093ec0af8",
+      "canonical_name": "斜上抛运动射程与射高",
+      "node_type": "formula",
+      "definition": "斜上抛运动的射程 x=v0²sin2θ/g、射高 y=v0²sin²θ/2g，二者的取值由初速度、抛射角和重力加速度决定，θ=45° 时射程最大。",
+      "scope": "只适用于抛出点与落点在同一水平面、仅受重力且不计空气阻力的斜上抛运动；落点与抛出点不等高时射程公式不适用。",
+      "aliases": [
+        "射程与射高公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:738466558c698873",
+      "canonical_name": "运动的分解",
+      "node_type": "method",
+      "definition": "由已知的合运动求各分运动的过程称为运动的分解；常按实际效果分解，也可对位移、速度、加速度作正交分解。",
+      "scope": "分解对象是位移、速度、加速度等矢量，遵循平行四边形定则；分解方式不唯一，需按实际效果或选定坐标轴进行，与运动的合成互为逆过程。",
+      "aliases": [
+        "正交分解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:9e26dc4af575ee7d",
+      "canonical_name": "关联速度",
+      "node_type": "model",
+      "definition": "两个通过绳、杆或接触面相连的物体，其速度沿绳（杆）方向的分量相等，或沿垂直接触面方向的分量相等，由此构成两物体速度之间的关系。",
+      "scope": "要求绳、杆不可伸长且处于绷直状态，或两物体保持接触；绳松弛、有形变或物体分离的情形不适用。",
+      "aliases": [
+        "速度关联",
+        "关联速度模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:a2e986aac130e0cd",
+      "canonical_name": "曲线运动的条件",
+      "node_type": "law",
+      "definition": "当物体所受合力（加速度）的方向与它的速度方向不在同一直线上时，物体做曲线运动。",
+      "scope": "是判定物体做曲线运动的充要条件，对恒力和变力情形均成立，与合力大小无关；合力与速度共线时物体做直线运动。",
+      "aliases": [
+        "物体做曲线运动的条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:a34399d31a68862c",
+      "canonical_name": "曲线运动中合力分力的作用",
+      "node_type": "property",
+      "definition": "把合力沿轨迹切向和法向分解，切向分力只改变速度大小，法向分力只改变速度方向；只要法向分力不为零，物体就做曲线运动。",
+      "scope": "用于分析曲线运动中速率变化与转向的原因；合力与速度共线时法向分力为零，对应直线运动。",
+      "aliases": [
+        "切向分力与法向分力的作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:b3f1e5f52a0aece0",
+      "canonical_name": "斜抛运动分解",
+      "node_type": "method",
+      "definition": "把斜抛运动分解为水平方向的匀速直线运动（初速度 v0cosθ）和竖直方向的竖直上抛或竖直下抛运动（初速度 v0sinθ）来处理的方法。",
+      "scope": "适用于仅受重力、初速度与水平方向成 θ 角的抛体运动；分解后两方向的分运动满足等时性并各自独立。",
+      "aliases": [
+        "斜抛运动的正交分解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:b88c3e4e0580765a",
+      "canonical_name": "平抛运动其他实验方案",
+      "node_type": "experiment",
+      "definition": "用弧形轨道使两球分别做平抛运动和匀速直线运动、用电磁铁释放小球做自由落体运动，通过对比说明平抛运动两个分运动性质的实验方案。",
+      "scope": "属于探究平抛运动特点的对比（替代）方案，用于定性说明水平、竖直分运动的性质；定量描绘轨迹需另配坐标纸与重锤。",
+      "aliases": [
+        "平抛运动对比实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:b8f0b0f4461110f4",
+      "canonical_name": "平抛运动落地速度",
+      "node_type": "formula",
+      "definition": "平抛运动的落地速度 vt=√(v0²+2gh)，由水平初速度、下落高度和重力加速度共同决定，方向与水平方向夹角由 vy/vx 决定。",
+      "scope": "只适用于从抛出点到落地点竖直下落 h、仅受重力的平抛运动；h 应取抛出点与落地点的竖直高度差。",
+      "aliases": [
+        "平抛末速度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:bf143ed6962f7c23",
+      "canonical_name": "有界面约束的平抛运动",
+      "node_type": "model",
+      "definition": "平抛运动轨迹受到斜面、圆球面或竖直面等几何界面限制的一类问题模型。",
+      "scope": "求解时须把平抛运动规律与界面几何关系（如相切、垂直打到面上、沿面抛出）联立；无界面限制的自由平抛问题不属于该模型。",
+      "aliases": [
+        "界面约束平抛模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.87
+    },
+    {
+      "id": "kfch2:物理:c73d7956318f9e15",
+      "canonical_name": "类平抛运动",
+      "node_type": "model",
+      "definition": "合力恒定且与初速度方向垂直的运动，其运动特点与平抛运动相似，但合力不一定是重力，运动平面和初速度方向可任意。",
+      "scope": "须同时满足合力恒定、合力与初速度垂直两个条件；处理时用 a=F/m 代替 g，与真正的平抛运动以重力为合力相区别。",
+      "aliases": [
+        "类平抛"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:cc0db86eb414efa7",
+      "canonical_name": "频闪照相法",
+      "node_type": "method",
+      "definition": "用频闪相机按相等时间间隔多次曝光，记录运动小球各时刻位置，从而获得位移随时间变化数据的方法。",
+      "scope": "用于研究平抛运动的分运动规律和测初速度；要求闪光周期已知、小球运动平面与底片平行且背景可辨。",
+      "aliases": [
+        "频闪照相"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:物理:d1e40325609421a7",
+      "canonical_name": "探究平抛运动的特点实验",
+      "node_type": "experiment",
+      "definition": "让小球从斜槽末端水平射出，用频闪照相或对比实验记录轨迹与数据，分析平抛运动在水平和竖直方向分运动特点的学生实验。",
+      "scope": "实验结论为平抛运动是水平方向匀速直线运动与竖直方向自由落体运动的合运动；要求斜槽末端水平、小球每次由同一位置静止释放。",
+      "aliases": [
+        "研究平抛运动",
+        "探究平抛运动的规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:d5b0d3db443b6f42",
+      "canonical_name": "平抛运动速度改变量",
+      "node_type": "formula",
+      "definition": "平抛运动中任意相等时间间隔 Δt 内的速度改变量 Δv=gΔt，大小相等、方向竖直向下。",
+      "scope": "只对加速度恒为 g（仅受重力）的抛体运动成立，是匀变速运动的共性；可用于由 Δv 求时间间隔或判断运动性质。",
+      "aliases": [
+        "速度变化量 Δv=gΔt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:db5c20f499a20d41",
+      "canonical_name": "运动的合成",
+      "node_type": "method",
+      "definition": "由已知各分运动求合运动的过程称为运动的合成，其位移、速度、加速度按矢量运算法则（平行四边形定则）合成。",
+      "scope": "要求各分运动具有等时性和独立性；合成后合运动的性质由合速度与合加速度（合力）的方向关系判定，与运动的分解互为逆过程。",
+      "aliases": [
+        "矢量合成"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:de633ee94e701028",
+      "canonical_name": "平抛运动",
+      "node_type": "concept",
+      "definition": "物体以一定初速度水平抛出，在不计空气阻力、只受重力作用下的运动，其加速度恒为 g，属于匀变速曲线运动。",
+      "scope": "成立条件为初速度水平方向、只受重力；是抛体运动的特例，与斜抛运动、竖直上抛和竖直下抛运动相区别。",
+      "aliases": [
+        "平抛"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f1680a824d86a258",
+      "canonical_name": "运动的合成与分解演示实验",
+      "node_type": "experiment",
+      "definition": "用细线悬挂橡皮、用铅笔靠着线水平匀速移动，通过橡皮的实际运动演示其同时参与两个分运动、合位移与分位移遵循平行四边形定则的课堂演示实验。",
+      "scope": "属定性演示，用于说明合运动与分运动的同时性和矢量合成关系，不用于定量测量。",
+      "aliases": [
+        "橡皮演示实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.83
+    },
+    {
+      "id": "kfch2:物理:f40e8844b3f18970",
+      "canonical_name": "合运动性质与轨迹判断",
+      "node_type": "method",
+      "definition": "由两分运动的性质以及合速度与合加速度的方向关系，判断合运动是直线运动还是曲线运动、是匀速还是匀变速运动的方法。",
+      "scope": "判断依据是合力（合加速度）方向与合速度方向是否共线；适用于各分运动独立且同时进行的情形，不涉及具体受力大小计算。",
+      "aliases": [
+        "合运动性质判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:物理:f454cf0244e0711c",
+      "canonical_name": "曲线运动",
+      "node_type": "concept",
+      "definition": "运动轨迹是曲线的运动；做曲线运动的物体速度方向时刻改变，因此一定是变速运动。",
+      "scope": "与直线运动相对；其加速度可以恒定（如平抛运动）也可以变化（如圆周运动），位移大小小于对应路程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:fbeb2a6855d827b1",
+      "canonical_name": "平抛运动数据处理方法",
+      "node_type": "method",
+      "definition": "由竖直方向相邻位移差 Δy=gT² 求出时间间隔 T，再由水平方向 x=v0T 求初速度 v0，并据此判断抛出点位置和某点速度的数据处理方法。",
+      "scope": "适用于频闪或描迹得到的、按相等时间间隔记录的平抛轨迹点；要求各点时间间隔相同且初速度水平，非等时间间隔的数据不能直接套用。",
+      "aliases": [
+        "逐差法求平抛初速度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:fdc61e5e7ec638c3",
+      "canonical_name": "曲线运动的速度方向",
+      "node_type": "property",
+      "definition": "做曲线运动的物体在某一时刻（或某一位置）的速度方向，沿曲线在该点的切线方向。",
+      "scope": "用于确定曲线运动中瞬时速度的方向；切线有两个指向，应取物体实际前进的方向，是分析曲线运动受力与轨迹的基础。",
+      "aliases": [
+        "曲线运动速度方向沿切线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:0ae48679a7d01622",
+      "canonical_name": "变速圆周运动",
+      "node_type": "concept",
+      "definition": "速度大小随时间变化的圆周运动，物体所受合力大小变化，方向一般不指向圆心。",
+      "scope": "与匀速圆周运动相对；合力可分解为指向圆心的向心分力（改变速度方向）和切向分力（改变速度大小），匀速圆周运动的合力则始终指向圆心。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:10534759ca195ce5",
+      "canonical_name": "角速度",
+      "node_type": "concept",
+      "definition": "描述做圆周运动的物体绕圆心转动快慢的物理量，等于单位时间内半径转过的角度，单位为弧度每秒（rad/s）。",
+      "scope": "适用于圆周运动的整体或瞬时描述，与线速度满足 v=ωr，并可与周期、转速相互换算。",
+      "aliases": [
+        "ω"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:15d9cd4a6e520910",
+      "canonical_name": "向心加速度公式的推导",
+      "node_type": "method",
+      "definition": "由牛顿第二定律结合向心力表达式，或由速度矢量三角形与几何三角形相似并取 Δt→0 的极限，推出向心加速度 an=v²/r=ω²r 的过程。",
+      "scope": "适用于匀速圆周运动；用矢量三角形推导时必须取时间趋于零的极限，对变速圆周运动只能给出瞬时向心加速度。",
+      "aliases": [
+        "向心加速度的推导"
+      ],
+      "duplicate_of": null,
+      "split_note": "内容包含由牛顿第二定律推导和由三角形相似推导两条独立路径。",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

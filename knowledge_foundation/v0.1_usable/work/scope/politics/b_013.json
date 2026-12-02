@@ -1,0 +1,434 @@
+{
+  "subject": "思想政治",
+  "batch": 13,
+  "request_ids": [
+    "kfch:思想政治:8274024f55380943",
+    "kfch:思想政治:855ee996960e39e1",
+    "kfch:思想政治:89771593e8d92b9f",
+    "kfch:思想政治:8cebcd5bcc4fb2d7",
+    "kfch:思想政治:918aba78c576c58a",
+    "kfch:思想政治:9fdbcd9953ecadff",
+    "kfch:思想政治:a05d695355232aff",
+    "kfch:思想政治:a6f2bb1e10e1d92a",
+    "kfch:思想政治:aa0db8682ce802d7",
+    "kfch:思想政治:ada4bb61e4dc8174",
+    "kfch:思想政治:af6ae8176e03ad82",
+    "kfch:思想政治:b24fbf72d6556dda",
+    "kfch:思想政治:b2dfd29ddab6e383",
+    "kfch:思想政治:b3d25eb61b502a4d",
+    "kfch:思想政治:b77982db64633441",
+    "kfch:思想政治:c64c99b126527d63",
+    "kfch:思想政治:cd66e339149b5321",
+    "kfch:思想政治:d425ced4860e09e0",
+    "kfch:思想政治:d99e2893e97d421a",
+    "kfch:思想政治:e3bdf04cd00baa74",
+    "kfch:思想政治:e3f0f3c96c0d0375",
+    "kfch:思想政治:e4a7c87da0c4f946",
+    "kfch:思想政治:e77245f1d80ee294",
+    "kfch:思想政治:f8a1ccb4079b4916",
+    "kfch:思想政治:02e4c440b6c32e1f",
+    "kfch:思想政治:0521643caf43b14e",
+    "kfch:思想政治:0aa0a3e2fc578183",
+    "kfch:思想政治:0c4c7bebcd30041c",
+    "kfch:思想政治:186b59e0f0750165",
+    "kfch:思想政治:1a5d0a2e93f76ddd"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:8274024f55380943",
+      "canonical_name": "社会存在与社会意识的辩证关系",
+      "node_type": "principle",
+      "definition": "社会存在决定社会意识，社会意识是社会存在的反映；社会意识具有相对独立性并反作用于社会存在。",
+      "scope": "用于分析社会历史领域中物质生活与精神生活的关系，是历史唯物主义基本原理；区别于历史唯心主义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:855ee996960e39e1",
+      "canonical_name": "社会意识的相对独立性",
+      "node_type": "principle",
+      "definition": "社会意识在由社会存在决定的前提下，具有自身发展规律和相对独立的发展过程，表现为与社会存在发展不完全同步、历史继承性、各形式相互作用以及对存在反作用。",
+      "scope": "说明社会意识不是消极被动，适用于分析先进或落后社会意识的社会影响；是辩证关系中的一方面。",
+      "aliases": [
+        "社会意识相对独立性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:89771593e8d92b9f",
+      "canonical_name": "阶级斗争",
+      "node_type": "concept",
+      "definition": "阶级社会中对立阶级之间围绕经济利益和社会统治权进行的斗争，是解决社会基本矛盾、推动阶级社会发展的直接动力。",
+      "scope": "主要适用于存在阶级对立的社会形态；社会主义社会基本矛盾的解决主要通过改革而不是阶级斗争。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8cebcd5bcc4fb2d7",
+      "canonical_name": "改革",
+      "node_type": "concept",
+      "definition": "在社会主义制度前提下对生产关系和上层建筑中不适应生产力发展的环节和方面进行调整，是社会主义制度的自我完善和发展。",
+      "scope": "适用于社会主义社会，是社会主义社会发展的直接动力；与阶级社会的阶级斗争相区别。",
+      "aliases": [
+        "社会主义改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:918aba78c576c58a",
+      "canonical_name": "真理的条件性",
+      "node_type": "concept",
+      "definition": "任何真理都有其适用的条件和范围，超出这一条件和范围，真理就会转化为谬误。",
+      "scope": "说明真理是具体的有条件的，适用于判断认识在特定条件下的真理性；与真理的客观性、具体性相互联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:9fdbcd9953ecadff",
+      "canonical_name": "英雄史观",
+      "node_type": "concept",
+      "definition": "认为历史由少数英雄人物创造、英雄人物意志决定历史发展的历史唯心主义观点。",
+      "scope": "用于识别和批判夸大个别人物作用的历史观；与人民群众是历史创造者的唯物史观相对立。",
+      "aliases": [
+        "英雄主义历史观"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:a05d695355232aff",
+      "canonical_name": "人民群众",
+      "node_type": "concept",
+      "definition": "一切对社会历史起推动作用的人们，既包括普通个人，也包括杰出人物。",
+      "scope": "是历史唯物主义的重要范畴，说明社会历史的主体和创造者；我国现阶段有特定范围。",
+      "aliases": [
+        "群众"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:a6f2bb1e10e1d92a",
+      "canonical_name": "生产力",
+      "node_type": "concept",
+      "definition": "人类改造自然使其适应社会需要的客观物质力量，是生产方式中最革命、最活跃的因素。",
+      "scope": "由劳动者、劳动对象和劳动资料等要素构成，反映人与自然的关系；与生产关系构成生产方式。",
+      "aliases": [
+        "社会生产力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:aa0db8682ce802d7",
+      "canonical_name": "价值的创造和实现",
+      "node_type": "process",
+      "definition": "人在劳动和奉献中、在个人与社会的统一中、在砥砺自我中创造和实现人生价值的过程。",
+      "scope": "适用于人生价值观分析，强调劳动和奉献是根本途径、社会提供的客观条件是前提；不等同于一般物质价值创造。",
+      "aliases": [
+        "人生价值的创造和实现"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ada4bb61e4dc8174",
+      "canonical_name": "历史唯心主义",
+      "node_type": "principle",
+      "definition": "主张社会意识决定社会存在，把思想、主观意志特别是伟大人物的意志视为历史发展决定力量的唯心史观。",
+      "scope": "与历史唯物主义相对立，用于分析历史观基本问题的错误回答；英雄史观是其表现之一。",
+      "aliases": [
+        "唯心史观"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:af6ae8176e03ad82",
+      "canonical_name": "生产方式",
+      "node_type": "concept",
+      "definition": "生产力与生产关系的有机结合和统一，是人类社会存在和发展的基础。",
+      "scope": "说明物质生活资料生产的社会形式，是分析社会结构和社会发展的基础范畴；与单纯生产力或生产关系相区别。",
+      "aliases": [
+        "社会生产方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b24fbf72d6556dda",
+      "canonical_name": "群众观点",
+      "node_type": "concept",
+      "definition": "无产阶级政党相信人民群众自己解放自己、全心全意为人民服务、一切向人民群众负责、虚心向人民群众学习的根本立场和根本观点。",
+      "scope": "主要说明党对人民群众的根本态度，是群众路线的思想基础；与作为领导方法和工作方法的群众路线相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:b2dfd29ddab6e383",
+      "canonical_name": "社会主义核心价值观",
+      "node_type": "concept",
+      "definition": "当代中国精神的集中体现，凝结全体人民共同价值追求，包含国家层面富强民主文明和谐、社会层面自由平等公正法治、个人层面爱国敬业诚信友善。",
+      "scope": "适用于我国社会主义文化建设与价值引领，是社会主义核心价值观的基本内容；与一般价值观或西方价值观相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:b3d25eb61b502a4d",
+      "canonical_name": "感性认识",
+      "node_type": "concept",
+      "definition": "人们在实践基础上由感觉器官直接感受到的关于事物现象、外部联系和各个方面的认识，包括感觉、知觉和表象。",
+      "scope": "是认识的初级阶段，与理性认识相对；有待于上升为理性认识。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:b77982db64633441",
+      "canonical_name": "自我价值与社会价值",
+      "node_type": "concept",
+      "definition": "人的价值的两方面，自我价值表现为社会对个人的尊重和满足，社会价值表现为个人通过劳动创造对社会和他人的贡献，二者相互联系、相互促进并统一。",
+      "scope": "用于分析个人与社会关系及人生价值评价；强调社会价值是根本方面，但不否认个人正当需要。",
+      "aliases": [
+        "人生价值的自我价值与社会价值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:c64c99b126527d63",
+      "canonical_name": "正确价值判断与价值选择的标准",
+      "node_type": "principle",
+      "definition": "作出正确价值判断和价值选择，必须自觉遵循社会发展客观规律、坚持真理，自觉站在最广大人民立场上，把人民群众利益作为最高价值标准。",
+      "scope": "适用于评价和选择行为价值；与仅凭个人好恶或主体差异作出判断相区别。",
+      "aliases": [
+        "价值判断与价值选择的标准"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:cd66e339149b5321",
+      "canonical_name": "社会发展基本规律",
+      "node_type": "law",
+      "definition": "生产关系一定要适应生产力状况、上层建筑一定要适应经济基础状况的规律，是在任何社会中都起作用的普遍规律。",
+      "scope": "是历史唯物主义揭示的社会发展普遍规律，适用于分析社会形态更替和改革；不等同于某一社会特殊规律。",
+      "aliases": [
+        "社会基本矛盾运动规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d425ced4860e09e0",
+      "canonical_name": "历史观的基本问题",
+      "node_type": "concept",
+      "definition": "社会存在与社会意识何者为第一性的问题，是历史观的基本问题。",
+      "scope": "对这一问题的不同回答划分历史唯物主义和历史唯心主义；区别于哲学基本问题中思维和存在的关系问题。",
+      "aliases": [
+        "社会历史观的基本问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:d99e2893e97d421a",
+      "canonical_name": "认识对实践具有反作用",
+      "node_type": "concept",
+      "definition": "认识一经形成会反作用于实践，正确认识、科学理论对实践具有促进作用，错误认识、不科学理论会把实践引向歧途。",
+      "scope": "说明认识不是消极被动的，适用于分析理论指导实践的双重效应；以实践决定认识为前提。",
+      "aliases": [
+        "认识反作用于实践"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:e3bdf04cd00baa74",
+      "canonical_name": "价值判断与价值选择",
+      "node_type": "concept",
+      "definition": "价值判断是对事物能否满足主体需要及满足程度的判断，价值选择是在价值判断基础上作出的选择。",
+      "scope": "二者在社会实践基础上形成并具有社会历史性和主体差异性；价值判断是价值选择的基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e3f0f3c96c0d0375",
+      "canonical_name": "人的价值",
+      "node_type": "concept",
+      "definition": "人既是价值的创造者又是价值的享受者，评价一个人的价值归根到底看其对社会的贡献，最根本的是对社会发展和人类进步事业的贡献。",
+      "scope": "用于人生价值评价，强调贡献与满足的统一；与物的价值或单纯自我满足相区别。",
+      "aliases": [
+        "人生价值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e4a7c87da0c4f946",
+      "canonical_name": "群众路线",
+      "node_type": "method",
+      "definition": "无产阶级政党一切为了群众、一切依靠群众，从群众中来、到群众中去的根本领导方法和工作方法。",
+      "scope": "是党的生命线和根本工作路线，以群众观点为思想基础；与群众观点相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:e77245f1d80ee294",
+      "canonical_name": "真理的客观性",
+      "node_type": "concept",
+      "definition": "真理最基本的属性是客观性，真理的内容来自客观事物及其规律，同一条件下对同一对象的真理性认识只有一个。",
+      "scope": "说明真理不因人而异、真理面前人人平等；与真理的条件性、具体性共同构成真理属性。",
+      "aliases": [
+        "真理客观性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:f8a1ccb4079b4916",
+      "canonical_name": "实践与认识的辩证关系",
+      "node_type": "concept",
+      "definition": "实践决定认识，实践是认识的基础即来源、动力、检验标准和目的；认识对实践具有反作用，正确认识促进实践发展，错误认识会把实践引向歧途。",
+      "scope": "是认识论的基本关系，要求坚持实践第一并重视科学理论指导、坚持理论与实践相结合；不等同于单纯实践决定认识或单纯认识反作用。",
+      "aliases": [
+        "实践和认识的辩证关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:02e4c440b6c32e1f",
+      "canonical_name": "立足国情，交流互鉴",
+      "node_type": "method",
+      "definition": "外来文化有益成果只有与中国具体国情相结合才能发挥积极作用，应坚持洋为中用、以我为主、为我所用，坚守中华文化立场并吸收外来有益文化。",
+      "scope": "适用于对待外来文化和推动当代中国文化发展；强调立足中国实际与文明交流互鉴的统一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:0521643caf43b14e",
+      "canonical_name": "面向世界，博采众长",
+      "node_type": "method",
+      "definition": "文化发展应坚持胸怀天下、保持开放心态，学习借鉴有利于我国社会主义文化建设的有益经验、丰富人民文化生活的积极成果以及发展文化事业和文化产业的经营管理理念和运行机制。",
+      "scope": "适用于文化创新中吸收借鉴外来有益成果；强调开放借鉴但不盲目照搬。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:0aa0a3e2fc578183",
+      "canonical_name": "文化",
+      "node_type": "concept",
+      "definition": "广义指人类认识和改造世界的一切活动及其创造的物质成果和精神成果；狭义指相对于经济、政治而言的人类全部精神现象。",
+      "scope": "文化是人类社会实践的产物，狭义文化包括意识形态和非意识形态内容；与经济、政治相区别又相互影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:0c4c7bebcd30041c",
+      "canonical_name": "文化多样性",
+      "node_type": "concept",
+      "definition": "文化多样性表征文化存在的丰富程度，各国各民族因政治、经济等社会条件不同而形成各具特色的民族文化。",
+      "scope": "是发展本民族文化的内在要求和实现世界文化繁荣的必然要求，要求坚持各民族平等、尊重差异、理解个性；与文化趋同相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:186b59e0f0750165",
+      "canonical_name": "文化交流",
+      "node_type": "concept",
+      "definition": "不同文化之间相互沟通、互通有无，把文化传播开来的过程。",
+      "scope": "文化交流构成文化发展的重要动力，要求维护文化多样性、相互学习借鉴；与文化交流中的隔膜、排斥和取代相对立。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:1a5d0a2e93f76ddd",
+      "canonical_name": "继承传统，推陈出新",
+      "node_type": "method",
+      "definition": "在继承传统文化的基础上发展文化，是文化纵向积累的过程，对内主要指对待传统文化。",
+      "scope": "适用于文化传承与创新中处理古今关系；与面向世界、博采众长处理中外关系相区别。",
+      "aliases": [
+        "推陈出新，继承传统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,62 @@
+{
+  "weak_relations": {
+    "rows": 808,
+    "distinct_ids": 808,
+    "duplicates": 0
+  },
+  "domain_nodes": {
+    "total_nodes": 7230,
+    "memberships": 1121,
+    "unique": 1120,
+    "invalid": 0,
+    "intra_subject_duplicates": 1,
+    "coverage_pct": 15.5,
+    "per_subject": {
+      "化学": {
+        "domains": 6,
+        "memberships": 112,
+        "unique": 112
+      },
+      "历史": {
+        "domains": 6,
+        "memberships": 116,
+        "unique": 116
+      },
+      "地理": {
+        "domains": 6,
+        "memberships": 138,
+        "unique": 138
+      },
+      "思想政治": {
+        "domains": 6,
+        "memberships": 146,
+        "unique": 146
+      },
+      "数学": {
+        "domains": 6,
+        "memberships": 113,
+        "unique": 113
+      },
+      "物理": {
+        "domains": 6,
+        "memberships": 145,
+        "unique": 145
+      },
+      "生物": {
+        "domains": 6,
+        "memberships": 110,
+        "unique": 109
+      },
+      "英语": {
+        "domains": 6,
+        "memberships": 128,
+        "unique": 128
+      },
+      "语文": {
+        "domains": 5,
+        "memberships": 113,
+        "unique": 113
+      }
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "subject": "思想政治",
+  "batch": 14,
+  "request_ids": [
+    "kfch:思想政治:23f9c65d41e7b27a",
+    "kfch:思想政治:26353f96ae1e5707",
+    "kfch:思想政治:2d15dca39b24470c",
+    "kfch:思想政治:2dee2742a9d1f01a",
+    "kfch:思想政治:32afce3ba132a3eb",
+    "kfch:思想政治:34ea9b814f50ee6c",
+    "kfch:思想政治:3771808fd8658ea6",
+    "kfch:思想政治:3a5f1c642c04def1",
+    "kfch:思想政治:3cae75c4880359e1",
+    "kfch:思想政治:3e370b358686d1bb",
+    "kfch:思想政治:408e759815e3cc40",
+    "kfch:思想政治:4baeedaa0aa37aba",
+    "kfch:思想政治:4d14c8841457a75f",
+    "kfch:思想政治:4d17560adaf83b34",
+    "kfch:思想政治:506927d970c67c7f",
+    "kfch:思想政治:532618bd82dac02a",
+    "kfch:思想政治:5610662c11e42865",
+    "kfch:思想政治:571c2510ff2cde7f",
+    "kfch:思想政治:5db6960e80770097",
+    "kfch:思想政治:5e4da7938cd21dbf",
+    "kfch:思想政治:638b31fd89cc7c9f",
+    "kfch:思想政治:6713e28cdef3e85b",
+    "kfch:思想政治:68c3f8f28f0ade10",
+    "kfch:思想政治:78e19282a70b66ea",
+    "kfch:思想政治:7937102da1fd0fd3",
+    "kfch:思想政治:79e1a9637dadc595",
+    "kfch:思想政治:886e9b14cf2385ea",
+    "kfch:思想政治:8a6dd72c9a65d6f6",
+    "kfch:思想政治:8e838663f119b95f",
+    "kfch:思想政治:913e636dd105fdff"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:23f9c65d41e7b27a",
+      "canonical_name": "文化与文明",
+      "node_type": "concept",
+      "definition": "文化有广义和狭义之分，狭义文化是相对于经济、政治而言的精神现象，有先进与落后之别；文明与野蛮相对立，是进步和开化状态的标志，一般指积极向上的成果。二者都是社会实践的产物，创造主体是人，先进文化是文明的重要内容。",
+      "scope": "用于辨析文化与文明的联系与区别，尤其注意狭义文化的两重性和文明的进步指向；不把所有文化现象都等同于文明。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:26353f96ae1e5707",
+      "canonical_name": "文化自信",
+      "node_type": "concept",
+      "definition": "文化自信是一个国家、一个民族发展中更基本、更深沉、更持久的力量，最根本的是对中国特色社会主义文化的自信。",
+      "scope": "用于说明坚定文化自信对国运兴衰、文化安全和民族精神独立性的意义；与一般文化认同、文化自负相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:2d15dca39b24470c",
+      "canonical_name": "创造性转化",
+      "node_type": "concept",
+      "definition": "按照当今时代特点和要求，对传统文化中有借鉴意义的内涵和陈旧表达形式加以改造，转化为符合时代要求的新内涵和新呈现形式，使之与当代文化相适应、与现代社会相协调。",
+      "scope": "侧重改造和转化，对象是有借鉴意义的内涵和陈旧表达形式，实质强调继承；与创新性发展相区别又相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2dee2742a9d1f01a",
+      "canonical_name": "公共文化服务体系",
+      "node_type": "concept",
+      "definition": "以保障人民群众基本文化权益为目标，由政府主导、社会参与形成的公共文化设施、产品、服务和制度安排的总和。",
+      "scope": "适用于文化事业和公共文化服务均等化、城乡一体建设、文化惠民工程等；与经营性文化产业相区别。",
+      "aliases": [
+        "公共文化服务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:32afce3ba132a3eb",
+      "canonical_name": "落后文化与腐朽文化",
+      "node_type": "concept",
+      "definition": "落后文化是带有迷信、愚昧、颓废、庸俗等色彩的文化，常以传统习俗形式表现；腐朽文化腐蚀人的精神世界、侵蚀民族精神。",
+      "scope": "对落后文化主要通过科学文化教育改造或剔除，对腐朽文化应坚决抵制、依法取缔；与健康有益文化、先进文化相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含落后文化和腐朽文化两种需要区别对待的文化现象。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:34ea9b814f50ee6c",
+      "canonical_name": "文化生命力标准",
+      "node_type": "concept",
+      "definition": "判断一种文化有没有生命力，要看它是否代表先进文化发展的方向，是否有生存发展的实践土壤，以及人民有没有对它的需求。",
+      "scope": "用于评价文化的生命力和发展前景，不能主要看能否创造较大经济价值或仅看一时需求。",
+      "aliases": [
+        "文化生命力的判断标准"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:3771808fd8658ea6",
+      "canonical_name": "启示类选择题",
+      "node_type": "concept",
+      "definition": "以成功做法或典型材料为载体，要求概括材料信息并上升为理论观点或提炼如何做的选择题题型。",
+      "scope": "解题要把握材料主旨、范围限定和主体限定，选项取舍侧重如何做；与体现类、原因类选择题相区别。",
+      "aliases": [
+        "启示类试题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:3a5f1c642c04def1",
+      "canonical_name": "中华民族精神的丰富和发展",
+      "node_type": "process",
+      "definition": "中华民族精神作为民族文化的结晶，其形成和发展既是长期历史积淀的过程，也是随时代变化不断丰富的过程；中国共产党弘扬伟大建党精神，铸就一系列伟大精神。",
+      "scope": "用于说明民族精神的时代性和具体表现，如新民主主义革命时期、社会主义革命和建设时期、改革开放新时期和新时代的伟大精神；不等同于民族精神的基本内涵。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:3cae75c4880359e1",
+      "canonical_name": "对待中华传统文化的正确态度",
+      "node_type": "method",
+      "definition": "对中华传统文化应取其精华、去其糟粕，推陈出新、革故鼎新，古为今用，有鉴别地对待、有批判地继承。",
+      "scope": "适用于处理传统文化与当代发展、继承与创新的关系；不忘本来才能开辟未来，善于继承才能更好创新。",
+      "aliases": [
+        "正确对待中华传统文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:3e370b358686d1bb",
+      "canonical_name": "马克思主义传入中国",
+      "node_type": "concept",
+      "definition": "马克思主义传入中国是中华民族由衰微走向重振的重要转折点；五四运动以后马克思主义在中国得到广泛传播。",
+      "scope": "用于说明中华文化复兴探索中的思想转折；不能误把中国共产党的诞生当作这一转折点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:408e759815e3cc40",
+      "canonical_name": "文化的民族性",
+      "node_type": "concept",
+      "definition": "民族文化是一个民族区别于其他民族的独特标识，是民族历史发展和人民智慧的结晶，并借鉴融合其他民族文化。",
+      "scope": "文化民族性体现在生活方式、生产方式、思维方式、民族节日、民族服饰等方面，价值观是其核心和灵魂；与文化的世界性相区别又相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:4baeedaa0aa37aba",
+      "canonical_name": "中华文化复兴的探索历程",
+      "node_type": "concept",
+      "definition": "19世纪末20世纪初各种文化思潮和主张未能改变旧中国社会性质，也不能解决中国文化走向何处的问题；十月革命后马克思主义传入中国，中国共产党应运而生。",
+      "scope": "用于梳理近代以来中华文化复兴道路的选择过程，说明走中国特色社会主义文化发展道路的历史必然性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:4d14c8841457a75f",
+      "canonical_name": "坚持以人民为中心",
+      "node_type": "concept",
+      "definition": "发展中国特色社会主义文化必须坚持以人民为中心，把增进人民福祉、促进人的全面发展作为出发点和落脚点；人民是文化发展的主体和文化成果的最终享有者。",
+      "scope": "适用于文化创作、文化服务和文化发展评价，要求坚持以人民为中心的创作导向；与以经济效益为中心相区别。",
+      "aliases": [
+        "以人民为中心"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:4d17560adaf83b34",
+      "canonical_name": "增强中华文明传播力影响力",
+      "node_type": "concept",
+      "definition": "加强国际传播能力建设，讲好中国故事，传播好中国声音，展现可信、可爱、可敬的中国形象。",
+      "scope": "适用于提高中华文化国际影响力、形成同我国综合国力相适应的国际话语权；与封闭排外或文化霸权相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:506927d970c67c7f",
+      "canonical_name": "弘扬和培育中华民族精神",
+      "node_type": "method",
+      "definition": "新时代弘扬和培育民族精神，必须培育和践行社会主义核心价值观，以培养担当民族复兴大任的时代新人为着眼点，强化教育引导、实践养成、制度保障。",
+      "scope": "还要立足中国特色社会主义伟大实践，发挥人民主体地位和党的领导作用，利用教育传媒，正确对待外来思想文化；与仅仅宣传民族精神相区别。",
+      "aliases": [
+        "弘扬和培育民族精神"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:532618bd82dac02a",
+      "canonical_name": "中华优秀传统文化",
+      "node_type": "concept",
+      "definition": "中华优秀传统文化是中华传统文化的精华，体现在文学、艺术、哲学、科学技术等诸多方面，是中华民族在漫长历史长河中淘洗出来的智慧结晶。",
+      "scope": "是中华传统文化的精华部分，不等同于全部传统文化；充分体现中华文化的博大精深。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5610662c11e42865",
+      "canonical_name": "中华优秀传统文化的特点",
+      "node_type": "concept",
+      "definition": "中华优秀传统文化源远流长、博大精深；中华文明具有突出的连续性、创新性、统一性、包容性和和平性。",
+      "scope": "源远流长侧重时间或纵向角度，汉字、史书典籍是见证；博大精深侧重内容或横向角度，表明内涵丰富。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:571c2510ff2cde7f",
+      "canonical_name": "中国特色社会主义文化发展道路",
+      "node_type": "concept",
+      "definition": "中国特色社会主义文化发展道路是由人民群众根本利益、党的性质宗旨、我国社会制度和发展道路、文化继承创新要求及文化自身发展规律决定的文化发展道路。",
+      "scope": "是推动社会主义文化繁荣兴盛的唯一正确道路，与建设社会主义文化强国和五位一体总体布局相适应；不同于一般文化发展路径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:5db6960e80770097",
+      "canonical_name": "发展中国特色社会主义文化",
+      "node_type": "concept",
+      "definition": "第九课核心主题，围绕文化发展的必然选择、基本路径、文化强国与文化自信展开。",
+      "scope": "属于课程单元和课节层面的统摄性主题，不替代具体知识点；用于组织文化发展道路、基本路径、文化强国和文化自信等内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:5e4da7938cd21dbf",
+      "canonical_name": "推动文化交流的意义与措施",
+      "node_type": "concept",
+      "definition": "文化交流对文化、经济、政治、自身和世界具有多方面意义；处理本民族文化与其他民族文化关系要坚持求同存异、取长补短、立足国情、面向世界、双向交流等。",
+      "scope": "用于分析文化交流互鉴的价值和做法；与文化交流的含义、文化交融相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含文化交流的意义和措施两个可拆分维度。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:638b31fd89cc7c9f",
+      "canonical_name": "中华优秀传统文化的当代价值",
+      "node_type": "concept",
+      "definition": "中华优秀传统文化是中华民族共同的精神标识，涵养共同价值观，能促进民族团结、维护国家安全统一、铸牢中华民族共同体意识；其许多思想能为解决当代中国和世界问题提供有益借鉴。",
+      "scope": "还体现在处理国际关系、构建人类命运共同体等方面；用于说明传承弘扬中华优秀传统文化的现实意义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:6713e28cdef3e85b",
+      "canonical_name": "文化交融",
+      "node_type": "concept",
+      "definition": "文化交融是文化相互借鉴、取长补短，融汇多种文化特质产生新文化的过程。",
+      "scope": "文化因交流而多彩，因交融而丰富；推进文化交融是增强本民族文化自尊自信自立并为世界文化作贡献的必由之路。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:68c3f8f28f0ade10",
+      "canonical_name": "爱国主义",
+      "node_type": "concept",
+      "definition": "爱国主义是中华民族精神的核心，贯穿民族精神各个方面，是动员和鼓舞中国人民团结奋斗的一面旗帜。",
+      "scope": "也是各族人民风雨同舟、自强不息的精神支柱；与狭隘民族主义相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:78e19282a70b66ea",
+      "canonical_name": "社会效益与经济效益相统一",
+      "node_type": "concept",
+      "definition": "文化创作生产应坚持社会效益与经济效益相统一，并建立健全把社会效益放在首位、社会效益和经济效益相统一的文化创作生产体制机制。",
+      "scope": "适用于文化企业和文化产业发展评价；不能把经济效益置于社会效益之上。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:7937102da1fd0fd3",
+      "canonical_name": "建设文化强国",
+      "node_type": "concept",
+      "definition": "建设文化强国要塑造主流舆论新格局、培育和践行社会主义核心价值观、提高道德修养和科学文化修养、推动文化事业和文化产业发展、增强中华文明传播力影响力。",
+      "scope": "是发展中国特色社会主义文化的重要目标；对落后文化要改造或剔除，对腐朽文化要坚决抵制、依法取缔，不能笼统说改造腐朽文化。",
+      "aliases": [
+        "建设社会主义文化强国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:79e1a9637dadc595",
+      "canonical_name": "立足时代之基，回答时代问题",
+      "node_type": "concept",
+      "definition": "文化具有时代性，每一种文化都是特定时代的产物并打上时代烙印；文化创新和发展的关键是回答时代问题、完成时代任务。",
+      "scope": "文化作品只有符合时代潮流、体现时代特征，才能具有恒久魅力；不能把融通不同资源误认为文化创新发展的关键。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:886e9b14cf2385ea",
+      "canonical_name": "道德修养和科学文化修养",
+      "node_type": "concept",
+      "definition": "建设文化强国要提高人们的道德修养和科学文化修养，提高全社会文明程度；二者缺一不可。",
+      "scope": "适用于理想信念教育、历史观民族观国家观文化观教育以及社会公德、职业道德、家庭美德、个人品德教育；不能说二者谁比谁更重要。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:8a6dd72c9a65d6f6",
+      "canonical_name": "不忘本来、吸收外来、面向未来",
+      "node_type": "concept",
+      "definition": "不忘本来就是坚守中华文化立场，推动中华优秀传统文化创造性转化与创新性发展；吸收外来就是吸收借鉴国外优秀文明成果；面向未来就是准确判断世界文明发展趋势，推进中华文化创新创造。",
+      "scope": "是处理民族文化与外来文化、传统与未来关系的重要原则；三者相互联系，不可偏废。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:8e838663f119b95f",
+      "canonical_name": "全盘西化论",
+      "node_type": "concept",
+      "definition": "全盘西化论盲目照搬西方文化，全面否定传统文化，表现为历史虚无主义和民族虚无主义。",
+      "scope": "会丧失中华文化的民族性，使中华民族失去生存与发展的精神根基；与吸收借鉴国外优秀文明成果相区别。",
+      "aliases": [
+        "全盘西化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:913e636dd105fdff",
+      "canonical_name": "文化发展的基本路径",
+      "node_type": "concept",
+      "definition": "文化发展的基本路径包括坚定理想信念、坚持以人民为中心，立足时代之基、回答时代问题，融通不同资源、实现综合创新。",
+      "scope": "用于分析发展中国特色社会主义文化的基本要求；它统摄若干具体路径，不等同于其中任一具体知识点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

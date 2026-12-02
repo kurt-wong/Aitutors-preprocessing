@@ -1,0 +1,444 @@
+{
+  "subject": "历史",
+  "batch": 11,
+  "request_ids": [
+    "kfch:历史:35ea7fa552bb2091",
+    "kfch:历史:379d8e19e4e48433",
+    "kfch:历史:39677197de5337eb",
+    "kfch:历史:3caa257032f60434",
+    "kfch:历史:4ae5abbd657b3dbb",
+    "kfch:历史:4b361d8b081be953",
+    "kfch:历史:557eeeb3247c8a2e",
+    "kfch:历史:57d1f5c4e6a4e3db",
+    "kfch:历史:6019bd4878c97590",
+    "kfch:历史:60ca84377adf5994",
+    "kfch:历史:626696ab5f1b151a",
+    "kfch:历史:68c1e663024a4ddf",
+    "kfch:历史:6ceda7376955e2b9",
+    "kfch:历史:6ea474c0f0135516",
+    "kfch:历史:6f83213006f0d077",
+    "kfch:历史:766439816d4033f3",
+    "kfch:历史:80065297519bf093",
+    "kfch:历史:8007f156706ee7c2",
+    "kfch:历史:84d16b6dc8a259bd",
+    "kfch:历史:863ca9bc0c694641",
+    "kfch:历史:8751924ea315df5c",
+    "kfch:历史:88226eabccf851b3",
+    "kfch:历史:893170ea065da565",
+    "kfch:历史:8c3444901302ce3c",
+    "kfch:历史:92f76621be536706",
+    "kfch:历史:96ce3b969d8ff898",
+    "kfch:历史:9b32d44334b1d6b1",
+    "kfch:历史:a1fafcb0d3cf4cf3",
+    "kfch:历史:b1bd32ac2958d93b",
+    "kfch:历史:b3535740387620fb"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:35ea7fa552bb2091",
+      "canonical_name": "三大战役",
+      "node_type": "event",
+      "definition": "1948年9月至1949年1月，人民解放军先后发动辽沈、淮海、平津三次战略决战。",
+      "scope": "属于人民解放战争的战略决战阶段，与渡江战役等后续作战相区别。",
+      "aliases": [
+        "辽沈、淮海、平津三大战役"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:379d8e19e4e48433",
+      "canonical_name": "全国抗战",
+      "node_type": "event",
+      "definition": "1937年七七事变后，中国由局部抗战转入全民族共同抗击日本侵略的战争阶段。",
+      "scope": "以国共合作为基础，涵盖各党派、各阶层、抗日团体和海外侨胞；与1931年至1937年的局部抗战相区别。",
+      "aliases": [
+        "全民族抗战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:39677197de5337eb",
+      "canonical_name": "徐州会战",
+      "node_type": "event",
+      "definition": "1938年1月至5月，中国军队在徐州地区与日军进行的会战，其间取得台儿庄大捷。",
+      "scope": "属于正面战场作战，台儿庄大捷是抗战以来中国军队在正面战场取得的最大胜利；与台儿庄战役是整体与部分关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3caa257032f60434",
+      "canonical_name": "抗日战争胜利",
+      "node_type": "event",
+      "definition": "1945年日本宣布无条件投降，中国抗日战争取得最后胜利。",
+      "scope": "是近代以来中国抗击外敌入侵第一次完全胜利，并与世界反法西斯战争胜利相联系；与局部抗战和全国抗战阶段相区别。",
+      "aliases": [
+        "抗战胜利"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:4ae5abbd657b3dbb",
+      "canonical_name": "全面内战爆发",
+      "node_type": "event",
+      "definition": "1946年6月，国民党军队以围攻中原解放区为起点向解放区发动大规模进攻，人民解放战争全面展开。",
+      "scope": "标志国共关系由谈判破裂转入全面内战；与1947年国民党重点进攻相区别。",
+      "aliases": [
+        "全面内战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4b361d8b081be953",
+      "canonical_name": "日军侵华暴行",
+      "node_type": "concept",
+      "definition": "日本侵华期间制造的大屠杀、经济掠夺、轰炸、细菌战和慰安妇制度等违反人道与国际法暴行的总称。",
+      "scope": "涵盖南京大屠杀、三光政策、以战养战、重庆大轰炸和731部队细菌战等；与一般战争行为相区别。",
+      "aliases": [
+        "日本侵华暴行"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:557eeeb3247c8a2e",
+      "canonical_name": "三三制",
+      "node_type": "institution",
+      "definition": "抗日战争时期抗日民主政权人员分配制度，共产党员、左派进步分子、中间分子及其他分子各占三分之一。",
+      "scope": "适用于抗日根据地政权建设，目的在于团结各阶层人民参加抗战；与减租减息、精兵简政等政策并列。",
+      "aliases": [
+        "三三制原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:57d1f5c4e6a4e3db",
+      "canonical_name": "游击战",
+      "node_type": "method",
+      "definition": "抗日战争时期根据地军民采取地道战、地雷战、夜袭战、麻雀战等非正规作战方式打击日军的战法。",
+      "scope": "主要运用于敌后战场，与正面战场以阵地防御战为主的正规战相区别。",
+      "aliases": [
+        "游击战争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:6019bd4878c97590",
+      "canonical_name": "以战养战",
+      "node_type": "institution",
+      "definition": "日本侵华期间在占领区实行经济掠夺、以战养战的政策，包括粮食统制等措施。",
+      "scope": "属于日军侵华暴行和经济掠夺措施；与以华制华等殖民统治政策并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:60ca84377adf5994",
+      "canonical_name": "抗日民族统一战线",
+      "node_type": "concept",
+      "definition": "以国共第二次合作为基础，包括各党派、各阶层、抗日团体和海外侨胞的抗日统一战线，1937年9月正式形成。",
+      "scope": "是全民族抗战的重要保证和抗日战争胜利的根本原因之一；与抗日根据地建设等具体政策相区别。",
+      "aliases": [
+        "抗日统一战线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:626696ab5f1b151a",
+      "canonical_name": "抗日根据地建设",
+      "node_type": "concept",
+      "definition": "抗日战争时期中国共产党在敌后根据地开展的政治、经济、军事和社会建设，包括三三制、精兵简政、减租减息和大生产运动。",
+      "scope": "服务于巩固敌后根据地和坚持全面抗战；与正面战场作战及国统区第二条战线相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:68c1e663024a4ddf",
+      "canonical_name": "新民主主义革命的胜利",
+      "node_type": "event",
+      "definition": "1949年人民解放战争取得胜利、中华人民共和国成立，标志新民主主义革命基本胜利。",
+      "scope": "从根本上改变了中国社会发展方向；与抗日战争胜利等阶段性胜利相区别。",
+      "aliases": [
+        "新民主主义革命胜利"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6ceda7376955e2b9",
+      "canonical_name": "八路军",
+      "node_type": "concept",
+      "definition": "全称国民革命军第八路军，1937年由红军主力改编而成，是中国共产党领导的人民抗日武装。",
+      "scope": "主要活动于华北敌后战场；与新四军等中共抗日武装并列。",
+      "aliases": [
+        "国民革命军第八路军"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:6ea474c0f0135516",
+      "canonical_name": "洛川会议",
+      "node_type": "concept",
+      "definition": "1937年8月中共中央政治局在陕北洛川召开的扩大会议，通过抗日救国十大纲领，标志中国共产党全面抗战路线形成。",
+      "scope": "属于中共抗战路线和战略方针形成的关键会议；与国民党方面庐山谈话等表态相区别。",
+      "aliases": [
+        "中共中央洛川会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6f83213006f0d077",
+      "canonical_name": "一二·九运动",
+      "node_type": "event",
+      "definition": "1935年北平学生发动的抗日救亡运动，宣传停止内战、一致抗日，促进中华民族新觉醒。",
+      "scope": "推动抗日救亡运动掀起高潮；与九一八事变后的局部抗战相区别。",
+      "aliases": [
+        "一二九运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:766439816d4033f3",
+      "canonical_name": "《联合国家宣言》",
+      "node_type": "concept",
+      "definition": "1942年初，中、美、英、苏等26个同盟国家在华盛顿签署的文件，宣告建立世界反法西斯同盟。",
+      "scope": "标志世界反法西斯同盟正式形成；中国抗战由此与盟国作战相配合。",
+      "aliases": [
+        "联合国家宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:80065297519bf093",
+      "canonical_name": "中国远征军赴缅作战",
+      "node_type": "event",
+      "definition": "抗日战争时期中国远征军进入缅甸对日作战，救援英军并取得名扬海外的战绩。",
+      "scope": "属于中国抗战与世界反法西斯战争相配合的境外作战；与国内正面战场和敌后战场相区别。",
+      "aliases": [
+        "中国远征军入缅作战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:8007f156706ee7c2",
+      "canonical_name": "局部抗战",
+      "node_type": "event",
+      "definition": "1931年九一八事变后中国部分地区、部分力量抗击日本侵略的抗战阶段。",
+      "scope": "持续至1937年七七事变前，与全国抗战相区别；中日民族矛盾逐步上升为中国社会主要矛盾。",
+      "aliases": [
+        "局部抗战阶段"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:84d16b6dc8a259bd",
+      "canonical_name": "国民党重点进攻",
+      "node_type": "event",
+      "definition": "1947年3月国民党军队对陕北解放区和山东解放区发动的重点进攻。",
+      "scope": "属于解放战争战略防御阶段；与1946年国民党全面进攻相区别。",
+      "aliases": [
+        "重点进攻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:863ca9bc0c694641",
+      "canonical_name": "第二条战线",
+      "node_type": "concept",
+      "definition": "解放战争时期国统区以学生为先锋、以反饥饿反内战反迫害为核心的人民运动，配合人民解放军作战。",
+      "scope": "与军事战线相区别，是国统区政治斗争的重要战线。",
+      "aliases": [
+        "国统区第二条战线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:8751924ea315df5c",
+      "canonical_name": "九一八事变",
+      "node_type": "event",
+      "definition": "1931年9月18日日本关东军制造的对中国东北的武装侵略事件。",
+      "scope": "标志中国局部抗战开始和抗日救亡运动兴起；与七七事变标志全国抗战开始相区别。",
+      "aliases": [
+        "九一八"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:88226eabccf851b3",
+      "canonical_name": "正面战场与敌后战场比较",
+      "node_type": "concept",
+      "definition": "对抗战时期国民党领导的正规战战场和中国共产党领导的敌后游击战场在领导、路线、作战方式和战略地位等方面异同的分析。",
+      "scope": "用于理解两个战场相互依存、协同配合及全民族抗战的整体性；不是单一战役或事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称涵盖正面战场和敌后战场两个对象，宜作为比较主题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:893170ea065da565",
+      "canonical_name": "影响国共两党关系的主要因素",
+      "node_type": "concept",
+      "definition": "分析国共两党合作或对抗时需考虑的两党阶级性质、社会主要矛盾变化、国际势力态度和国际环境等因素。",
+      "scope": "适用于近现代国共关系演变的原因分析；不是具体历史事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:8c3444901302ce3c",
+      "canonical_name": "内战爆发的历史必然性",
+      "node_type": "concept",
+      "definition": "从阶级矛盾、国民党假和平真内战、国共力量对比及美国扶蒋反共等角度说明全面内战爆发的必然性。",
+      "scope": "用于解释抗战胜利后内战为何难以避免；与全面内战爆发这一事件本身相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:92f76621be536706",
+      "canonical_name": "双十协定",
+      "node_type": "concept",
+      "definition": "1945年10月10日国共双方代表签署的《政府与中共代表会谈纪要》，规定避免内战、建设独立自由和富强的新中国。",
+      "scope": "是重庆谈判的成果；表明国民党承认中共合法地位，但并未消除内战危机。",
+      "aliases": [
+        "《政府与中共代表会谈纪要》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:96ce3b969d8ff898",
+      "canonical_name": "日本侵华原因",
+      "node_type": "concept",
+      "definition": "日本发动侵华战争的原因包括资源贫乏和市场狭小、大陆政策等既定国策、经济危机推动法西斯专政建立以及英美绥靖和中国内战等国内外因素。",
+      "scope": "用于分析九一八事变至全面侵华战争的背景；与日军侵华暴行本身相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:9b32d44334b1d6b1",
+      "canonical_name": "百团大战",
+      "node_type": "event",
+      "definition": "1940年8月至次年1月，八路军以破袭日军华北交通线为主要目标发动的大规模进攻作战。",
+      "scope": "打破日军囚笼政策，推动敌后战场逐渐成为全国抗战主战场；与正面战场会战相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:a1fafcb0d3cf4cf3",
+      "canonical_name": "攘外必先安内",
+      "node_type": "institution",
+      "definition": "国民政府推行的先以主要力量围剿红军和革命根据地、对日本侵略暂取不抵抗的方针。",
+      "scope": "是九一八事变后国民政府的内政外交政策；与中国共产党主张的抗日民族统一战线相对。",
+      "aliases": [
+        "攘外必先安内政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:b1bd32ac2958d93b",
+      "canonical_name": "细菌战",
+      "node_type": "concept",
+      "definition": "日军侵华期间组建细菌部队，以活人试验、活人解剖等手段实施细菌作战和杀害。",
+      "scope": "包括731部队等，属于日军侵华暴行；与常规作战行为相区别。",
+      "aliases": [
+        "日军细菌战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b3535740387620fb",
+      "canonical_name": "辽沈战役",
+      "node_type": "event",
+      "definition": "1948年9月至11月东北野战军对国民党军进行的战略决战，解放东北全境。",
+      "scope": "是三大战役之一；使人民解放军在数量上取得对国民党军队的优势。",
+      "aliases": [
+        "辽沈决战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,422 @@
+{
+  "subject": "思想政治",
+  "batch": 29,
+  "request_ids": [
+    "kfch:思想政治:7ff982859ceb4d7a",
+    "kfch:思想政治:887f8eaf3c7f55a5",
+    "kfch:思想政治:8c2d541ff6f7d466",
+    "kfch:思想政治:943d9bf1e42dbea4",
+    "kfch:思想政治:9f0e2496671aad37",
+    "kfch:思想政治:ab957f0598626186",
+    "kfch:思想政治:acde348586edf7db",
+    "kfch:思想政治:af05ee25d0363347",
+    "kfch:思想政治:c76f519257577885",
+    "kfch:思想政治:d4ed397e22383c08",
+    "kfch:思想政治:e69e78ab9a6d68d8",
+    "kfch:思想政治:f05e342e512d9471",
+    "kfch:思想政治:f416d29a54fdd691",
+    "kfch:思想政治:f82134ade2d5e386",
+    "kfch:思想政治:03b6f714563f7dd3",
+    "kfch:思想政治:0e999d6ddc7b35c4",
+    "kfch:思想政治:113407933a476549",
+    "kfch:思想政治:115320c2b0d89de1",
+    "kfch:思想政治:124b47d4a5efa0b5",
+    "kfch:思想政治:12631148974760c2",
+    "kfch:思想政治:12e142d6218ffda3",
+    "kfch:思想政治:13ddb8f20b59bc40",
+    "kfch:思想政治:17fe1c1abe6ec6d1",
+    "kfch:思想政治:1e394d2601c2f17e",
+    "kfch:思想政治:23aea3c16f339316",
+    "kfch:思想政治:266ce96db572e0c4",
+    "kfch:思想政治:27c89e4359820966",
+    "kfch:思想政治:2b016e2bfd89c7b8",
+    "kfch:思想政治:2de89a0a2e9ed0cb",
+    "kfch:思想政治:3583a93c7c9319d6"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:7ff982859ceb4d7a",
+      "canonical_name": "思维的间接性",
+      "node_type": "property",
+      "definition": "思维能够借助感性材料、已有经验和知识，透过现象把握本质和规律，并由此推知未曾直接感知的事物。",
+      "scope": "强调认识过程中的推断性和对直接经验的超越，区别于思维的概括性、能动性等其他特征。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:887f8eaf3c7f55a5",
+      "canonical_name": "地域管辖",
+      "node_type": "concept",
+      "definition": "地域管辖是同级人民法院之间受理第一审案件的分工和权限。",
+      "scope": "解决横向法院之间的管辖分工，常与级别管辖相区别；民事一般由被告所在地法院管辖，行政由最初作出行政行为的行政机关所在地法院管辖，刑事以犯罪地法院管辖为主。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8c2d541ff6f7d466",
+      "canonical_name": "思维的具体形式",
+      "node_type": "concept",
+      "definition": "指战略思维、历史思维、辩证思维、系统思维、创新思维、法治思维、底线思维等科学思想方法和工作方法的总称。",
+      "scope": "是对理性认识方式的高度概括，用于认识事物本质和把握事物规律；不等于抽象思维、形象思维等思维基本形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称统括多种具体思维形式，若按知识点粒度需拆分为各具体思维形式。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:943d9bf1e42dbea4",
+      "canonical_name": "抽象思维",
+      "node_type": "concept",
+      "definition": "抽象思维是以概念为基本单元，运用概念、判断和推理反映认识对象、揭示事物本质和规律的思维形态。",
+      "scope": "主要特征是基本单元的概念性、运行方式的推导性和思维表达的严谨性；与形象思维相对。",
+      "aliases": [
+        "逻辑思维"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:9f0e2496671aad37",
+      "canonical_name": "书证",
+      "node_type": "concept",
+      "definition": "书证是以文字、图形、符号等记载和表达的思想内容来证明案件事实的证据。",
+      "scope": "其证明力来自记载和表达的思想内容而非载体本身，需与物证、电子数据等证据种类相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:ab957f0598626186",
+      "canonical_name": "广义逻辑学",
+      "node_type": "concept",
+      "definition": "广义逻辑学是研究思维及其规律、规则与方法的学问，不仅包括形式逻辑，也包括辩证逻辑等。",
+      "scope": "与狭义逻辑学即形式逻辑相对，范围较宽，涵盖辩证逻辑等非形式逻辑内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:acde348586edf7db",
+      "canonical_name": "论辩",
+      "node_type": "concept",
+      "definition": "论辩是运用论证方式说服他人接受自己观点或反驳他人观点的思维交流活动。",
+      "scope": "以论证为核心，区别于单纯陈述、描述或未经论证的争论。",
+      "aliases": [
+        "辩论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:af05ee25d0363347",
+      "canonical_name": "举证责任倒置",
+      "node_type": "principle",
+      "definition": "举证责任倒置是在特定情形下，提出诉讼主张的一方不承担举证责任，而由对方就法定事实承担举证责任的举证规则。",
+      "scope": "适用于当事人因欠缺专业知识或远离证据而难以举证等法律明确规定的情形，如环境污染、建筑物脱落致害、个人信息侵权等；属于谁主张谁举证的例外。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:c76f519257577885",
+      "canonical_name": "思维的差异性和共同性",
+      "node_type": "concept",
+      "definition": "指不同主体在思维速度、方式、质量和结果上存在差异，但所有思维都包含共同特征。",
+      "scope": "说明个体思维风格多样性与思维共同属性的统一，不涉及某一具体思维形态的规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:d4ed397e22383c08",
+      "canonical_name": "狭义逻辑学",
+      "node_type": "concept",
+      "definition": "狭义逻辑学是研究思维形式结构及其规律的学问，即形式逻辑。",
+      "scope": "与广义逻辑学相对，主要关注概念、判断、推理等形式结构及规则，不涵盖辩证逻辑等。",
+      "aliases": [
+        "形式逻辑"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:e69e78ab9a6d68d8",
+      "canonical_name": "级别管辖",
+      "node_type": "concept",
+      "definition": "级别管辖是上下级人民法院之间受理第一审案件的分工和权限。",
+      "scope": "解决纵向法院之间的管辖分工，与地域管辖的横向分工相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:f05e342e512d9471",
+      "canonical_name": "证据裁判规则",
+      "node_type": "principle",
+      "definition": "证据裁判规则要求诉讼以证据为认定案件事实的依据，做到以事实为根据、以法律为准绳。",
+      "scope": "适用于各类诉讼，强调证据是诉讼的灵魂；与举证责任、证明标准等规则相关但不同。",
+      "aliases": [
+        "证据裁判原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:f416d29a54fdd691",
+      "canonical_name": "电子数据",
+      "node_type": "concept",
+      "definition": "电子数据是以电子形式生成、存储、传输并能证明案件事实的证据，如电子邮件、聊天记录、短信、电子签名、网页信息等。",
+      "scope": "属于法定证据种类，其载体和表现形式为电子化信息，区别于书证、物证。",
+      "aliases": [
+        "电子证据"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f82134ade2d5e386",
+      "canonical_name": "谁主张谁举证",
+      "node_type": "principle",
+      "definition": "谁主张谁举证是民事诉讼中当事人对自己提出的积极主张有责任提供证据，否则承担不利后果的举证原则。",
+      "scope": "适用于民事举证责任分配，不等于原告举证被告不举证；法律规定的举证责任倒置等情形除外。",
+      "aliases": [
+        "谁主张谁举证原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:03b6f714563f7dd3",
+      "canonical_name": "关系的性质",
+      "node_type": "concept",
+      "definition": "关系的性质是关系判断中对象之间关系所具有的对称性和传递性等逻辑性质。",
+      "scope": "对称性包括对称、反对称、非对称关系；传递性包括传递、反传递、非传递关系，用于分析关系判断而不是性质判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:0e999d6ddc7b35c4",
+      "canonical_name": "判断的基本特征",
+      "node_type": "principle",
+      "definition": "判断的基本特征是对认识对象有所断定以及判断有真假之分。",
+      "scope": "断定可表现为肯定或否定，真假取决于是否符合实际；区别于概念和推理的基本特征。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:113407933a476549",
+      "canonical_name": "选言推理",
+      "node_type": "concept",
+      "definition": "选言推理是依据选言判断的逻辑性质进行的推理，分为相容选言推理和不相容选言推理。",
+      "scope": "用于在多种可能情况中作出选择；其有效式取决于选言支能否并存。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:115320c2b0d89de1",
+      "canonical_name": "性质判断对当关系",
+      "node_type": "concept",
+      "definition": "性质判断对当关系是素材相同的A、E、I、O四种性质判断之间的真假制约关系。",
+      "scope": "包括矛盾关系、从属关系、反对关系和下反对关系，可据一种判断的真假推知其他判断的真假。",
+      "aliases": [
+        "对当关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:124b47d4a5efa0b5",
+      "canonical_name": "相容关系",
+      "node_type": "concept",
+      "definition": "相容关系是两个概念在所指范围上具有相同部分的外延关系。",
+      "scope": "包括全同关系、种属或属种关系、交叉关系；与不相容关系即全异关系相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:12631148974760c2",
+      "canonical_name": "科学思维",
+      "node_type": "concept",
+      "definition": "科学思维是符合认识规律、遵循逻辑规则并能达到正确认识结果的思维，是对遵循逻辑思维要求、运用辩证思维方法、创新性解决问题的思维方式的统称。",
+      "scope": "以正确世界观和方法论为指导，基本条件包括内容真实和形式正确；区别于日常思维和错误思维。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:12e142d6218ffda3",
+      "canonical_name": "演绎推理",
+      "node_type": "concept",
+      "definition": "演绎推理是从一般性前提推出个别性结论的必然推理。",
+      "scope": "要获得真实结论须前提真实且推理结构正确；与归纳推理、类比推理相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:13ddb8f20b59bc40",
+      "canonical_name": "学习科学思维的意义",
+      "node_type": "concept",
+      "definition": "学习科学思维的意义包括思维素养意义和思想政治意义，前者涉及逻辑思维、辩证思维和创新思维，后者涉及认识角度和实践角度。",
+      "scope": "说明科学思维对纠正逻辑错误、把握本质规律、提高创新能力和政治站位等作用；不是科学思维的定义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:17fe1c1abe6ec6d1",
+      "canonical_name": "充分必要条件假言推理",
+      "node_type": "concept",
+      "definition": "充分必要条件假言推理是依据充分必要条件假言判断的逻辑性质进行的推理。",
+      "scope": "其有效式包括肯定前件式、肯定后件式、否定前件式和否定后件式；与充分条件、必要条件假言推理的有效式不同。",
+      "aliases": [
+        "充要条件假言推理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:1e394d2601c2f17e",
+      "canonical_name": "性质判断的周延性",
+      "node_type": "concept",
+      "definition": "性质判断的周延性是性质判断对主项或谓项所反映对象范围是否全部加以断定的性质。",
+      "scope": "断定全部对象为周延，否则不周延；全称和单称判断主项周延，特称判断主项不周延，肯定判断谓项不周延，否定判断谓项周延。",
+      "aliases": [
+        "周延性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:23aea3c16f339316",
+      "canonical_name": "关系判断",
+      "node_type": "concept",
+      "definition": "关系判断是断定认识对象之间关系的判断，一般由关系者项、关系项和量项组成。",
+      "scope": "与性质判断断定对象具有某种性质不同，关系判断关注对象之间的对称性、传递性等关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:266ce96db572e0c4",
+      "canonical_name": "概念之间的外延关系",
+      "node_type": "concept",
+      "definition": "概念之间的外延关系是两个概念在所指范围上是否具有相同部分而形成的关系，分为相容关系和不相容关系。",
+      "scope": "相容关系包括全同、种属或属种、交叉关系，不相容关系即全异关系；研究概念外延而非内涵。",
+      "aliases": [
+        "概念外延关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:27c89e4359820966",
+      "canonical_name": "选言判断",
+      "node_type": "concept",
+      "definition": "选言判断是断定对象可能情况的复合判断，至少包含两个选言支，分为相容选言判断和不相容选言判断。",
+      "scope": "常见联结项有或者……或者……、要么……要么……、不是……就是……等；其真假取决于选言支能否并存及真假情况。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2b016e2bfd89c7b8",
+      "canonical_name": "三段论推理",
+      "node_type": "concept",
+      "definition": "三段论推理是以两个已知性质判断为前提，借助一个共同项推出新的性质判断的推理。",
+      "scope": "由大前提、小前提和结论构成，包含大项、小项和中项；须遵守三段论规则才能保证结论可靠。",
+      "aliases": [
+        "三段论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:2de89a0a2e9ed0cb",
+      "canonical_name": "联言判断",
+      "node_type": "concept",
+      "definition": "联言判断是断定对象几种情况同时存在的复合判断，至少包含两个联言支。",
+      "scope": "其真值规则为全真即真、一假即假；与选言判断断定可能情况不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:3583a93c7c9319d6",
+      "canonical_name": "概念的内涵",
+      "node_type": "concept",
+      "definition": "概念的内涵是概念所反映的事物的本质属性，反映事物质的规定性，说明事物是什么。",
+      "scope": "与概念的外延即概念所指对象的范围相对；内涵确定概念所反映对象的本质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

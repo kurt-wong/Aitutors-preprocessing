@@ -1,0 +1,25 @@
+{
+  "数学": {
+    "original_source_evidence": 320,
+    "counts": {
+      "source_evidence_reanchor": 81,
+      "source_evidence_kept": 141,
+      "semantic_derived": 83,
+      "source_evidence_repage": 14,
+      "rejected": 1
+    },
+    "final_formal": 341,
+    "aux": 1
+  },
+  "物理": {
+    "original_source_evidence": 385,
+    "counts": {
+      "source_evidence_reanchor": 86,
+      "source_evidence_kept": 257,
+      "semantic_derived": 31,
+      "source_evidence_repage": 11
+    },
+    "final_formal": 411,
+    "aux": 0
+  }
+}

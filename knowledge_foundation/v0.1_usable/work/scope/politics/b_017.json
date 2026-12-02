@@ -1,0 +1,438 @@
+{
+  "subject": "思想政治",
+  "batch": 17,
+  "request_ids": [
+    "kfch:思想政治:1a1bb16fca6ba800",
+    "kfch:思想政治:24a8243c36d574af",
+    "kfch:思想政治:2816d8ba729269dd",
+    "kfch:思想政治:31372a849c0370af",
+    "kfch:思想政治:37b602b5c82bd6a9",
+    "kfch:思想政治:38a9a3c6b49c6f1d",
+    "kfch:思想政治:4949afcd05708d08",
+    "kfch:思想政治:4b542c18920057ba",
+    "kfch:思想政治:4b8caa3d9e987703",
+    "kfch:思想政治:4fdc28cd360f8335",
+    "kfch:思想政治:548e4fb1a4313d0e",
+    "kfch:思想政治:57ed9e598adcfcdb",
+    "kfch:思想政治:58ba398f36978d36",
+    "kfch:思想政治:5a54ad5f61ec42c0",
+    "kfch:思想政治:5b62d3c174deeca1",
+    "kfch:思想政治:5b89c58d2cde0efc",
+    "kfch:思想政治:601e4351f8dc088d",
+    "kfch:思想政治:65cd86fcf834c516",
+    "kfch:思想政治:799558d39a5f66eb",
+    "kfch:思想政治:7bb7f76b89802fa0",
+    "kfch:思想政治:852a7061f5857f6c",
+    "kfch:思想政治:85d0f786df01ce3f",
+    "kfch:思想政治:85ec2cb1c1d89eb2",
+    "kfch:思想政治:86cc204defdb4dbb",
+    "kfch:思想政治:88282a66ee740c20",
+    "kfch:思想政治:889911aae09aa79a",
+    "kfch:思想政治:8950306e9c2557b0",
+    "kfch:思想政治:89986c695c70ce88",
+    "kfch:思想政治:8ec6c56bb5d2085c",
+    "kfch:思想政治:91021e27de661972"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:1a1bb16fca6ba800",
+      "canonical_name": "五位一体外交布局",
+      "node_type": "concept",
+      "definition": "五位一体外交布局是我国对外工作的总体布局，强调大国是关键、周边是首要、发展中国家是基础、多边是舞台、公共外交是补充。",
+      "scope": "用于说明我国外交工作的重点对象和渠道安排，涵盖大国外交、周边外交、发展中国家外交、多边外交和公共外交，不等同于外交政策基本原则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:24a8243c36d574af",
+      "canonical_name": "中国在国际事务中的作用",
+      "node_type": "concept",
+      "definition": "中国是维护世界和平与稳定的积极因素和坚定力量，是促进世界经济发展的重要力量，在国际事务中发挥建设性作用而非主导或决定作用。",
+      "scope": "用于评价中国参与国际事务的角色和限度，强调建设性、负责任大国定位，不能夸大为主导世界事务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2816d8ba729269dd",
+      "canonical_name": "强权政治",
+      "node_type": "concept",
+      "definition": "强权政治指某些强国凭借政治、经济、军事实力优势向外扩张，干涉弱小国家内政、侵犯其主权甚至发动侵略战争。",
+      "scope": "用于描述国际关系中的霸权行径和不平等现象，与单边主义、霸权主义相邻但侧重强国对弱国的强制支配。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:31372a849c0370af",
+      "canonical_name": "影响国际关系的主要因素",
+      "node_type": "concept",
+      "definition": "影响国际关系的因素包括国家利益、国家实力、宗教、文化和历史等，其中主权国家的国家利益和国家实力是决定性因素。",
+      "scope": "用于分析国家间亲疏冷热、分离聚合的原因，区分一般影响因素与决定性因素，不等同于国际关系的基本形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:37b602b5c82bd6a9",
+      "canonical_name": "多极格局",
+      "node_type": "concept",
+      "definition": "多极格局是几个或众多大国或国家集团在国际政治中占据主导地位，相互联系、影响、制约并共同推动国际进程的国际格局。",
+      "scope": "用于描述国际力量对比的结构状态，重点在多个力量中心并存；与世界多极化趋势相关但侧重已形成的结构特征。",
+      "aliases": [
+        "多极化格局"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:38a9a3c6b49c6f1d",
+      "canonical_name": "如何坚定维护国家利益",
+      "node_type": "method",
+      "definition": "坚定维护国家利益需要国家和公民共同行动：国家要维护自身利益并兼顾他国合理关切、增强综合国力、坚持独立自主和平外交政策等；公民要树立国家观念、履行维护国家安全荣誉和利益的义务。",
+      "scope": "适用于回答维护国家利益的措施类问题，可从国家角度和公民角度组织答案，不等同于中国维护国家利益的原因。",
+      "aliases": [
+        "维护国家利益的途径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:4949afcd05708d08",
+      "canonical_name": "世界多极化深入发展",
+      "node_type": "concept",
+      "definition": "世界多极化深入发展是当今国际形势的突出特点，指世界力量分化组合、国际格局向多极化发展的趋势。",
+      "scope": "用于把握国际格局演变趋势，涉及多种力量相互依存又相互制约；不等于已经形成稳定的多极格局。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4b542c18920057ba",
+      "canonical_name": "习近平外交思想",
+      "node_type": "principle",
+      "definition": "习近平外交思想是新时代中国特色大国外交的根本遵循和行动指南，是以十个坚持为主要内容的完整理论体系，核心理念是构建人类命运共同体。",
+      "scope": "用于指导新时代中国对外工作，涵盖外交使命宗旨、根本原则、主要任务和独特风范；属于指导思想层面，不等同于具体外交政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4b8caa3d9e987703",
+      "canonical_name": "如何推进世界和平与发展",
+      "node_type": "method",
+      "definition": "推进世界和平与发展需要推动建立更加公正合理的国际秩序、维护国际关系民主化、推进世界多极化、尊重国家主权和安全、发挥联合国等国际组织作用、推动构建人类命运共同体。",
+      "scope": "适用于回答维护和平与促进发展的措施类问题，强调国际秩序、国际组织和共同发展等路径。",
+      "aliases": [
+        "推进世界和平与发展的措施"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:4fdc28cd360f8335",
+      "canonical_name": "和平与发展的关系",
+      "node_type": "principle",
+      "definition": "和平是发展的前提，发展是和平的基础；二者彼此联系、相互影响，持久和平需要共同发展提供物质基础。",
+      "scope": "用于分析和平与发展两大时代主题之间的内在联系，说明原因类问题时常用；不等同于时代主题的具体表现或误区辨析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:548e4fb1a4313d0e",
+      "canonical_name": "新型国际关系",
+      "node_type": "concept",
+      "definition": "新型国际关系是相互尊重、公平正义、合作共赢的国际关系，以合作共赢为最大公约数。",
+      "scope": "用于说明中国倡导的国际关系相处之道，强调合作共赢和维护以联合国为核心的国际体系；不等同于传统结盟关系。",
+      "aliases": [
+        "合作共赢的新型国际关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:57ed9e598adcfcdb",
+      "canonical_name": "和平与发展的认识误区",
+      "node_type": "concept",
+      "definition": "和平与发展的认识误区是学习和考试中需要辨析的关于和平与发展时代主题、国际秩序、国际关系民主化和中国作用等问题的错误认识，例如误认为和平与发展是时代主题就等于各国根本利益一致。",
+      "scope": "用于辨析题和易错点复习，涉及多个具体错误命题；本身不是对和平与发展关系的正面原理。",
+      "aliases": [
+        "和平与发展的易错点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:58ba398f36978d36",
+      "canonical_name": "全球治理",
+      "node_type": "concept",
+      "definition": "全球治理是指在没有世界政府的情况下，国家也包括非国家行为体通过谈判协商、权衡各自利益，为解决全球性问题而建立的自我实施性质的国际规则或机制的总和。",
+      "scope": "用于分析跨国问题的应对和国际机制变革，强调多主体协商与规则机制；不等同于单一国家的全球战略或外交政策。",
+      "aliases": [
+        "全球治理理念"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5a54ad5f61ec42c0",
+      "canonical_name": "单边主义",
+      "node_type": "concept",
+      "definition": "单边主义指特定大国不考虑多数国家和民众愿望，单独或带头退出国际规则和制度，对和平、发展、进步产生破坏性影响的行为与倾向。",
+      "scope": "用于描述大国绕开多边规则、单独行动的国际行为；与多边主义相对，区别于一般意义上的强权政治。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5b62d3c174deeca1",
+      "canonical_name": "世界多极化趋势的形成",
+      "node_type": "process",
+      "definition": "世界多极化趋势的形成经历二战后美苏对峙两极格局、苏联解体东欧剧变后两极格局被打破、世界力量分化组合并推动国际格局向多极化发展等过程。",
+      "scope": "用于描述国际格局演变的历史进程，侧重形成过程；不等同于对当今世界多极化深入发展特点的概括。",
+      "aliases": [
+        "世界多极化的形成过程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5b89c58d2cde0efc",
+      "canonical_name": "运用当今时代主题的相关知识回答问题",
+      "node_type": "method",
+      "definition": "这是以和平与发展是当今时代两大主题为知识框架回答原因和意义类问题的方法：说明原因可用和平与发展的关系，说明意义可用促进和平与发展的因素。",
+      "scope": "适用于时代主题类主观题答题，强调知识调用路径；不是独立的时代主题原理。",
+      "aliases": [
+        "时代主题类问题答题方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:601e4351f8dc088d",
+      "canonical_name": "我国外交政策的基本目标",
+      "node_type": "principle",
+      "definition": "我国外交政策的基本目标是维护我国的主权、安全和发展利益，促进世界的和平与发展。",
+      "scope": "用于说明我国外交政策的目标定位，与基本立场独立自主、基本准则和平共处五项原则相区别。",
+      "aliases": [
+        "中国外交政策的基本目标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:65cd86fcf834c516",
+      "canonical_name": "和平共处五项原则",
+      "node_type": "principle",
+      "definition": "和平共处五项原则包括互相尊重主权和领土完整、互不侵犯、互不干涉内政、平等互利、和平共处，是我国对外关系的基本准则。",
+      "scope": "用于说明我国外交政策的基本准则和处理国际关系的基本规范；已成为国际社会公认的基本准则，但不能说每个国家都坚持。",
+      "aliases": [
+        "五项原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:799558d39a5f66eb",
+      "canonical_name": "世界主要力量",
+      "node_type": "concept",
+      "definition": "世界主要力量是当今世界推动多极化发展的重要力量，包括美国、中国、欧盟、俄罗斯、日本以及以金砖国家为代表的新兴国家等。",
+      "scope": "用于分析世界多极化的力量中心，力量中心不一定是主权国家，也可以是区域性国际组织或国家联合。",
+      "aliases": [
+        "世界多极化力量中心"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:7bb7f76b89802fa0",
+      "canonical_name": "结盟关系",
+      "node_type": "concept",
+      "definition": "结盟关系的本质是大国联盟、搞军事集团，联合一方对抗另一方，往往对世界和平与稳定产生不利影响。",
+      "scope": "用于辨析传统军事同盟与伙伴关系，强调对抗性和集团性；我国坚持结伴而不结盟。",
+      "aliases": [
+        "军事同盟关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:852a7061f5857f6c",
+      "canonical_name": "独立自主",
+      "node_type": "principle",
+      "definition": "独立自主是我国外交政策的基本立场，指在国际事务中坚决捍卫国家独立、主权和领土完整，对国际问题自主决定自己的态度和对策。",
+      "scope": "用于说明我国外交政策的立场，强调自主决策和捍卫主权；我国坚持结伴而不结盟政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:85d0f786df01ce3f",
+      "canonical_name": "外事工作制度",
+      "node_type": "institution",
+      "definition": "外事工作制度是中国特色社会主义制度体系的重要组成部分，是落实中国特色大国外交的制度保证。",
+      "scope": "用于说明党对外事工作的集中统一领导、涉外体制机制建设和涉外法治工作等制度安排；不等同于具体外交政策。",
+      "aliases": [
+        "对外工作制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:85ec2cb1c1d89eb2",
+      "canonical_name": "公共外交",
+      "node_type": "concept",
+      "definition": "公共外交是一国政府通过文化交流、信息项目等形式影响国外公众，以提高本国国家形象和国际影响力、增加本国国家利益的外交方式。",
+      "scope": "用于说明面向国外公众的外交渠道，是五位一体外交布局的补充；不等同于政府间正式外交谈判。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:86cc204defdb4dbb",
+      "canonical_name": "传统安全威胁",
+      "node_type": "concept",
+      "definition": "传统安全威胁主要指通过霸权主义和强权政治进行的军事威胁。",
+      "scope": "用于区分军事安全领域的威胁；与非传统安全威胁相对，后者包括经济、生态、网络、恐怖主义等非军事问题。",
+      "aliases": [
+        "传统安全威胁因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:88282a66ee740c20",
+      "canonical_name": "中国坚定维护自己的国家利益",
+      "node_type": "concept",
+      "definition": "中国坚定维护自己的国家利益，根本原因是我国国家利益与人民根本利益相一致，直接原因是维护国家利益是主权国家对外活动的出发点和落脚点，国家利益是影响国际关系的决定性因素之一。",
+      "scope": "用于说明中国维护国家利益的原因和正当性，同时强调兼顾他国合理关切；不等同于维护国家利益的具体措施。",
+      "aliases": [
+        "中国维护国家利益的原因"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:889911aae09aa79a",
+      "canonical_name": "伙伴关系",
+      "node_type": "concept",
+      "definition": "伙伴关系是伙伴国之间平等、不结盟、不针对、不损害第三国利益，以合作共赢为核心的关系。",
+      "scope": "用于说明我国结伴而不结盟的外交实践，与具有对抗性的结盟关系相区别。",
+      "aliases": [
+        "伙伴外交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8950306e9c2557b0",
+      "canonical_name": "国际关系",
+      "node_type": "concept",
+      "definition": "国际关系是国家之间、国际组织之间以及国家与国际组织之间的关系，其中最主要的是国家与国家之间的关系。",
+      "scope": "用于研究主权国家之间的战争与和平、冲突与合作等问题，范围宽于外交关系；不等同于新型国际关系这一价值倡导。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:89986c695c70ce88",
+      "canonical_name": "发展中国家对世界多极化的贡献",
+      "node_type": "concept",
+      "definition": "发展中国家是反对霸权主义和强权政治、促进世界和平与发展的重要力量，通过南南合作、南北合作和联合自强推动建立公正合理的国际政治经济新秩序。",
+      "scope": "用于说明发展中国家在世界多极化和国际秩序变革中的作用，强调其主力军地位；不等同于一般发展问题。",
+      "aliases": [
+        "发展中国家在世界多极化中的作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8ec6c56bb5d2085c",
+      "canonical_name": "非传统安全威胁",
+      "node_type": "concept",
+      "definition": "非传统安全威胁包括经济动荡、金融风险、生态环境恶化、网络攻击、资源危机、恐怖主义、武器扩散、疾病蔓延、跨国犯罪等非军事安全问题。",
+      "scope": "用于识别军事威胁之外的安全挑战，强调跨国性和综合性；与传统安全威胁相对。",
+      "aliases": [
+        "非传统安全问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:91021e27de661972",
+      "canonical_name": "国际政治经济新秩序",
+      "node_type": "concept",
+      "definition": "国际政治经济新秩序是发展中国家主张建立的、以公正合理为取向的国际关系规则和制度安排，旨在改变旧秩序中的不平等现象。",
+      "scope": "用于说明推动建立公正合理国际秩序的目标和进程，与现有国际秩序的改革完善相关；本批次材料未展开其完整定义。",
+      "aliases": [
+        "公正合理的国际政治经济新秩序"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

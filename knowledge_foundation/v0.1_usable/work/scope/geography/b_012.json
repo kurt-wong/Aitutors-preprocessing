@@ -1,0 +1,442 @@
+{
+  "subject": "地理",
+  "batch": 12,
+  "request_ids": [
+    "kfch:地理:7b55864c04d4d63a",
+    "kfch:地理:7bd76991e7fd9611",
+    "kfch:地理:7dd60077ce82ea94",
+    "kfch:地理:885edc3842f10dcd",
+    "kfch:地理:896d9f24f3348087",
+    "kfch:地理:899013b35022b825",
+    "kfch:地理:93be3bb2c7c2f581",
+    "kfch:地理:99461e302ca6e5f3",
+    "kfch:地理:a5b5c338944d77c3",
+    "kfch:地理:b261451b67196b94",
+    "kfch:地理:b58016e25777ea2d",
+    "kfch:地理:baa6f4cfa86b7cb1",
+    "kfch:地理:bba753e454c1de2c",
+    "kfch:地理:c6f6cf5ca7856e2c",
+    "kfch:地理:cfd770ceec5f7007",
+    "kfch:地理:deae87003c1447a6",
+    "kfch:地理:eaf3c44e4766490e",
+    "kfch:地理:ef086c3d42fbd077",
+    "kfch:地理:fca2d56bd7bff8e9",
+    "kfch:地理:ffe4e938dcac0554",
+    "kfch:地理:0d62d770ab1b59a6",
+    "kfch:地理:1305ca95dc7a0d04",
+    "kfch:地理:161d22694869fd41",
+    "kfch:地理:16d92f294428cb6e",
+    "kfch:地理:17ccee74241577c4",
+    "kfch:地理:24972f0e67d70334",
+    "kfch:地理:26f8dab8294d7973",
+    "kfch:地理:2b96adb43e3a4968",
+    "kfch:地理:2d2b3176bb8c0a04",
+    "kfch:地理:2e54ef389a32dcaf"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:7b55864c04d4d63a",
+      "canonical_name": "侵蚀作用",
+      "node_type": "process",
+      "definition": "侵蚀作用是流水、波浪、风、冰川等外力对地表岩石及其风化产物进行破坏，并使被侵蚀物质离开原地的过程。",
+      "scope": "它属于外力作用中的破坏环节，常与风化、搬运、堆积相区分；其结果是形成侵蚀地貌并参与后续物质搬运。",
+      "aliases": [
+        "侵蚀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7bd76991e7fd9611",
+      "canonical_name": "岩浆活动",
+      "node_type": "process",
+      "definition": "岩浆活动是岩浆沿破裂带上升，侵入岩石圈或喷出地表的过程。",
+      "scope": "它属于内力作用的表现之一；只有岩浆喷出地表时才能直接改变地表形态，侵入地壳深处一般不直接塑造地表形态。",
+      "aliases": [
+        "岩浆作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7dd60077ce82ea94",
+      "canonical_name": "褶皱",
+      "node_type": "concept",
+      "definition": "褶皱是岩层在地壳运动产生的强大挤压力作用下发生塑性变形而形成的一系列波状弯曲。",
+      "scope": "褶皱由两个或两个以上弯曲组成，单个弯曲称褶曲；它属于地质构造，区别于岩层断裂并发生位移的断层。",
+      "aliases": [
+        "褶皱构造"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:885edc3842f10dcd",
+      "canonical_name": "外力作用",
+      "node_type": "process",
+      "definition": "外力作用是以太阳辐射能为主要能量来源，通过风化、侵蚀、搬运、堆积等改造地表的作用。",
+      "scope": "其总趋势是削高填低、使地表起伏趋于平缓，同时使地表形态更加丰富；与以内能为主的内力作用相对。",
+      "aliases": [
+        "外力",
+        "外营力作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:896d9f24f3348087",
+      "canonical_name": "山地对交通的影响",
+      "node_type": "concept",
+      "definition": "山地对交通的影响是指山地相对高度大、坡度大，使交通线路建设成本高、难度大，并影响运输方式与线路走向。",
+      "scope": "它适用于分析山区交通建设条件；通常先发展公路后发展铁路，线路多迂回前进，现代工程可采用桥隧结合以降低坡度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:899013b35022b825",
+      "canonical_name": "风化作用",
+      "node_type": "process",
+      "definition": "风化作用是在温度、水、大气、生物等因素作用下，地表或接近地表的岩石发生破碎崩解、化学分解和生物分解的过程。",
+      "scope": "风化作用不依赖风的力量，与风力侵蚀、搬运、堆积等风力作用不同；它主要发生在岩石圈表层，为侵蚀和搬运提供碎屑物质。",
+      "aliases": [
+        "风化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:93be3bb2c7c2f581",
+      "canonical_name": "向斜",
+      "node_type": "concept",
+      "definition": "向斜是岩层一般向下弯曲的褶皱构造，其中心部分岩层较新、两翼岩层较老。",
+      "scope": "向斜在地貌上一般发育为谷地，但因中心岩层受挤压较紧实、耐侵蚀，也可能形成山岭；需与岩层向上拱起的背斜相区分。",
+      "aliases": [
+        "向斜构造"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:99461e302ca6e5f3",
+      "canonical_name": "地壳运动",
+      "node_type": "process",
+      "definition": "地壳运动是岩石圈受内力作用而发生变位或变形的作用，也称构造运动。",
+      "scope": "它是内力作用中塑造地表形态的主要方式，可分为水平运动和垂直运动；与岩浆活动、变质作用并列但不等同。",
+      "aliases": [
+        "构造运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:a5b5c338944d77c3",
+      "canonical_name": "岩石圈物质循环",
+      "node_type": "process",
+      "definition": "岩石圈物质循环是地壳物质在内外力作用下不断运动和变化，从岩浆形成各类岩石，再到新岩浆产生的过程。",
+      "scope": "其实质是岩浆岩、沉积岩和变质岩三大类岩石之间的相互转化；判读循环图时可依据进出箭头数量区分岩浆、岩浆岩、沉积岩和变质岩。",
+      "aliases": [
+        "地壳物质循环"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:b261451b67196b94",
+      "canonical_name": "冲积扇",
+      "node_type": "concept",
+      "definition": "冲积扇是河流流出山区进入平原时，因水流速度减慢、搬运能力下降，所携物质在山前堆积形成的扇状堆积地貌。",
+      "scope": "它多发育于河流出山口处，属于流水堆积地貌；与河流中下游的河漫滩、三角洲等堆积地貌在位置和成因上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:b58016e25777ea2d",
+      "canonical_name": "河流阶地",
+      "node_type": "concept",
+      "definition": "河流阶地是河流下切侵蚀使原河谷底部超出一般洪水位，并呈阶梯状分布在河谷谷坡上的地貌。",
+      "scope": "阶地位置和级别越高，形成时代一般越老；有几级阶地通常反映有过几次间歇性下切或地壳抬升过程。",
+      "aliases": [
+        "阶地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:baa6f4cfa86b7cb1",
+      "canonical_name": "变质作用",
+      "node_type": "process",
+      "definition": "变质作用是岩石受温度、压力等因素影响，其成分、结构发生改变的过程。",
+      "scope": "它一般发生在地壳深处，不能直接塑造地表形态；与岩浆活动、地壳运动同属内力作用表现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:bba753e454c1de2c",
+      "canonical_name": "河流地貌对聚落分布的影响",
+      "node_type": "concept",
+      "definition": "河流地貌对聚落分布的影响是指河流冲积平原等河流地貌通过水源、地形、土壤和交通条件影响聚落的选址与密度。",
+      "scope": "河流冲积平原常因水源充足、地势平坦、土壤肥沃、交通便利而成为聚落集中分布区；但聚落选址还需避开洪水及地质灾害，热带平原也可能因气候闷热潮湿而人烟稀少。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c6f6cf5ca7856e2c",
+      "canonical_name": "河漫滩",
+      "node_type": "concept",
+      "definition": "河漫滩是曲流地区河流在凸岸堆积形成水下堆积体，堆积体不断升高扩大，在枯水季节露出水面形成的滩地。",
+      "scope": "它属于流水堆积地貌，主要发育于河流中下游曲流河段；与出山口的冲积扇在形成部位和动力条件上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:cfd770ceec5f7007",
+      "canonical_name": "河流袭夺",
+      "node_type": "concept",
+      "definition": "河流袭夺是溯源侵蚀切穿分水岭，使一条河流夺取另一条河流上游河源段的现象。",
+      "scope": "袭夺过程中涉及袭夺河、改向河、断头河和袭夺湾等要素；它属于河流侵蚀地貌发育中的特殊事件。",
+      "aliases": [
+        "河流劫夺",
+        "袭夺"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:deae87003c1447a6",
+      "canonical_name": "沉积岩",
+      "node_type": "concept",
+      "definition": "沉积岩是地表岩石在外力作用下形成碎屑物质，被搬运到低处经压实、固结而成的岩石。",
+      "scope": "沉积岩具有层理构造，常含生物化石；与岩浆岩、变质岩并列为三大类岩石。",
+      "aliases": [
+        "水成岩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:eaf3c44e4766490e",
+      "canonical_name": "断层",
+      "node_type": "concept",
+      "definition": "断层是地壳运动产生的强大压力和张力超出岩层承受程度，使岩层断裂并沿断裂面发生明显位移的构造。",
+      "scope": "断层两侧岩体相对下降部分可形成谷地或低地，相对上升部分可形成块状山或高地；与只有弯曲变形、未明显位移的褶皱相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ef086c3d42fbd077",
+      "canonical_name": "地表形态的塑造",
+      "node_type": "concept",
+      "definition": "地表形态的塑造是高中地理第二章的章名，统摄内力作用、外力作用、岩石圈物质循环、构造地貌和河流地貌等内容。",
+      "scope": "它作为章节组织主题，不指向单一具体知识点；具体对象包括侵蚀作用、风化作用、褶皱、断层、冲积扇等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:fca2d56bd7bff8e9",
+      "canonical_name": "河谷",
+      "node_type": "concept",
+      "definition": "河谷是河流侵蚀和堆积作用长期塑造形成的谷地，其横剖面随发育阶段由V形逐渐变为宽而浅的槽形。",
+      "scope": "河谷发育初期以向下和向源头侵蚀为主，谷深而窄、谷壁陡峭；中期河流弯曲拓宽，后期以侧蚀和堆积为主。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ffe4e938dcac0554",
+      "canonical_name": "搬运作用",
+      "node_type": "process",
+      "definition": "搬运作用是外力将风化或侵蚀产生的物质移动到他处的作用。",
+      "scope": "它承接风化、侵蚀，为堆积地貌的发育输送物质；搬运方式包括流水、风力、冰川等，与堆积作用相区别。",
+      "aliases": [
+        "搬运"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:0d62d770ab1b59a6",
+      "canonical_name": "气候与自然景观",
+      "node_type": "concept",
+      "definition": "气候与自然景观是指不同气候类型的水热条件及其组合对自然景观形成产生不同影响，并使同一气候不同季节景观出现差异。",
+      "scope": "它用于分析气候要素对植被、土壤、水文等自然景观的塑造作用；不等同于具体气候类型或具体自然带。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:1305ca95dc7a0d04",
+      "canonical_name": "锋面气旋",
+      "node_type": "concept",
+      "definition": "锋面气旋是低压中心附近低压槽线上形成锋面的天气系统，成熟时往往左侧为冷锋、右侧为暖锋。",
+      "scope": "其中心一定是低气压，常见于温带地区；分析时需区分锋面气旋与单纯气旋、冷锋、暖锋等对象。",
+      "aliases": [
+        "温带气旋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:161d22694869fd41",
+      "canonical_name": "热带沙漠气候",
+      "node_type": "concept",
+      "definition": "热带沙漠气候是分布于南北纬20°至30°大陆内部和大陆西岸，全年受副热带高压带或低纬信风带控制、终年炎热干燥的气候类型。",
+      "scope": "其典型特征是全年高温少雨；与热带草原气候相比，后者有明显的干湿两季。",
+      "aliases": [
+        "热带干旱气候"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:16d92f294428cb6e",
+      "canonical_name": "副极地低压带",
+      "node_type": "concept",
+      "definition": "副极地低压带是盛行西风和极地东风在60°附近相遇，暖气团爬升，在近地面形成的低压带。",
+      "scope": "它属于全球气压带的一部分，多位于南北纬60°附近；与副热带高压带、赤道低压带在成因和位置上有别。",
+      "aliases": [
+        "副极地低气压带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:17ccee74241577c4",
+      "canonical_name": "冰原气候",
+      "node_type": "concept",
+      "definition": "冰原气候是纬度高、太阳辐射弱、受冰洋气团控制而全年酷寒的气候类型。",
+      "scope": "它主要出现在极地冰原地区，常与苔原气候同属极地气候；降水少且多以降雪形式出现。",
+      "aliases": [
+        "极地冰原气候"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:24972f0e67d70334",
+      "canonical_name": "东亚季风",
+      "node_type": "concept",
+      "definition": "东亚季风是亚洲东部典型季风系统，冬季盛行西北风，夏季盛行东南风。",
+      "scope": "其冬季风寒冷干燥，夏季风温暖湿润；与南亚季风在盛行风向和成因上存在差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:26f8dab8294d7973",
+      "canonical_name": "我国锋面雨带移动",
+      "node_type": "process",
+      "definition": "我国锋面雨带移动是受西北太平洋副热带高压脊季节性南北移动影响，我国东部锋面雨带随之南北推移的过程。",
+      "scope": "正常年份4、5月雨带位于华南，6月中旬至7月上旬北移到长江中下游形成梅雨，7月下旬至8月北推到华北、东北，长江中下游出现伏旱，9月以后南撤。",
+      "aliases": [
+        "我国雨带移动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2b96adb43e3a4968",
+      "canonical_name": "冷锋",
+      "node_type": "concept",
+      "definition": "冷锋是冷气团主动向暖气团移动的锋。",
+      "scope": "冷锋过境时常出现大风、雨雪或沙尘暴天气，过境后气温下降、气压上升、天气转晴；与暖气团主动移动的暖锋相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2d2b3176bb8c0a04",
+      "canonical_name": "气旋",
+      "node_type": "concept",
+      "definition": "气旋是低气压系统，其水平气流辐合，中心气流上升。",
+      "scope": "气旋常带来阴雨天气；与中心气流下沉、天气晴朗的反气旋相区别。",
+      "aliases": [
+        "低气压",
+        "低压"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2e54ef389a32dcaf",
+      "canonical_name": "热带草原气候",
+      "node_type": "concept",
+      "definition": "热带草原气候是分布于南北纬10°至20°之间，全年高温并分干湿两季的气候类型。",
+      "scope": "其干季受低纬信风带控制，湿季受赤道低压带控制；与全年炎热干燥的热带沙漠气候不同。",
+      "aliases": [
+        "热带干湿季气候",
+        "萨瓦纳气候"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

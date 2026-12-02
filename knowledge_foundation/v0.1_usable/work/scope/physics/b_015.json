@@ -1,0 +1,459 @@
+{
+  "subject": "物理",
+  "batch": 15,
+  "request_ids": [
+    "kfch2:物理:2464e2fc36ede5ee",
+    "kfch2:物理:2c012960a2a2be7d",
+    "kfch2:物理:2d54251326b08e56",
+    "kfch2:物理:2f1bbd3f2a72fbc8",
+    "kfch2:物理:330414d9c9881ab1",
+    "kfch2:物理:3d5e219f83886e76",
+    "kfch2:物理:46f596a7d1a25a08",
+    "kfch2:物理:48e2aa693833d046",
+    "kfch2:物理:4eff9fefeffb2180",
+    "kfch2:物理:5127d2ab8de94531",
+    "kfch2:物理:5179329af1257f0f",
+    "kfch2:物理:580b381d3f4e4675",
+    "kfch2:物理:5b805f0ee720f8ce",
+    "kfch2:物理:5b83aaffc3d9e534",
+    "kfch2:物理:5b927d6e2c331564",
+    "kfch2:物理:62f586ba193fea34",
+    "kfch2:物理:6989331871a7d7d5",
+    "kfch2:物理:6bc35a018e5a81f0",
+    "kfch2:物理:6f5bff278d821c36",
+    "kfch2:物理:74a3d7aa52b6ebb4",
+    "kfch2:物理:76d2de69a72634a0",
+    "kfch2:物理:7da4e0127e8c259c",
+    "kfch2:物理:8076c71783e22a1c",
+    "kfch2:物理:811504aa78213b51",
+    "kfch2:物理:853f19e0bd75dc64",
+    "kfch2:物理:857e57aa4de6c227",
+    "kfch2:物理:936575152ba5087b",
+    "kfch2:物理:9675f35fdaf20bd5",
+    "kfch2:物理:97bc5684b79560f7",
+    "kfch2:物理:97fd374c9bb5bd3b"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:2464e2fc36ede5ee",
+      "canonical_name": "振动加强点和减弱点判断方法",
+      "node_type": "method",
+      "definition": "判断波的干涉中某些点是振动加强点还是减弱点的方法，可依据波程差与波长的关系，也可通过波形叠加或画图连线分析。",
+      "scope": "适用于频率相同、相位差恒定的两列波干涉；使用时需明确波源初相位、介质条件和该点到两波源的距离。",
+      "aliases": [
+        "干涉加强点和减弱点判断方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2c012960a2a2be7d",
+      "canonical_name": "秒摆",
+      "node_type": "concept",
+      "definition": "秒摆是周期为2 s、摆长约1 m的单摆。",
+      "scope": "它是单摆的特例，摆长约1 m这一结论通常以重力加速度约为9.8 m/s²为前提，不能推广到任意重力加速度环境。",
+      "aliases": [
+        "2 s摆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:2d54251326b08e56",
+      "canonical_name": "波速公式",
+      "node_type": "formula",
+      "definition": "描述波长、周期或频率与波速关系的公式，即v=λ/T=λf。",
+      "scope": "适用于机械波在均匀介质中传播；波速由介质决定，频率由波源决定，波长随波速和频率改变。",
+      "aliases": [
+        "v=λ/T",
+        "v=λf"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:2f1bbd3f2a72fbc8",
+      "canonical_name": "波的反射",
+      "node_type": "concept",
+      "definition": "波在传播过程中遇到障碍物或不同介质界面时返回原介质继续传播的现象。",
+      "scope": "反射遵循反射定律；应与波的折射区分，折射进入另一介质或另一传播条件并改变传播方向。",
+      "aliases": [
+        "反射"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:330414d9c9881ab1",
+      "canonical_name": "波动图像多解性问题解法",
+      "node_type": "method",
+      "definition": "处理波动图像中因传播方向、时间周期性、空间周期性或质点振动状态不确定而产生多组可能解的方法，需结合限制条件讨论。",
+      "scope": "适用于已知波形和部分质点状态求波速、传播方向或时间等问题；解题时应利用题设范围排除不符合条件的解。",
+      "aliases": [
+        "波动图像多解问题解法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:3d5e219f83886e76",
+      "canonical_name": "简谐运动判断方法",
+      "node_type": "method",
+      "definition": "通过运动学特征或动力学特征判断物体是否做简谐运动的方法，即看位移时间图像是否为正弦或余弦曲线，或看合力、加速度是否满足F=-kx或a=-k/m x。",
+      "scope": "适用于受线性回复力作用的振动系统；使用时需正确确定平衡位置，并使位移从平衡位置量起。",
+      "aliases": [
+        "简谐运动判定方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:46f596a7d1a25a08",
+      "canonical_name": "Δt时间前后波形判定方法",
+      "node_type": "method",
+      "definition": "已知某时刻波形和经过时间Δt，通过特殊点法或平移法确定另一时刻波形的方法。",
+      "scope": "适用于机械波图像分析，需明确波的传播方向、周期与Δt的关系；Δt较长时可采用去整留零的方法处理。",
+      "aliases": [
+        "波形平移判定法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:48e2aa693833d046",
+      "canonical_name": "波的独立传播原理",
+      "node_type": "principle",
+      "definition": "几列波在同一介质中相遇时，能够保持各自的运动特性继续传播，各自的波长、频率等保持不变。",
+      "scope": "适用于线性叠加情形；相遇区域质点的位移为各波单独引起位移的矢量和，但各波并不因相遇而改变自身特性。",
+      "aliases": [
+        "波的独立传播"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:4eff9fefeffb2180",
+      "canonical_name": "回复力",
+      "node_type": "concept",
+      "definition": "振动物体偏离平衡位置后受到的、总是指向平衡位置的力，属于按效果命名的力。",
+      "scope": "回复力可以由合力、某个力或某个力的分力提供；应与向心力等其他效果力区分。",
+      "aliases": [
+        "恢复力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:5127d2ab8de94531",
+      "canonical_name": "回复力方程",
+      "node_type": "formula",
+      "definition": "简谐运动中回复力与位移成正比且方向相反的表达式，即F=-kx。",
+      "scope": "适用于以平衡位置为位移原点的简谐运动；k为比例系数，不一定是弹簧的劲度系数。",
+      "aliases": [
+        "F=-kx",
+        "简谐运动回复力公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:5179329af1257f0f",
+      "canonical_name": "波的干涉",
+      "node_type": "concept",
+      "definition": "频率相同、相位差恒定、振动方向相同的两列波叠加时，介质中出现稳定的振动加强区和减弱区的现象。",
+      "scope": "需要两列波满足相干条件；稳定干涉图样依赖频率相同和相位差恒定，与波的独立传播并不矛盾。",
+      "aliases": [
+        "干涉"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:580b381d3f4e4675",
+      "canonical_name": "简谐运动对称性与周期性",
+      "node_type": "law",
+      "definition": "简谐运动在关于平衡位置对称的位置和时间间隔上表现出的位移、速度、加速度等量的对称关系，以及按周期重复的规律。",
+      "scope": "适用于简谐运动；利用周期性解题时需注意时间差为nT或nT+T/2等情形，并注意速度方向可能不同。",
+      "aliases": [
+        "简谐运动的对称性和周期性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:5b805f0ee720f8ce",
+      "canonical_name": "单摆周期公式",
+      "node_type": "formula",
+      "definition": "单摆做小角度摆动时周期与摆长和重力加速度的关系式，即T=2π√(l/g)。",
+      "scope": "适用于摆角很小、一般小于5°的单摆；周期与振幅和摆球质量无关，但摆长应取等效摆长。",
+      "aliases": [
+        "T=2π√(l/g)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:5b83aaffc3d9e534",
+      "canonical_name": "多普勒效应",
+      "node_type": "concept",
+      "definition": "波源与观察者相对靠近或相对远离时，观察者接收到的波的频率发生变化的现象。",
+      "scope": "适用于机械波和光波等波动过程；频率变化由相对运动引起，波源本身的振动频率并不改变。",
+      "aliases": [
+        "多普勒现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:5b927d6e2c331564",
+      "canonical_name": "横波",
+      "node_type": "concept",
+      "definition": "振动方向与波的传播方向垂直的波，介质中形成波峰和波谷。",
+      "scope": "横波通常只能在固体或液面等能承受剪切形变的介质中传播；应与纵波按质点振动方向与传播方向的关系区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:62f586ba193fea34",
+      "canonical_name": "弹簧振子",
+      "node_type": "model",
+      "definition": "由可视为质点的小球和忽略质量的弹簧组成的理想化振动系统，在弹性限度内可做简谐运动。",
+      "scope": "理想化条件包括弹簧质量远小于小球、忽略阻力、小球可视为质点且弹簧在弹性限度内；实际系统需近似满足这些条件。",
+      "aliases": [
+        "弹簧振子模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:6989331871a7d7d5",
+      "canonical_name": "固有频率",
+      "node_type": "concept",
+      "definition": "振动系统不受外力作用时做固有振动的频率。",
+      "scope": "固有频率由系统本身性质决定；在受迫振动中，驱动力频率接近固有频率时振幅最大，发生共振。",
+      "aliases": [
+        "自然频率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:6bc35a018e5a81f0",
+      "canonical_name": "阻尼振动",
+      "node_type": "concept",
+      "definition": "振动系统因受到摩擦力、黏滞力等阻碍作用，振幅随时间逐渐减小的振动。",
+      "scope": "应与无阻尼自由振动区分；振动能量逐渐耗散为内能，阻尼较大时系统可能不再往复振动。",
+      "aliases": [
+        "减幅振动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:6f5bff278d821c36",
+      "canonical_name": "圆频率",
+      "node_type": "concept",
+      "definition": "描述简谐振动快慢的角量，等于2π除以周期或2π乘以频率，即ω=2π/T=2πf。",
+      "scope": "用于简谐运动相位和振动方程的描述；与频率f相差2π因子，单位不同。",
+      "aliases": [
+        "角频率",
+        "ω"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:74a3d7aa52b6ebb4",
+      "canonical_name": "振动图像",
+      "node_type": "concept",
+      "definition": "表示质点位移随时间变化的x-t图像，反映质点在各时刻离开平衡位置的位移。",
+      "scope": "振动图像只描述一个质点随时间的变化，不是质点的实际运动轨迹；应与波动图像区分。",
+      "aliases": [
+        "位移-时间图像",
+        "x-t图像"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:76d2de69a72634a0",
+      "canonical_name": "波长",
+      "node_type": "concept",
+      "definition": "在波的传播方向上，振动相位总是相同的两个相邻质点间的距离，通常用λ表示。",
+      "scope": "波长反映波的空间周期性；横波中等于相邻波峰或相邻波谷间距离，纵波中等于相邻密部或疏部中心间距离。",
+      "aliases": [
+        "λ"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:7da4e0127e8c259c",
+      "canonical_name": "共振曲线",
+      "node_type": "concept",
+      "definition": "表示受迫振动稳定时振幅随驱动力频率变化的曲线。",
+      "scope": "用于分析共振现象；曲线峰值对应驱动力频率接近固有频率，阻尼会影响峰值高度和宽度。",
+      "aliases": [
+        "受迫振动共振曲线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8076c71783e22a1c",
+      "canonical_name": "纵波",
+      "node_type": "concept",
+      "definition": "振动方向与波的传播方向在同一直线上的波，介质中形成疏部和密部。",
+      "scope": "纵波可在固体、液体和气体中传播；应与横波按质点振动方向与传播方向的关系区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:811504aa78213b51",
+      "canonical_name": "等效摆长",
+      "node_type": "concept",
+      "definition": "单摆摆动圆弧的圆心到摆球球心的距离。",
+      "scope": "用于非标准单摆计算周期时替代实际摆长；使用前需确定等效悬点即摆动圆弧圆心和摆球球心位置。",
+      "aliases": [
+        "等效单摆摆长"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:853f19e0bd75dc64",
+      "canonical_name": "战绳情境",
+      "node_type": "application",
+      "definition": "以战绳抖动为情境，分析绳上横波的形成、传播方向、波速与频率关系、质点相位关系及干涉减弱等问题的应用情境。",
+      "scope": "属于机械波应用的题目情境，不是独立物理概念；分析时需把战绳抽象为绳波模型，并明确波源和传播条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:857e57aa4de6c227",
+      "canonical_name": "主动降噪技术",
+      "node_type": "application",
+      "definition": "利用与噪声振幅、频率相同而相位相反的声波与噪声叠加，从而减弱噪声的技术。",
+      "scope": "属于波的干涉在声波中的应用；实际系统需要产生反相声波并保持合适相位关系，受频率范围和空间位置限制。",
+      "aliases": [
+        "主动噪声控制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:936575152ba5087b",
+      "canonical_name": "波速",
+      "node_type": "concept",
+      "definition": "波在介质中传播的距离与所用时间之比，描述振动在介质中传播的快慢。",
+      "scope": "机械波的波速由介质性质决定，与波源频率无关；应与介质中质点振动速度区分。",
+      "aliases": [
+        "v"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:9675f35fdaf20bd5",
+      "canonical_name": "简谐运动能量",
+      "node_type": "property",
+      "definition": "简谐运动系统的机械能与振幅有关，振幅越大机械能越大；振动过程中动能和势能相互转化而总机械能守恒。",
+      "scope": "适用于无阻尼简谐运动；存在阻尼时机械能会逐渐减少，转化为内能。",
+      "aliases": [
+        "简谐运动的能量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:97bc5684b79560f7",
+      "canonical_name": "相位差",
+      "node_type": "concept",
+      "definition": "两个同频率振动物体的相位之差，等于两相位之差，反映它们振动步调的差异。",
+      "scope": "用于同频率简谐振动的比较；不同频率时相位差随时间变化，不宜简单表述为恒定相位差。",
+      "aliases": [
+        "相位之差",
+        "Δφ"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:97fd374c9bb5bd3b",
+      "canonical_name": "波的折射",
+      "node_type": "concept",
+      "definition": "波从一种介质进入另一种介质，或在同种不均匀介质中传播时，传播方向发生变化的现象。",
+      "scope": "折射时波的频率不变，波速和波长改变；应与波的反射区分，折射波进入另一介质或另一传播条件。",
+      "aliases": [
+        "折射"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

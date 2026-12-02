@@ -1,0 +1,444 @@
+{
+  "subject": "数学",
+  "batch": 8,
+  "request_ids": [
+    "kfch2:数学:43bd0e52271b12fd",
+    "kfch2:数学:4fcfa429ab7ade6f",
+    "kfch2:数学:5ed0c7bb87fb7f1b",
+    "kfch2:数学:678cab0eab239b26",
+    "kfch2:数学:67d4a89b457f2739",
+    "kfch2:数学:6a2162ed2ac3dbce",
+    "kfch2:数学:6a56e6a2e5a00517",
+    "kfch2:数学:6e323e4145e7ff90",
+    "kfch2:数学:788d2eb7049e1d8e",
+    "kfch2:数学:80d367cefa7bbc73",
+    "kfch2:数学:82ebf8a6d419548b",
+    "kfch2:数学:8df6a71a700d4224",
+    "kfch2:数学:9aef1b60c491f3ae",
+    "kfch2:数学:9feec7e603fea151",
+    "kfch2:数学:b6466befaff0d384",
+    "kfch2:数学:b8bd1201718e3527",
+    "kfch2:数学:b958d7d9946a9dc1",
+    "kfch2:数学:bc3aa2c17e1370d6",
+    "kfch2:数学:c1bd561cc718fc53",
+    "kfch2:数学:c6cfed3064528ea5",
+    "kfch2:数学:c9d86086616196dc",
+    "kfch2:数学:cb1e0f766230e308",
+    "kfch2:数学:d12426f9b06f2bf1",
+    "kfch2:数学:d70db8080a2ef0e3",
+    "kfch2:数学:d81419ebaf5f4447",
+    "kfch2:数学:d929ebd5fc191cb4",
+    "kfch2:数学:dc4bdbf830381345",
+    "kfch2:数学:dc8bcc5bdd58b9fd",
+    "kfch2:数学:fab45885318e36b9",
+    "kfch2:数学:00da22255e567fdf"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:43bd0e52271b12fd",
+      "canonical_name": "复数与平面向量的一一对应",
+      "node_type": "property",
+      "definition": "复数 z=a+bi 与复平面内以原点 O 为起点、点 Z(a,b) 为终点的向量 OZ 一一对应。",
+      "scope": "适用于用向量表示和研究复数，尤其涉及平行四边形顶点、向量相等或坐标求复数的问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:4fcfa429ab7ade6f",
+      "canonical_name": "复数的模",
+      "node_type": "concept",
+      "definition": "复数 z=a+bi 对应的向量 OZ 的模称为复数 z 的模或绝对值，记作 |z|，且 |z|=√(a²+b²)。",
+      "scope": "用于度量复数对应点到原点的距离；|z1-z2| 可解释为复平面内两点 Z1 与 Z2 的距离。",
+      "aliases": [
+        "绝对值",
+        "|z|"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:5ed0c7bb87fb7f1b",
+      "canonical_name": "复数与复平面点的一一对应",
+      "node_type": "property",
+      "definition": "每个复数 z=a+bi 对应复平面内唯一一点 Z(a,b)，反之每个点也对应唯一复数。",
+      "scope": "用于把复数问题转化为复平面内点的坐标问题；注意点的坐标是 (a,b)，不是 (a,bi)。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:678cab0eab239b26",
+      "canonical_name": "复数集",
+      "node_type": "concept",
+      "definition": "全体复数构成的集合称为复数集，记作 C={a+bi | a,b∈R}。",
+      "scope": "复数集包含实数集，是复数运算和复平面表示的研究范围。",
+      "aliases": [
+        "C"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:67d4a89b457f2739",
+      "canonical_name": "i的幂的周期性",
+      "node_type": "law",
+      "definition": "对 n∈N，i^(4n)=1，i^(4n+1)=i，i^(4n+2)=-1，i^(4n+3)=-i，连续四个幂之和为 0。",
+      "scope": "用于化简 i 的高次幂；计算时可用指数除以 4 的余数确定结果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:6a2162ed2ac3dbce",
+      "canonical_name": "复数乘法运算的三角表示",
+      "node_type": "formula",
+      "definition": "若 z1=r1(cosθ1+i sinθ1)，z2=r2(cosθ2+i sinθ2)，则 z1z2=r1r2[cos(θ1+θ2)+i sin(θ1+θ2)]。",
+      "scope": "适用于复数三角形式下的乘法；积的模等于模的积，积的辐角等于辐角的和。",
+      "aliases": [
+        "复数乘法的三角形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:6a56e6a2e5a00517",
+      "canonical_name": "在复数范围内实系数一元二次方程的根",
+      "node_type": "theorem",
+      "definition": "实系数一元二次方程 ax²+bx+c=0（a≠0）在 Δ≥0 时有两个实根，在 Δ<0 时有两个互为共轭复数的虚根。",
+      "scope": "讨论范围是实系数一元二次方程在复数集内的根；已知一个虚根时可利用共轭根和根与系数关系求参数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:6e323e4145e7ff90",
+      "canonical_name": "虚数单位i",
+      "node_type": "concept",
+      "definition": "规定 i²=-1，即 i 是方程 x²+1=0 的根；通常只使用 i²=-1 这一规定，不研究 i 的具体数值。",
+      "scope": "是复数 a+bi 的虚部单位和复数运算的基础；与实数单位 1 共同构成复数形式。",
+      "aliases": [
+        "i"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:788d2eb7049e1d8e",
+      "canonical_name": "复数减法几何意义与两点间距离",
+      "node_type": "principle",
+      "definition": "复数减法可按向量减法进行，z1-z2 与向量 Z2Z1 对应；|z1-z2| 表示复平面内点 Z1 与 Z2 间的距离。",
+      "scope": "用于把复数差与有向线段、两点距离联系起来；涉及轨迹或距离最值时常与模的几何意义配合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称同时包含复数减法的向量几何意义和两点间距离的模意义，二者可分列。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:80d367cefa7bbc73",
+      "canonical_name": "两个复数相等",
+      "node_type": "theorem",
+      "definition": "a+bi 与 c+di（a,b,c,d∈R）相等当且仅当 a=c 且 b=d；特别地 a+bi=0 当且仅当 a=0 且 b=0。",
+      "scope": "用于把复数相等条件转化为实部与虚部分别相等的实数方程组。",
+      "aliases": [
+        "复数相等的充要条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:82ebf8a6d419548b",
+      "canonical_name": "复数除法法则",
+      "node_type": "formula",
+      "definition": "设 z1=a+bi，z2=c+di（a,b,c,d∈R，c+di≠0），则 z1/z2=(ac+bd)/(c²+d²)+(bc-ad)/(c²+d²)i。",
+      "scope": "适用于分母非零的复数除法；计算时通常分子分母同乘分母的共轭复数使分母实数化。",
+      "aliases": [
+        "复数除法公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:8df6a71a700d4224",
+      "canonical_name": "转化与化归思想解复数问题",
+      "node_type": "method",
+      "definition": "通过设 z=a+bi、利用几何意义、方程化或整体代换等方式，把复数问题转化为实数问题或已解决模型。",
+      "scope": "适用于复数的运算、方程、模和轨迹等综合问题；强调转化目标与化归路径的选择。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:9aef1b60c491f3ae",
+      "canonical_name": "函数与方程思想解复数问题",
+      "node_type": "method",
+      "definition": "通过复数相等建立关于参数的方程或方程组，或通过变量代换把复数模的最值转化为二次函数最值问题。",
+      "scope": "适用于含参复数相等、复数方程和模的最值问题；常与实部虚部分离或整体代换配合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:9feec7e603fea151",
+      "canonical_name": "复数代数形式",
+      "node_type": "concept",
+      "definition": "形如 a+bi（a,b∈R）的数称为复数，通常记作 z=a+bi；a 称为实部，b 称为虚部，i 是虚数单位。",
+      "scope": "是复数的基本表示形式，适用于复数分类、相等、四则运算和实部虚部分离；与三角形式、几何形式相区别。",
+      "aliases": [
+        "复数的代数形式",
+        "代数形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:b6466befaff0d384",
+      "canonical_name": "复数模的性质",
+      "node_type": "property",
+      "definition": "复数模满足非负性、z·z的共轭=|z|²、|z1z2|=|z1||z2|、|z1/z2|=|z1|/|z2| 和 |z^n|=|z|^n 等性质。",
+      "scope": "用于复数模的运算与不等式估计；三角不等式 ||z1|-|z2||≤|z1+z2|≤|z1|+|z2| 是其中重要边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:b8bd1201718e3527",
+      "canonical_name": "复数四则运算常用结论",
+      "node_type": "formula",
+      "definition": "包括 (1+i)²=2i，(1-i)²=-2i，(1+i)(1-i)=2，(1+i)/(1-i)=i 等常用结论。",
+      "scope": "用于简化含 1±i 的复数乘除与幂运算；结论可由复数乘法、除法直接验证。",
+      "aliases": [
+        "复数运算常用结论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:b958d7d9946a9dc1",
+      "canonical_name": "复数乘法几何意义",
+      "node_type": "principle",
+      "definition": "把向量 OZ1 绕点 O 旋转角 θ2，再把模变为原来的 r2 倍，所得向量 OZ 表示积 z1z2。",
+      "scope": "适用于复数三角形式下乘法的几何解释；旋转方向由 θ2 的正负决定，模的伸缩由 r2 决定。",
+      "aliases": [
+        "复数乘法的几何意义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:bc3aa2c17e1370d6",
+      "canonical_name": "1的n次方根",
+      "node_type": "theorem",
+      "definition": "1 的 n 次方根可表示为 cos(2kπ/n)+i sin(2kπ/n)，k∈Z；几何上是在单位圆上以 (1,0) 为起点把圆 n 等分。",
+      "scope": "讨论复数范围内 1 的 n 次方根；各根均匀分布在单位圆上，常与棣莫弗定理和单位根联系。",
+      "aliases": [
+        "n次单位根",
+        "单位根"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:c1bd561cc718fc53",
+      "canonical_name": "数形结合思想解复数问题",
+      "node_type": "method",
+      "definition": "利用复数与点、向量的对应及模的几何意义，把复数问题转化为距离、直线、圆等几何图形问题求解。",
+      "scope": "适用于 |z|、|z-(a+bi)| 等表示距离的方程或不等式；通过图形直观确定轨迹和最值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:c6cfed3064528ea5",
+      "canonical_name": "共轭复数",
+      "node_type": "concept",
+      "definition": "实部相等、虚部互为相反数的两个复数互为共轭复数；z=a+bi 的共轭复数为 z的共轭=a-bi，几何上关于实轴对称。",
+      "scope": "用于复数除法分母实数化、实系数方程虚根成对和模的计算；实数的共轭复数是它本身。",
+      "aliases": [
+        "复共轭"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:c9d86086616196dc",
+      "canonical_name": "复数除法几何意义",
+      "node_type": "principle",
+      "definition": "把向量 OZ1 绕点 O 按顺时针方向旋转角 θ2，再把模变为原来的 1/r2 倍，所得向量表示商 z1/z2。",
+      "scope": "适用于复数三角形式下除法的几何解释；旋转方向与 θ2 有关，模按 r1/r2 变化。",
+      "aliases": [
+        "复数除法的几何意义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:cb1e0f766230e308",
+      "canonical_name": "复数除法运算的三角表示",
+      "node_type": "formula",
+      "definition": "若 z1=r1(cosθ1+i sinθ1)，z2=r2(cosθ2+i sinθ2) 且 z2≠0，则 z1/z2=(r1/r2)[cos(θ1-θ2)+i sin(θ1-θ2)]。",
+      "scope": "适用于复数三角形式下的除法；商的模等于模的商，商的辐角等于被除数辐角减去除数辐角。",
+      "aliases": [
+        "复数除法的三角形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d12426f9b06f2bf1",
+      "canonical_name": "复数减法法则",
+      "node_type": "formula",
+      "definition": "设 z1=a+bi，z2=c+di（a,b,c,d∈R），则 z1-z2=(a-c)+(b-d)i。",
+      "scope": "用于复数代数形式下的减法运算；实部与实部相减，虚部与虚部相减。",
+      "aliases": [
+        "复数减法公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d70db8080a2ef0e3",
+      "canonical_name": "复数加法几何意义",
+      "node_type": "principle",
+      "definition": "复数加法可按向量加法进行：以 OZ1、OZ2 为邻边作平行四边形，其对角线 OZ 表示的向量对应两复数之和。",
+      "scope": "适用于复数加法的向量解释；也可按三角形法则理解向量 OZ1 与 OZ2 的合成。",
+      "aliases": [
+        "复数加法的几何意义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d81419ebaf5f4447",
+      "canonical_name": "复平面",
+      "node_type": "concept",
+      "definition": "建立直角坐标系来表示复数的平面称为复平面，x 轴称为实轴，y 轴称为虚轴。",
+      "scope": "实轴上的点表示实数，除原点外虚轴上的点表示纯虚数；复数 z=a+bi 对应点坐标为 (a,b)。",
+      "aliases": [
+        "高斯平面",
+        "复数平面"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:d929ebd5fc191cb4",
+      "canonical_name": "共轭复数的性质",
+      "node_type": "property",
+      "definition": "共轭复数满足实数的共轭是它本身；z的共轭的共轭为 z；|z|=|z的共轭|；z·z的共轭=|z|²。",
+      "scope": "用于化简含共轭的式子、证明模的性质和进行分母实数化；与共轭复数的定义相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:dc4bdbf830381345",
+      "canonical_name": "复数乘法法则",
+      "node_type": "formula",
+      "definition": "设 z1=a+bi，z2=c+di（a,b,c,d∈R），则 z1z2=(ac-bd)+(ad+bc)i。",
+      "scope": "用于复数代数形式下的乘法；按多项式乘法展开并利用 i²=-1 化简。",
+      "aliases": [
+        "复数乘法公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:dc8bcc5bdd58b9fd",
+      "canonical_name": "复数加法法则",
+      "node_type": "formula",
+      "definition": "设 z1=a+bi，z2=c+di（a,b,c,d∈R），则 z1+z2=(a+c)+(b+d)i。",
+      "scope": "用于复数代数形式下的加法运算；实部与实部相加，虚部与虚部相加。",
+      "aliases": [
+        "复数加法公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:fab45885318e36b9",
+      "canonical_name": "棣莫弗定理",
+      "node_type": "theorem",
+      "definition": "当 z=r(cosθ+i sinθ) 时，z^n=r^n(cos nθ+i sin nθ)，该结论称为棣莫弗定理。",
+      "scope": "适用于复数三角形式的乘方与开方运算；n 通常取正整数，也可在适当条件下推广到整数。",
+      "aliases": [
+        "棣莫弗公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:00da22255e567fdf",
+      "canonical_name": "正多面体欧拉公式",
+      "node_type": "formula",
+      "definition": "正多面体的面数 R、棱数 E、顶点数 V 满足 R+V-E=2。",
+      "scope": "描述正多面体顶点数、棱数、面数之间的数量关系；欧拉公式对凸多面体也成立。",
+      "aliases": [
+        "多面体欧拉公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

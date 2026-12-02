@@ -1,0 +1,2968 @@
+[
+  {
+    "structure_id": "cs01:语文:fac95e765833",
+    "subject": "语文",
+    "name": "第一部分 语言文字运用",
+    "canonical_name": "第一部分 语言文字运用",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "全书四大部分之一，目录列出的语言文字运用模块。",
+    "source_refs": [
+      {
+        "page": 15,
+        "evidence_quote": "目录：第一部分 语言文字运用"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 15,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:m:f73805b6abd49c6e",
+    "subject": "语文",
+    "name": "第二部分 古代诗文阅读",
+    "canonical_name": "第二部分 古代诗文阅读",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 115,
+        "evidence_quote": "目录：第二部分 古代诗文阅读"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_module",
+    "printed_page": 102,
+    "ocr_page": 115,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:m:014423c84766cbf8",
+    "subject": "语文",
+    "name": "第三部分 现代文阅读",
+    "canonical_name": "第三部分 现代文阅读",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "目录：第三部分 现代文阅读"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_module",
+    "printed_page": 224,
+    "ocr_page": 237,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:m:bb1f4f9d0baceff3",
+    "subject": "语文",
+    "name": "第四部分 作文",
+    "canonical_name": "第四部分 作文",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 292,
+        "evidence_quote": "目录：第四部分 作文"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_module",
+    "printed_page": 279,
+    "ocr_page": 292,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:m:97910a0c575f4418",
+    "subject": "语文",
+    "name": "附录",
+    "canonical_name": "附录",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 335,
+        "evidence_quote": "目录：附录"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_module",
+    "printed_page": 322,
+    "ocr_page": 335,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:7b54f9ca3b2f",
+    "subject": "语文",
+    "name": "专题1 正确使用标点符号",
+    "canonical_name": "专题1 正确使用标点符号",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "语言文字运用部分的首个专题，目录中列出知识1、知识2及方法1-4。",
+    "source_refs": [
+      {
+        "page": 15,
+        "printed_page": 2,
+        "evidence_quote": "目录：专题1 正确使用标点符号"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 15,
+    "ocr_page_end": 27,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9dbb7c3f6b13",
+    "subject": "语文",
+    "name": "专题2 正确使用词语（包括熟语）",
+    "canonical_name": "专题2 正确使用词语（包括熟语）",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "专题2，包含词语基础知识、熟语基础知识、常见俗语歇后语、易混实词辨析等。",
+    "source_refs": [
+      {
+        "page": 28,
+        "printed_page": 15,
+        "evidence_quote": "目录：专题2 正确使用词语（包括熟语）"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 15,
+    "ocr_page_start": 28,
+    "ocr_page_end": 55,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9d1d1d7ccbb2",
+    "subject": "语文",
+    "name": "专题3 辨析并修改病句",
+    "canonical_name": "专题3 辨析并修改病句",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "病句辨析与修改专题，包含句子基本知识、病句六大类型及修改病句等内容。",
+    "source_refs": [
+      {
+        "page": 56,
+        "printed_page": 43,
+        "evidence_quote": "目录：专题3 辨析并修改病句"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 43,
+    "ocr_page_start": 56,
+    "ocr_page_end": 69,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:12f192fe0e55",
+    "subject": "语文",
+    "name": "专题4 压缩语段，扩展语句",
+    "canonical_name": "专题4 压缩语段，扩展语句",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "围绕压缩语段常考题型和扩展语句常考题型组织的知识板块。",
+    "source_refs": [
+      {
+        "page": 70,
+        "printed_page": 57,
+        "evidence_quote": "目录：专题4 压缩语段，扩展语句"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 57,
+    "ocr_page_start": 70,
+    "ocr_page_end": 76,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:acef70fa38ee",
+    "subject": "语文",
+    "name": "专题5 选用、仿用、变换句式",
+    "canonical_name": "专题5 选用、仿用、变换句式",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "围绕选用句式、仿用句式和变换句式组织的知识板块。",
+    "source_refs": [
+      {
+        "page": 77,
+        "printed_page": 64,
+        "evidence_quote": "目录：专题5 选用、仿用、变换句式"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 64,
+    "ocr_page_start": 77,
+    "ocr_page_end": 80,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9d9e20e48b43",
+    "subject": "语文",
+    "name": "专题6 常见的修辞手法",
+    "canonical_name": "专题6 常见的修辞手法",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "集中讲解比喻、比拟、借代、夸张、对偶、排比、反复、设问、反问及修辞表达效果分析。",
+    "source_refs": [
+      {
+        "page": 81,
+        "printed_page": 68,
+        "evidence_quote": "目录：专题6 常见的修辞手法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 68,
+    "ocr_page_start": 81,
+    "ocr_page_end": 86,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:237c9f97518e",
+    "subject": "语文",
+    "name": "专题7 语言表达简明、连贯、得体，准确、鲜明、生动",
+    "canonical_name": "专题7 语言表达简明、连贯、得体，准确、鲜明、生动",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "集中讲解语言表达简明、连贯、得体，准确（含逻辑常识及推断）、鲜明、生动。",
+    "source_refs": [
+      {
+        "page": 87,
+        "printed_page": 74,
+        "evidence_quote": "目录：专题7 语言表达简明、连贯、得体，准确、鲜明、生动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 74,
+    "ocr_page_start": 87,
+    "ocr_page_end": 100,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:19bf73e3a4de7a31",
+    "subject": "语文",
+    "name": "专题8 图文转换",
+    "canonical_name": "专题8 图文转换",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 101,
+        "printed_page": 88,
+        "evidence_quote": "目录：专题8 图文转换"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 88,
+    "ocr_page_start": 101,
+    "ocr_page_end": 106,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:8cbed48e85d8c3c3",
+    "subject": "语文",
+    "name": "专题9 语言表达创新题型（语言综合运用）",
+    "canonical_name": "专题9 语言表达创新题型（语言综合运用）",
+    "parent_id": "cs01:语文:fac95e765833",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 107,
+        "printed_page": 94,
+        "evidence_quote": "目录：专题9 语言表达创新题型（语言综合运用）"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 94,
+    "ocr_page_start": 107,
+    "ocr_page_end": 114,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:9298dbe014090f92",
+    "subject": "语文",
+    "name": "专题10 文言文阅读",
+    "canonical_name": "专题10 文言文阅读",
+    "parent_id": "csf:语文:m:f73805b6abd49c6e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 115,
+        "printed_page": 102,
+        "evidence_quote": "目录：专题10 文言文阅读"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 102,
+    "ocr_page_start": 115,
+    "ocr_page_end": 160,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:35d3f478c83c6e7a",
+    "subject": "语文",
+    "name": "专题11 古代文化常识",
+    "canonical_name": "专题11 古代文化常识",
+    "parent_id": "csf:语文:m:f73805b6abd49c6e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 161,
+        "printed_page": 148,
+        "evidence_quote": "目录：专题11 古代文化常识"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 148,
+    "ocr_page_start": 161,
+    "ocr_page_end": 178,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:13d247753af586bb",
+    "subject": "语文",
+    "name": "专题12 古代诗歌鉴赏",
+    "canonical_name": "专题12 古代诗歌鉴赏",
+    "parent_id": "csf:语文:m:f73805b6abd49c6e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 179,
+        "printed_page": 166,
+        "evidence_quote": "目录：专题12 古代诗歌鉴赏"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 166,
+    "ocr_page_start": 179,
+    "ocr_page_end": 196,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:bed70c723939e74c",
+    "subject": "语文",
+    "name": "专题13 默写常见的名句名篇",
+    "canonical_name": "专题13 默写常见的名句名篇",
+    "parent_id": "csf:语文:m:f73805b6abd49c6e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 197,
+        "printed_page": 184,
+        "evidence_quote": "目录：专题13 默写常见的名句名篇"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 184,
+    "ocr_page_start": 197,
+    "ocr_page_end": 236,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:ba5f637574f4edd8",
+    "subject": "语文",
+    "name": "专题14 信息类文本阅读",
+    "canonical_name": "专题14 信息类文本阅读",
+    "parent_id": "csf:语文:m:014423c84766cbf8",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 237,
+        "printed_page": 224,
+        "evidence_quote": "目录：专题14 信息类文本阅读"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 224,
+    "ocr_page_start": 237,
+    "ocr_page_end": 252,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:a64f29d72e9e41c2",
+    "subject": "语文",
+    "name": "专题15 文学类文本阅读",
+    "canonical_name": "专题15 文学类文本阅读",
+    "parent_id": "csf:语文:m:014423c84766cbf8",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 253,
+        "printed_page": 240,
+        "evidence_quote": "目录：专题15 文学类文本阅读"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 240,
+    "ocr_page_start": 253,
+    "ocr_page_end": 291,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:c104261ce2c4ceaa",
+    "subject": "语文",
+    "name": "专题16 作文",
+    "canonical_name": "专题16 作文",
+    "parent_id": "csf:语文:m:bb1f4f9d0baceff3",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 292,
+        "printed_page": 279,
+        "evidence_quote": "目录：专题16 作文"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 279,
+    "ocr_page_start": 292,
+    "ocr_page_end": 334,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:90fac66c390c",
+    "subject": "语文",
+    "name": "附录1 整本书阅读：《乡土中国》",
+    "canonical_name": "附录1 整本书阅读：《乡土中国》",
+    "parent_id": "csf:语文:m:97910a0c575f4418",
+    "structure_type": "chapter",
+    "description": "《乡土中国》整本书阅读附录，含作品概述、作家名片、章节导读、核心概念、阅读角度、名家点评、方法清单。",
+    "source_refs": [
+      {
+        "page": 335,
+        "printed_page": 322,
+        "evidence_quote": "目录：附录1 整本书阅读：《乡土中国》"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 322,
+    "ocr_page_start": 335,
+    "ocr_page_end": 341,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:1e25cfaf28d5",
+    "subject": "语文",
+    "name": "附录2 整本书阅读：《红楼梦》",
+    "canonical_name": "附录2 整本书阅读：《红楼梦》",
+    "parent_id": "csf:语文:m:97910a0c575f4418",
+    "structure_type": "chapter",
+    "description": "教材附录2中的整本书阅读单元，围绕《红楼梦》设置知识清单和方法清单。",
+    "source_refs": [
+      {
+        "page": 342,
+        "printed_page": 329,
+        "evidence_quote": "目录：附录2 整本书阅读：《红楼梦》"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 329,
+    "ocr_page_start": 342,
+    "ocr_page_end": 361,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:644af115758df61d",
+    "subject": "语文",
+    "name": "附录3 识记现代汉语普通话常用字的字音、字形",
+    "canonical_name": "附录3 识记现代汉语普通话常用字的字音、字形",
+    "parent_id": "csf:语文:m:97910a0c575f4418",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 362,
+        "printed_page": 349,
+        "evidence_quote": "目录：附录3 识记现代汉语普通话常用字的字音、字形"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 349,
+    "ocr_page_start": 362,
+    "ocr_page_end": 373,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:语文:c:478948954e8672a2",
+    "subject": "语文",
+    "name": "附录4 识记古代诗歌中常见的意象、典故",
+    "canonical_name": "附录4 识记古代诗歌中常见的意象、典故",
+    "parent_id": "csf:语文:m:97910a0c575f4418",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 374,
+        "printed_page": 361,
+        "evidence_quote": "目录：附录4 识记古代诗歌中常见的意象、典故"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 361,
+    "ocr_page_start": 374,
+    "ocr_page_end": 380,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:b7eb1ce2e8fc",
+    "subject": "语文",
+    "name": "标点符号定义及用法",
+    "canonical_name": "标点符号定义及用法",
+    "parent_id": "cs01:语文:7b54f9ca3b2f",
+    "structure_type": "section",
+    "description": "专题1知识清单中的知识1，正文页15起展开点号、标号及各类标点用法。",
+    "source_refs": [
+      {
+        "page": 15,
+        "evidence_quote": "1 标点符号定义及用法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:49a2f04cb97a",
+    "subject": "语文",
+    "name": "标点符号",
+    "canonical_name": "标点符号",
+    "parent_id": "cs01:语文:7b54f9ca3b2f",
+    "structure_type": "topic",
+    "description": "本段延续标点符号专题，涵盖书名号、着重号、连接号、间隔号、专名号，以及易混标点比较、标点修辞功能、解题方法与口诀等。",
+    "source_refs": [
+      {
+        "page": 21,
+        "evidence_quote": "## 书名号"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ca9a4d851ae5",
+    "subject": "语文",
+    "name": "词语基础知识",
+    "canonical_name": "词语基础知识",
+    "parent_id": "cs01:语文:9dbb7c3f6b13",
+    "structure_type": "topic",
+    "description": "介绍词的概念、构成、词义、实词与虚词分类及语法功能。",
+    "source_refs": [
+      {
+        "page": 28,
+        "evidence_quote": "## 词语基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:30fbbcefd154",
+    "subject": "语文",
+    "name": "熟语基础知识",
+    "canonical_name": "熟语基础知识",
+    "parent_id": "cs01:语文:9dbb7c3f6b13",
+    "structure_type": "topic",
+    "description": "介绍熟语及其类别：成语、俗语、谚语、格言、歇后语。",
+    "source_refs": [
+      {
+        "page": 31,
+        "evidence_quote": "## 2 熟语基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ba07cb809e20",
+    "subject": "语文",
+    "name": "常见俗语、歇后语",
+    "canonical_name": "常见俗语、歇后语",
+    "parent_id": "cs01:语文:9dbb7c3f6b13",
+    "structure_type": "topic",
+    "description": "列举常见俗语和歇后语。",
+    "source_refs": [
+      {
+        "page": 32,
+        "evidence_quote": "## 3 常见俗语、歇后语"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:64425864912a",
+    "subject": "语文",
+    "name": "常见易混实词辨析",
+    "canonical_name": "常见易混实词辨析",
+    "parent_id": "cs01:语文:9dbb7c3f6b13",
+    "structure_type": "topic",
+    "description": "按条目辨析常见易混实词。",
+    "source_refs": [
+      {
+        "page": 37,
+        "evidence_quote": "## 4 常见易混实词辨析"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:6860efcbe45c",
+    "subject": "语文",
+    "name": "句子的基本知识",
+    "canonical_name": "句子的基本知识",
+    "parent_id": "cs01:语文:9d1d1d7ccbb2",
+    "structure_type": "topic",
+    "description": "介绍句子的概念、种类、句子成分、单句和复句等基础知识。",
+    "source_refs": [
+      {
+        "page": 56,
+        "evidence_quote": "1 句子的基本知识 ⭐\n1. 概念：句子是由词和词组构成的、能够表达完整意思的语言单位。\n2. 种类：句子可以从不同的角度进行分类，如按句子的结构分类。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:deb8f35ca7fb",
+    "subject": "语文",
+    "name": "病句六大类型及修改病句",
+    "canonical_name": "病句六大类型及修改病句",
+    "parent_id": "cs01:语文:9d1d1d7ccbb2",
+    "structure_type": "topic",
+    "description": "讲解病句的六大类型及修改方法，本段重点展开语序不当和搭配不当。",
+    "source_refs": [
+      {
+        "page": 59,
+        "evidence_quote": "2 病句六大类型及修改病句\n\n语序不当\n### 1. 定语位置不当"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:7af5a85acfe2",
+    "subject": "语文",
+    "name": "辨析并修改病句",
+    "canonical_name": "辨析并修改病句",
+    "parent_id": "cs01:语文:9d1d1d7ccbb2",
+    "structure_type": "topic",
+    "description": "围绕病句类型、辨析方法与修改技巧组织的知识板块。",
+    "source_refs": [
+      {
+        "page": 67,
+        "evidence_quote": "辨析并修改病句的 3 个基本方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:5d47a1e22a33",
+    "subject": "语文",
+    "name": "压缩语段常考题型",
+    "canonical_name": "压缩语段常考题型",
+    "parent_id": "cs01:语文:12f192fe0e55",
+    "structure_type": "section",
+    "description": "包括下定义、提取关键词、概括语段内容要点、新闻类压缩等题型及方法。",
+    "source_refs": [
+      {
+        "page": 70,
+        "evidence_quote": "1 压缩语段常考题型 4 种及方法指导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:aa5371bb59a8",
+    "subject": "语文",
+    "name": "扩展语句常考题型",
+    "canonical_name": "扩展语句常考题型",
+    "parent_id": "cs01:语文:12f192fe0e55",
+    "structure_type": "section",
+    "description": "包括联词成句型、诗意素描型、话题扩展型、句意丰富型等题型及方法。",
+    "source_refs": [
+      {
+        "page": 75,
+        "evidence_quote": "2 扩展语句常考题型 4 种及方法指导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:7ca578f1e659",
+    "subject": "语文",
+    "name": "图文转换",
+    "canonical_name": "图文转换",
+    "parent_id": "csf:语文:c:19bf73e3a4de7a31",
+    "structure_type": "topic",
+    "description": "包含框架类、徽标类、漫画类、图片类、表格类图文转换的知识清单与解题技巧。",
+    "source_refs": [
+      {
+        "page": 101,
+        "evidence_quote": "# 图文转换 ## 知识清单 1 框架类图文转换 2 徽标类图文转换 3 漫画类图文转换 4 图片类图文转换 5 表格类图文转换"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:6a2bcf9ac9a6",
+    "subject": "语文",
+    "name": "语言表达创新题型（语言综合运用）",
+    "canonical_name": "语言表达创新题型（语言综合运用）",
+    "parent_id": "csf:语文:c:8cbed48e85d8c3c3",
+    "structure_type": "topic",
+    "description": "包含公益广告、宣传语、串词、解说词、赠言、颁奖词、新闻时评、微写作、比较句子的表达效果等知识清单。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "# 语言表达创新题型（语言综合运用） 1 公益广告 ## 知识清单 2宣传语 6 颁奖词 3串词 7新闻时评 4 解说词 8 微写作 5 赠言√ 9 比较句子的表达效果"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:03e0d9a87561",
+    "subject": "语文",
+    "name": "文言文阅读",
+    "canonical_name": "文言文阅读",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "专题10，知识清单包括新高考常考文言实词（140例）、常见文言虚词（20例）、古今异义词、偏义复词、通假字、词类活用、文言特殊句式、文言固定句式等。",
+    "source_refs": [
+      {
+        "page": 115,
+        "evidence_quote": "## 专题10 # 文言文阅读 1 新高考常考文言实词（140例） 2 新高考常考词分情境汇总 3常见文言虚词（20例） 4常见古今异义词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:6dad8662555e",
+    "subject": "语文",
+    "name": "文言实词词条释义",
+    "canonical_name": "文言实词词条释义",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "按字头排列的文言实词词条，包含义项、例句、高考链接、拓展延伸等。",
+    "source_refs": [
+      {
+        "page": 121,
+        "evidence_quote": "⑥使之固，巩固。 固国不以山溪之险。（《生于忧患，死于安乐》）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:8bc33e65f264",
+    "subject": "语文",
+    "name": "新高考常考词分情境汇总",
+    "canonical_name": "新高考常考词分情境汇总",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "按皇家、官吏、社会等情境汇总高考常考文言词语。",
+    "source_refs": [
+      {
+        "page": 138,
+        "evidence_quote": "## 2 新高考常考词分情境汇总 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:87e6c169b2b6",
+    "subject": "语文",
+    "name": "常见文言虚词（20例）",
+    "canonical_name": "常见文言虚词（20例）",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "列举常见文言虚词及其用法，原文可见而、何、乎、乃、其、且等。",
+    "source_refs": [
+      {
+        "page": 139,
+        "evidence_quote": "## 3 常见文言虚词（20例）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:40e8c1f6dd45",
+    "subject": "语文",
+    "name": "文言虚词",
+    "canonical_name": "文言虚词",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "归纳若、虽、所、为、奚、焉、也、以、因、于、与、则、者、之等虚词的用法。",
+    "source_refs": [
+      {
+        "page": 141,
+        "evidence_quote": "若 $ ^{⑦} $ |1)如同,像。门庭 $ \\underset{\\cdot}{若} $市。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9c0b066168c2",
+    "subject": "语文",
+    "name": "常见古今异义词",
+    "canonical_name": "常见古今异义词",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "列举80余个古今异义词的古义与今义。",
+    "source_refs": [
+      {
+        "page": 144,
+        "evidence_quote": "4 常见古今异义词 1. 暧昧 古义：幽暗，不光明；模糊，不清晰。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:c381362f75b5",
+    "subject": "语文",
+    "name": "偏义复词",
+    "canonical_name": "偏义复词",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "列举偏义复词及其偏义所在。",
+    "source_refs": [
+      {
+        "page": 148,
+        "evidence_quote": "偏义复词 ★ 1. 褒贬 凤姐见如此……恐落人 $ \\underset{\\cdot}{褒}\\underset{\\cdot}{贬} $，因此日夜不暇……(偏义在“贬”，“褒”是衬字)"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ccf932ded821",
+    "subject": "语文",
+    "name": "常见通假字",
+    "canonical_name": "常见通假字",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "列举常见通假字及本字。",
+    "source_refs": [
+      {
+        "page": 149,
+        "evidence_quote": "6 常见通假字 1. 案：同“按”，审察、察看。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a54307533d9e",
+    "subject": "语文",
+    "name": "词类活用",
+    "canonical_name": "词类活用",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "归纳名词、形容词、动词活用及使动、意动、为动、数词活用。",
+    "source_refs": [
+      {
+        "page": 150,
+        "evidence_quote": "7 词类活用★★★ 1. 名词活用为动词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:f591cb0d9052",
+    "subject": "语文",
+    "name": "文言句式",
+    "canonical_name": "文言句式",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "判断句、被动句、省略句、倒装句。",
+    "source_refs": [
+      {
+        "page": 152,
+        "evidence_quote": "1. 判断句 1)“……者，……也”式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:2575a605fe08",
+    "subject": "语文",
+    "name": "常见文言固定句式",
+    "canonical_name": "常见文言固定句式",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "归纳疑问、反问、感叹、假设、选择、强调、比较、推测、指代、认定等固定句式。",
+    "source_refs": [
+      {
+        "page": 153,
+        "evidence_quote": "9 常见文言固定句式 1. 表示疑问的习惯用法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:0176e78c400d",
+    "subject": "语文",
+    "name": "方法清单",
+    "canonical_name": "方法清单",
+    "parent_id": "csf:语文:c:9298dbe014090f92",
+    "structure_type": "topic",
+    "description": "文言实词、虚词辨析、断句、信息筛选、归纳概括、翻译等方法。",
+    "source_refs": [
+      {
+        "page": 155,
+        "evidence_quote": "方法清单 1 文言实词辨析的方法 8 种 4 信息筛选题的解题方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:908f434f865b",
+    "subject": "语文",
+    "name": "古代文化常识",
+    "canonical_name": "古代文化常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "原文以“古代文化常识”为专题，知识清单列出称谓、官职、科举教育、地理、宗法、礼俗、历法、刑罚、服饰器物、诸子百家等主题。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "# 古代文化常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a5f259ea8001",
+    "subject": "语文",
+    "name": "称谓常识",
+    "canonical_name": "称谓常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍姓名称谓、谦称敬称平称贱称、谥号庙号年号尊号徽号、年龄称谓等。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "1 称谓常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:67dc2ac4b954",
+    "subject": "语文",
+    "name": "官职常识",
+    "canonical_name": "官职常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍常见官职与表示官职变动的词语。",
+    "source_refs": [
+      {
+        "page": 164,
+        "evidence_quote": "## 官职常识 ★ ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e8c3b2cd3850",
+    "subject": "语文",
+    "name": "科举教育",
+    "canonical_name": "科举教育",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍汉代征辟制、察举制，隋唐以后科举制及与科举相关的内容。",
+    "source_refs": [
+      {
+        "page": 168,
+        "evidence_quote": "## 3 科举教育"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e5396dc18aee",
+    "subject": "语文",
+    "name": "地理常识",
+    "canonical_name": "地理常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍地区名、政区名、城市村镇名等地理称谓。",
+    "source_refs": [
+      {
+        "page": 169,
+        "evidence_quote": "## 4 地理常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9f84862edc2b",
+    "subject": "语文",
+    "name": "宗法常识",
+    "canonical_name": "宗法常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍宗法、宗室、建储、嫡庶、东宫、昭穆、三纲五常、三从四德等宗法概念。",
+    "source_refs": [
+      {
+        "page": 171,
+        "evidence_quote": "## 5 宗法常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:62b9f0d99400",
+    "subject": "语文",
+    "name": "礼俗常识",
+    "canonical_name": "礼俗常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍五礼、冠礼、盟、牺牲、封禅、斋戒、社稷、拜礼、尊卑、避讳等礼俗。",
+    "source_refs": [
+      {
+        "page": 172,
+        "evidence_quote": "## 6 礼俗常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:80d22357b8a8",
+    "subject": "语文",
+    "name": "历法常识",
+    "canonical_name": "历法常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍纪年法、纪月法、纪日法、纪时法、传统节日及相关时间称谓。",
+    "source_refs": [
+      {
+        "page": 174,
+        "evidence_quote": "## 7 历法常识 ☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d462bbb96707",
+    "subject": "语文",
+    "name": "刑罚常识",
+    "canonical_name": "刑罚常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍髡、黥、刖、膑、宫、大辟、汤镬、车裂等古代刑罚。",
+    "source_refs": [
+      {
+        "page": 176,
+        "evidence_quote": "## 8 刑罚常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:3ac850a0da1c",
+    "subject": "语文",
+    "name": "服饰器物常识",
+    "canonical_name": "服饰器物常识",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍头衣、体衣、官员服饰、佩饰及食器、酒器、水器、兵器、乐器、衡器等器物。",
+    "source_refs": [
+      {
+        "page": 177,
+        "evidence_quote": "## 服饰器物常识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:b2ff98722a07",
+    "subject": "语文",
+    "name": "诸子百家",
+    "canonical_name": "诸子百家",
+    "parent_id": "csf:语文:c:35d3f478c83c6e7a",
+    "structure_type": "topic",
+    "description": "介绍儒家、道家、墨家、法家、兵家等学派及代表人物、主张、代表作。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "## 10 诸子百家"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:6d38ffbd7dde",
+    "subject": "语文",
+    "name": "古代诗歌的形象",
+    "canonical_name": "古代诗歌的形象",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "介绍人物形象、景物形象、事物形象，以及意象、意境等。",
+    "source_refs": [
+      {
+        "page": 179,
+        "evidence_quote": "## 1 古代诗歌的形象"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:73dc62db3796",
+    "subject": "语文",
+    "name": "古代诗歌鉴赏",
+    "canonical_name": "古代诗歌鉴赏",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "原文进入古代诗歌鉴赏专题，知识清单列形象、语言、表达技巧、思想内容；本段展开形象与语言。",
+    "source_refs": [
+      {
+        "page": 179,
+        "evidence_quote": "# 古代诗歌鉴赏"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e726a0b96787",
+    "subject": "语文",
+    "name": "古代诗歌的语言",
+    "canonical_name": "古代诗歌的语言",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "介绍古代诗歌中的炼字。",
+    "source_refs": [
+      {
+        "page": 180,
+        "evidence_quote": "## 2 古代诗歌的语言 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:21148bca8423",
+    "subject": "语文",
+    "name": "古代诗歌的表达技巧",
+    "canonical_name": "古代诗歌的表达技巧",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "表达方式、表现手法、修辞手法和行文结构等内容。",
+    "source_refs": [
+      {
+        "page": 182,
+        "evidence_quote": "## 3 古代诗歌的表达技巧"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e985d951e047",
+    "subject": "语文",
+    "name": "古代诗歌的思想内容",
+    "canonical_name": "古代诗歌的思想内容",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "古代诗歌常见题材与常见思想感情。",
+    "source_refs": [
+      {
+        "page": 187,
+        "evidence_quote": "## 4 古代诗歌的思想内容"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:0f182aa8a4d7",
+    "subject": "语文",
+    "name": "读懂诗家语",
+    "canonical_name": "读懂诗家语",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "古代诗歌语法特征与表意特征。",
+    "source_refs": [
+      {
+        "page": 188,
+        "evidence_quote": "## 2 读懂诗家语 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a09fd251f320",
+    "subject": "语文",
+    "name": "古代诗歌鉴赏思路",
+    "canonical_name": "古代诗歌鉴赏思路",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "从题目、注释、作者、诗眼、意象、典故、尾句等角度读懂诗歌。",
+    "source_refs": [
+      {
+        "page": 188,
+        "evidence_quote": "## 古代诗歌鉴赏思路 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:61fb368d3afe",
+    "subject": "语文",
+    "name": "古代诗歌鉴赏答题模式",
+    "canonical_name": "古代诗歌鉴赏答题模式",
+    "parent_id": "csf:语文:c:13d247753af586bb",
+    "structure_type": "topic",
+    "description": "鉴赏形象、品味语言、分析表达技巧、概括情感观点、比较评价等答题模式。",
+    "source_refs": [
+      {
+        "page": 190,
+        "evidence_quote": "## 3 古代诗歌鉴赏答题模式 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:088f52ffe10a",
+    "subject": "语文",
+    "name": "必修上册",
+    "canonical_name": "必修上册",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "section",
+    "description": "必修上册背诵篇目。",
+    "source_refs": [
+      {
+        "page": 197,
+        "evidence_quote": "## 必修上册"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:3a996a68ecdf",
+    "subject": "语文",
+    "name": "课标要求背诵的其他篇目",
+    "canonical_name": "课标要求背诵的其他篇目",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "仅见标题，具体篇目内容未在给定原文展开。",
+    "source_refs": [
+      {
+        "page": 197,
+        "evidence_quote": "## 2 课标要求背诵的其他篇目"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:4e57b224c485",
+    "subject": "语文",
+    "name": "高中教材背诵篇目",
+    "canonical_name": "高中教材背诵篇目",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "收录高中教材背诵篇目及理解型默写、高考链接等。",
+    "source_refs": [
+      {
+        "page": 197,
+        "evidence_quote": "## 1 高中教材背诵篇目"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e52ee5bdffc4",
+    "subject": "语文",
+    "name": "默写常见的名句名篇",
+    "canonical_name": "默写常见的名句名篇",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "高中教材背诵篇目与课标要求背诵的其他篇目。",
+    "source_refs": [
+      {
+        "page": 197,
+        "evidence_quote": "# 默写常见的名句名篇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a6854e61373d",
+    "subject": "语文",
+    "name": "念奴娇·赤壁怀古",
+    "canonical_name": "念奴娇·赤壁怀古",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "苏轼《念奴娇·赤壁怀古》复习篇目。",
+    "source_refs": [
+      {
+        "page": 201,
+        "evidence_quote": "念奴娇·赤壁怀古 苏轼"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:dce7f9d122ab",
+    "subject": "语文",
+    "name": "琵琶行并序",
+    "canonical_name": "琵琶行并序",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "白居易《琵琶行并序》复习篇目。",
+    "source_refs": [
+      {
+        "page": 201,
+        "evidence_quote": "白居易《琵琶行并序》中"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:2b4103e56a19",
+    "subject": "语文",
+    "name": "声声慢",
+    "canonical_name": "声声慢",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "李清照《声声慢》复习篇目。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "声声慢 李清照"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:43a91ce0b7fd",
+    "subject": "语文",
+    "name": "劝学",
+    "canonical_name": "劝学",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《荀子·劝学》复习篇目。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "劝学《荀子》"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:643a26e411b6",
+    "subject": "语文",
+    "name": "永遇乐·京口北固亭怀古",
+    "canonical_name": "永遇乐·京口北固亭怀古",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "辛弃疾《永遇乐·京口北固亭怀古》复习篇目。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "永遇乐·京口北固亭怀古 辛弃疾"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:47318f3336fd",
+    "subject": "语文",
+    "name": "师说",
+    "canonical_name": "师说",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "韩愈《师说》复习篇目。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "师说韩愈"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:cf5a01128fc6",
+    "subject": "语文",
+    "name": "赤壁赋",
+    "canonical_name": "赤壁赋",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "苏轼《赤壁赋》复习篇目。",
+    "source_refs": [
+      {
+        "page": 204,
+        "evidence_quote": "赤壁赋 苏轼"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:479f74c124d4",
+    "subject": "语文",
+    "name": "登泰山记",
+    "canonical_name": "登泰山记",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "姚鼐《登泰山记》复习篇目。",
+    "source_refs": [
+      {
+        "page": 205,
+        "evidence_quote": "登泰山记姚鼐"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:473b8b6ee767",
+    "subject": "语文",
+    "name": "静女",
+    "canonical_name": "静女",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《诗经·邶风·静女》复习篇目。",
+    "source_refs": [
+      {
+        "page": 206,
+        "evidence_quote": "静 女 《诗经·邶风》"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:f80ca11befad",
+    "subject": "语文",
+    "name": "涉江采芙蓉",
+    "canonical_name": "涉江采芙蓉",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《古诗十九首·涉江采芙蓉》复习篇目。",
+    "source_refs": [
+      {
+        "page": 206,
+        "evidence_quote": "涉江采芙蓉 《古诗十九首》"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:850710dba3d6",
+    "subject": "语文",
+    "name": "鹊桥仙",
+    "canonical_name": "鹊桥仙",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "秦观《鹊桥仙》复习篇目。",
+    "source_refs": [
+      {
+        "page": 207,
+        "evidence_quote": "鹊桥仙 秦观"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d34c5696ff3b",
+    "subject": "语文",
+    "name": "子路、曾皙、冉有、公西华侍坐",
+    "canonical_name": "子路、曾皙、冉有、公西华侍坐",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《论语》中侍坐章复习篇目。",
+    "source_refs": [
+      {
+        "page": 207,
+        "evidence_quote": "子路、曾皙、冉有、公西华侍坐 《论语》"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:df2f2ace3508",
+    "subject": "语文",
+    "name": "虞美人",
+    "canonical_name": "虞美人",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "李煜《虞美人》复习篇目。",
+    "source_refs": [
+      {
+        "page": 207,
+        "evidence_quote": "虞美人 李煜"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:33ceb41c8804",
+    "subject": "语文",
+    "name": "谏太宗十思疏",
+    "canonical_name": "谏太宗十思疏",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "魏征《谏太宗十思疏》复习篇目。",
+    "source_refs": [
+      {
+        "page": 208,
+        "evidence_quote": "谏太宗十思疏 魏征"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:4793f56282a6",
+    "subject": "语文",
+    "name": "答司马谏议书",
+    "canonical_name": "答司马谏议书",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "王安石《答司马谏议书》复习篇目。",
+    "source_refs": [
+      {
+        "page": 209,
+        "evidence_quote": "答司马谏议书 王安石"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:fb98a6be88cd",
+    "subject": "语文",
+    "name": "阿房宫赋",
+    "canonical_name": "阿房宫赋",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "杜牧《阿房宫赋》复习篇目。",
+    "source_refs": [
+      {
+        "page": 210,
+        "evidence_quote": "阿房宫赋 杜牧"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ee011a4600d3",
+    "subject": "语文",
+    "name": "六国论",
+    "canonical_name": "六国论",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "苏洵《六国论》复习篇目。",
+    "source_refs": [
+      {
+        "page": 211,
+        "evidence_quote": "六国论 苏洵"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:0548ad04d9a2",
+    "subject": "语文",
+    "name": "念奴娇·过洞庭",
+    "canonical_name": "念奴娇·过洞庭",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "张孝祥《念奴娇·过洞庭》复习篇目。",
+    "source_refs": [
+      {
+        "page": 212,
+        "evidence_quote": "念奴娇 · 过洞庭 张孝祥"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d10bf791c524",
+    "subject": "语文",
+    "name": "登岳阳楼",
+    "canonical_name": "登岳阳楼",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "杜甫《登岳阳楼》复习篇目。",
+    "source_refs": [
+      {
+        "page": 212,
+        "evidence_quote": "登岳阳楼杜甫"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d39ad06ff0c8",
+    "subject": "语文",
+    "name": "桂枝香·金陵怀古",
+    "canonical_name": "桂枝香·金陵怀古",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "王安石《桂枝香·金陵怀古》复习篇目。",
+    "source_refs": [
+      {
+        "page": 212,
+        "evidence_quote": "桂枝香·金陵怀古 王安石"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:562291ee6d0c",
+    "subject": "语文",
+    "name": "《论语》十二章",
+    "canonical_name": "《论语》十二章",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《论语》十二章复习篇目。",
+    "source_refs": [
+      {
+        "page": 213,
+        "evidence_quote": "《论语》十二章"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ff5112d7e5ea",
+    "subject": "语文",
+    "name": "游园",
+    "canonical_name": "游园",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "汤显祖《游园》复习篇目。",
+    "source_refs": [
+      {
+        "page": 213,
+        "evidence_quote": "游园汤显祖"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:21a351e01ed7",
+    "subject": "语文",
+    "name": "《老子》四章",
+    "canonical_name": "《老子》四章",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《老子》四章复习篇目。",
+    "source_refs": [
+      {
+        "page": 214,
+        "evidence_quote": "《老子》四章"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a6b0736d526b",
+    "subject": "语文",
+    "name": "大学之道",
+    "canonical_name": "大学之道",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《礼记·大学之道》复习篇目。",
+    "source_refs": [
+      {
+        "page": 214,
+        "evidence_quote": "大学之道《礼记》"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a0f912b22df9",
+    "subject": "语文",
+    "name": "无衣",
+    "canonical_name": "无衣",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "《诗经·秦风·无衣》复习篇目。",
+    "source_refs": [
+      {
+        "page": 215,
+        "evidence_quote": "无衣《诗经·秦风》"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d294985495ac",
+    "subject": "语文",
+    "name": "春江花月夜",
+    "canonical_name": "春江花月夜",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "张若虚《春江花月夜》复习篇目。",
+    "source_refs": [
+      {
+        "page": 215,
+        "evidence_quote": "春江花月夜 张若虚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e909bfac5197",
+    "subject": "语文",
+    "name": "将进酒",
+    "canonical_name": "将进酒",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "李白《将进酒》复习篇目。",
+    "source_refs": [
+      {
+        "page": 216,
+        "evidence_quote": "将进酒 李白"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:362a6f584b44",
+    "subject": "语文",
+    "name": "江城子·乙卯正月二十日夜记梦",
+    "canonical_name": "江城子·乙卯正月二十日夜记梦",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "苏轼《江城子·乙卯正月二十日夜记梦》复习篇目。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "江城子·乙卯正月二十日夜记梦 苏轼"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:750facccbf42",
+    "subject": "语文",
+    "name": "过秦论",
+    "canonical_name": "过秦论",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "贾谊《过秦论》复习篇目。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "过秦论 贾谊"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e30a0d3a5eb6",
+    "subject": "语文",
+    "name": "屈原列传",
+    "canonical_name": "屈原列传",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "司马迁《屈原列传》复习篇目。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "屈原列传 司马迁"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:6145d22b1338",
+    "subject": "语文",
+    "name": "五代史伶官传序",
+    "canonical_name": "五代史伶官传序",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "欧阳修《五代史伶官传序》复习篇目。",
+    "source_refs": [
+      {
+        "page": 219,
+        "evidence_quote": "五代史伶官传序 欧阳修"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9dd011f76ca2",
+    "subject": "语文",
+    "name": "李凭箜篌引",
+    "canonical_name": "李凭箜篌引",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "李贺《李凭箜篌引》复习篇目。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "李凭箜篌引李贺"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ae1a5b073ea8",
+    "subject": "语文",
+    "name": "燕歌行并序",
+    "canonical_name": "燕歌行并序",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "高适《燕歌行并序》复习篇目。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "燕歌行并序 高适"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:b4319fc656bc",
+    "subject": "语文",
+    "name": "选择性必修下册",
+    "canonical_name": "选择性必修下册",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "section",
+    "description": "古诗文篇目复习单元，原文列出离骚、蜀道难、蜀相等篇目及理解型默写、注释、答案。",
+    "source_refs": [
+      {
+        "page": 222,
+        "evidence_quote": "## 选择性必修下册\n\n### 1. [教材+课标] 离骚（节选）屈原"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d7b01832f88a",
+    "subject": "语文",
+    "name": "名篇名句默写方法",
+    "canonical_name": "名篇名句默写方法",
+    "parent_id": "csf:语文:c:bed70c723939e74c",
+    "structure_type": "topic",
+    "description": "名篇名句默写的识记方法和理解式默写解题口令。",
+    "source_refs": [
+      {
+        "page": 234,
+        "evidence_quote": "## 方法清单\n\n1 掌握默写六大方法\n\n2 理解式默写解锁口令"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:2af09ad601a3",
+    "subject": "语文",
+    "name": "论述类文本阅读基础知识",
+    "canonical_name": "论述类文本阅读基础知识",
+    "parent_id": "csf:语文:c:ba5f637574f4edd8",
+    "structure_type": "topic",
+    "description": "介绍论述类文本的三要素、论证结构思路、论证方法和常见种类。",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "## 2 论述类文本阅读基础知识\n\n1. 论述类文本的三要素：论点、论据和论证。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:2fd94a299a63",
+    "subject": "语文",
+    "name": "信息类文本阅读",
+    "canonical_name": "信息类文本阅读",
+    "parent_id": "csf:语文:c:ba5f637574f4edd8",
+    "structure_type": "topic",
+    "description": "信息类文本阅读知识板块，包含信息类文本阅读要点、论述类文本阅读基础知识、实用类文本阅读基础知识。",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "# 信息类文本阅读\n\n## 知识清单\n\n1 信息类文本阅读要点\n\n2 论述类文本阅读基础知识\n\n3 实用类文本阅读基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:6e3d907a2f26",
+    "subject": "语文",
+    "name": "实用类文本阅读基础知识",
+    "canonical_name": "实用类文本阅读基础知识",
+    "parent_id": "csf:语文:c:ba5f637574f4edd8",
+    "structure_type": "topic",
+    "description": "介绍实用类文本的分类及新闻、消息、通讯、访谈等常见类型。",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "## 3 实用类文本阅读基础知识\n\n为三类。一是新闻传媒类作品"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:77c1b2d86902",
+    "subject": "语文",
+    "name": "信息类文本阅读要点",
+    "canonical_name": "信息类文本阅读要点",
+    "parent_id": "csf:语文:c:ba5f637574f4edd8",
+    "structure_type": "topic",
+    "description": "介绍信息类文本阅读的概念、阅读对象、文本形式、文本要素和四步阅读法。",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "## 信息类文本阅读要点\n\n1. 概念解读：教育部考试中心张开在《基于高考评价体系的语文科考试内容改革实施路径》中指出，信息性阅读（即信息类文本阅读）是以求知求真的态度与方式阅读文本"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:bbb7b085d3ea",
+    "subject": "语文",
+    "name": "信息类文本阅读客观题考点及答题方法总结",
+    "canonical_name": "信息类文本阅读客观题考点及答题方法总结",
+    "parent_id": "csf:语文:c:ba5f637574f4edd8",
+    "structure_type": "section",
+    "description": "梳理文内信息筛选理解分析、推理判断、文外信息印证、论点论证说明方法分析、图表转换等客观题考点。",
+    "source_refs": [
+      {
+        "page": 244,
+        "evidence_quote": "1 信息类文本阅读客观题考点及答题方法总结"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:f1b0a1c77023",
+    "subject": "语文",
+    "name": "信息类文本阅读主观题考点及答题方法总结",
+    "canonical_name": "信息类文本阅读主观题考点及答题方法总结",
+    "parent_id": "csf:语文:c:ba5f637574f4edd8",
+    "structure_type": "section",
+    "description": "梳理归纳概括、比较材料异同、观点态度评价、观点迁移运用等主观题考点。",
+    "source_refs": [
+      {
+        "page": 249,
+        "evidence_quote": "2 信息类文本阅读主观题考点及答题方法总结"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:168b273c96d2",
+    "subject": "语文",
+    "name": "文学类文本阅读",
+    "canonical_name": "文学类文本阅读",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "topic",
+    "description": "包含小说、散文、现代诗歌、戏剧等阅读基础知识，本段展开小说阅读基础知识。",
+    "source_refs": [
+      {
+        "page": 253,
+        "evidence_quote": "# 文学类文本阅读\n\n1 小说阅读基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:4c267aeb1cd2",
+    "subject": "语文",
+    "name": "小说阅读基础知识",
+    "canonical_name": "小说阅读基础知识",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "讲解小说常识、阅读方法、人物形象、情节、环境、主题和表达技巧等。",
+    "source_refs": [
+      {
+        "page": 253,
+        "evidence_quote": "1 小说阅读基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:0a09aa480714",
+    "subject": "语文",
+    "name": "品味小说的语言",
+    "canonical_name": "品味小说的语言",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "topic",
+    "description": "小说语言鉴赏的含意与角度。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "### 6. 品味小说的语言"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:c888029e1970",
+    "subject": "语文",
+    "name": "散文阅读基础知识",
+    "canonical_name": "散文阅读基础知识",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "散文概念、特点、分类、阅读方法与鉴赏要点。",
+    "source_refs": [
+      {
+        "page": 262,
+        "evidence_quote": "## 2 散文阅读基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:c61ec0f5d499",
+    "subject": "语文",
+    "name": "现代诗歌阅读基础知识",
+    "canonical_name": "现代诗歌阅读基础知识",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "现代诗歌常识、阅读方法与鉴赏要点。",
+    "source_refs": [
+      {
+        "page": 267,
+        "evidence_quote": "## 3 现代诗歌阅读基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:3c5942466cac",
+    "subject": "语文",
+    "name": "戏剧阅读基础知识",
+    "canonical_name": "戏剧阅读基础知识",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "戏剧常识、阅读方法与鉴赏要点。",
+    "source_refs": [
+      {
+        "page": 273,
+        "evidence_quote": "## 4 戏剧阅读基础知识"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:f3152bf068fa",
+    "subject": "语文",
+    "name": "小说阅读答题方法",
+    "canonical_name": "小说阅读答题方法",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "topic",
+    "description": "小说阅读中概括人物、情节、环境、主题标题等答题方法。",
+    "source_refs": [
+      {
+        "page": 276,
+        "evidence_quote": "## 1 小说阅读答题方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:b6755064e4f8",
+    "subject": "语文",
+    "name": "散文阅读答题方法",
+    "canonical_name": "散文阅读答题方法",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "包含理解关键词句、探究标题、探究思想情感、梳理结构思路、鉴赏语言、概括内容、艺术效果等考点。",
+    "source_refs": [
+      {
+        "page": 282,
+        "evidence_quote": "2 散文阅读答题方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:45caee620357",
+    "subject": "语文",
+    "name": "现代诗歌阅读答题方法",
+    "canonical_name": "现代诗歌阅读答题方法",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "包含分析意象意境、体会独特情感、赏析表现手法等内容。",
+    "source_refs": [
+      {
+        "page": 287,
+        "evidence_quote": "3 现代诗歌阅读答题方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:5076ce066585",
+    "subject": "语文",
+    "name": "戏剧阅读答题方法",
+    "canonical_name": "戏剧阅读答题方法",
+    "parent_id": "csf:语文:c:a64f29d72e9e41c2",
+    "structure_type": "section",
+    "description": "包含把握戏剧冲突、品味戏剧语言、分析戏剧形象等内容。",
+    "source_refs": [
+      {
+        "page": 289,
+        "evidence_quote": "戏剧阅读答题方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:84813df96a11",
+    "subject": "语文",
+    "name": "审题立意",
+    "canonical_name": "审题立意",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "按一元生发、二元思辨、三元组合等类型讲解作文审题立意方法。",
+    "source_refs": [
+      {
+        "page": 292,
+        "evidence_quote": "1 审题立意"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ae64be49bf5a",
+    "subject": "语文",
+    "name": "议论文常见结构模式",
+    "canonical_name": "议论文常见结构模式",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "议论文本论部分常见结构，包括并列式、层进式、对照式。",
+    "source_refs": [
+      {
+        "page": 301,
+        "evidence_quote": "1）议论文常见结构模式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e288fab676b0",
+    "subject": "语文",
+    "name": "谋篇布局",
+    "canonical_name": "谋篇布局",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "考场作文结构安排专题，强调“中通外直”，包括议论文、记叙文、实用文常见结构模式。",
+    "source_refs": [
+      {
+        "page": 301,
+        "evidence_quote": "___2 谋篇布局 ___"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:1e731634000c",
+    "subject": "语文",
+    "name": "记叙文常见结构模式",
+    "canonical_name": "记叙文常见结构模式",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "记叙文常见结构，包括一线串珠式、画面组合式、诗文连缀式。",
+    "source_refs": [
+      {
+        "page": 305,
+        "evidence_quote": "2 ）记叙文常见结构模式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d46d425cee05",
+    "subject": "语文",
+    "name": "实用文常见结构模式",
+    "canonical_name": "实用文常见结构模式",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "实用类文体常见结构，包括读（观）后感引议联结式、书信体一唱三叹式、演说体环环相扣式。",
+    "source_refs": [
+      {
+        "page": 309,
+        "evidence_quote": "3 ）实用文常见结构模式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ab4d44a92a0f",
+    "subject": "语文",
+    "name": "素材选用",
+    "canonical_name": "素材选用",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "作文素材选用专题，按课本素材、经典素材、热点素材分类介绍运用技法。",
+    "source_refs": [
+      {
+        "page": 315,
+        "evidence_quote": "___ 3 素材选用 ___"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9b8fd0f49a76",
+    "subject": "语文",
+    "name": "课本素材",
+    "canonical_name": "课本素材",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "来自课本的素材及其运用技法，包括同质叠加法、异质对举法。",
+    "source_refs": [
+      {
+        "page": 316,
+        "evidence_quote": "1. 课本素材"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:af380e7e5640",
+    "subject": "语文",
+    "name": "经典素材",
+    "canonical_name": "经典素材",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "来自经典的素材及其运用技法，包括排引组合法、寻章摘句法。",
+    "source_refs": [
+      {
+        "page": 316,
+        "evidence_quote": "2. 经典素材"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:3ce508638858",
+    "subject": "语文",
+    "name": "热点素材",
+    "canonical_name": "热点素材",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "来自热点的素材及其运用技法，包括一材多用法、跨界组合法。",
+    "source_refs": [
+      {
+        "page": 317,
+        "evidence_quote": "3. 热点素材"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:218fc5cb91e1",
+    "subject": "语文",
+    "name": "美化语言",
+    "canonical_name": "美化语言",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "作文语言锤炼专题，介绍三比之法、四字短语等美化语言的方法。",
+    "source_refs": [
+      {
+        "page": 318,
+        "evidence_quote": "___ 4 美化语言 ___"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e55c0fec4489",
+    "subject": "语文",
+    "name": "对称句式",
+    "canonical_name": "对称句式",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "写作技法专题，包含对称拟题、对称开头、对称结尾。",
+    "source_refs": [
+      {
+        "page": 321,
+        "evidence_quote": "## 方法三 对称句式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9b32c65e05c2",
+    "subject": "语文",
+    "name": "引诗入文",
+    "canonical_name": "引诗入文",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "写作技法专题，包含妙引诗文、诗文连缀。",
+    "source_refs": [
+      {
+        "page": 322,
+        "evidence_quote": "## 方法四 引诗入文"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:4e474b235b08",
+    "subject": "语文",
+    "name": "经典作文素材积累",
+    "canonical_name": "经典作文素材积累",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "topic",
+    "description": "作文素材积累章节。",
+    "source_refs": [
+      {
+        "page": 323,
+        "evidence_quote": "# 经典作文素材积累"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:625a14133c28",
+    "subject": "语文",
+    "name": "必修上册（8个）",
+    "canonical_name": "必修上册（8个）",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "section",
+    "description": "必修上册8个人文主题素材。",
+    "source_refs": [
+      {
+        "page": 323,
+        "evidence_quote": "## 必修上册（8个）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:ebf04ce4181e",
+    "subject": "语文",
+    "name": "教材28个人文主题素材精华",
+    "canonical_name": "教材28个人文主题素材精华",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "section",
+    "description": "按教材人文主题组织的28个人文主题素材精华。",
+    "source_refs": [
+      {
+        "page": 323,
+        "evidence_quote": "# 教材28个人文主题素材精华"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:b187e8b90ab9",
+    "subject": "语文",
+    "name": "必修下册（8个）",
+    "canonical_name": "必修下册（8个）",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "section",
+    "description": "必修下册8个人文主题素材。",
+    "source_refs": [
+      {
+        "page": 326,
+        "evidence_quote": "## 必修下册（8个）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:7c69bf4d0b14",
+    "subject": "语文",
+    "name": "选择性必修上册（4个）",
+    "canonical_name": "选择性必修上册（4个）",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "section",
+    "description": "选择性必修上册4个人文主题素材。",
+    "source_refs": [
+      {
+        "page": 329,
+        "evidence_quote": "## 选择性必修上册（4个）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:5abffefa9f3a",
+    "subject": "语文",
+    "name": "选择性必修中册（4个）",
+    "canonical_name": "选择性必修中册（4个）",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "section",
+    "description": "选择性必修中册4个人文主题素材。",
+    "source_refs": [
+      {
+        "page": 331,
+        "evidence_quote": "## 选择性必修中册（4个）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:4c3f232645e2",
+    "subject": "语文",
+    "name": "选择性必修下册（4个）",
+    "canonical_name": "选择性必修下册（4个）",
+    "parent_id": "csf:语文:c:c104261ce2c4ceaa",
+    "structure_type": "section",
+    "description": "选择性必修下册4个人文主题素材。",
+    "source_refs": [
+      {
+        "page": 333,
+        "evidence_quote": "## 选择性必修下册（4个）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:1d6ca8407521",
+    "subject": "语文",
+    "name": "作家名片",
+    "canonical_name": "作家名片",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "介绍费孝通籍贯、生卒年月、主要成就、学术著作、地位影响。",
+    "source_refs": [
+      {
+        "page": 335,
+        "evidence_quote": "## 作家名片"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:4ad6d0761cb4",
+    "subject": "语文",
+    "name": "作品概述",
+    "canonical_name": "作品概述",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "介绍《乡土中国》创作背景、成书时间、创作意图、内容结构、思想主旨、作品价值、地位影响。",
+    "source_refs": [
+      {
+        "page": 335,
+        "evidence_quote": "## 作品概述"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:a88849c23cb0",
+    "subject": "语文",
+    "name": "章节导读",
+    "canonical_name": "章节导读",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "对《乡土中国》14篇文章逐章导读。",
+    "source_refs": [
+      {
+        "page": 336,
+        "evidence_quote": "## 3 章节导读"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:3b5a03cdba68",
+    "subject": "语文",
+    "name": "《乡土中国》阅读角度（示例）",
+    "canonical_name": "《乡土中国》阅读角度（示例）",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "提供突破核心概念、联系实际、品味学术著作语言特点等阅读角度。",
+    "source_refs": [
+      {
+        "page": 337,
+        "evidence_quote": "## 5 《乡土中国》阅读角度（示例）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:72c6fccb3d0d",
+    "subject": "语文",
+    "name": "核心概念",
+    "canonical_name": "核心概念",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "列出乡土社会、差序格局、团体格局、礼治社会、权力类型、亚普罗式、浮士德式等核心概念。",
+    "source_refs": [
+      {
+        "page": 337,
+        "evidence_quote": "## 4 核心概念"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:398812f12cf1",
+    "subject": "语文",
+    "name": "名家点评",
+    "canonical_name": "名家点评",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "收录对费孝通及其《乡土中国》的点评。",
+    "source_refs": [
+      {
+        "page": 339,
+        "evidence_quote": "## 6 名家点评"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:25576c42e7af",
+    "subject": "语文",
+    "name": "联系现实迁移",
+    "canonical_name": "联系现实迁移",
+    "parent_id": "cs01:语文:90fac66c390c",
+    "structure_type": "topic",
+    "description": "《乡土中国》整本书阅读中的联系现实迁移环节，提出实地考察与四个思考问题。",
+    "source_refs": [
+      {
+        "page": 341,
+        "evidence_quote": "## 4 联系现实迁移"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:74ffd9486710",
+    "subject": "语文",
+    "name": "知识清单",
+    "canonical_name": "知识清单",
+    "parent_id": "cs01:语文:1e25cfaf28d5",
+    "structure_type": "topic",
+    "description": "列出作品概述、作家名片、故事梗概、情节鉴赏、人物形象、人物关系图、诗词赏析、艺术特色、名家点评九个知识板块。",
+    "source_refs": [
+      {
+        "page": 342,
+        "evidence_quote": "知识清单"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:d9bf97af109d",
+    "subject": "语文",
+    "name": "阅读批注与主题研读",
+    "canonical_name": "阅读批注与主题研读",
+    "parent_id": "cs01:语文:1e25cfaf28d5",
+    "structure_type": "topic",
+    "description": "延续前文的阅读方法内容，包括六类批注和围绕主题开展群文研读。",
+    "source_refs": [
+      {
+        "page": 361,
+        "evidence_quote": "这六种批注可分两组，前三种（阐释型批注、赏析型批注、质疑型批注）侧重于对文本的“读”，是对文本的接受；后三种（补充型批注、感悟型批注、联想型批注）由“读”转向“写”，是对文本的再创作。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:9ee45d7a041a",
+    "subject": "语文",
+    "name": "高中常见多音字",
+    "canonical_name": "高中常见多音字",
+    "parent_id": "csf:语文:c:644af115758df61d",
+    "structure_type": "section",
+    "description": "高中常见多音字及其不同读音、义项和例词。",
+    "source_refs": [
+      {
+        "page": 362,
+        "evidence_quote": "## 2 高中常见多音字"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:e91d8fd07d3a",
+    "subject": "语文",
+    "name": "高中新教材常见易错字音",
+    "canonical_name": "高中新教材常见易错字音",
+    "parent_id": "csf:语文:c:644af115758df61d",
+    "structure_type": "section",
+    "description": "按字母编排的高中新教材常见易错字音清单。",
+    "source_refs": [
+      {
+        "page": 362,
+        "evidence_quote": "## 1 高中新教材常见易错字音"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:866f0c364c6a",
+    "subject": "语文",
+    "name": "常见音近、形近易混字",
+    "canonical_name": "常见音近、形近易混字",
+    "parent_id": "csf:语文:c:644af115758df61d",
+    "structure_type": "section",
+    "description": "常见音近、形近易混字的辨析清单。",
+    "source_refs": [
+      {
+        "page": 369,
+        "evidence_quote": "## 3 常见音近、形近易混字"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:30a4f2098b9d",
+    "subject": "语文",
+    "name": "古代诗歌中常见的意象",
+    "canonical_name": "古代诗歌中常见的意象",
+    "parent_id": "csf:语文:c:478948954e8672a2",
+    "structure_type": "section",
+    "description": "按草木、动物、自然气象、乐器乐曲、送别地点、边塞军旅等类别列举古代诗歌常见意象。",
+    "source_refs": [
+      {
+        "page": 374,
+        "evidence_quote": "## 古代诗歌中常见的意象 $ ^{★} $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:语文:8a084c3d3323",
+    "subject": "语文",
+    "name": "古代诗歌中常见的典故",
+    "canonical_name": "古代诗歌中常见的典故",
+    "parent_id": "csf:语文:c:478948954e8672a2",
+    "structure_type": "section",
+    "description": "列举古代诗歌中常见典故的来源、含义和用法。",
+    "source_refs": [
+      {
+        "page": 377,
+        "evidence_quote": "## 2 古代诗歌中常见的典故"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge Foundation V0.1-usable Knowledge Relation",
+  "type": "object",
+  "required": ["relation_id", "subject", "source_node_id", "target_node_id", "relation_type", "relation_scope", "evidence_level", "evidence_refs", "confidence", "status", "consumer_use"],
+  "properties": {
+    "relation_id": {"type": "string"},
+    "subject": {"type": "string"},
+    "source_node_id": {"type": "string"},
+    "target_node_id": {"type": "string"},
+    "relation_type": {"enum": ["prerequisite", "part_of", "has_part", "is_a", "derives_from", "applies_to", "contrasts_with", "related_to", "depends_on", "explains", "equivalent_to", "causes"]},
+    "relation_scope": {"const": "semantic"},
+    "evidence_level": {"enum": ["source_evidence", "semantic_derived"]},
+    "evidence_refs": {"type": "array", "items": {"type": "object"}},
+    "reasoning_summary": {"type": "string", "description": "Why the relation holds; required for semantic_derived."},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "status": {"enum": ["candidate", "confirmed", "uncertain"]},
+    "consumer_use": {"type": "array", "items": {"enum": ["fact", "related", "path"]}},
+    "derivation": {"type": "string"}
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "subject": "生物",
+  "batch": 8,
+  "request_ids": [
+    "kfch:生物:f4ff5e138d641ee2",
+    "kfch:生物:fbd0c8a5f5cc5017",
+    "kfch:生物:fcb6ffde0d1f2f67",
+    "kfch:生物:fce4411d9d6e87a2",
+    "kfch:生物:0f688ae85ded037a",
+    "kfch:生物:1168a74bee95761d",
+    "kfch:生物:11e5ce059e2a5627",
+    "kfch:生物:2350c6e4b21c89b7",
+    "kfch:生物:2e13d2b6efbde750",
+    "kfch:生物:2f59d0f079679eff",
+    "kfch:生物:45f4ffc7dbb3da34",
+    "kfch:生物:59ffd689205e19e0",
+    "kfch:生物:5f1c5c5347d2f63b",
+    "kfch:生物:780871db7e0acf71",
+    "kfch:生物:7e82624a224279db",
+    "kfch:生物:928049c5a4da34aa",
+    "kfch:生物:97dde18e04ec4008",
+    "kfch:生物:9a51d53a7d791ef5",
+    "kfch:生物:a3fd8319ae4ead42",
+    "kfch:生物:aeb1fe6e1428c7ae",
+    "kfch:生物:aed7ddde64dc25b5",
+    "kfch:生物:c0a394650feeacbb",
+    "kfch:生物:d921c03fcb54891d",
+    "kfch:生物:e1178177537d83c0",
+    "kfch:生物:f61311d96913e8fa",
+    "kfch:生物:079548ee02dab790",
+    "kfch:生物:0a547c34ea9003f7",
+    "kfch:生物:142ba538822c0079",
+    "kfch:生物:15004ea63489e406",
+    "kfch:生物:241d456542e3b017"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:f4ff5e138d641ee2",
+      "canonical_name": "遗传系谱图分析",
+      "node_type": "method",
+      "definition": "依据遗传系谱图中亲子代患病情况推断单基因遗传病类型并计算相关概率的分析方法。",
+      "scope": "适用于已知或可推断系谱的孟德尔单基因遗传病概率分析；不用于多基因或复杂疾病的确诊。",
+      "aliases": [
+        "系谱图分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:fbd0c8a5f5cc5017",
+      "canonical_name": "卵细胞形成",
+      "node_type": "concept",
+      "definition": "卵原细胞经减数分裂形成卵细胞和极体的过程，细胞质分裂不均等，一个卵原细胞最终产生一个卵细胞和三个极体。",
+      "scope": "适用于动物卵细胞发生和减数分裂产物比较；与精子形成区别在于不均等分裂且不变形。",
+      "aliases": [
+        "卵子发生",
+        "卵细胞发生"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:fcb6ffde0d1f2f67",
+      "canonical_name": "连锁互换定律",
+      "node_type": "concept",
+      "definition": "摩尔根等发现的遗传学规律，指同一染色体上的非等位基因可连锁传递，同源染色体非姐妹染色单体间互换可产生重组型配子。",
+      "scope": "适用于真核生物减数分裂中同源染色体上基因的遗传分析，区分完全连锁和不完全连锁；与自由组合定律适用条件不同。",
+      "aliases": [
+        "连锁与交换定律",
+        "连锁交换定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:fce4411d9d6e87a2",
+      "canonical_name": "伴性遗传致死与缺失",
+      "node_type": "concept",
+      "definition": "伴性遗传分析中处理配子致死、个体致死以及基因或染色体缺失的特殊情形，缺失部分常用O表示。",
+      "scope": "适用于X或Y染色体连锁基因的杂交后代比例计算，需明确致死发生时期和缺失片段；不改变分离定律和自由组合定律的基本规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称下并列包含配子致死、个体致死、基因缺失和染色体缺失等情形，可分别作为独立考点。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:0f688ae85ded037a",
+      "canonical_name": "T2噬菌体侵染细菌实验",
+      "node_type": "experiment",
+      "definition": "赫尔希和蔡斯用32P、35S分别标记T2噬菌体DNA和蛋白质，追踪侵染大肠杆菌过程以证明DNA是遗传物质的实验。",
+      "scope": "适用于噬菌体侵染细菌的遗传物质探究，依赖放射性同位素标记和离心分离；不能直接证明所有生物的遗传物质。",
+      "aliases": [
+        "噬菌体侵染细菌实验",
+        "赫尔希和蔡斯实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:1168a74bee95761d",
+      "canonical_name": "基因",
+      "node_type": "concept",
+      "definition": "通常指有遗传效应的DNA片段，是控制生物性状的遗传物质结构和功能基本单位。",
+      "scope": "真核生物中主要位于染色体上并呈线性排列；少数病毒基因为RNA片段，需与广义遗传因子区分。",
+      "aliases": [
+        "遗传因子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:11e5ce059e2a5627",
+      "canonical_name": "原核细胞和真核细胞基因结构",
+      "node_type": "concept",
+      "definition": "比较原核细胞与真核细胞基因编码区连续性的概念，原核基因编码区连续，真核基因编码区不连续并含外显子和内含子。",
+      "scope": "适用于基因转录和mRNA加工差异分析；以编码区结构为边界，不涉及染色体高级结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:2350c6e4b21c89b7",
+      "canonical_name": "DNA是主要的遗传物质",
+      "node_type": "concept",
+      "definition": "综合多种生物遗传物质研究得出的结论，即绝大多数生物的遗传物质是DNA，少数病毒为RNA。",
+      "scope": "适用于生物界遗传物质种类的总体概括；对具体某一种生物需具体判断其遗传物质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:2e13d2b6efbde750",
+      "canonical_name": "DNA双螺旋结构",
+      "node_type": "concept",
+      "definition": "DNA分子由两条反向平行的脱氧核苷酸链盘旋形成双螺旋，脱氧核糖和磷酸交替连接构成骨架，碱基通过氢键互补配对。",
+      "scope": "描述DNA二级结构，适用于真核和原核DNA及部分病毒DNA；不直接说明复制或表达过程。",
+      "aliases": [
+        "DNA双螺旋模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:2f59d0f079679eff",
+      "canonical_name": "DNA半不连续复制",
+      "node_type": "process",
+      "definition": "DNA复制时前导链连续合成、滞后链以冈崎片段不连续合成后再连接的复制方式。",
+      "scope": "适用于解释双链DNA复制中两条新链合成方向差异；与半保留复制强调模板链保留不同。",
+      "aliases": [
+        "半不连续复制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:45f4ffc7dbb3da34",
+      "canonical_name": "格里菲思肺炎链球菌体内转化实验",
+      "node_type": "experiment",
+      "definition": "格里菲思用小鼠进行肺炎链球菌体内转化实验，发现加热致死的S型细菌含可使R型活菌转化为S型活菌的转化因子。",
+      "scope": "适用于说明转化现象和转化因子的存在，不能证明转化因子是DNA；与艾弗里体外实验区分。",
+      "aliases": [
+        "格里菲思体内转化实验",
+        "肺炎链球菌体内转化实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:59ffd689205e19e0",
+      "canonical_name": "DNA复制",
+      "node_type": "process",
+      "definition": "以亲代DNA为模板合成子代DNA的过程，具有边解旋边复制和半保留复制特点。",
+      "scope": "适用于细胞分裂前DNA的忠实复制及遗传信息传递；真核和原核复制起点数目不同，需与转录区分。",
+      "aliases": [
+        "DNA的复制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:5f1c5c5347d2f63b",
+      "canonical_name": "碱基计算规律",
+      "node_type": "concept",
+      "definition": "依据DNA双链碱基互补配对关系总结的数量和比例计算规则，如双链中嘌呤总数等于嘧啶总数。",
+      "scope": "适用于双链DNA的碱基比例推算；单链或RNA不直接套用双链相等规律。",
+      "aliases": [
+        "DNA碱基计算规律",
+        "碱基互补配对计算规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:780871db7e0acf71",
+      "canonical_name": "DNA指纹技术",
+      "node_type": "concept",
+      "definition": "利用不同个体DNA中高度重复序列形成的特征性带型进行个体识别和亲缘关系判断的技术。",
+      "scope": "适用于刑事侦查、亲子鉴定等个体识别场景；依赖基因组高度重复序列的高度特异性，不用于直接测定基因表达。",
+      "aliases": [
+        "DNA指纹分析",
+        "DNA指纹鉴定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:7e82624a224279db",
+      "canonical_name": "艾弗里肺炎链球菌体外转化实验",
+      "node_type": "experiment",
+      "definition": "艾弗里等在体外分别处理S型细菌各成分，证明DNA才是使R型细菌产生稳定遗传变化的物质。",
+      "scope": "适用于确定肺炎链球菌转化因子的化学本质；与格里菲思体内实验相比能区分DNA、蛋白质等成分。",
+      "aliases": [
+        "艾弗里体外转化实验",
+        "肺炎链球菌体外转化实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:928049c5a4da34aa",
+      "canonical_name": "T2噬菌体",
+      "node_type": "concept",
+      "definition": "专门寄生在大肠杆菌体内的病毒，由蛋白质外壳和DNA组成，头部含DNA。",
+      "scope": "作为噬菌体侵染实验材料；不同于烟草花叶病毒等RNA病毒。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:97dde18e04ec4008",
+      "canonical_name": "转化因子",
+      "node_type": "concept",
+      "definition": "格里菲思实验中能使R型活细菌转化为S型活细菌的活性物质，其实质是S型细菌的一段DNA。",
+      "scope": "适用于肺炎链球菌转化现象中的遗传物质分析；不等同于所有可移动遗传元件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:9a51d53a7d791ef5",
+      "canonical_name": "DNA分子的特性",
+      "node_type": "property",
+      "definition": "DNA具有多样性、特异性和稳定性，分别由碱基对排列顺序变化、特定排列顺序和双螺旋结构等体现。",
+      "scope": "适用于说明DNA作为遗传物质的信息容量和个体识别基础；描述特性而非复制机制。",
+      "aliases": [
+        "DNA的特性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a3fd8319ae4ead42",
+      "canonical_name": "DNA片段中的遗传信息",
+      "node_type": "concept",
+      "definition": "核酸中四种碱基的排列顺序所代表的遗传信息，DNA片段通过特定碱基序列储存信息。",
+      "scope": "适用于基因和DNA序列信息分析；遗传信息不等同于具体性状本身。",
+      "aliases": [
+        "DNA遗传信息"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:aeb1fe6e1428c7ae",
+      "canonical_name": "DNA多起点复制",
+      "node_type": "process",
+      "definition": "DNA复制从多个复制起点同时起始的方式，真核生物染色体DNA一般多起点复制，细菌DNA通常只有一个起点。",
+      "scope": "适用于解释真核基因组复制速率和复制泡形成；与半不连续复制描述新链合成方式不同。",
+      "aliases": [
+        "多起点复制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:aed7ddde64dc25b5",
+      "canonical_name": "S型细菌与R型细菌",
+      "node_type": "concept",
+      "definition": "肺炎链球菌的两种类型，S型有荚膜和致病性，R型无荚膜和无致病性。",
+      "scope": "适用于肺炎链球菌转化实验中的菌落和致病性比较；两者差异与荚膜有无相关。",
+      "aliases": [
+        "S型细菌和R型细菌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c0a394650feeacbb",
+      "canonical_name": "RNA是遗传物质的实验证据",
+      "node_type": "concept",
+      "definition": "烟草花叶病毒感染实验和重建实验表明RNA是烟草花叶病毒的遗传物质，蛋白质不是。",
+      "scope": "适用于RNA病毒遗传物质判定；不能推广为所有生物遗传物质都是RNA。",
+      "aliases": [
+        "RNA是遗传物质的证据"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:d921c03fcb54891d",
+      "canonical_name": "遗传物质应具备的特点",
+      "node_type": "concept",
+      "definition": "作为遗传物质通常应能自我复制、指导蛋白质合成、储存大量遗传信息、结构较稳定并能发生可遗传突变。",
+      "scope": "适用于判断和比较DNA、RNA等遗传物质候选分子的条件；是理论归纳而非具体实验结论。",
+      "aliases": [
+        "遗传物质的特点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:e1178177537d83c0",
+      "canonical_name": "真核生物中染色体、DNA、基因、脱氧核苷酸之间的关系",
+      "node_type": "concept",
+      "definition": "真核生物中染色体、DNA、基因、脱氧核苷酸之间的层次与组成关系，即染色体主要由DNA和蛋白质组成，基因是有遗传效应的DNA片段，脱氧核苷酸是DNA的基本单位。",
+      "scope": "用于梳理真核生物遗传物质组成的包含关系；不适用于说明RNA病毒的遗传物质结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:f61311d96913e8fa",
+      "canonical_name": "DNA半保留复制的实验证据",
+      "node_type": "experiment",
+      "definition": "梅塞尔森和斯塔尔以大肠杆菌为材料，用同位素标记和密度梯度离心证明DNA以半保留方式复制的实验。",
+      "scope": "适用于验证半保留复制假说；实验材料为大肠杆菌，结论可说明DNA复制方式但需与复制过程本身区分。",
+      "aliases": [
+        "梅塞尔森-斯塔尔实验",
+        "DNA半保留复制实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:079548ee02dab790",
+      "canonical_name": "tRNA",
+      "node_type": "concept",
+      "definition": "转运RNA，是翻译中搬运氨基酸的RNA，一端结合氨基酸，另一端含反密码子识别mRNA密码子。",
+      "scope": "适用于翻译过程分析；与mRNA携带遗传信息和rRNA构成核糖体不同。",
+      "aliases": [
+        "转运RNA",
+        "转移RNA"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:0a547c34ea9003f7",
+      "canonical_name": "管家基因",
+      "node_type": "concept",
+      "definition": "在所有细胞中都表达、指导合成维持细胞基本生命活动必需蛋白质的基因。",
+      "scope": "用于区别于只在特定细胞表达的奢侈基因；其表达产物通常参与基本代谢和结构维持。",
+      "aliases": [
+        "持家基因"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:142ba538822c0079",
+      "canonical_name": "基因的选择性表达与细胞分化",
+      "node_type": "process",
+      "definition": "细胞分化的实质是基因选择性表达，分化前后细胞DNA不变但mRNA和蛋白质不完全相同。",
+      "scope": "适用于解释同一生物体不同细胞形态功能差异；与基因突变导致细胞异常不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:15004ea63489e406",
+      "canonical_name": "表观遗传",
+      "node_type": "concept",
+      "definition": "生物体基因碱基序列保持不变，但基因表达和表型发生可遗传变化的现象。",
+      "scope": "适用于DNA甲基化、组蛋白修饰等机制及环境影响的遗传分析；区别于DNA序列突变引起的遗传变异。",
+      "aliases": [
+        "表观遗传现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:241d456542e3b017",
+      "canonical_name": "多聚核糖体",
+      "node_type": "concept",
+      "definition": "一个mRNA分子上相继结合多个核糖体形成的结构，可同时进行翻译。",
+      "scope": "适用于说明少量mRNA迅速合成大量蛋白质；不改变每条肽链的氨基酸序列。",
+      "aliases": [
+        "多核糖体",
+        "聚核糖体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

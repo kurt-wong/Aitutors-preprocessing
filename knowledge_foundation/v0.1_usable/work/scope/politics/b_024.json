@@ -1,0 +1,417 @@
+{
+  "subject": "思想政治",
+  "batch": 24,
+  "request_ids": [
+    "kfch:思想政治:f7ee6b4743567981",
+    "kfch:思想政治:fbf5131d3d345cf4",
+    "kfch:思想政治:fbfceaeb409f197f",
+    "kfch:思想政治:fc514b115a20a48d",
+    "kfch:思想政治:0d6979287e28bd03",
+    "kfch:思想政治:0eb6ce4cb78a5db0",
+    "kfch:思想政治:1e6ac996dff18975",
+    "kfch:思想政治:201a4afa56592fd3",
+    "kfch:思想政治:212c10266fe1d569",
+    "kfch:思想政治:28b4d084e9e0bc6b",
+    "kfch:思想政治:29d8a5762d528368",
+    "kfch:思想政治:3d001cf4f9772678",
+    "kfch:思想政治:455c2099ca740280",
+    "kfch:思想政治:58bc411fde5383f5",
+    "kfch:思想政治:58c7e7764226001d",
+    "kfch:思想政治:680fa9d8822469fe",
+    "kfch:思想政治:71a47a86bfa65d38",
+    "kfch:思想政治:7cc8c118461818d8",
+    "kfch:思想政治:80472bbb27b954be",
+    "kfch:思想政治:848d96e2448b1e86",
+    "kfch:思想政治:8fce7c9e04c10c04",
+    "kfch:思想政治:9fe8f81e01707448",
+    "kfch:思想政治:b0377d5c9318075c",
+    "kfch:思想政治:b44622256b25fd5f",
+    "kfch:思想政治:bd4fb19f21216412",
+    "kfch:思想政治:bd8f8725fcfb7f21",
+    "kfch:思想政治:c04b0406bf686251",
+    "kfch:思想政治:c67ed72b8ee18ca3",
+    "kfch:思想政治:ce753ff82aef41f3",
+    "kfch:思想政治:d23b48b0c761140e"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:f7ee6b4743567981",
+      "canonical_name": "知识产权",
+      "node_type": "concept",
+      "definition": "知识产权是权利人依法就作品、发明创造等智力成果以及商标、地理标志等工商业标记享有的专有权利。",
+      "scope": "适用于著作权、专利权、商标权等以智力成果或工商业标记为客体的领域，区别于物权、债权等有形财产权。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:fbf5131d3d345cf4",
+      "canonical_name": "民事行为能力",
+      "node_type": "concept",
+      "definition": "民事行为能力是法律确认民事主体通过自己的行为从事民事活动、取得民事权利和承担民事义务的资格或能力。",
+      "scope": "适用于判断民事主体能否独立实施有效民事法律行为；与民事权利能力不同，后者是享有权利和承担义务的资格。",
+      "aliases": [
+        "行为能力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:fbfceaeb409f197f",
+      "canonical_name": "合同内容",
+      "node_type": "concept",
+      "definition": "合同内容是合同当事人约定的权利义务条款，通常包括当事人、标的、数量、质量、价款或报酬、履行期限地点方式、违约责任和争议解决方式等。",
+      "scope": "规范合同条款的确定与合同成立判断；当事人、标的、数量通常为必备条款，缺少则合同不成立。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:fc514b115a20a48d",
+      "canonical_name": "意思表示",
+      "node_type": "concept",
+      "definition": "意思表示是行为人把希望发生一定法律效果的内心意思以一定方式表达于外部的行为。",
+      "scope": "是民事法律行为成立的核心要素，适用于合同、遗嘱等以意思表示为要素的行为；其形式可明示或默示，但法律另有规定除外。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:0d6979287e28bd03",
+      "canonical_name": "探望权",
+      "node_type": "concept",
+      "definition": "探望权是离婚后不直接抚养子女的父或母依法享有的探望子女的权利。",
+      "scope": "适用于离婚后父母子女关系存续情形；直接抚养子女的一方负有协助义务，行使方式应有利于子女身心健康。",
+      "aliases": [
+        "探视权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:0eb6ce4cb78a5db0",
+      "canonical_name": "结婚",
+      "node_type": "concept",
+      "definition": "结婚是男女双方依照法律规定的条件和程序确立婚姻关系的行为。",
+      "scope": "是夫妻关系的起点，须符合结婚法定条件并履行结婚登记程序；与同居关系相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:1e6ac996dff18975",
+      "canonical_name": "离婚",
+      "node_type": "concept",
+      "definition": "离婚是夫妻双方依法解除婚姻关系的法律行为。",
+      "scope": "以夫妻感情确已破裂为实体条件，可通过协议离婚或裁判离婚实现；解除后夫妻权利义务终止，但父母子女关系不当然消除。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:201a4afa56592fd3",
+      "canonical_name": "遗赠",
+      "node_type": "concept",
+      "definition": "遗赠是自然人以遗嘱方式将个人财产赠与国家、集体或者法定继承人以外的组织、个人的单方民事法律行为。",
+      "scope": "受遗赠人须为法定继承人以外的主体；遗赠不属于继承，有遗嘱不一定是遗嘱继承。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:212c10266fe1d569",
+      "canonical_name": "夫妻人身关系平等",
+      "node_type": "concept",
+      "definition": "夫妻人身关系平等是夫妻在人格、姓名、人身自由和家庭地位等方面平等享有权利和承担义务。",
+      "scope": "适用于夫妻人身关系领域，表现为双方各用自己姓名、子女可随父姓或母姓、均有参加生产工作学习和社会活动自由等；与夫妻财产关系平等并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:28b4d084e9e0bc6b",
+      "canonical_name": "夫妻财产关系平等",
+      "node_type": "concept",
+      "definition": "夫妻财产关系平等是夫妻对共同财产享有平等处理权，并可依法约定夫妻财产归属的财产关系原则。",
+      "scope": "涉及夫妻共同财产与个人财产的划分、约定财产制及共同财产处理；与夫妻人身关系平等共同构成夫妻地位平等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:29d8a5762d528368",
+      "canonical_name": "法定继承",
+      "node_type": "concept",
+      "definition": "法定继承是在被继承人未立遗嘱或所立遗嘱无效时，由法律直接规定继承人范围、顺序和遗产分配原则的继承方式。",
+      "scope": "适用于无有效遗嘱或遗嘱未处分部分；第一顺序为配偶、子女、父母，第二顺序为兄弟姐妹、祖父母、外祖父母，先顺序继承排斥后顺序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:3d001cf4f9772678",
+      "canonical_name": "结婚法定条件",
+      "node_type": "concept",
+      "definition": "结婚法定条件是法律规定的结婚必须具备的实质要件，包括双方完全自愿、达到法定婚龄、符合一夫一妻制以及非直系血亲或三代以内旁系血亲。",
+      "scope": "适用于婚姻成立的实质审查；与结婚登记程序要件共同构成合法婚姻成立条件。",
+      "aliases": [
+        "结婚条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:455c2099ca740280",
+      "canonical_name": "成年子女赡养义务",
+      "node_type": "concept",
+      "definition": "成年子女赡养义务是成年子女对父母承担的经济供养、生活照料和精神慰藉等法定义务。",
+      "scope": "适用于父母需要赡养时；要求尊重体贴父母、不干涉父母婚姻自由，与父母对未成年子女抚养义务相对应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:58bc411fde5383f5",
+      "canonical_name": "婚姻制度基本原则",
+      "node_type": "concept",
+      "definition": "婚姻制度基本原则是贯穿婚姻家庭关系始终的基本准则，包括婚姻自由、一夫一妻、男女平等以及保护妇女未成年人老年人残疾人合法权益等。",
+      "scope": "适用于结婚、离婚和家庭关系的立法与司法；婚姻自由包括结婚自由和离婚自由，各项原则共同约束婚姻家庭行为。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:58c7e7764226001d",
+      "canonical_name": "协议离婚",
+      "node_type": "concept",
+      "definition": "协议离婚是夫妻双方自愿离婚，就子女抚养、财产分割等达成协议，并亲自到婚姻登记机关申请离婚登记而解除婚姻关系的方式。",
+      "scope": "须双方亲自申请，经过离婚冷静期三十日后再亲自申请发给离婚证；取得离婚证时夫妻关系解除。",
+      "aliases": [
+        "登记离婚"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:680fa9d8822469fe",
+      "canonical_name": "旁系血亲亲等计算",
+      "node_type": "method",
+      "definition": "旁系血亲亲等计算是从自身溯至同源血亲，再数至对方以确定亲等的方法。",
+      "scope": "用于判断禁婚亲等，如兄弟姐妹为二代旁系血亲，堂兄弟姐妹为三代旁系血亲；直系血亲不适用旁系计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:71a47a86bfa65d38",
+      "canonical_name": "裁判离婚",
+      "node_type": "concept",
+      "definition": "裁判离婚是由人民法院管辖和处理，经调解或判决解除婚姻关系的离婚方式。",
+      "scope": "适用于一方要求离婚或双方对离婚相关事项不能达成协议等情形；人民法院审理离婚案件应当调解，一审判决离婚在生效前不得另行结婚。",
+      "aliases": [
+        "诉讼离婚"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:7cc8c118461818d8",
+      "canonical_name": "夫妻约定财产",
+      "node_type": "concept",
+      "definition": "夫妻约定财产是夫妻在平等自愿基础上以书面形式约定婚姻关系存续期间所得财产及婚前财产归各自所有、共同所有或部分各自部分共同所有的财产制度。",
+      "scope": "约定应采用书面形式并对双方有约束力；其效力优先于法定夫妻财产制，但不得损害第三人合法权益。",
+      "aliases": [
+        "约定财产制",
+        "夫妻财产约定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:80472bbb27b954be",
+      "canonical_name": "夫妻地位平等",
+      "node_type": "concept",
+      "definition": "夫妻地位平等是夫妻在婚姻家庭中平等行使权利、平等履行义务并共同承担家庭和社会责任的夫妻关系核心原则。",
+      "scope": "贯穿夫妻人身关系和财产关系，表现为人格独立、姓名自由、人身自由和共同财产平等处理等；与夫妻人身关系平等、财产关系平等为总分类系。",
+      "aliases": [
+        "夫妻平等"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:848d96e2448b1e86",
+      "canonical_name": "夫妻个人债务",
+      "node_type": "concept",
+      "definition": "夫妻个人债务是夫妻一方在婚姻关系存续期间以个人名义超出家庭日常生活需要所负，且不属于夫妻共同债务的债务。",
+      "scope": "原则上由负债一方个人清偿；债权人能证明用于夫妻共同生活、共同生产经营或基于双方共同意思表示的，才可认定为共同债务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8fce7c9e04c10c04",
+      "canonical_name": "遗嘱继承",
+      "node_type": "concept",
+      "definition": "遗嘱继承是在法定继承人范围内，按照被继承人所立合法有效遗嘱确定具体继承人及继承份额的继承方式。",
+      "scope": "适用于存在合法有效遗嘱的情形，其效力优先于法定继承；遗嘱将财产赠与法定继承人以外主体则属于遗赠。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:9fe8f81e01707448",
+      "canonical_name": "成年意定监护制度",
+      "node_type": "concept",
+      "definition": "成年意定监护制度是具有完全民事行为能力的成年人以书面形式事先确定监护人，在其丧失或部分丧失民事行为能力时由该监护人履行监护职责的制度。",
+      "scope": "适用于成年人在具备完全民事行为能力时的预先安排；监护职责自该成年人丧失或部分丧失民事行为能力时开始，而非协议订立时开始。",
+      "aliases": [
+        "意定监护"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b0377d5c9318075c",
+      "canonical_name": "遗赠扶养协议",
+      "node_type": "concept",
+      "definition": "遗赠扶养协议是自然人与继承人以外的组织或个人签订的，由对方承担生养死葬义务并享有受遗赠权利的书面协议。",
+      "scope": "须采用书面形式；在遗产处理中效力最高，优于遗嘱继承、遗赠和法定继承。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:b44622256b25fd5f",
+      "canonical_name": "抚养、赡养与扶养",
+      "node_type": "concept",
+      "definition": "抚养、赡养与扶养是家庭成员间三类法定扶助义务：抚养为长辈对晚辈的抚育教养，赡养为晚辈对长辈的物质和精神供养，扶养为平辈亲属间经济供养和生活扶助。",
+      "scope": "分别适用于长辈与晚辈、晚辈与长辈、平辈亲属之间；三者均为构建和睦家庭的法定义务，不能相互混同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含抚养、赡养、扶养三个并列概念，宜分别拆分界定。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:bd4fb19f21216412",
+      "canonical_name": "遗产与继承权",
+      "node_type": "concept",
+      "definition": "遗产是被继承人死亡时遗留的个人合法财产；继承权是继承人依法承受遗产的财产性权利。",
+      "scope": "遗产须为死亡时遗留的个人合法财产，赃物赃款等不属于遗产；继承权围绕遗产承受发生，与遗赠、遗赠扶养协议等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含遗产与继承权两个关联概念，宜分别拆分界定。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:bd8f8725fcfb7f21",
+      "canonical_name": "遗嘱",
+      "node_type": "concept",
+      "definition": "遗嘱是遗嘱人生前依法处分个人合法财产及相关事务，并于死亡时生效的单方意思表示。",
+      "scope": "须符合法定形式，包括自书、代书、打印、录音录像、口头和公证遗嘱等；遗嘱处分对象为个人合法财产，与遗赠扶养协议不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:c04b0406bf686251",
+      "canonical_name": "父母对未成年子女的义务",
+      "node_type": "concept",
+      "definition": "父母对未成年子女的义务是父母依法承担的抚养、教育、保护和监护职责。",
+      "scope": "适用于未成年子女抚养教育保护全过程；父母不得虐待、遗弃、歧视未成年子女，离婚不消除父母子女关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:c67ed72b8ee18ca3",
+      "canonical_name": "珍惜婚姻",
+      "node_type": "concept",
+      "definition": "珍惜婚姻是要求夫妻严肃对待婚姻关系、互相忠实尊重关爱并相互扶养的价值准则。",
+      "scope": "适用于婚姻家庭关系中的行为评价和态度要求；强调对配偶、子女和社会负责，与婚姻自由原则相辅相成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch:思想政治:ce753ff82aef41f3",
+      "canonical_name": "结婚登记",
+      "node_type": "concept",
+      "definition": "结婚登记是男女双方为确立婚姻关系、明确夫妻权利义务而依法向婚姻登记机关履行的法律程序。",
+      "scope": "是合法婚姻成立的必经程序；与结婚法定条件共同构成婚姻成立要件，未登记不成立法律上的夫妻关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:d23b48b0c761140e",
+      "canonical_name": "同居关系",
+      "node_type": "concept",
+      "definition": "同居关系是没有配偶的男女未办理结婚登记而以夫妻名义共同生活，或离婚后未办理复婚登记又以夫妻名义共同生活而形成的关系。",
+      "scope": "当事人不是法律上的夫妻关系，不享有相互继承遗产的权利；与合法婚姻关系相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,447 @@
+{
+  "subject": "数学",
+  "batch": 20,
+  "request_ids": [
+    "kfch2:数学:7a19defc848acdee",
+    "kfch2:数学:8569df698dca87f4",
+    "kfch2:数学:8bfcaa7b36aeee75",
+    "kfch2:数学:94185160e7bfbb2d",
+    "kfch2:数学:9502443c3cb41288",
+    "kfch2:数学:99e1dd09feac3dce",
+    "kfch2:数学:9f0d88f44a044eb2",
+    "kfch2:数学:b0e3252082f0fc25",
+    "kfch2:数学:b56aed8566ee5253",
+    "kfch2:数学:ba3e99fbaf88d057",
+    "kfch2:数学:c09639dd9124b5b5",
+    "kfch2:数学:c1d066ca65626af0",
+    "kfch2:数学:ce480e5dcb1724be",
+    "kfch2:数学:d3721b9fb60bf31c",
+    "kfch2:数学:d531c676401af3aa",
+    "kfch2:数学:e058f5c8236bbda8",
+    "kfch2:数学:e3fc0c3f9851e70d",
+    "kfch2:数学:e535ad8f3fca9547",
+    "kfch2:数学:e81a99bab941c893",
+    "kfch2:数学:e9eb041b1a43c4de",
+    "kfch2:数学:eca4c33900088a49",
+    "kfch2:数学:f1d6a5884e05f48d",
+    "kfch2:数学:fe8adfd303b178b1",
+    "kfch2:数学:0090a7acda6a074a",
+    "kfch2:数学:14f7d12adf48a2dc",
+    "kfch2:数学:181751da7cfc3616",
+    "kfch2:数学:1c51bbd33021c88d",
+    "kfch2:数学:219df1f4439d3c38",
+    "kfch2:数学:41ebea19cda3bf4b",
+    "kfch2:数学:48c26e1344990006"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:7a19defc848acdee",
+      "canonical_name": "借助导数比较大小方法",
+      "node_type": "method",
+      "definition": "通过观察待比较式子的结构构造辅助函数，利用导数判断该函数的单调性，再由单调性比较相应函数值的大小。",
+      "scope": "适用于待比较两式可化为同一函数在不同点取值的情形；关键是构造的函数在所涉区间上可导且单调性可判定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:8569df698dca87f4",
+      "canonical_name": "瞬时变化率",
+      "node_type": "concept",
+      "definition": "函数 y=f(x) 在 x=x0 处的瞬时变化率是平均变化率 Δy/Δx 当 Δx→0 时的极限，即 f'(x0)=lim(Δx→0)[f(x0+Δx)-f(x0)]/Δx。",
+      "scope": "用于描述函数在某一点附近函数值变化的瞬时快慢；前提是该极限存在，此时称函数在该点可导。",
+      "aliases": [
+        "导数",
+        "瞬时变化率（导数）"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:8bfcaa7b36aeee75",
+      "canonical_name": "复合函数求导步骤",
+      "node_type": "process",
+      "definition": "复合函数求导按分层、分别求导、相乘、变量回代四步进行，即先选中间变量，再求各层对相应变量的导数并相乘，最后回代中间变量。",
+      "scope": "适用于可分解为若干基本初等函数复合的可导函数；求导时需正确识别外层与内层函数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:94185160e7bfbb2d",
+      "canonical_name": "构造函数法",
+      "node_type": "method",
+      "definition": "根据导数不等式的结构构造辅助函数，如由 xf'(x)+f(x)>0 构造 g(x)=xf(x)，再由 g'(x) 的符号判断单调性并解决问题。",
+      "scope": "适用于导数不等式中出现函数与自变量乘积、商或指数因子等可配对结构的问题；构造需使新函数的导数能由已知不等式确定符号。",
+      "aliases": [
+        "辅助函数法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:9502443c3cb41288",
+      "canonical_name": "洛必达法则",
+      "node_type": "theorem",
+      "definition": "在满足相应条件下，对 0/0 型或 ∞/∞ 型极限，通过分别对分子分母求导后的极限来确定原极限值的一类法则。",
+      "scope": "仅适用于符合条件的未定式，且需在去心邻域内可导、分母导数不为零并保证求导后极限存在或为无穷；不能用于非未定式。",
+      "aliases": [
+        "洛必达规则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:99e1dd09feac3dce",
+      "canonical_name": "极值点偏移判定定理",
+      "node_type": "theorem",
+      "definition": "设可导函数在 x0 处取得极值且存在两个不同点 x1,x2 的函数值相等，可通过 f'((x1+x2)/2) 的符号或 f(x1) 与 f(2x0-x2) 的大小关系判定极值点相对中点左偏或右偏。",
+      "scope": "用于处理函数极值点两侧对应自变量之和与极值点横坐标比较的问题；使用前需保证函数在所涉区间上的单调性和可导性满足定理条件。",
+      "aliases": [
+        "极值点偏移定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch2:数学:9f0d88f44a044eb2",
+      "canonical_name": "求函数极值的步骤",
+      "node_type": "method",
+      "definition": "先确定函数定义域并求 f'(x)，再求 f'(x)=0 的解，检查每个解左右两侧导数符号：由正变负得极大值，由负变正得极小值，两侧同号则不是极值。",
+      "scope": "适用于在定义域内可导的函数；不可导点需另行用极值定义判断，不能只依赖 f'(x)=0。",
+      "aliases": [
+        "极值求解步骤"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:b0e3252082f0fc25",
+      "canonical_name": "导数为零与极值点的关系",
+      "node_type": "property",
+      "definition": "可导函数的极值点必为导数为零的点，但导数为零的点不一定是极值点；只有该点两侧导数异号时才是极值点，不可导点也可能成为极值点。",
+      "scope": "用于辨析驻点与极值点，判断极值需考察导数在点两侧的符号变化，不能仅凭 f'(x0)=0 下结论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:b56aed8566ee5253",
+      "canonical_name": "导数的几何意义",
+      "node_type": "property",
+      "definition": "函数 y=f(x) 在 x=x0 处的导数 f'(x0) 等于曲线 y=f(x) 在点 (x0,f(x0)) 处切线的斜率。",
+      "scope": "用于由导数求切线斜率或由切线斜率反求导数值；前提是函数在该点可导，切线斜率存在。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:ba3e99fbaf88d057",
+      "canonical_name": "三次函数的图象与性质",
+      "node_type": "property",
+      "definition": "三次函数 f(x)=ax^3+bx^2+cx+d（a≠0）的导函数为二次函数，其判别式与首项系数决定单调区间和极值点的情况。",
+      "scope": "用于研究三次函数的单调性、极值、图象形状及零点分布；Δ>0 时有两个极值点，Δ≤0 时需结合导函数符号具体判断。",
+      "aliases": [
+        "三次函数性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:c09639dd9124b5b5",
+      "canonical_name": "单变量不等式恒成立问题",
+      "node_type": "method",
+      "definition": "将含一个变量的不等式恒成立问题转化为函数最值问题，常见为 f(x)min≥0 或 f(x)max≤0，也可分离参数后求参数范围。",
+      "scope": "适用于变量范围明确且函数最值可求或可估计的恒成立问题；分离参数时需注意参数系数正负对不等号方向的影响。",
+      "aliases": [
+        "恒成立问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:c1d066ca65626af0",
+      "canonical_name": "导数定义求导步骤",
+      "node_type": "method",
+      "definition": "按一差、二商、三极限求某点导数：先求函数值增量 Δy=f(x0+Δx)-f(x0)，再求平均变化率 Δy/Δx，最后取 Δx→0 的极限得 f'(x0)。",
+      "scope": "适用于用定义求具体点处导数或验证可导性；计算中需保证增量比的极限存在。",
+      "aliases": [
+        "一差二商三极限",
+        "定义法求导"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ce480e5dcb1724be",
+      "canonical_name": "平均速度",
+      "node_type": "concept",
+      "definition": "物体在某段时间内的位移变化量与所用时间变化量之比，即若运动规律为 s=s(t)，在 t0 到 t0+Δt 内的平均速度为 [s(t0+Δt)-s(t0)]/Δt。",
+      "scope": "用于描述一段时间内运动的平均快慢，是平均变化率的物理背景；不能等同于某一时刻的瞬时速度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:d3721b9fb60bf31c",
+      "canonical_name": "导数定义的等价形式",
+      "node_type": "formula",
+      "definition": "导数可写成不同增量形式下的同一极限，如 f'(x0)=lim(Δx→0)[f(x0+Δx)-f(x0)]/Δx 及 y'=lim(x→x0)[f(x)-f(x0)]/(x-x0) 等。",
+      "scope": "用于在具体极限式中识别并凑出导数定义；关键是分子函数值之差与分母自变量之差一一对应。",
+      "aliases": [
+        "导数极限形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:d531c676401af3aa",
+      "canonical_name": "可导与不可导",
+      "node_type": "concept",
+      "definition": "若平均变化率的极限 lim(Δx→0)[f(x0+Δx)-f(x0)]/Δx 存在，则函数在 x0 处可导；若该极限不存在，则在该点不可导。",
+      "scope": "用于判断函数在某点是否具有导数；可导必连续，连续不一定可导，尖点、断点或竖直切线处常需具体检验。",
+      "aliases": [
+        "函数可导性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:e058f5c8236bbda8",
+      "canonical_name": "抛物线的切线斜率",
+      "node_type": "concept",
+      "definition": "抛物线 y=f(x) 在点 P0 处切线的斜率等于割线斜率当 Δx 无限趋近于 0 时的极限，即 k=lim(Δx→0)[f(x0+Δx)-f(x0)]/Δx。",
+      "scope": "用于以极限观点求抛物线在给定点处切线斜率；本质是导数几何意义在抛物线上的具体体现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:e3fc0c3f9851e70d",
+      "canonical_name": "利用导数研究函数零点个数",
+      "node_type": "method",
+      "definition": "借助导数研究函数的单调性和极值，作出函数的大致图象，或将含参问题分离参数后转化为两图象交点个数来判断零点个数。",
+      "scope": "适用于零点个数与参数范围问题；需结合端点函数值、极值符号和单调区间完整分析，避免只凭极值下结论。",
+      "aliases": [
+        "导数法判断零点个数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:e535ad8f3fca9547",
+      "canonical_name": "平均变化率",
+      "node_type": "concept",
+      "definition": "函数 y=f(x) 从 x0 到 x0+Δx 的平均变化率为 Δy/Δx=[f(x0+Δx)-f(x0)]/Δx，表示该区间上函数值变化量与自变量变化量之比。",
+      "scope": "用于刻画函数在区间上变化的平均快慢；当 Δx→0 时的极限才过渡为瞬时变化率。",
+      "aliases": [
+        "函数平均变化率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:e81a99bab941c893",
+      "canonical_name": "f'(x)、f'(x0)、[f(x0)]'的区别",
+      "node_type": "property",
+      "definition": "f'(x) 是导函数，随 x 变化；f'(x0) 是导函数在 x0 处的函数值，是一个常数；[f(x0)]' 表示常数 f(x0) 的导数，其值为 0。",
+      "scope": "用于辨析求导记号：前者对变量求导，后两者分别表示某点导数值与常数的导数，不能混用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:e9eb041b1a43c4de",
+      "canonical_name": "比值代换法",
+      "node_type": "method",
+      "definition": "在双变量问题中通过代数变形令 t=x1/x2，把关于 x1,x2 的不等式化为关于 t 的单变量不等式，再构造辅助函数并利用单调性证明。",
+      "scope": "适用于两个变量均为正或同号且可化为比值结构的双变量不等式；需说明比值 t 的取值范围。",
+      "aliases": [
+        "比值换元法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:eca4c33900088a49",
+      "canonical_name": "利用导数证明不等式方法",
+      "node_type": "method",
+      "definition": "将待证不等式移项构造函数 f(x)=u(x)-v(x)，通过判断 f'(x) 的符号确定 f(x) 的单调性，再结合区间端点或最值证明不等式。",
+      "scope": "适用于一端可化为同一变量函数比较的不等式证明；常需选取合适端点或先证明辅助不等式。",
+      "aliases": [
+        "导数法证明不等式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:f1d6a5884e05f48d",
+      "canonical_name": "求曲线切线方程的方法",
+      "node_type": "method",
+      "definition": "求曲线在点 P 处切线时，以 P 为切点，由 f'(x0) 得斜率，再用点斜式写方程；求过点 P 的切线时，先设切点坐标，写出切线方程并代入 P 求切点。",
+      "scope": "适用于可导曲线；需区分在点处切线与过点处切线，过点问题中已知点未必是切点。",
+      "aliases": [
+        "切线方程求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:fe8adfd303b178b1",
+      "canonical_name": "常用函数的导数",
+      "node_type": "formula",
+      "definition": "给出两个常用函数的导数结果：当 f(x)=1/x 时 f'(x)=-1/x^2；当 f(x)=√x 时 f'(x)=1/(2√x)。",
+      "scope": "用于直接求相应基本初等函数的导数；使用 √x 的导数时需 x>0，1/x 的导数需 x≠0。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:0090a7acda6a074a",
+      "canonical_name": "利用二项式定理解决整除与余数问题",
+      "node_type": "method",
+      "definition": "把被除数写成除数或与除数密切相关的数与某数的和差，再用二项式定理展开，使除少数剩余项外各项均含除数因数，从而判断整除性或求余数。",
+      "scope": "适用于底数与除数相关且指数为正整数的整除、余数问题；需合理拆分底数并关注展开式中不能被除数整除的项。",
+      "aliases": [
+        "二项式定理整除问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:14f7d12adf48a2dc",
+      "canonical_name": "捆绑法",
+      "node_type": "method",
+      "definition": "解决相邻排列问题时，先把要求相邻的元素捆绑成一个整体，与其余元素一起排列，再在整体内部进行排列。",
+      "scope": "适用于指定元素必须相邻的计数问题；若有多个捆绑整体，需分别考虑整体内部排列及整体之间的排列。",
+      "aliases": [
+        "相邻元素捆绑法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:181751da7cfc3616",
+      "canonical_name": "排列数公式",
+      "node_type": "formula",
+      "definition": "从 n 个不同元素中取出 m 个元素按一定顺序排成一列，其排列数为 A_n^m=n(n-1)…(n-m+1)=n!/(n-m)!，其中 m,n∈N* 且 m≤n。",
+      "scope": "用于计算有序选取的排列数；全排列时 A_n^n=n!，组合问题不能直接套用排列数公式。",
+      "aliases": [
+        "排列公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:1c51bbd33021c88d",
+      "canonical_name": "插空法",
+      "node_type": "method",
+      "definition": "解决不相邻排列问题时，先排列其余元素，再把要求不相邻的元素插入这些元素之间或两端形成的空当中。",
+      "scope": "适用于指定元素不能相邻的计数问题；插入空位数和指定元素个数需匹配，注意两端空位是否可用。",
+      "aliases": [
+        "不相邻元素插空法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:219df1f4439d3c38",
+      "canonical_name": "二项式定理",
+      "node_type": "theorem",
+      "definition": "对于任意正整数 n，(a+b)^n 可展开为 C_n^0 a^n+C_n^1 a^{n-1}b+…+C_n^k a^{n-k}b^k+…+C_n^n b^n，其中 C_n^k 为二项式系数。",
+      "scope": "用于二项展开、求指定项系数及与组合数相关的问题；注意二项式系数与项的系数可能不同。",
+      "aliases": [
+        "二项展开定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:41ebea19cda3bf4b",
+      "canonical_name": "分组分配问题",
+      "node_type": "method",
+      "definition": "将 n 个不同元素分成 m 组并分配到不同对象时，需区分均匀分组与非均匀分组、编号分组与不编号分组；均匀不编号分组要除以均匀组数的阶乘，编号分组再乘组数的阶乘。",
+      "scope": "适用于元素不同而组有编号或无编号的计数问题；判断是否均匀、是否编号是正确计数的前提。",
+      "aliases": [
+        "分组分配法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:48c26e1344990006",
+      "canonical_name": "特殊元素或特殊位置优先",
+      "node_type": "method",
+      "definition": "解决有限制条件的排列问题时，优先安排受限制的特殊元素或特殊位置，再安排其余元素或位置，即遵循谁特殊谁优先。",
+      "scope": "适用于含有一个或多个特殊元素或特殊位置的排列组合问题；若特殊元素与特殊位置相互制约，需分类讨论避免重复或遗漏。",
+      "aliases": [
+        "特殊元素优先",
+        "特殊位置优先"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

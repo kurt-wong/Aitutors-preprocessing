@@ -1,0 +1,140 @@
+{
+  "subject": "地理",
+  "batch": 24,
+  "request_ids": [
+    "kfch:地理:e7d27ec0d87bc591",
+    "kfch:地理:e849202bb53041a6",
+    "kfch:地理:ec25fa4a368b6573",
+    "kfch:地理:eebadbbdac4e1816",
+    "kfch:地理:f23000caa859d5ff",
+    "kfch:地理:f453ab02814fb5af",
+    "kfch:地理:f4b5d60ea3f252ad",
+    "kfch:地理:fbc236ffb4cbffa8",
+    "kfch:地理:fd6ca96012deaf95"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:e7d27ec0d87bc591",
+      "canonical_name": "珠江三角洲",
+      "node_type": "concept",
+      "definition": "位于中国南部沿海、以珠江三角洲平原为主体的地理区域，地势低平、河网密集，属亚热带季风气候，气候湿热，是中国对外开放前沿和外向型加工制造业基地。",
+      "scope": "研究范围以广东省中南部珠江入海口一带为核心，毗邻港澳、与东南亚隔海相望；区别于长江三角洲等其他沿海经济区。",
+      "aliases": [
+        "珠三角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:e849202bb53041a6",
+      "canonical_name": "海洋资源",
+      "node_type": "concept",
+      "definition": "指可供人类开发利用的海洋矿物资源、海水化学资源、海洋生物资源和海洋动力资源等资源的总称。",
+      "scope": "研究对象包括渔业、海盐、近海石油等海洋资源开发利用，中国实例有舟山渔场、长芦盐场等；区别于陆地自然资源。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:ec25fa4a368b6573",
+      "canonical_name": "地理综合题分析方法",
+      "node_type": "method",
+      "definition": "指解答地理综合题时常用的一类结构化分析思路与题型方法，涵盖地理特征描述、空间分布特征描述、成因分析、分析评价、对策措施、地理意义和开放探究等。",
+      "scope": "适用于高中地理综合题的审题、作答与结构化表达，不替代具体区域地理和自然人文要素知识；与单项选择题技巧相区分。",
+      "aliases": [
+        "地理综合题解题方法",
+        "综合题分析方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:eebadbbdac4e1816",
+      "canonical_name": "新疆维吾尔自治区",
+      "node_type": "concept",
+      "definition": "中国西北部的省级行政区，深居亚欧大陆内部，地形呈“三山夹两盆”，以温带大陆性气候为主，绿洲农业和油气资源突出。",
+      "scope": "位于中国西北边疆，与多个国家接壤，内部包括塔里木盆地、准噶尔盆地等；其干旱区特征区别于青藏高原高寒区。",
+      "aliases": [
+        "新疆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:f23000caa859d5ff",
+      "canonical_name": "南方地区",
+      "node_type": "concept",
+      "definition": "中国四大地理区域之一，主体位于秦岭—淮河以南，以亚热带、热带季风气候为主，水田农业发达，水热资源丰富。",
+      "scope": "跨中国地势第二、三级阶梯，西部有四川盆地和云贵高原，东部有长江中下游平原和东南丘陵；与北方地区以秦岭—淮河一线为界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:f453ab02814fb5af",
+      "canonical_name": "三大平原",
+      "node_type": "concept",
+      "definition": "中国三个主要平原的合称，包括东北平原、华北平原和长江中下游平原。",
+      "scope": "用于概括中国东部主要平原地形区；东北平原面积最大、黑土肥沃多沼泽，华北平原又称黄淮海平原，长江中下游平原河湖密布。",
+      "aliases": [
+        "中国三大平原"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称包含东北平原、华北平原和长江中下游平原三个独立平原地形区，本对象按合称概念处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:f4b5d60ea3f252ad",
+      "canonical_name": "中国地势特征",
+      "node_type": "concept",
+      "definition": "指中国地势西高东低、呈三级阶梯状分布的基本特征。",
+      "scope": "用于描述中国宏观地形格局，第一、二级阶梯分界线为昆仑山脉—祁连山脉—横断山脉，第二、三级阶梯分界线为大兴安岭—太行山—巫山—雪峰山；不等同于具体地形区分布。",
+      "aliases": [
+        "中国地势"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:fbc236ffb4cbffa8",
+      "canonical_name": "香港和澳门",
+      "node_type": "concept",
+      "definition": "指中国的两个特别行政区香港和澳门，均位于珠江口两侧，第三产业发达；香港是重要国际金融、航运和贸易中心，澳门支柱产业为博彩旅游业。",
+      "scope": "香港位于珠江口东侧、毗邻深圳，由香港岛、九龙、新界组成；澳门位于珠江口西侧、毗邻珠海，由澳门半岛、氹仔岛、路环岛组成。",
+      "aliases": [
+        "港澳"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称包含香港和澳门两个独立特别行政区，本对象按组合主题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:fd6ca96012deaf95",
+      "canonical_name": "中国温度带",
+      "node_type": "concept",
+      "definition": "依据气温南北差异和农业生产实际，将中国从北到南划分为寒温带、中温带、暖温带、亚热带、热带以及青藏高原区的温度带体系。",
+      "scope": "用于说明中国热量条件的南北分异及其对农业生产的影响；青藏高原区因海拔高而单独划分，不等同于干湿地区划分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "9/9"
+}

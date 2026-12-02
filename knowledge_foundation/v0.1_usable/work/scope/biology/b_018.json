@@ -1,0 +1,420 @@
+{
+  "subject": "生物",
+  "batch": 18,
+  "request_ids": [
+    "kfch:生物:5a804942a7c702ea",
+    "kfch:生物:5f33858cca078ca1",
+    "kfch:生物:6096f48196b81bb5",
+    "kfch:生物:6cbad3b5e14e8f60",
+    "kfch:生物:6ea798940aa000f4",
+    "kfch:生物:769ee970fd78df15",
+    "kfch:生物:7851800d4e1f83ff",
+    "kfch:生物:823a7a8b70eafdd6",
+    "kfch:生物:88fb3be4abbdc906",
+    "kfch:生物:8be916befb77668d",
+    "kfch:生物:8e0219582ae4374c",
+    "kfch:生物:923cfef989f4d893",
+    "kfch:生物:953fcc5aaf5fdb4f",
+    "kfch:生物:9b2a5bec4cd9b88c",
+    "kfch:生物:ae578a91ed1591c9",
+    "kfch:生物:b54c2ba65fff3504",
+    "kfch:生物:befa88d7f5b26093",
+    "kfch:生物:c671986d7c7a3ea3",
+    "kfch:生物:d0e1d957a45ce151",
+    "kfch:生物:d675526971f79872",
+    "kfch:生物:d8b807456246dca8",
+    "kfch:生物:e05f172d8b2e374e",
+    "kfch:生物:e189a4e78fcbe8bd",
+    "kfch:生物:e19c172259e3bfc4",
+    "kfch:生物:ecf966899a307823",
+    "kfch:生物:f082e3336ae23961",
+    "kfch:生物:f6bc20cf92dfa05a",
+    "kfch:生物:f86b8f518dff6606",
+    "kfch:生物:fda72de2184fa942",
+    "kfch:生物:0c43368fd945503b"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:5a804942a7c702ea",
+      "canonical_name": "人类活动对群落演替的影响",
+      "node_type": "concept",
+      "definition": "人类活动通过改变环境、物种组成和种间关系，使群落演替的方向和速度不同于自然演替，结果可能使物种增多、结构复杂，也可能导致退化。",
+      "scope": "适用于分析人为干扰下群落演替的走向与速度；不等同于自然演替因素本身，而是其中特殊而强烈的影响因素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:5f33858cca078ca1",
+      "canonical_name": "目测估计法",
+      "node_type": "method",
+      "definition": "按预先确定的多度等级估计单位面积或体积中种群数量或个体相对多少的调查统计方法。",
+      "scope": "常用于难以逐一计数的土壤小动物等类群丰富度调查；结果依赖等级标准，属于估计而非精确计数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:6096f48196b81bb5",
+      "canonical_name": "优势种",
+      "node_type": "concept",
+      "definition": "群落中数量较多且对其他物种影响很大、往往占据优势地位的物种。",
+      "scope": "判断优势种主要看其对群落结构和内部环境的影响而非单纯数量；与常见种、伴生种相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:6cbad3b5e14e8f60",
+      "canonical_name": "陆地生物群落",
+      "node_type": "concept",
+      "definition": "根据群落外貌和物种组成等划分的、分布于陆地的生物群落类型，主要包括荒漠、草原和森林等。",
+      "scope": "与海洋、湿地等生物群落相区分；其类型划分受水分、温度等环境条件影响。",
+      "aliases": [
+        "陆地群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:6ea798940aa000f4",
+      "canonical_name": "记名计算法",
+      "node_type": "method",
+      "definition": "在一定面积或体积的样地中直接数出各个种群个体数目的统计方法。",
+      "scope": "一般用于个体较大、种群数量有限的物种；与目测估计法相比更接近精确计数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:769ee970fd78df15",
+      "canonical_name": "群落的物种组成",
+      "node_type": "concept",
+      "definition": "群落中物种的种类及其优势程度等特征，是区别不同群落的重要特征和决定群落性质的重要因素。",
+      "scope": "关注群落中有哪些物种及其相对地位，不等同于物种丰富度这一单一数目指标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7851800d4e1f83ff",
+      "canonical_name": "原始合作",
+      "node_type": "concept",
+      "definition": "两种生物共同生活时双方都受益，但分开后各自仍能独立生活的种间关系。",
+      "scope": "与互利共生区分在于分开后能否独立生活；属于种间关系的一种。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:823a7a8b70eafdd6",
+      "canonical_name": "互利共生",
+      "node_type": "concept",
+      "definition": "两种生物长期共同生活、相互依存并彼此有利，分开后双方或一方不能正常生活的种间关系。",
+      "scope": "与原始合作区分在于依存程度更高；数量上常表现同步性变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:88fb3be4abbdc906",
+      "canonical_name": "影响群落演替的因素",
+      "node_type": "concept",
+      "definition": "影响群落演替方向和速度的各种条件，包括外界环境变化、生物迁入迁出、群落内部种群相互关系变化以及人类活动等。",
+      "scope": "用于解释演替原因和结果；人类活动是其中重要因素，但不等同于全部因素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8be916befb77668d",
+      "canonical_name": "拟寄生",
+      "node_type": "concept",
+      "definition": "一种生物生于另一种生物体内或体表并摄取养分，通常导致宿主死亡的种间关系现象。",
+      "scope": "与一般寄生区分在于通常使宿主死亡；有些拟寄生生物可用于农林害虫生物防治。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8e0219582ae4374c",
+      "canonical_name": "种间关系",
+      "node_type": "concept",
+      "definition": "群落中不同物种之间形成的相互关系，包括原始合作、互利共生、寄生、捕食和种间竞争等。",
+      "scope": "研究对象是不同物种之间的相互作用，不包括同种个体间的关系；可用营养关系图归纳。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:923cfef989f4d893",
+      "canonical_name": "取样器取样法",
+      "node_type": "method",
+      "definition": "利用取样器采集身体微小、活动能力较强的土壤小动物，以调查其类群丰富度的方法。",
+      "scope": "适用于不适于样方法或标记重捕法调查的土壤小动物；常用于丰富度调查中的采集环节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:953fcc5aaf5fdb4f",
+      "canonical_name": "森林生物群落",
+      "node_type": "concept",
+      "definition": "分布于湿润或较湿润地区、树木繁茂且结构复杂而相对稳定的陆地生物群落。",
+      "scope": "与草原、荒漠等陆地群落相区分；分层明显，树栖和攀缘动物较多。",
+      "aliases": [
+        "森林群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:9b2a5bec4cd9b88c",
+      "canonical_name": "生态位分化",
+      "node_type": "concept",
+      "definition": "生态位有重叠的物种通过自然选择改变各自生态位，从而减少或排除竞争并共同生存的现象。",
+      "scope": "解释竞争物种共存机制；表现为分布区域、活动时间或食物种类等方面的分化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ae578a91ed1591c9",
+      "canonical_name": "垂直结构",
+      "node_type": "concept",
+      "definition": "群落在垂直方向上表现出的明显分层现象。",
+      "scope": "是群落空间结构的一个方面，与水平结构并列；分层有助于提高群落利用阳光等环境资源的能力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:b54c2ba65fff3504",
+      "canonical_name": "海洋生物群落",
+      "node_type": "concept",
+      "definition": "分布于海洋中的生物群落，含有众多微小浮游植物、浅海大型藻类和种类繁多的动物。",
+      "scope": "与陆地、湿地生物群落相区分；其环境以海洋水体盐度、光照和深度等为特征。",
+      "aliases": [
+        "海洋群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:befa88d7f5b26093",
+      "canonical_name": "群落",
+      "node_type": "concept",
+      "definition": "在相同时间聚集在一定地域中各种生物种群的集合，包括该地区所有动物、植物和微生物。",
+      "scope": "强调一定时空内多种种群的有机整体，不等同于任意生物集合；农贸市场中的生物不能构成群落。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:c671986d7c7a3ea3",
+      "canonical_name": "草原生物群落",
+      "node_type": "concept",
+      "definition": "主要分布于半干旱地区、以旱生多年生草本植物占优势的陆地生物群落。",
+      "scope": "与森林、荒漠群落相区分；动植物种类较少、结构相对简单，动物多具挖洞或快速奔跑特点。",
+      "aliases": [
+        "草原群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:d0e1d957a45ce151",
+      "canonical_name": "群落的季节性",
+      "node_type": "concept",
+      "definition": "由于阳光、温度和水分等随季节变化，群落外貌和结构随之发生有规律变化的现象。",
+      "scope": "描述群落随时间季节变化的表现；与演替这种较长期替代过程不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:d675526971f79872",
+      "canonical_name": "群落的空间结构",
+      "node_type": "concept",
+      "definition": "群落中不同生物在垂直方向和水平方向上的分布格局，包括垂直结构和水平结构。",
+      "scope": "是群落对环境长期适应形成的空间格局；与时间维度上的季节性和演替相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:d8b807456246dca8",
+      "canonical_name": "荒漠生物群落",
+      "node_type": "concept",
+      "definition": "分布于极度干旱、降水稀少且分布不均匀地区、物种少且结构非常简单的陆地生物群落。",
+      "scope": "与草原、森林群落相区分；生物多具耐旱特性以适应缺水环境。",
+      "aliases": [
+        "荒漠群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:e05f172d8b2e374e",
+      "canonical_name": "群落演替",
+      "node_type": "process",
+      "definition": "随着时间的推移，一个群落被另一个群落代替的过程。",
+      "scope": "描述群落组成随时间发生的有序变化；与季节变化不同，通常涉及较长时期和群落类型替代。",
+      "aliases": [
+        "演替"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:e189a4e78fcbe8bd",
+      "canonical_name": "初生演替",
+      "node_type": "process",
+      "definition": "在一个从来没有被植物覆盖的地面，或原来存在过植被但被彻底消灭了的地方发生的演替。",
+      "scope": "与次生演替相区分；如裸岩上的演替，土壤和物种丰富度逐步发展。",
+      "aliases": [
+        "原生演替"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:e19c172259e3bfc4",
+      "canonical_name": "研究土壤中小动物类群的丰富度",
+      "node_type": "experiment",
+      "definition": "调查土壤中小动物类群物种数目和相对数量的实验研究，常用取样器取样法采集，用记名计算法或目测估计法统计。",
+      "scope": "针对土壤小动物类群丰富度；因动物身体微小、活动能力较强，不宜采用样方法或标记重捕法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:ecf966899a307823",
+      "canonical_name": "常见种",
+      "node_type": "concept",
+      "definition": "群落中比较常见但对其他物种影响不大、不占优势的物种。",
+      "scope": "与优势种相区分，也称伴生种；强调常见但影响较小。",
+      "aliases": [
+        "伴生种"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:f082e3336ae23961",
+      "canonical_name": "物种丰富度",
+      "node_type": "concept",
+      "definition": "一个群落中的物种数目，是衡量物种组成的指标。",
+      "scope": "强调生物种类的多少而非个体数量；不同群落的物种丰富度可有差别。",
+      "aliases": [
+        "丰富度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:f6bc20cf92dfa05a",
+      "canonical_name": "水平结构",
+      "node_type": "concept",
+      "definition": "群落在水平方向上生物常呈镶嵌分布的结构。",
+      "scope": "是群落空间结构的一个方面，与垂直结构并列；受地形、土壤湿度、盐碱度、光照及生物自身特点等因素影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:f86b8f518dff6606",
+      "canonical_name": "湿地生物群落",
+      "node_type": "concept",
+      "definition": "分布于沼泽、河流、湖泊等地的生物群落，动植物物种十分丰富，既有水生生物也有陆生生物。",
+      "scope": "与海洋、陆地生物群落相区分；环境介于水陆之间。",
+      "aliases": [
+        "湿地群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:fda72de2184fa942",
+      "canonical_name": "外来物种入侵对生物群落的影响",
+      "node_type": "concept",
+      "definition": "外来物种借助人类活动进入原不存在该物种的生态系统后，对群落及生物多样性造成的破坏性影响。",
+      "scope": "关注外来物种入侵的生态后果，如破坏景观、摧毁生态系统、危害物种多样性和影响遗传多样性；不等同于一般物种迁入。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:0c43368fd945503b",
+      "canonical_name": "生物圈",
+      "node_type": "concept",
+      "definition": "地球上的全部生物及其非生物环境的总和，是地球上最大的生态系统。",
+      "scope": "范围覆盖全球；作为最大生态系统，包含各类生物群落和非生物环境。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

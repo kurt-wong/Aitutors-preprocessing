@@ -1,0 +1,420 @@
+{
+  "subject": "历史",
+  "batch": 32,
+  "request_ids": [
+    "kfch:历史:365ff9be9d11cafd",
+    "kfch:历史:3797129b8c5c9456",
+    "kfch:历史:3daa64b127ba7007",
+    "kfch:历史:3ec973e675287bb1",
+    "kfch:历史:41ec9cacf86fbdea",
+    "kfch:历史:4a8e0b29ca2e58d1",
+    "kfch:历史:55ea6c99fdb8c810",
+    "kfch:历史:5cc0a716f21d491e",
+    "kfch:历史:6e1ce2a8d87bf7e3",
+    "kfch:历史:6e9c409f282a396d",
+    "kfch:历史:775e1fe70fc8d054",
+    "kfch:历史:7f287372059480fb",
+    "kfch:历史:8b8a24efe3c45c6b",
+    "kfch:历史:8ff1f68de47d467f",
+    "kfch:历史:902b66adb8ab4152",
+    "kfch:历史:9c948183c33ae722",
+    "kfch:历史:a75c595e0e746d2b",
+    "kfch:历史:a940ddc8ac526f19",
+    "kfch:历史:aecfbedd9c746a51",
+    "kfch:历史:b69f790fe8b8898c",
+    "kfch:历史:bc4e039b985e148b",
+    "kfch:历史:c6348809b6475579",
+    "kfch:历史:cda4a82b1c59a3f6",
+    "kfch:历史:dbed9c6e46a6789a",
+    "kfch:历史:e7e4ea1e69f0559e",
+    "kfch:历史:eda0cc0b908bc751",
+    "kfch:历史:ee5922631f144f92",
+    "kfch:历史:fce0b7f59a55e8ef",
+    "kfch:历史:fd7bd7f595149622",
+    "kfch:历史:0371b535ad3620f7"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:365ff9be9d11cafd",
+      "canonical_name": "现代农业",
+      "node_type": "concept",
+      "definition": "现代农业是以现代工业和现代科学技术为基础发展起来的发达农业，具有科学化、工业化、商品化、社会化等特征。",
+      "scope": "研究对象为第二次世界大战以后形成的发达农业形态；与原始农业、传统农业相对，并区别于某一具体农业技术或经营环节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3797129b8c5c9456",
+      "canonical_name": "禽畜传入美洲",
+      "node_type": "concept",
+      "definition": "禽畜传入美洲指欧洲移民把鸡、牛、驴、马、猪、羊等禽畜带入美洲并使其繁衍生息的历史过程。",
+      "scope": "研究对象是新航路开辟后美洲动物群落的改变；与美洲作物外传、欧亚作物传入美洲并列，不涵盖植物物种交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3daa64b127ba7007",
+      "canonical_name": "杂交育种技术",
+      "node_type": "concept",
+      "definition": "杂交育种技术是利用不同基因组成的同种或不同种生物个体进行杂交，以获得所需表现类型的育种方法。",
+      "scope": "适用于玉米、小麦、水稻等粮食作物品种改良；区别于诱变育种、基因工程育种等具体育种技术路径。",
+      "aliases": [
+        "杂交育种"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3ec973e675287bb1",
+      "canonical_name": "新航路开辟以来食物物种交流的特点与影响",
+      "node_type": "concept",
+      "definition": "该对象是对新航路开辟以来全球食物物种交流特点及其积极、消极影响的综合评述，包括丰富食物种类、改变种植与饮食结构，以及疾病传播和生态危机等后果。",
+      "scope": "用于评价跨洲食物物种交流的历史后果；与具体作物传播过程、单一物种传入等对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:41ec9cacf86fbdea",
+      "canonical_name": "其他地区物种在美洲的推广",
+      "node_type": "concept",
+      "definition": "其他地区物种在美洲的推广指欧亚的小麦、水稻、苹果、葡萄、甘蔗等物种及禽畜传入美洲并推广的过程。",
+      "scope": "聚焦非美洲原产物种在美洲的传播；与美洲物种外传方向相反，但同属新航路开辟后物种交流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4a8e0b29ca2e58d1",
+      "canonical_name": "养殖业、畜牧业、渔业的现代化",
+      "node_type": "process",
+      "definition": "养殖业、畜牧业、渔业的现代化指这些生产部门在机械化、自动控制、工厂化、集约化等方面采用现代科技的过程。",
+      "scope": "覆盖养殖场、牧场、海洋捕捞和水产养殖等环节；与种植业机械化或农业机械化整体概念相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列涵盖养殖业、畜牧业和渔业三个行业的现代化，宜作为同一主题下的三个并列方面。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:55ea6c99fdb8c810",
+      "canonical_name": "中国明清时期农业经济结构新现象",
+      "node_type": "concept",
+      "definition": "中国明清时期农业经济结构新现象指高产作物引进与广泛种植改变食品结构、经济作物种植扩大和专业化经营增强、地主雇工经营等变化。",
+      "scope": "限定明清时期中国农业经济结构；与明清食物物种引入传播过程及其人口、生态影响相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5cc0a716f21d491e",
+      "canonical_name": "食物物种交流对原有社会等级秩序的冲击",
+      "node_type": "concept",
+      "definition": "该对象说明食物在有限且被部分人掌握时成为阶级标识和社会等级尺度，饮食等级分化与社会等级观念密切相关，从而冲击原有等级秩序。",
+      "scope": "用于分析食物物种交流的社会影响；与食物物种交流对饮食结构、生态环境的影响相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:6e1ce2a8d87bf7e3",
+      "canonical_name": "食品保存与冷藏技术",
+      "node_type": "concept",
+      "definition": "食品保存与冷藏技术包括古代腌制、风干和利用自然冰延长保藏期的方法，以及现代冰箱冰柜、冷冻食品工业和冷链物流等保存冷藏手段。",
+      "scope": "聚焦食品保藏与低温流通技术；与食品安全监管、食品加工工艺等对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6e9c409f282a396d",
+      "canonical_name": "甘薯",
+      "node_type": "concept",
+      "definition": "甘薯是原产美洲的粮食作物，引入欧洲后传播较缓慢，在中国的传播历程与玉米相似。",
+      "scope": "作为美洲作物传播的具体案例；与玉米、马铃薯等作物并列，不涵盖所有美洲粮食作物。",
+      "aliases": [
+        "红薯",
+        "番薯",
+        "地瓜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:775e1fe70fc8d054",
+      "canonical_name": "美洲三大粮食作物",
+      "node_type": "concept",
+      "definition": "美洲三大粮食作物指玉米、马铃薯、甘薯三种原产美洲的粮食作物，具有产量高、适应性强、便于储藏等共同优点。",
+      "scope": "作为美洲作物中的粮食作物集合；不包括番茄、辣椒、南瓜等非主粮作物。",
+      "aliases": [
+        "美洲三大主粮"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7f287372059480fb",
+      "canonical_name": "马铃薯",
+      "node_type": "concept",
+      "definition": "马铃薯是原产美洲的粮食作物，16世纪末作为食用作物开始在欧洲推广，在中国的传播历程与玉米相似。",
+      "scope": "具体作物传播案例；与甘薯、玉米等并列。",
+      "aliases": [
+        "土豆",
+        "洋芋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8b8a24efe3c45c6b",
+      "canonical_name": "从食物采集到食物生产",
+      "node_type": "concept",
+      "definition": "从食物采集到食物生产描述人类从采集渔猎经济转向原始农耕畜牧、农业诞生并由此改变经济和社会生活的历史过程。",
+      "scope": "覆盖农业起源阶段；与原始农耕与畜牧的具体内容、生产关系变化等相邻对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8ff1f68de47d467f",
+      "canonical_name": "冷链物流产业",
+      "node_type": "concept",
+      "definition": "冷链物流产业是随冷冻食品工业和冰箱冰柜普及而发展起来的、以低温环境保障食品保鲜与安全输送的产业。",
+      "scope": "研究对象为食品低温流通产业；与食品保存与冷藏技术、食品安全监管等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:902b66adb8ab4152",
+      "canonical_name": "辣椒",
+      "node_type": "concept",
+      "definition": "辣椒是原产美洲的作物，15世纪末传入西班牙，16世纪传到英国等欧洲国家，明朝时传入中国并被称为番椒。",
+      "scope": "具体作物传播案例；与番茄、玉米等美洲作物并列。",
+      "aliases": [
+        "番椒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:9c948183c33ae722",
+      "canonical_name": "玉米",
+      "node_type": "concept",
+      "definition": "玉米是原产美洲的重要粮食作物，新航路开辟后传入欧洲、亚洲等地，在中国明清时期广泛推广。",
+      "scope": "具体作物传播案例；与甘薯、马铃薯等并列，不涵盖美洲作物整体。",
+      "aliases": [
+        "玉蜀黍",
+        "包谷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:a75c595e0e746d2b",
+      "canonical_name": "消除饥饿",
+      "node_type": "concept",
+      "definition": "消除饥饿指通过杂交育种提高粮食单产、国际粮食安全合作等方式减少人类饥饿的目标与行动。",
+      "scope": "聚焦粮食增产技术和国际组织粮食安全行动；与世界粮食安全问题、食品安全等对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:a940ddc8ac526f19",
+      "canonical_name": "中国古代农业经济特征",
+      "node_type": "concept",
+      "definition": "中国古代农业经济特征指以种植业为主、精耕细作、男耕女织、地主土地私有、经济重心南移和国家干预等长期特征。",
+      "scope": "概括中国古代农业经济总体特征；与明清时期农业经济结构新现象等具体时段变化相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:aecfbedd9c746a51",
+      "canonical_name": "农业机械化",
+      "node_type": "concept",
+      "definition": "农业机械化是以拖拉机等农业机械广泛使用提高工作效率，并推动农作物播种、收割与加工由人工化向自动化转变的过程。",
+      "scope": "聚焦种植业生产环节的机械与自动化；与养殖业、畜牧业、渔业现代化等并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b69f790fe8b8898c",
+      "canonical_name": "食品安全",
+      "node_type": "concept",
+      "definition": "食品安全指食品质量与健康安全不受化肥农药、抗生素、食品添加剂滥用和违法添加等因素危害的状态及相应监管。",
+      "scope": "研究对象为食品质量安全风险与法律监管；与食品保存冷藏技术、粮食安全供给等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:bc4e039b985e148b",
+      "canonical_name": "世界粮食安全问题",
+      "node_type": "concept",
+      "definition": "世界粮食安全问题指当今世界面临的严重粮食不安全状况，受长期投资不足、经济危机、气候变化和地缘冲突等因素影响。",
+      "scope": "聚焦全球粮食供给与获取的不安全；与消除饥饿的目标行动、食品安全等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c6348809b6475579",
+      "canonical_name": "水稻",
+      "node_type": "concept",
+      "definition": "水稻是由西班牙人带到美洲的粮食作物，18世纪中期成为北美第二大农作物并大量用于出口。",
+      "scope": "具体作物在美洲传播案例；与小麦等作物并列，对象内容聚焦水稻传入美洲。",
+      "aliases": [
+        "稻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:cda4a82b1c59a3f6",
+      "canonical_name": "中国明清时期食物物种的引入与传播",
+      "node_type": "concept",
+      "definition": "中国明清时期食物物种的引入与传播指玉米、甘薯、马铃薯等美洲高产作物相继传入中国并推广的历史过程及其原因和影响。",
+      "scope": "聚焦明清时期中国引入美洲作物的原因与后果；与同期农业经济结构新现象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dbed9c6e46a6789a",
+      "canonical_name": "新航路开辟后的食物物种交流",
+      "node_type": "concept",
+      "definition": "新航路开辟后的食物物种交流指15世纪末至16世纪初新航路开辟后，美洲物种与欧亚物种在全球范围内双向传播的历史过程。",
+      "scope": "作为全球物种交流的总过程；与具体作物传播、交流特点与影响等对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e7e4ea1e69f0559e",
+      "canonical_name": "传统农业向现代农业的转变",
+      "node_type": "process",
+      "definition": "传统农业向现代农业的转变指农业从分散经营、传统技术、粗放经营等转向规模化、集成技术、集约经营、产销一体化和循环经济的过程。",
+      "scope": "聚焦农业现代化转型的路径与方向；与现代农业的特征描述、具体农业机械化等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:eda0cc0b908bc751",
+      "canonical_name": "美洲物种外传",
+      "node_type": "concept",
+      "definition": "美洲物种外传指美洲的玉米、马铃薯、甘薯、番茄、辣椒、南瓜等物种被带到欧洲并进一步传播到亚洲、非洲等地的过程。",
+      "scope": "聚焦美洲原产物种向外传播的方向；与欧亚物种传入美洲、全球物种交流总过程相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ee5922631f144f92",
+      "canonical_name": "番茄",
+      "node_type": "concept",
+      "definition": "番茄是原产美洲的作物，最初在欧洲作观赏植物，18世纪中叶开始食用栽培，明清时期传入中国。",
+      "scope": "具体作物传播案例；与辣椒、玉米等美洲作物并列。",
+      "aliases": [
+        "西红柿"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:fce0b7f59a55e8ef",
+      "canonical_name": "原始农耕与畜牧",
+      "node_type": "concept",
+      "definition": "原始农耕与畜牧指约1万年前人类驯化野生动植物、出现原始农业和畜牧业的生产形态。",
+      "scope": "覆盖农业起源阶段的生产方式；与从食物采集到食物生产的过程叙述、生产关系变化相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:fd7bd7f595149622",
+      "canonical_name": "生产关系的变化",
+      "node_type": "concept",
+      "definition": "生产关系的变化指农业产生后男子主导生产、产品剩余导致私有财产和贫富分化、阶级产生和国家出现等社会关系变革。",
+      "scope": "聚焦农业起源后的社会组织与阶级国家形成；与原始农耕畜牧的技术和生产形态相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0371b535ad3620f7",
+      "canonical_name": "城市化",
+      "node_type": "concept",
+      "definition": "城市化指工业革命促进城市发展、改变人们生活空间，同时带来城市规划滞后和工人生活环境恶劣等问题的过程。",
+      "scope": "属于第二单元生产工具与劳作方式下的社会变迁对象；与农业现代化、食物物种交流等第一单元对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

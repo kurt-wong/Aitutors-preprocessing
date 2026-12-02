@@ -1,0 +1,435 @@
+{
+  "subject": "英语",
+  "batch": 3,
+  "request_ids": [
+    "kfch:英语:cb4322345a8e20e5",
+    "kfch:英语:cc605c4ab57cb8fd",
+    "kfch:英语:ce3146e423f0d6d0",
+    "kfch:英语:ceddbe5a0cbd3ac9",
+    "kfch:英语:d313a0e88bce1267",
+    "kfch:英语:d8831e015a7f0003",
+    "kfch:英语:daa5ec78a8be9873",
+    "kfch:英语:e0c15c29cd911d99",
+    "kfch:英语:e64e29efd9126562",
+    "kfch:英语:e65b96f2cc5ecd01",
+    "kfch:英语:e65ce47757060ee8",
+    "kfch:英语:eb7e876a7f5e1165",
+    "kfch:英语:ec48274e20bcfce7",
+    "kfch:英语:f63913250036ee8f",
+    "kfch:英语:fabd1abc83daceac",
+    "kfch:英语:fb4af5a73dd01e2b",
+    "kfch:英语:fd784c4beda403df",
+    "kfch:英语:1bed16cc5809ce62",
+    "kfch:英语:1e4011256825fd51",
+    "kfch:英语:33051974460b5ea9",
+    "kfch:英语:6613abee647ed6c7",
+    "kfch:英语:6924f43cb7b5a8f5",
+    "kfch:英语:78aa464b55a47a80",
+    "kfch:英语:9257904193662e4e",
+    "kfch:英语:96fb36875063f54a",
+    "kfch:英语:9947b02b71905b29",
+    "kfch:英语:9f20a4f2e93acd07",
+    "kfch:英语:a26c04e372233877",
+    "kfch:英语:a2847ce74ce49cab",
+    "kfch:英语:acc458dc02567a35"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:cb4322345a8e20e5",
+      "canonical_name": "相互代词",
+      "node_type": "concept",
+      "definition": "表示两个或多个主体之间相互关系的代词，核心形式为 each other 和 one another，并有所有格形式。",
+      "scope": "用于说明动作或关系在主体之间互相进行；传统上区分两者与三者以上，但现代英语中常可通用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:cc605c4ab57cb8fd",
+      "canonical_name": "what与who指人区别",
+      "node_type": "concept",
+      "definition": "在疑问句中指人提问时，what 询问职业、地位或身份类别，who 询问姓名或具体身份。",
+      "scope": "适用于特殊疑问句中对人提问的辨析；不涉及 whose 等表示所属的疑问代词。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:ce3146e423f0d6d0",
+      "canonical_name": "“每”和“每隔”的表示",
+      "node_type": "concept",
+      "definition": "用 every 相关结构表达“每”和“每隔”的时间或数量间隔，如 every other day 和 every three days。",
+      "scope": "适用于时间、距离、次数等间隔表达；需区分 every other 加单数与 every 加基数词加复数等结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:ceddbe5a0cbd3ac9",
+      "canonical_name": "序数词",
+      "node_type": "concept",
+      "definition": "表示顺序或次序的数词，如 first、second、twentieth，通常由基数词按规则或不规则方式构成。",
+      "scope": "用于编号、排序和表达第几；与基数词表示数量相区别，缩写和拼写有专门规则。",
+      "aliases": [
+        "ordinal numeral",
+        "ordinal number"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:英语:d313a0e88bce1267",
+      "canonical_name": "人称代词",
+      "node_type": "concept",
+      "definition": "指代人或事物并有人称、数和格变化的代词，如 I、you、he、they 等。",
+      "scope": "主格常作主语，宾格常作动词或介词宾语，主格和宾格均可作表语；与物主代词、反身代词等相邻类别区分。",
+      "aliases": [
+        "personal pronoun"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:英语:d8831e015a7f0003",
+      "canonical_name": "年龄的表示",
+      "node_type": "concept",
+      "definition": "用基数词及相关结构表达年龄、在某个年龄或在某人几十多岁时的英语说法。",
+      "scope": "涉及 years old、at the age of、in one's thirties 等结构；与具体日期、出生年份表达相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:daa5ec78a8be9873",
+      "canonical_name": "whose",
+      "node_type": "concept",
+      "definition": "who 的所有格疑问代词，表示“谁的”，可作定语或单独作主语、宾语、表语。",
+      "scope": "用于对所属关系提问，可指单数或复数；需与 who's（who is 或 who has 的缩写）区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:英语:e0c15c29cd911d99",
+      "canonical_name": "of 的用法",
+      "node_type": "concept",
+      "definition": "介词 of 用于表达所属、同位、修饰、特征、数量、材料、原因、关于等多种关系，并出现在 It is adj. of sb. to do sth. 等句型中。",
+      "scope": "适用于名词短语内部关系及固定句型；与 for、to 等其他介词在语义和搭配上需区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:e64e29efd9126562",
+      "canonical_name": "分数、百分数和小数",
+      "node_type": "concept",
+      "definition": "数词中表示分数、百分数和小数的表达方式，分别借助基数词与序数词、percent 和 point 等构成。",
+      "scope": "适用于数量比例、比率和精确数值的读写；与普通整数、序数词表达相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "分数、百分数和小数可分别作为独立的数词表达知识点。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:e65b96f2cc5ecd01",
+      "canonical_name": "形容词的比较等级",
+      "node_type": "language_rule",
+      "definition": "形容词通过原级、比较级和最高级表达性质或程度差别的语法范畴，包括规则与不规则构成及相关比较句型。",
+      "scope": "用于比较两个或多个事物或说明程度；比较级常与 than 连用，最高级常限定范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:e65ce47757060ee8",
+      "canonical_name": "形容词的句法功能",
+      "node_type": "concept",
+      "definition": "形容词在句中充当定语、表语、补足语、状语等成分并修饰或补充说明名词、代词的能力。",
+      "scope": "关注形容词可出现的句法位置及 the 加形容词表示一类人或事物的用法；与副词的句法功能相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:eb7e876a7f5e1165",
+      "canonical_name": "副词的位置",
+      "node_type": "language_rule",
+      "definition": "副词在句中的常规和特殊位置规则，涉及时地、程度、频度、句子修饰及评论性副词等类别。",
+      "scope": "用于安排副词与动词、宾语、助动词及句首倒装结构的位置；与形容词位置规则相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:ec48274e20bcfce7",
+      "canonical_name": "系动词",
+      "node_type": "concept",
+      "definition": "连接主语和表语、说明主语性质、状态、身份、变化或结果的动词，如 be、seem、become、look 等。",
+      "scope": "后常接名词、形容词、介词短语或非谓语形式，可分为状态、感官、似乎、变化、结果等类别；与实义动词和助动词相区分。",
+      "aliases": [
+        "连系动词",
+        "linking verb"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:英语:f63913250036ee8f",
+      "canonical_name": "可数名词复数不规则变化",
+      "node_type": "principle",
+      "definition": "可数名词构成复数时不遵循一般加 -s/-es 规则的变化，包括内部元音变化、单复数同形和外来词复数等。",
+      "scope": "适用于需要记忆特殊复数形式的名词；与规则复数变化及不可数名词相区分。",
+      "aliases": [
+        "不规则名词复数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:fabd1abc83daceac",
+      "canonical_name": "复合形容词",
+      "node_type": "concept",
+      "definition": "由两个或以上词共同构成并起形容词作用的词，主要作定语，如 kind-hearted、well-known。",
+      "scope": "关注复合形容词的构成类型及连字符使用；与普通单词形容词和合成名词相区分。",
+      "aliases": [
+        "合成形容词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:fb4af5a73dd01e2b",
+      "canonical_name": "数词的句法功能",
+      "node_type": "concept",
+      "definition": "基数词和序数词在句中充当主语、表语、宾语、定语、同位语等成分的功能。",
+      "scope": "适用于数词在句子中的语法作用及编号表达中的读法；与数词的构成规则相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:fd784c4beda403df",
+      "canonical_name": "复合不定代词",
+      "node_type": "concept",
+      "definition": "由 some-、any-、every-、no- 与 -one、-body、-thing 构成的代词，如 someone、anything、nothing。",
+      "scope": "作用相当于名词，可作主语、宾语、表语；作主语时谓语用单数，定语后置，并涉及所有格和 else 的用法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:英语:1bed16cc5809ce62",
+      "canonical_name": "动词派生名词后缀",
+      "node_type": "concept",
+      "definition": "加在动词后构成名词的词缀，如 -er、-or、-ance、-ion、-ment 等。",
+      "scope": "用于识别和构成动词来源的名词；与名词派生名词后缀、形容词派生名词后缀等相区分。",
+      "aliases": [
+        "动词变名词后缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1e4011256825fd51",
+      "canonical_name": "名词派生动词后缀",
+      "node_type": "concept",
+      "definition": "加在名词后构成动词的词缀，如 -en、-ify/-fy、-ize/-ise 等。",
+      "scope": "用于由名词构成动词并表达使成为、使具有或按某方式行动；与动词派生名词后缀相区分。",
+      "aliases": [
+        "名词变动词后缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:33051974460b5ea9",
+      "canonical_name": "前缀",
+      "node_type": "concept",
+      "definition": "加在词根或词干前、通常改变词义的词缀，如 un-、re-、pre-。",
+      "scope": "本章按否定、时间序列位置、比较程度数量、距离、特殊意义等语义类别讨论；与后缀的语法和词性变化功能相区分。",
+      "aliases": [
+        "prefix"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:英语:6613abee647ed6c7",
+      "canonical_name": "合成形容词",
+      "node_type": "concept",
+      "definition": "由两个或以上词构成的形容词，如 kind-hearted、good-looking、well-known。",
+      "scope": "主要说明其构成方式和连字符使用；与复合名词及其他派生形容词相区分。",
+      "aliases": [
+        "复合形容词"
+      ],
+      "duplicate_of": "kfch:英语:fabd1abc83daceac",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:6924f43cb7b5a8f5",
+      "canonical_name": "名词派生名词后缀",
+      "node_type": "concept",
+      "definition": "加在名词后构成新名词的词缀，如 -hood、-ship、-ian、-ist、-eer 等。",
+      "scope": "用于表示状态、身份、职业、集体或相关的人；与动词派生名词后缀和名词派生动词后缀相区分。",
+      "aliases": [
+        "名词变名词后缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:78aa464b55a47a80",
+      "canonical_name": "否定前缀",
+      "node_type": "concept",
+      "definition": "表示否定、相反或错误等意义的前缀，如 un-、in-/im-/il-/ir-、dis-、mis-、non-。",
+      "scope": "用于构成否定意义的新词；需根据词根选择不同变体，并与表示其他语义的前缀相区分。",
+      "aliases": [
+        "否定意义前缀",
+        "negative prefix"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:9257904193662e4e",
+      "canonical_name": "名词派生形容词后缀",
+      "node_type": "concept",
+      "definition": "加在名词后构成形容词的词缀，如 -y、-al、-ful、-less、-ous、-ic 等。",
+      "scope": "用于由名词构成形容词并表达具有、缺乏或相关性质；与动词派生形容词后缀相区分。",
+      "aliases": [
+        "名词变形容词后缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:96fb36875063f54a",
+      "canonical_name": "句子成分：按功能分类",
+      "node_type": "concept",
+      "definition": "章节标题或目录条目，标示句子成分按功能分类的内容，不是独立知识实体。",
+      "scope": "仅用于章节结构标注，不纳入具体知识点教学与测评。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:英语:9947b02b71905b29",
+      "canonical_name": "比较程度数量前缀",
+      "node_type": "concept",
+      "definition": "表示比较程度、大小、数量或倍数关系的前缀，如 micro-、mini-、over-、out-、semi-、uni-、bi-、multi-。",
+      "scope": "用于构成表达微小、过度、超过、半、单、双、多等意义的新词；与否定前缀、时间位置前缀相区分。",
+      "aliases": [
+        "比较程度和数量前缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:9f20a4f2e93acd07",
+      "canonical_name": "动词派生形容词后缀",
+      "node_type": "concept",
+      "definition": "加在动词后构成形容词的词缀，如 -able/-ible、-ive、-some 等。",
+      "scope": "用于由动词构成形容词并表达可被、具有倾向或引起某性质；与名词派生形容词后缀相区分。",
+      "aliases": [
+        "动词变形容词后缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:a26c04e372233877",
+      "canonical_name": "合成名词",
+      "node_type": "concept",
+      "definition": "由两个或以上词构成的名词，如 bookstore、highway、passer-by。",
+      "scope": "关注其构成方式、连字符和复数变化；与合成形容词及普通派生名词相区分。",
+      "aliases": [
+        "复合名词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:a2847ce74ce49cab",
+      "canonical_name": "句子成分：按结构分类",
+      "node_type": "concept",
+      "definition": "章节标题或目录条目，标示句子成分按结构分类的内容，不是独立知识实体。",
+      "scope": "仅用于章节结构标注，不纳入具体知识点教学与测评。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:英语:acc458dc02567a35",
+      "canonical_name": "形容词派生副词后缀",
+      "node_type": "concept",
+      "definition": "加在形容词后构成副词的后缀，主要为 -ly，如 absolutely、eventually。",
+      "scope": "用于由形容词构成方式、程度或方面副词；需注意拼写变化及并非所有 -ly 词都是副词。",
+      "aliases": [
+        "形容词变副词后缀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

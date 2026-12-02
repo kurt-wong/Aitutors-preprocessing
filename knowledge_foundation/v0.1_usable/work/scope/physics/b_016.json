@@ -1,0 +1,440 @@
+{
+  "subject": "物理",
+  "batch": 16,
+  "request_ids": [
+    "kfch2:物理:9e6f6e9fe444f037",
+    "kfch2:物理:aef6ed25e8d3e5fd",
+    "kfch2:物理:b67c86d65162d9f6",
+    "kfch2:物理:ba4c93b4a14f060c",
+    "kfch2:物理:ba84afee235938e3",
+    "kfch2:物理:bb22375da802b0a1",
+    "kfch2:物理:e6a810c3ca0ce029",
+    "kfch2:物理:e7cc3cd85df93181",
+    "kfch2:物理:e80bdd482946bf8d",
+    "kfch2:物理:f49c1b7ded96b728",
+    "kfch2:物理:fa5fc0e15a8847f5",
+    "kfch2:物理:0048c35a92fecd5e",
+    "kfch2:物理:02811875dd35f865",
+    "kfch2:物理:0865158ed4bfbdc8",
+    "kfch2:物理:0a1e878dcc3eaeab",
+    "kfch2:物理:0c4b1644534d2cfa",
+    "kfch2:物理:1193aa6aba25d825",
+    "kfch2:物理:11fbcf78dbccfa9c",
+    "kfch2:物理:12d5371acb90da50",
+    "kfch2:物理:14736bdf82151411",
+    "kfch2:物理:208475b9b8b34916",
+    "kfch2:物理:2926289c8729832f",
+    "kfch2:物理:29b65c9b9421204a",
+    "kfch2:物理:2c1ccb913e1f3f3d",
+    "kfch2:物理:2dbf3201379a9578",
+    "kfch2:物理:32e7034da70d69e4",
+    "kfch2:物理:3b2580ef605d6a6b",
+    "kfch2:物理:3edb8e327da1dd6d",
+    "kfch2:物理:487a63ba5658f819",
+    "kfch2:物理:517b3009dbe957a6"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:9e6f6e9fe444f037",
+      "canonical_name": "简谐运动位移公式",
+      "node_type": "formula",
+      "definition": "简谐运动的位移随时间按正弦或余弦规律变化，其一般表达式为 x=A sin(ωt+φ)，其中 A 为振幅，ω 为角频率，φ 为初相位。",
+      "scope": "适用于回复力与位移成正比且方向相反的简谐运动；ω=2π/T=2πf，相位由初始条件确定。",
+      "aliases": [
+        "简谐运动位移表达式",
+        "振动位移公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:aef6ed25e8d3e5fd",
+      "canonical_name": "振幅",
+      "node_type": "concept",
+      "definition": "振幅是振动物体离开平衡位置的最大距离，是标量，用 A 表示，反映振动的强弱。",
+      "scope": "描述简谐运动或其他振动的一个基本参量，等于位移的最大值；与路程、位移等瞬时量不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:b67c86d65162d9f6",
+      "canonical_name": "单摆回复力",
+      "node_type": "concept",
+      "definition": "单摆摆球所受重力沿圆弧切线方向的分力提供回复力，其方向总指向平衡位置。",
+      "scope": "在小摆角条件下可近似为 F≈-mgx/l，从而单摆做简谐运动；大摆角时不能直接视为简谐回复力。",
+      "aliases": [
+        "单摆的回复力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:ba4c93b4a14f060c",
+      "canonical_name": "平衡位置",
+      "node_type": "concept",
+      "definition": "平衡位置是物体所受合力为零、原来可保持静止的位置，也是振动过程中位移为零的位置。",
+      "scope": "在机械振动中作为位移和回复力的参考点；经过平衡位置时回复力为零，但速度不一定为零。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:ba84afee235938e3",
+      "canonical_name": "用单摆测重力加速度实验",
+      "node_type": "experiment",
+      "definition": "该实验通过测量单摆的摆长 l 和振动周期 T，利用 g=4π²l/T² 求当地重力加速度。",
+      "scope": "适用于摆角很小、摆球质量远大于摆线质量且忽略空气阻力等条件下的单摆；也可用 T²-l 图像处理数据。",
+      "aliases": [
+        "单摆测重力加速度实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:bb22375da802b0a1",
+      "canonical_name": "波的叠加原理",
+      "node_type": "principle",
+      "definition": "几列波在同一介质中相遇时，重叠区域质点同时参与各列波引起的振动，其合位移等于各列波单独引起位移的矢量和。",
+      "scope": "适用于线性波在相遇区域内的瞬时位移叠加；各列波相遇后仍保持原有频率、波长和传播方向继续传播。",
+      "aliases": [
+        "波的叠加"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:e6a810c3ca0ce029",
+      "canonical_name": "波的图像",
+      "node_type": "concept",
+      "definition": "波的图像表示某一时刻介质中各质点偏离平衡位置的位移随空间位置分布的图形。",
+      "scope": "横轴表示各质点的平衡位置，纵轴表示位移；它描述某一时刻的波形，与描述某质点各时刻位移的振动图像不同。",
+      "aliases": [
+        "波形图",
+        "波动图像"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:e7cc3cd85df93181",
+      "canonical_name": "初相位",
+      "node_type": "concept",
+      "definition": "初相位是振动或波动表达式在 t=0 时刻的相位，记作 φ。",
+      "scope": "用于确定振动质点在计时起点的位移和运动方向；相位差与初相位差相关，但二者不是同一概念。",
+      "aliases": [
+        "初相"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:e80bdd482946bf8d",
+      "canonical_name": "等效重力加速度",
+      "node_type": "concept",
+      "definition": "等效重力加速度是在非惯性系或存在其他恒力场时，把回复力效果折算成与重力相当的加速度。",
+      "scope": "用于分析单摆等振动系统在加速场或复合场中的周期，需根据实际受力确定 g_eff；它不是当地真实重力加速度。",
+      "aliases": [
+        "等效g"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:f49c1b7ded96b728",
+      "canonical_name": "全振动",
+      "node_type": "process",
+      "definition": "全振动是振动物体从某一位置出发，经过一个完整周期再次以相同速度通过同一位置的过程。",
+      "scope": "用于计数振动次数和确定周期；一次全振动对应相位变化 2π，与半个振动或一段路程不同。",
+      "aliases": [
+        "一次全振动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:fa5fc0e15a8847f5",
+      "canonical_name": "振动图像与波动图像比较",
+      "node_type": "method",
+      "definition": "振动图像与波动图像比较是一种方法，从研究对象、研究内容、坐标轴、图像信息和周期性等方面区分两类图像。",
+      "scope": "振动图像描述某一质点在各时刻的位移，波动图像描述某一时刻各质点的位移；比较时不能把横轴含义混同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0048c35a92fecd5e",
+      "canonical_name": "干涉条纹间距公式",
+      "node_type": "formula",
+      "definition": "双缝干涉中相邻两条亮条纹或暗条纹中心间的距离为 Δx=lλ/d，其中 l 为双缝到屏的距离，d 为双缝间距，λ 为光波长。",
+      "scope": "适用于双缝干涉且满足小角度、远屏等近似条件；条纹间距与波长成正比、与双缝间距成反比。",
+      "aliases": [
+        "双缝干涉条纹间距公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:02811875dd35f865",
+      "canonical_name": "干涉法检查平整度",
+      "node_type": "method",
+      "definition": "干涉法检查平整度利用透明薄片与待测表面间空气膜上下表面反射光的干涉，由条纹弯曲方向判断表面凹凸。",
+      "scope": "适用于检查光学平面或工件表面的微小起伏；对应亮纹或暗纹提前出现通常表示该处凹陷，延后出现表示凸起。",
+      "aliases": [
+        "干涉法检查平面平整度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:0865158ed4bfbdc8",
+      "canonical_name": "光密介质",
+      "node_type": "concept",
+      "definition": "两种介质比较时，折射率较大的介质称为光密介质。",
+      "scope": "光密与光疏是相对概念，只在两种介质比较时有意义；光在光密介质中传播速度较小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:0a1e878dcc3eaeab",
+      "canonical_name": "圆孔衍射",
+      "node_type": "concept",
+      "definition": "圆孔衍射是光通过足够小的圆孔后，在屏上形成中央为圆形亮斑、周围有明暗相间同心圆环的衍射图样。",
+      "scope": "圆孔尺寸与波长可比时衍射明显；圆孔越小，中央亮斑直径越大且亮度越弱。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:0c4b1644534d2cfa",
+      "canonical_name": "薄膜干涉",
+      "node_type": "concept",
+      "definition": "薄膜干涉是薄膜前后两个表面反射的光相互叠加而产生的干涉现象。",
+      "scope": "适用于透明薄膜上下表面反射光叠加的情形；厚度均匀变化时形成明暗相间条纹，白光照射可出现彩色条纹。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:1193aa6aba25d825",
+      "canonical_name": "光疏介质",
+      "node_type": "concept",
+      "definition": "两种介质比较时，折射率较小的介质称为光疏介质。",
+      "scope": "光疏与光密是相对概念，只在两种介质比较时有意义；光在光疏介质中传播速度较大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:11fbcf78dbccfa9c",
+      "canonical_name": "光路可逆",
+      "node_type": "property",
+      "definition": "光路可逆是指在反射和折射现象中，若光沿原光路反向传播，它将沿原来入射光路返回的性质。",
+      "scope": "适用于几何光学中的反射和折射过程；它不表示任意复杂光学系统中所有光路都自动可逆。",
+      "aliases": [
+        "光路可逆性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:12d5371acb90da50",
+      "canonical_name": "单缝衍射",
+      "node_type": "concept",
+      "definition": "单缝衍射是光通过单缝后偏离直线传播、在屏上形成明暗相间条纹的现象。",
+      "scope": "单色光单缝衍射中央条纹最宽最亮；波长越长、缝越窄，中央条纹越宽且条纹间距越大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:14736bdf82151411",
+      "canonical_name": "测定玻璃的折射率实验",
+      "node_type": "experiment",
+      "definition": "该实验用插针法确定入射光线和折射光线，测量入射角和折射角，再由 n=sinθ1/sinθ2 计算玻璃的折射率。",
+      "scope": "适用于平行玻璃砖等可清晰确定界面和光路的实验条件；入射角不宜过小，插针应竖直且针距适当。",
+      "aliases": [
+        "插针法测玻璃折射率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:208475b9b8b34916",
+      "canonical_name": "用双缝干涉测量光的波长实验",
+      "node_type": "experiment",
+      "definition": "该实验安装双缝干涉装置，测量若干条亮条纹间距 Δx，再由 λ=dΔx/l 求光的波长。",
+      "scope": "适用于单色光双缝干涉且满足远屏近轴近似；需测出双缝间距 d、双缝到屏距离 l 和条纹间距。",
+      "aliases": [
+        "双缝干涉测波长实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:2926289c8729832f",
+      "canonical_name": "偏振片",
+      "node_type": "concept",
+      "definition": "偏振片是具有特定透振方向的光学元件，只让振动方向沿该方向的光通过，可使自然光变为偏振光。",
+      "scope": "用于起偏或检偏；自然光透过偏振片后光强减弱，偏振光透过时强度与透振方向夹角有关。",
+      "aliases": [
+        "偏振器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:29b65c9b9421204a",
+      "canonical_name": "插针法",
+      "node_type": "method",
+      "definition": "插针法是在入射光线上插两枚大头针，并在玻璃砖另一侧插针遮挡前方针的像，以确定出射光线和折射光线的实验方法。",
+      "scope": "适用于测定玻璃砖等透明介质的折射率；要求针竖直、针距适当且视线透过玻璃砖观察。",
+      "aliases": [
+        "大头针法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:2c1ccb913e1f3f3d",
+      "canonical_name": "增透膜",
+      "node_type": "application",
+      "definition": "增透膜是镀在光学元件表面的薄膜，利用反射光干涉相消来减弱反射光并增加透射光强度。",
+      "scope": "适用于镜头等需要减少反射的光学表面；膜厚需满足特定干涉条件，常见最小厚度为 λ/4。",
+      "aliases": [
+        "减反射膜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:2dbf3201379a9578",
+      "canonical_name": "相对折射率",
+      "node_type": "concept",
+      "definition": "相对折射率是光从介质1射入介质2时，入射角正弦与折射角正弦之比，即 n12=sinθ1/sinθ2=n2/n1。",
+      "scope": "描述两种介质之间的折射关系；与绝对折射率不同，相对折射率依赖于所比较的两种介质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:32e7034da70d69e4",
+      "canonical_name": "洛埃镜实验",
+      "node_type": "experiment",
+      "definition": "洛埃镜实验利用平面镜使光源与其虚像形成两个相干光源，在屏上产生干涉条纹。",
+      "scope": "属于分振幅干涉实验；反射光存在半波损失，使屏上明暗位置与杨氏双缝干涉相反，条纹间距可用 Δx=lλ/(2a) 表示。",
+      "aliases": [
+        "洛埃镜干涉实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:3b2580ef605d6a6b",
+      "canonical_name": "全反射棱镜",
+      "node_type": "application",
+      "definition": "全反射棱镜是横截面为等腰直角三角形的玻璃棱镜，利用全反射改变光路。",
+      "scope": "常用于光学仪器中代替平面镜；其反射率比镀膜平面镜高，但入射光需满足全反射条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:3edb8e327da1dd6d",
+      "canonical_name": "双缝干涉",
+      "node_type": "concept",
+      "definition": "双缝干涉是单色光通过双缝后形成两个相干光源，在屏上叠加产生中央亮纹、两侧等间距明暗相间条纹的现象。",
+      "scope": "适用于相干性满足要求的双缝实验；到屏上某点路程差为半波长偶数倍时亮纹，为奇数倍时暗纹，白光干涉中央为白色、两侧彩色。",
+      "aliases": [
+        "杨氏双缝干涉"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:487a63ba5658f819",
+      "canonical_name": "圆盘衍射",
+      "node_type": "concept",
+      "definition": "圆盘衍射是光绕过小圆盘边缘后在阴影区形成衍射图样的现象，其中心可出现亮斑。",
+      "scope": "圆盘较小时衍射明显；图样中央亮斑直径较小、阴影区较大，外侧仍可有明暗条纹。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:517b3009dbe957a6",
+      "canonical_name": "衍射光栅",
+      "node_type": "concept",
+      "definition": "衍射光栅是由许多等宽狭缝等距离排列形成的光学元件，能使衍射条纹变窄、变亮，获得更好的分光效果。",
+      "scope": "用于光谱分析和精确测量波长；与单缝衍射相比，缝数多使亮纹更细锐、分辨本领更高。",
+      "aliases": [
+        "光栅"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

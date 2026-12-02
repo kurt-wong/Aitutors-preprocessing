@@ -1,0 +1,446 @@
+{
+  "subject": "物理",
+  "batch": 8,
+  "request_ids": [
+    "kfch2:物理:b801f67a27b6bf2c",
+    "kfch2:物理:c3cb55449466194e",
+    "kfch2:物理:c883d55d17e8cd3d",
+    "kfch2:物理:cb865dbc39cf3b77",
+    "kfch2:物理:d2ab08686c41e62e",
+    "kfch2:物理:d517c2f6e37a3095",
+    "kfch2:物理:d625af56e89b9604",
+    "kfch2:物理:ed9acd7820950740",
+    "kfch2:物理:eeecde04062578c2",
+    "kfch2:物理:facc8ea39a2d51c0",
+    "kfch2:物理:0a7a5a54975d59cb",
+    "kfch2:物理:13a703d9a0860767",
+    "kfch2:物理:194ce16066a3d895",
+    "kfch2:物理:1fba8e51b8cb00ff",
+    "kfch2:物理:225975048ac38b77",
+    "kfch2:物理:258d224e067f0c91",
+    "kfch2:物理:2ca8ab6cdff9b0b8",
+    "kfch2:物理:32461bac4ff0fa1e",
+    "kfch2:物理:3599090e3bda49da",
+    "kfch2:物理:36835b741a32f5ee",
+    "kfch2:物理:394ec843e4aa9029",
+    "kfch2:物理:3b97341c65e17087",
+    "kfch2:物理:3cff3f4c975c1eb3",
+    "kfch2:物理:3d3654a475aa55d1",
+    "kfch2:物理:4148f91adee4e601",
+    "kfch2:物理:4e726a3f2cf23441",
+    "kfch2:物理:5025368967784c5d",
+    "kfch2:物理:6aec27fcd962fe47",
+    "kfch2:物理:782d9552ad722d71",
+    "kfch2:物理:8169b41e8e21f7ca"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:b801f67a27b6bf2c",
+      "canonical_name": "黄金代换式",
+      "node_type": "formula",
+      "definition": "忽略天体自转时，天体表面物体的重力等于万有引力，即 mg=GMm/R²，化简得 gR²=GM。它把天体质量与表面重力加速度、天体半径联系起来。",
+      "scope": "适用于自转影响可忽略的球形天体，用于由 g 和 R 求天体质量；自转显著的赤道物体不能直接套用。",
+      "aliases": [
+        "gR²=GM"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c3cb55449466194e",
+      "canonical_name": "非常规卫星",
+      "node_type": "concept",
+      "definition": "指同时受多个天体引力作用、或自身不能视为质点的绕地运动物体。这类物体的运动不遵循常规卫星“轨道半径越小、线速度与角速度越大、周期越小”的规律，需具体分析受力。",
+      "scope": "用于区分只受地球引力、可视为质点的常规卫星，边界在于是否只受单一中心天体引力并能当作质点处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:c883d55d17e8cd3d",
+      "canonical_name": "哈雷彗星回归预言",
+      "node_type": "event",
+      "definition": "1705年哈雷依据万有引力定律计算彗星轨道，预言该彗星将于1758年底或1759年初回归，彗星果然于1759年3月如期通过近日点。",
+      "scope": "属于万有引力定律预言能力的实例证据，用于说明定律对天体运动的普适性，不涉及具体轨道计算方法的推导。",
+      "aliases": [
+        "预言哈雷彗星回归"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:cb865dbc39cf3b77",
+      "canonical_name": "人造地球卫星轨道",
+      "node_type": "property",
+      "definition": "人造地球卫星绕地球做匀速圆周运动时，轨道平面必过地心，即轨道圆心与地心重合。近地卫星的轨道半径近似等于地球半径，运行线速度约7.9 km/s。",
+      "scope": "适用于只受地球引力作用的卫星；非共面或椭圆轨道、受摄动的卫星不在此列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "内容同时涉及“轨道圆心必过地心”与“近地卫星的轨道半径与线速度”两项属性。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:d2ab08686c41e62e",
+      "canonical_name": "填补法",
+      "node_type": "method",
+      "definition": "求挖去部分后剩余球体对质点的万有引力时，先“补”成完整球体求出引力F1，再求挖去部分对质点的引力F2，则剩余部分的引力F=F1−F2。",
+      "scope": "适用于质量均匀、形状规则的球体或球壳被规则挖去一部分的情形，要求补全后与挖去部分均能单独求引力。",
+      "aliases": [
+        "补偿法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:d517c2f6e37a3095",
+      "canonical_name": "发射速度与运行速度的区别",
+      "node_type": "concept",
+      "definition": "发射速度是卫星在地面附近离开发射装置时的速度，运行速度是卫星进入轨道后绕地球做匀速圆周运动的线速度。第一宇宙速度既是最小发射速度，又是最大运行速度。",
+      "scope": "用于区分卫星发射阶段与在轨运行阶段的速度；比较不同高度卫星的快慢只能比较运行速度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称含发射速度、运行速度两个并列概念，需分别界定再作比较。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:d625af56e89b9604",
+      "canonical_name": "赤道高楼卫星发射情境",
+      "node_type": "application",
+      "definition": "设想在赤道建高楼，楼内相对地球静止的房间随地球自转做圆周运动，其向心力是万有引力的一个分力。据此可分析弹簧对小球的作用力，以及从窗口发射卫星时需加速还是减速。",
+      "scope": "用于区分“随地球自转的静止物体”与“在轨卫星”两类运动的动力学分析，只适用于赤道处且与地球自转同向的情形。",
+      "aliases": [
+        "高楼释放卫星模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:ed9acd7820950740",
+      "canonical_name": "时间延缓效应",
+      "node_type": "law",
+      "definition": "相对某惯性系以速度v运动的参考系中，同一地点发生的两事件的时间间隔Δτ，与地面观察者测得的Δt满足 Δt=Δτ/√(1−(v/c)²)，总有Δt>Δτ。",
+      "scope": "适用于惯性系之间的时间测量比较，仅在 v 接近光速时效应显著，低速时退化为经典绝对时间。",
+      "aliases": [
+        "动钟变慢"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:eeecde04062578c2",
+      "canonical_name": "赤道物体飘起来与星球解体",
+      "node_type": "application",
+      "definition": "赤道上的物体随星球自转时，若所需向心力等于万有引力、支持力降为零，物体便“飘起来”；自转角速度再增大，所需向心力超过万有引力，物体被甩出，星球趋于解体。",
+      "scope": "用于分析自转极快或密度较小的天体，可据此估算天体不解体的最大自转角速度，不适用于普通自转的地球常规问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称含“赤道物体飘起来”与“星球解体”两个并列的临界情境。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:facc8ea39a2d51c0",
+      "canonical_name": "第一宇宙速度",
+      "node_type": "formula",
+      "definition": "第一宇宙速度是飞行器在地球表面附近绕地球做匀速圆周运动的速度，v1=7.9 km/s。由 GMm/R²=mv²/R 或 mg=mv²/R 可得 v=√(GM/R)=√(gR)。",
+      "scope": "数值只对地球近地圆轨道成立，是最小发射速度与卫星绕地做圆周运动的最大运行速度的界限。",
+      "aliases": [
+        "环绕速度",
+        "v1"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0a7a5a54975d59cb",
+      "canonical_name": "等效法求变力做功",
+      "node_type": "method",
+      "definition": "若某变力做的功与某恒力做的功等效，就把变力做功问题转化为恒力做功问题，用 W=Flcosα 计算。",
+      "scope": "适用于变力做功恰能与某恒力做功相等效的情形，如沿光滑曲面缓慢移动物体；否则需改用动能定理等方法。",
+      "aliases": [
+        "等效转化法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:13a703d9a0860767",
+      "canonical_name": "弹簧弹性势能公式",
+      "node_type": "formula",
+      "definition": "弹簧形变量为x时具有的弹性势能 Ep=½kx²，通常取弹簧原长位置为零势能点。",
+      "scope": "适用于弹性限度内、劲度系数为k的弹簧；实际问题中一般只使用其变化量，与零势能点选取无关。",
+      "aliases": [
+        "弹性势能公式",
+        "Ep=kx²/2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:194ce16066a3d895",
+      "canonical_name": "零功",
+      "node_type": "concept",
+      "definition": "当力与位移方向的夹角α=90°时，该力做的功 W=0，此过程中该力不引起能量的转化或转移。",
+      "scope": "常见于向心力、支持力对做圆周运动或沿面运动物体做功的分析，与“不做功但有力存在”的情形对应。",
+      "aliases": [
+        "不做功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:1fba8e51b8cb00ff",
+      "canonical_name": "机械能守恒定律",
+      "node_type": "law",
+      "definition": "在只有重力或系统内弹力做功的物体系统内，动能与势能可以相互转化，而总的机械能保持不变。",
+      "scope": "成立条件是除重力、系统内弹力外无其他力做功（其他力做功为零或可忽略）；存在摩擦、外力做功时不能直接使用。",
+      "aliases": [
+        "机械能守恒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:225975048ac38b77",
+      "canonical_name": "动能公式",
+      "node_type": "formula",
+      "definition": "质量为m、速度为v的物体，其动能为 Ek=½mv²；动能变化量 ΔEk=Ek2−Ek1。",
+      "scope": "用于定量计算动能及其变化，需先明确参考系（一般取地面），不能把ΔEk与某个力的功混同。",
+      "aliases": [
+        "Ek=½mv²"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:258d224e067f0c91",
+      "canonical_name": "心脏的功率估算",
+      "node_type": "application",
+      "definition": "利用每搏输出血量、血压和心跳频率估算心脏工作的平均功率：把每搏做功记为 pV（共n搏则为 npV），再除以时间求平均功率。",
+      "scope": "属功率概念的数量级估算应用，只求平均功率，不描述心脏做功的瞬时变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:2ca8ab6cdff9b0b8",
+      "canonical_name": "非质点类物体重力势能变化",
+      "node_type": "method",
+      "definition": "对链条、砖块、画卷、液体等不能视为质点的物体，通过各部分重心位置的高度变化求其重力势能的变化；外力做功的最小值等于重心升高所增加的重力势能。",
+      "scope": "适用于质量分布连续或由多个规则部分组成的物体，需先确定整体重心位置或分段计算。",
+      "aliases": [
+        "重心法求重力势能变化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:32461bac4ff0fa1e",
+      "canonical_name": "重力做功",
+      "node_type": "concept",
+      "definition": "重力对物体做的功只由初末位置的高度差决定，WG=mg(h1−h2)=−mgΔh，与运动路径及参考平面的选取无关。",
+      "scope": "适用于地面附近重力可视为恒力的情形；重力做正功时重力势能减少，二者为负值对应关系。",
+      "aliases": [
+        "WG=mgΔh"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:3599090e3bda49da",
+      "canonical_name": "实际功率",
+      "node_type": "concept",
+      "definition": "实际功率是动力机械或用电器实际工作时的输出功率，可小于、等于或略大于额定功率（如 P实=U实I实），但不允许长时间超过额定功率。",
+      "scope": "与额定功率相对而言，用于判断设备是否超负荷运行；短期超载与长期运行需区分看待。",
+      "aliases": [
+        "P实"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:36835b741a32f5ee",
+      "canonical_name": "正功",
+      "node_type": "concept",
+      "definition": "当力与位移的夹角满足 0°≤α<90° 时，该力对物体做正功（W>0），使受力物体获得能量，这类力称为动力。",
+      "scope": "正负只表示能量转移的方向，功是标量；与负功、零功按夹角区间划分。",
+      "aliases": [
+        "动力做功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:394ec843e4aa9029",
+      "canonical_name": "功能关系",
+      "node_type": "law",
+      "definition": "功是能量转化的量度，不同力做的功对应不同形式能量的变化：合力做功等于动能变化，重力做功等于重力势能变化量的负值，弹力做功等于弹性势能变化量的负值，其他力做功等于机械能变化，一对滑动摩擦力做功产生内能 Q=Ff·x相对。",
+      "scope": "用于由做功情况判断能量如何转化，或由能量变化反求功；机械能守恒定律是其在只有重力、系统内弹力做功条件下的特例。",
+      "aliases": [
+        "功是能量转化的量度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3b97341c65e17087",
+      "canonical_name": "动能定理",
+      "node_type": "theorem",
+      "definition": "合力在一个过程中对物体做的功，等于物体在这个过程中动能的变化。",
+      "scope": "既适用于直线运动也适用于曲线运动，既适用于恒力做功也适用于变力做功，也适用于各力同时或不同时作用的情形。",
+      "aliases": [
+        "合力做功定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3cff3f4c975c1eb3",
+      "canonical_name": "动能",
+      "node_type": "concept",
+      "definition": "动能是物体由于运动而具有的能量，表达式 Ek=½mv²，是状态量、标量，其大小具有相对性。",
+      "scope": "无特殊说明时以地面为参考系；动能变化量等于末态动能减初态动能，与过程细节无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:3d3654a475aa55d1",
+      "canonical_name": "静摩擦力做功",
+      "node_type": "property",
+      "definition": "静摩擦力对物体可以做正功、负功，也可以不做功；对相互摩擦的系统，一对静摩擦力所做功的代数和总为零。",
+      "scope": "仅在两物体间无相对滑动时成立；与一对滑动摩擦力不同，一对静摩擦力不产生内能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:4148f91adee4e601",
+      "canonical_name": "机械能",
+      "node_type": "concept",
+      "definition": "动能、重力势能和弹性势能统称为机械能，E=Ek+Ep，是状态量、标量，具有相对性。",
+      "scope": "势能属于相互作用的系统，机械能也为系统共有；须先选定零势能面才能确定其数值。",
+      "aliases": [
+        "E=Ek+Ep"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:4e726a3f2cf23441",
+      "canonical_name": "负功",
+      "node_type": "concept",
+      "definition": "当力与位移的夹角满足 90°<α≤180° 时，该力对物体做负功（W<0），即物体克服该力做功，能量从物体转移出去，这类力称为阻力。",
+      "scope": "负号只表示能量转移方向，功是标量；比较做功多少时应比较功的绝对值。",
+      "aliases": [
+        "克服该力做功",
+        "阻力做功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:5025368967784c5d",
+      "canonical_name": "动能定理表达式",
+      "node_type": "formula",
+      "definition": "动能定理的数学表达为 W合=ΔEk=Ek2−Ek1；W合>0时动能增加，W合<0时动能减少，W合=0时动能不变。",
+      "scope": "用于定量计算合力功或动能变化，所有力做的功均按代数和计算，需先明确初末状态。",
+      "aliases": [
+        "W合=ΔEk"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:6aec27fcd962fe47",
+      "canonical_name": "利用动能定理求变力做功",
+      "node_type": "method",
+      "definition": "当力的大小或方向变化、无法直接用 W=Flcosα 求功时，改由动能的变化通过 W=ΔEk 反求该变力做的功。步骤是先分清恒力与变力，确定初末动能，再列动能定理。",
+      "scope": "适用于已知初末速度（动能）及各恒力做功、只需整体求变力总功的情形，不能用来单独求出变力各点的瞬时值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:782d9552ad722d71",
+      "canonical_name": "机械能守恒定律表达式",
+      "node_type": "formula",
+      "definition": "机械能守恒有三种等价表达：守恒观点 E1=E2 即 Ep1+Ek1=Ep2+Ek2；转化观点 ΔEk=−ΔEp；转移观点 ΔEA=−ΔEB。",
+      "scope": "使用前提是系统满足机械能守恒条件；三种形式分别适用于单物体、单物体动能势能转化和两物体间机械能转移的问题。",
+      "aliases": [
+        "E1=E2",
+        "ΔEk=−ΔEp"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:8169b41e8e21f7ca",
+      "canonical_name": "汽车阻力突变或功率突变",
+      "node_type": "model",
+      "definition": "汽车在功率或阻力发生突变后继续行驶时，牵引力与阻力的合力逐渐减小，加速度逐渐减小，速度趋于新的匀速值，v-t图像是斜率绝对值逐渐减小的曲线。",
+      "scope": "用于突变后动态调整过程的定性分析，需结合 P=Fv 与牛顿第二定律；不涉及突变瞬间速度的跳变（速度不能突变）。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称含“阻力突变”与“功率突变”两种并列情形。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

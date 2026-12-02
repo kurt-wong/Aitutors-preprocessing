@@ -1,0 +1,41 @@
+{
+  "version": "V0.1-usable",
+  "content_tiers": {
+    "fact": {
+      "allowed_evidence_levels": ["verbatim_source", "faithful_paraphrase_with_quote"],
+      "downstream": "may be shown or cited as textbook knowledge; keep source_refs",
+      "must_label": false
+    },
+    "explanation": {
+      "allowed_evidence_levels": ["page_confirmed_explanation", "semantic_consolidation", "normalized_explanation"],
+      "downstream": "teaching aid / explanation only; must be labelled 归纳/解释; never cite as textbook",
+      "must_label": true
+    }
+  },
+  "relation_levels": {
+    "source_evidence": {
+      "downstream": ["related", "path"],
+      "prerequisite_allowed": true
+    },
+    "semantic_derived": {
+      "downstream": ["related"],
+      "prerequisite_allowed": false,
+      "must_expose": ["derivation", "reasoning_summary"]
+    }
+  },
+  "excluded_paths": ["quarantine/", "auxiliary/"],
+  "lookup": {
+    "order": ["canonical_name_exact", "alias_exact"],
+    "normalize": "strip whitespace/punctuation, case-fold latin",
+    "ambiguous": "return all matches; never auto-pick first"
+  },
+  "mapping": {
+    "question_to_node": "many-to-many; store node_id + structure_id on question side; never create knowledge nodes from questions",
+    "learning_path_edges": "relation_type=prerequisite AND evidence_level=source_evidence"
+  },
+  "versioning": {
+    "ids_stable": true,
+    "merge_keeps": "merged_from",
+    "no_in_place_overwrite": true
+  }
+}

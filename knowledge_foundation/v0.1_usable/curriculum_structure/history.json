@@ -1,0 +1,3925 @@
+[
+  {
+    "structure_id": "cs01:历史:ac8acc2f6882",
+    "subject": "历史",
+    "name": "中外历史纲要（上）",
+    "canonical_name": "中外历史纲要（上）",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中的必修模块，覆盖从中华文明起源到中国特色社会主义新时代的中国史。",
+    "source_refs": [
+      {
+        "page": 21,
+        "evidence_quote": "目录：中外历史纲要（上）"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 21,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d6001af91266",
+    "subject": "历史",
+    "name": "中外历史纲要（下）",
+    "canonical_name": "中外历史纲要（下）",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中的必修模块，覆盖古代文明至当代世界史。",
+    "source_refs": [
+      {
+        "page": 149,
+        "evidence_quote": "目录：中外历史纲要（下）"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 130,
+    "ocr_page": 149,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:2b445f1b7a52",
+    "subject": "历史",
+    "name": "选择性必修1 国家制度与社会治理",
+    "canonical_name": "选择性必修1 国家制度与社会治理",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中的选择性必修模块，主题为国家制度与社会治理。",
+    "source_refs": [
+      {
+        "page": 258,
+        "evidence_quote": "目录：选择性必修1 国家制度与社会治理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 239,
+    "ocr_page": 258,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:bb6f0060b980",
+    "subject": "历史",
+    "name": "选择性必修2 经济与社会生活",
+    "canonical_name": "选择性必修2 经济与社会生活",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中的选择性必修模块，主题为经济与社会生活。",
+    "source_refs": [
+      {
+        "page": 317,
+        "evidence_quote": "目录：选择性必修2 经济与社会生活"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 298,
+    "ocr_page": 317,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:150b032dcdb8",
+    "subject": "历史",
+    "name": "选择性必修3 文化交流与传播",
+    "canonical_name": "选择性必修3 文化交流与传播",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录中的选择性必修模块，主题为文化交流与传播。",
+    "source_refs": [
+      {
+        "page": 384,
+        "evidence_quote": "目录：选择性必修3 文化交流与传播"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 365,
+    "ocr_page": 384,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ffbc0d3eab52",
+    "subject": "历史",
+    "name": "第一单元 从中华文明起源到秦汉统一多民族封建国家的建立与巩固",
+    "canonical_name": "第一单元 从中华文明起源到秦汉统一多民族封建国家的建立与巩固",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第一单元。",
+    "source_refs": [
+      {
+        "page": 21,
+        "printed_page": 2,
+        "evidence_quote": "目录：第一单元 从中华文明起源到秦汉统一多民族封建国家的建立与巩固"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 21,
+    "ocr_page_end": 37,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:b52c9e08961c",
+    "subject": "历史",
+    "name": "第二单元 三国两晋南北朝的民族交融与隋唐统一多民族封建国家的发展",
+    "canonical_name": "第二单元 三国两晋南北朝的民族交融与隋唐统一多民族封建国家的发展",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第二单元。",
+    "source_refs": [
+      {
+        "page": 38,
+        "printed_page": 19,
+        "evidence_quote": "目录：第二单元 三国两晋南北朝的民族交融与隋唐统一多民族封建国家的发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 19,
+    "ocr_page_start": 38,
+    "ocr_page_end": 53,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c17346ed26d6",
+    "subject": "历史",
+    "name": "第三单元 辽宋夏金多民族政权的并立与元朝的统一",
+    "canonical_name": "第三单元 辽宋夏金多民族政权的并立与元朝的统一",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第三单元。",
+    "source_refs": [
+      {
+        "page": 54,
+        "printed_page": 35,
+        "evidence_quote": "目录：第三单元 辽宋夏金多民族政权的并立与元朝的统一"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 35,
+    "ocr_page_start": 54,
+    "ocr_page_end": 67,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:2bb206bc5ca1",
+    "subject": "历史",
+    "name": "第四单元 明清中国版图的奠定与面临的挑战",
+    "canonical_name": "第四单元 明清中国版图的奠定与面临的挑战",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第四单元。",
+    "source_refs": [
+      {
+        "page": 68,
+        "printed_page": 49,
+        "evidence_quote": "目录：第四单元 明清中国版图的奠定与面临的挑战"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 49,
+    "ocr_page_start": 68,
+    "ocr_page_end": 80,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:86d84799aecd",
+    "subject": "历史",
+    "name": "第五单元 晚清时期的内忧外患与救亡图存",
+    "canonical_name": "第五单元 晚清时期的内忧外患与救亡图存",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第五单元。",
+    "source_refs": [
+      {
+        "page": 81,
+        "printed_page": 62,
+        "evidence_quote": "目录：第五单元 晚清时期的内忧外患与救亡图存"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 62,
+    "ocr_page_start": 81,
+    "ocr_page_end": 93,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3f97337e500c",
+    "subject": "历史",
+    "name": "第六单元 辛亥革命与中华民国的建立",
+    "canonical_name": "第六单元 辛亥革命与中华民国的建立",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第六单元。",
+    "source_refs": [
+      {
+        "page": 94,
+        "printed_page": 75,
+        "evidence_quote": "目录：第六单元 辛亥革命与中华民国的建立"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 75,
+    "ocr_page_start": 94,
+    "ocr_page_end": 101,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3d4ca8d5d643",
+    "subject": "历史",
+    "name": "第七单元 中国共产党成立与新民主主义革命兴起",
+    "canonical_name": "第七单元 中国共产党成立与新民主主义革命兴起",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第七单元。",
+    "source_refs": [
+      {
+        "page": 102,
+        "printed_page": 83,
+        "evidence_quote": "目录：第七单元 中国共产党成立与新民主主义革命兴起"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 83,
+    "ocr_page_start": 102,
+    "ocr_page_end": 110,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:55072994f46c",
+    "subject": "历史",
+    "name": "第八单元 中华民族的抗日战争和人民解放战争",
+    "canonical_name": "第八单元 中华民族的抗日战争和人民解放战争",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第八单元。",
+    "source_refs": [
+      {
+        "page": 111,
+        "printed_page": 92,
+        "evidence_quote": "目录：第八单元 中华民族的抗日战争和人民解放战争"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 92,
+    "ocr_page_start": 111,
+    "ocr_page_end": 122,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:0833ec2f4b47",
+    "subject": "历史",
+    "name": "第九单元 中华人民共和国成立和社会主义革命与建设",
+    "canonical_name": "第九单元 中华人民共和国成立和社会主义革命与建设",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第九单元。",
+    "source_refs": [
+      {
+        "page": 123,
+        "printed_page": 104,
+        "evidence_quote": "目录：第九单元 中华人民共和国成立和社会主义革命与建设"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 104,
+    "ocr_page_start": 123,
+    "ocr_page_end": 132,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:5f045d31a82f",
+    "subject": "历史",
+    "name": "第十单元 改革开放和社会主义现代化建设新时期",
+    "canonical_name": "第十单元 改革开放和社会主义现代化建设新时期",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第十单元。",
+    "source_refs": [
+      {
+        "page": 133,
+        "printed_page": 114,
+        "evidence_quote": "目录：第十单元 改革开放和社会主义现代化建设新时期"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 114,
+    "ocr_page_start": 133,
+    "ocr_page_end": 141,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e0a9cac48a55",
+    "subject": "历史",
+    "name": "第十一单元 中国特色社会主义新时代",
+    "canonical_name": "第十一单元 中国特色社会主义新时代",
+    "parent_id": "cs01:历史:ac8acc2f6882",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（上）第十一单元。",
+    "source_refs": [
+      {
+        "page": 142,
+        "printed_page": 123,
+        "evidence_quote": "目录：第十一单元 中国特色社会主义新时代"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 123,
+    "ocr_page_start": 142,
+    "ocr_page_end": 148,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:aed120ffe55f",
+    "subject": "历史",
+    "name": "第一单元 古代文明的产生与发展",
+    "canonical_name": "第一单元 古代文明的产生与发展",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第一单元。",
+    "source_refs": [
+      {
+        "page": 149,
+        "printed_page": 130,
+        "evidence_quote": "目录：第一单元 古代文明的产生与发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 130,
+    "ocr_page_start": 149,
+    "ocr_page_end": 158,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:1c0202c50a6e",
+    "subject": "历史",
+    "name": "第二单元 中古时期的世界",
+    "canonical_name": "第二单元 中古时期的世界",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第二单元。",
+    "source_refs": [
+      {
+        "page": 159,
+        "printed_page": 140,
+        "evidence_quote": "目录：第二单元 中古时期的世界"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 140,
+    "ocr_page_start": 159,
+    "ocr_page_end": 169,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a2bb2bcd3273",
+    "subject": "历史",
+    "name": "第三单元 走向整体的世界",
+    "canonical_name": "第三单元 走向整体的世界",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第三单元。",
+    "source_refs": [
+      {
+        "page": 170,
+        "printed_page": 151,
+        "evidence_quote": "目录：第三单元 走向整体的世界"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 151,
+    "ocr_page_start": 170,
+    "ocr_page_end": 177,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:b017e99df9ca",
+    "subject": "历史",
+    "name": "第四单元 资本主义制度的确立",
+    "canonical_name": "第四单元 资本主义制度的确立",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第四单元。",
+    "source_refs": [
+      {
+        "page": 178,
+        "printed_page": 159,
+        "evidence_quote": "目录：第四单元 资本主义制度的确立"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 159,
+    "ocr_page_start": 178,
+    "ocr_page_end": 187,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:10f9eb450e95",
+    "subject": "历史",
+    "name": "第五单元 工业革命与马克思主义的诞生",
+    "canonical_name": "第五单元 工业革命与马克思主义的诞生",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第五单元。",
+    "source_refs": [
+      {
+        "page": 188,
+        "printed_page": 169,
+        "evidence_quote": "目录：第五单元 工业革命与马克思主义的诞生"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 169,
+    "ocr_page_start": 188,
+    "ocr_page_end": 195,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:7f5fb7572689",
+    "subject": "历史",
+    "name": "第六单元 世界殖民体系与亚非拉民族独立运动",
+    "canonical_name": "第六单元 世界殖民体系与亚非拉民族独立运动",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第六单元。",
+    "source_refs": [
+      {
+        "page": 196,
+        "printed_page": 177,
+        "evidence_quote": "目录：第六单元 世界殖民体系与亚非拉民族独立运动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 177,
+    "ocr_page_start": 196,
+    "ocr_page_end": 203,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:bf0588cdc5ba",
+    "subject": "历史",
+    "name": "第七单元 两次世界大战、十月革命与国际秩序的演变",
+    "canonical_name": "第七单元 两次世界大战、十月革命与国际秩序的演变",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第七单元。",
+    "source_refs": [
+      {
+        "page": 204,
+        "printed_page": 185,
+        "evidence_quote": "目录：第七单元 两次世界大战、十月革命与国际秩序的演变"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 185,
+    "ocr_page_start": 204,
+    "ocr_page_end": 221,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:862c7cd77079",
+    "subject": "历史",
+    "name": "第八单元 20世纪下半叶世界的新变化",
+    "canonical_name": "第八单元 20世纪下半叶世界的新变化",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第八单元。",
+    "source_refs": [
+      {
+        "page": 222,
+        "printed_page": 203,
+        "evidence_quote": "目录：第八单元 20世纪下半叶世界的新变化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 203,
+    "ocr_page_start": 222,
+    "ocr_page_end": 237,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8ef27e8f2d8f",
+    "subject": "历史",
+    "name": "第九单元 当代世界发展的特点与主要趋势",
+    "canonical_name": "第九单元 当代世界发展的特点与主要趋势",
+    "parent_id": "cs01:历史:d6001af91266",
+    "structure_type": "chapter",
+    "description": "中外历史纲要（下）第九单元。",
+    "source_refs": [
+      {
+        "page": 238,
+        "printed_page": 219,
+        "evidence_quote": "目录：第九单元 当代世界发展的特点与主要趋势"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 219,
+    "ocr_page_start": 238,
+    "ocr_page_end": 257,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ce4d12475eb2",
+    "subject": "历史",
+    "name": "第一单元 政治制度",
+    "canonical_name": "第一单元 政治制度",
+    "parent_id": "cs01:历史:2b445f1b7a52",
+    "structure_type": "chapter",
+    "description": "选择性必修1第一单元。",
+    "source_refs": [
+      {
+        "page": 258,
+        "printed_page": 239,
+        "evidence_quote": "目录：第一单元 政治制度"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 239,
+    "ocr_page_start": 258,
+    "ocr_page_end": 262,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:57e0348eafa9",
+    "subject": "历史",
+    "name": "第二单元 官员的选拔与管理",
+    "canonical_name": "第二单元 官员的选拔与管理",
+    "parent_id": "cs01:历史:2b445f1b7a52",
+    "structure_type": "chapter",
+    "description": "选择性必修1第二单元。",
+    "source_refs": [
+      {
+        "page": 263,
+        "printed_page": 244,
+        "evidence_quote": "目录：第二单元 官员的选拔与管理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 244,
+    "ocr_page_start": 263,
+    "ocr_page_end": 273,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9213c649b0cb",
+    "subject": "历史",
+    "name": "第三单元 法律与教化",
+    "canonical_name": "第三单元 法律与教化",
+    "parent_id": "cs01:历史:2b445f1b7a52",
+    "structure_type": "chapter",
+    "description": "选择性必修1第三单元。",
+    "source_refs": [
+      {
+        "page": 274,
+        "printed_page": 255,
+        "evidence_quote": "目录：第三单元 法律与教化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 255,
+    "ocr_page_start": 274,
+    "ocr_page_end": 293,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:7a1e7848b69c",
+    "subject": "历史",
+    "name": "第四单元 民族关系与国家关系",
+    "canonical_name": "第四单元 民族关系与国家关系",
+    "parent_id": "cs01:历史:2b445f1b7a52",
+    "structure_type": "chapter",
+    "description": "选择性必修1第四单元。",
+    "source_refs": [
+      {
+        "page": 294,
+        "printed_page": 275,
+        "evidence_quote": "目录：第四单元 民族关系与国家关系"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 275,
+    "ocr_page_start": 294,
+    "ocr_page_end": 301,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d33bb2f478c7",
+    "subject": "历史",
+    "name": "第五单元 货币与赋税制度",
+    "canonical_name": "第五单元 货币与赋税制度",
+    "parent_id": "cs01:历史:2b445f1b7a52",
+    "structure_type": "chapter",
+    "description": "选择性必修1第五单元。",
+    "source_refs": [
+      {
+        "page": 302,
+        "printed_page": 283,
+        "evidence_quote": "目录：第五单元 货币与赋税制度"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 283,
+    "ocr_page_start": 302,
+    "ocr_page_end": 309,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9ad2e2606496",
+    "subject": "历史",
+    "name": "第六单元 基层治理与社会保障",
+    "canonical_name": "第六单元 基层治理与社会保障",
+    "parent_id": "cs01:历史:2b445f1b7a52",
+    "structure_type": "chapter",
+    "description": "选择性必修1第六单元。",
+    "source_refs": [
+      {
+        "page": 310,
+        "printed_page": 291,
+        "evidence_quote": "目录：第六单元 基层治理与社会保障"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 291,
+    "ocr_page_start": 310,
+    "ocr_page_end": 316,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:fae283084fe4",
+    "subject": "历史",
+    "name": "第一单元 食物生产与社会生活",
+    "canonical_name": "第一单元 食物生产与社会生活",
+    "parent_id": "cs01:历史:bb6f0060b980",
+    "structure_type": "chapter",
+    "description": "选择性必修2第一单元。",
+    "source_refs": [
+      {
+        "page": 317,
+        "printed_page": 298,
+        "evidence_quote": "目录：第一单元 食物生产与社会生活"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 298,
+    "ocr_page_start": 317,
+    "ocr_page_end": 328,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:6f223dd8791f",
+    "subject": "历史",
+    "name": "第二单元 生产工具与劳作方式",
+    "canonical_name": "第二单元 生产工具与劳作方式",
+    "parent_id": "cs01:历史:bb6f0060b980",
+    "structure_type": "chapter",
+    "description": "选择性必修2第二单元。",
+    "source_refs": [
+      {
+        "page": 329,
+        "printed_page": 310,
+        "evidence_quote": "目录：第二单元 生产工具与劳作方式"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 310,
+    "ocr_page_start": 329,
+    "ocr_page_end": 339,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:4f5ee498cb01",
+    "subject": "历史",
+    "name": "第三单元 商业贸易与日常生活",
+    "canonical_name": "第三单元 商业贸易与日常生活",
+    "parent_id": "cs01:历史:bb6f0060b980",
+    "structure_type": "chapter",
+    "description": "选择性必修2第三单元。",
+    "source_refs": [
+      {
+        "page": 340,
+        "printed_page": 321,
+        "evidence_quote": "目录：第三单元 商业贸易与日常生活"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 321,
+    "ocr_page_start": 340,
+    "ocr_page_end": 353,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:5d8a5629e2e7",
+    "subject": "历史",
+    "name": "第四单元 村落、城镇与居住环境",
+    "canonical_name": "第四单元 村落、城镇与居住环境",
+    "parent_id": "cs01:历史:bb6f0060b980",
+    "structure_type": "chapter",
+    "description": "选择性必修2第四单元。",
+    "source_refs": [
+      {
+        "page": 354,
+        "printed_page": 335,
+        "evidence_quote": "目录：第四单元 村落、城镇与居住环境"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 335,
+    "ocr_page_start": 354,
+    "ocr_page_end": 362,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d6d8cfa883ba",
+    "subject": "历史",
+    "name": "第五单元 交通与社会变迁",
+    "canonical_name": "第五单元 交通与社会变迁",
+    "parent_id": "cs01:历史:bb6f0060b980",
+    "structure_type": "chapter",
+    "description": "选择性必修2第五单元。",
+    "source_refs": [
+      {
+        "page": 363,
+        "printed_page": 344,
+        "evidence_quote": "目录：第五单元 交通与社会变迁"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 344,
+    "ocr_page_start": 363,
+    "ocr_page_end": 371,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a5a1877b26ef",
+    "subject": "历史",
+    "name": "第六单元 医疗与公共卫生",
+    "canonical_name": "第六单元 医疗与公共卫生",
+    "parent_id": "cs01:历史:bb6f0060b980",
+    "structure_type": "chapter",
+    "description": "选择性必修2第六单元。",
+    "source_refs": [
+      {
+        "page": 372,
+        "printed_page": 353,
+        "evidence_quote": "目录：第六单元 医疗与公共卫生"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 353,
+    "ocr_page_start": 372,
+    "ocr_page_end": 383,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c9e75dac843c",
+    "subject": "历史",
+    "name": "第一单元 源远流长的中华文化",
+    "canonical_name": "第一单元 源远流长的中华文化",
+    "parent_id": "cs01:历史:150b032dcdb8",
+    "structure_type": "chapter",
+    "description": "选择性必修3第一单元。",
+    "source_refs": [
+      {
+        "page": 384,
+        "printed_page": 365,
+        "evidence_quote": "目录：第一单元 源远流长的中华文化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 365,
+    "ocr_page_start": 384,
+    "ocr_page_end": 387,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:dee5ce7e84dd",
+    "subject": "历史",
+    "name": "第二单元 丰富多样的世界文化",
+    "canonical_name": "第二单元 丰富多样的世界文化",
+    "parent_id": "cs01:历史:150b032dcdb8",
+    "structure_type": "chapter",
+    "description": "选择性必修3第二单元。",
+    "source_refs": [
+      {
+        "page": 388,
+        "printed_page": 369,
+        "evidence_quote": "目录：第二单元 丰富多样的世界文化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 369,
+    "ocr_page_start": 388,
+    "ocr_page_end": 397,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a606964254c8",
+    "subject": "历史",
+    "name": "第三单元 人口迁徙、文化交融与认同",
+    "canonical_name": "第三单元 人口迁徙、文化交融与认同",
+    "parent_id": "cs01:历史:150b032dcdb8",
+    "structure_type": "chapter",
+    "description": "选择性必修3第三单元。",
+    "source_refs": [
+      {
+        "page": 398,
+        "printed_page": 379,
+        "evidence_quote": "目录：第三单元 人口迁徙、文化交融与认同"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 379,
+    "ocr_page_start": 398,
+    "ocr_page_end": 407,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a204e0ffd4da",
+    "subject": "历史",
+    "name": "第四单元 商路、贸易与文化交流",
+    "canonical_name": "第四单元 商路、贸易与文化交流",
+    "parent_id": "cs01:历史:150b032dcdb8",
+    "structure_type": "chapter",
+    "description": "选择性必修3第四单元。",
+    "source_refs": [
+      {
+        "page": 408,
+        "printed_page": 389,
+        "evidence_quote": "目录：第四单元 商路、贸易与文化交流"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 389,
+    "ocr_page_start": 408,
+    "ocr_page_end": 414,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:71e0cb68e12e",
+    "subject": "历史",
+    "name": "第五单元 战争与文化交锋",
+    "canonical_name": "第五单元 战争与文化交锋",
+    "parent_id": "cs01:历史:150b032dcdb8",
+    "structure_type": "chapter",
+    "description": "选择性必修3第五单元。",
+    "source_refs": [
+      {
+        "page": 415,
+        "printed_page": 396,
+        "evidence_quote": "目录：第五单元 战争与文化交锋"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 396,
+    "ocr_page_start": 415,
+    "ocr_page_end": 425,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:cad39405b6ef",
+    "subject": "历史",
+    "name": "第六单元 文化的传承与保护",
+    "canonical_name": "第六单元 文化的传承与保护",
+    "parent_id": "cs01:历史:150b032dcdb8",
+    "structure_type": "chapter",
+    "description": "选择性必修3第六单元。",
+    "source_refs": [
+      {
+        "page": 426,
+        "printed_page": 407,
+        "evidence_quote": "目录：第六单元 文化的传承与保护"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 407,
+    "ocr_page_start": 426,
+    "ocr_page_end": 436,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:af4baaac7489",
+    "subject": "历史",
+    "name": "第1课 中华文明的起源与早期国家",
+    "canonical_name": "第1课 中华文明的起源与早期国家",
+    "parent_id": "cs01:历史:ffbc0d3eab52",
+    "structure_type": "section",
+    "description": "讲述石器时代、夏商西周及早期国家特征。",
+    "source_refs": [
+      {
+        "page": 22,
+        "evidence_quote": "## 第1课 中华文明的起源与早期国家"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ee3de3832710",
+    "subject": "历史",
+    "name": "第2课 诸侯纷争与变法运动",
+    "canonical_name": "第2课 诸侯纷争与变法运动",
+    "parent_id": "cs01:历史:ffbc0d3eab52",
+    "structure_type": "section",
+    "description": "讲述春秋战国列国纷争、变法运动、孔子老子与百家争鸣。",
+    "source_refs": [
+      {
+        "page": 26,
+        "evidence_quote": "## 第2课 诸侯纷争与变法运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ba9acac6340f",
+    "subject": "历史",
+    "name": "第3课 秦统一多民族封建国家的建立",
+    "canonical_name": "第3课 秦统一多民族封建国家的建立",
+    "parent_id": "cs01:历史:ffbc0d3eab52",
+    "structure_type": "section",
+    "description": "讲述秦统一、中央集权制度、暴政与速亡。",
+    "source_refs": [
+      {
+        "page": 30,
+        "evidence_quote": "## 第3课 秦统一多民族封建国家的建立"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e46b40383a9c",
+    "subject": "历史",
+    "name": "第4课 西汉与东汉——统一多民族封建国家的巩固",
+    "canonical_name": "第4课 西汉与东汉——统一多民族封建国家的巩固",
+    "parent_id": "cs01:历史:ffbc0d3eab52",
+    "structure_type": "section",
+    "description": "讲述西汉建立、汉武帝巩固统一、东汉兴衰与两汉文化。",
+    "source_refs": [
+      {
+        "page": 33,
+        "evidence_quote": "## 第4课 西汉与东汉——统一多民族封建国家的巩固"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f741d1a2151e",
+    "subject": "历史",
+    "name": "第5课 三国两晋南北朝的政权更迭与民族交融",
+    "canonical_name": "第5课 三国两晋南北朝的政权更迭与民族交融",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "section",
+    "description": "讲述三国至南北朝政权更迭、士族、江南开发与北魏孝文帝改革。",
+    "source_refs": [
+      {
+        "page": 39,
+        "evidence_quote": "# 第5课 三国两晋南北朝的政权更迭与民族交融"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3186f3157ac7",
+    "subject": "历史",
+    "name": "三国两晋南北朝时期的政治和经济特色",
+    "canonical_name": "三国两晋南北朝时期的政治和经济特色",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "topic",
+    "description": "综合评述三国两晋南北朝时期士族政治、江南开发、庄园与寺院经济等政治经济特色。",
+    "source_refs": [
+      {
+        "page": 41,
+        "evidence_quote": "## 1 三国两晋南北朝时期的政治和经济特色（综合评述）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d2e5cd3e2ba9",
+    "subject": "历史",
+    "name": "三国两晋南北朝民族交融的史实",
+    "canonical_name": "三国两晋南北朝民族交融的史实",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "topic",
+    "description": "第41—42页围绕三国两晋南北朝民族交融史实、政治经济特色及民族交融原因形式影响展开的专题内容。",
+    "source_refs": [
+      {
+        "page": 41,
+        "evidence_quote": "## 三 国两晋南北朝民族交融的史实"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f87dc97f26c5",
+    "subject": "历史",
+    "name": "三国两晋南北朝时期民族交融的原因、主要形式和影响",
+    "canonical_name": "三国两晋南北朝时期民族交融的原因、主要形式和影响",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "topic",
+    "description": "综合评述三国两晋南北朝时期民族交融的原因、主要形式和影响。",
+    "source_refs": [
+      {
+        "page": 42,
+        "evidence_quote": "2 三国两晋南北朝时期民族交融的原因、主要形式和影响（综合评述）★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9023d3667d86",
+    "subject": "历史",
+    "name": "第6课 从隋唐盛世到五代十国",
+    "canonical_name": "第6课 从隋唐盛世到五代十国",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "section",
+    "description": "涵盖隋朝兴亡、唐朝繁荣与民族交融、安史之乱、黄巢起义和五代十国。",
+    "source_refs": [
+      {
+        "page": 43,
+        "evidence_quote": "## 第6课 从隋唐盛世到五代十国"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f38f3253ad45",
+    "subject": "历史",
+    "name": "第7课 隋唐制度的变化与创新",
+    "canonical_name": "第7课 隋唐制度的变化与创新",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "section",
+    "description": "涵盖选官制度、三省六部制和赋税制度的变化与创新。",
+    "source_refs": [
+      {
+        "page": 47,
+        "evidence_quote": "## 第7课 隋唐制度的变化与创新"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f73f3f667f7f",
+    "subject": "历史",
+    "name": "第8课 三国至隋唐的文化",
+    "canonical_name": "第8课 三国至隋唐的文化",
+    "parent_id": "cs01:历史:b52c9e08961c",
+    "structure_type": "section",
+    "description": "涵盖儒学道教佛教发展、文学艺术、科技和中外文化交流。",
+    "source_refs": [
+      {
+        "page": 50,
+        "evidence_quote": "## 第8课 三国至隋唐的文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:94efffd26170",
+    "subject": "历史",
+    "name": "辽宋夏金元的经济、社会、文化",
+    "canonical_name": "辽宋夏金元的经济、社会、文化",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "topic",
+    "description": "概述辽宋夏金元时期经济、社会变化和文化发展。",
+    "source_refs": [
+      {
+        "page": 54,
+        "evidence_quote": "辽宋夏金元的经济、社会、文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:aad6a24434e1",
+    "subject": "历史",
+    "name": "第9课 两宋的政治和军事",
+    "canonical_name": "第9课 两宋的政治和军事",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "section",
+    "description": "涵盖宋初中央集权加强、边防压力与财政危机、王安石变法和南宋偏安。",
+    "source_refs": [
+      {
+        "page": 55,
+        "evidence_quote": "## 第9课 两宋的政治和军事"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a0365356b4dc",
+    "subject": "历史",
+    "name": "第10课 辽夏金元的统治",
+    "canonical_name": "第10课 辽夏金元的统治",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "section",
+    "description": "涵盖辽西夏金政权与制度、蒙古崛起到元朝统一、元朝巩固统一措施和民族关系。",
+    "source_refs": [
+      {
+        "page": 59,
+        "evidence_quote": "## 第10课 辽夏金元的统治"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e888105ac1f4",
+    "subject": "历史",
+    "name": "元朝统一的历史意义",
+    "canonical_name": "元朝统一的历史意义",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "topic",
+    "description": "页61的综合性评述主题，所属课次未标明。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "元朝统一的历史意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:486d6e0379ad3aeb",
+    "subject": "历史",
+    "name": "第11课 辽宁夏金元的经济、社会与文化",
+    "canonical_name": "第11课 辽宁夏金元的经济、社会与文化",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 61,
+        "printed_page": 42,
+        "evidence_quote": "目录：第11课 辽宁夏金元的经济、社会与文化"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3b4d055e5a81",
+    "subject": "历史",
+    "name": "第11课 辽宋夏金元的经济、社会与文化",
+    "canonical_name": "第11课 辽宋夏金元的经济、社会与文化",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "section",
+    "description": "本段出现的第11课，未标明所属单元。",
+    "source_refs": [
+      {
+        "page": 62,
+        "evidence_quote": "第11课 辽宋夏金元的经济、社会与文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:4bdab617d701",
+    "subject": "历史",
+    "name": "经济的发展",
+    "canonical_name": "经济的发展",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "topic",
+    "description": "第11课节级主题。",
+    "source_refs": [
+      {
+        "page": 62,
+        "evidence_quote": "经济的发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:0192b8590377",
+    "subject": "历史",
+    "name": "社会的变化",
+    "canonical_name": "社会的变化",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "topic",
+    "description": "第11课节级主题。",
+    "source_refs": [
+      {
+        "page": 63,
+        "evidence_quote": "社会的变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c705a79faf68",
+    "subject": "历史",
+    "name": "儒学的复兴",
+    "canonical_name": "儒学的复兴",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "topic",
+    "description": "第11课节级主题。",
+    "source_refs": [
+      {
+        "page": 63,
+        "evidence_quote": "儒学的复兴"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:67d85be12245",
+    "subject": "历史",
+    "name": "文学艺术和科技",
+    "canonical_name": "文学艺术和科技",
+    "parent_id": "cs01:历史:c17346ed26d6",
+    "structure_type": "topic",
+    "description": "第11课节级主题。",
+    "source_refs": [
+      {
+        "page": 64,
+        "evidence_quote": "文学艺术和科技"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:38adc2cc41a9",
+    "subject": "历史",
+    "name": "明朝政治制度的变化",
+    "canonical_name": "明朝政治制度的变化",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第12课节级主题。",
+    "source_refs": [
+      {
+        "page": 69,
+        "evidence_quote": "明朝政治制度的变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8782422b3510",
+    "subject": "历史",
+    "name": "海上交通与沿海形势",
+    "canonical_name": "海上交通与沿海形势",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第12课节级主题。",
+    "source_refs": [
+      {
+        "page": 69,
+        "evidence_quote": "海上交通与沿海形势"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ce22175d6f45",
+    "subject": "历史",
+    "name": "第12课 从明朝建立到清军入关",
+    "canonical_name": "第12课 从明朝建立到清军入关",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "section",
+    "description": "第四单元课级结构。",
+    "source_refs": [
+      {
+        "page": 69,
+        "evidence_quote": "第12课 从明朝建立到清军入关"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:621769ef73af",
+    "subject": "历史",
+    "name": "内陆边疆与明清易代",
+    "canonical_name": "内陆边疆与明清易代",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第12课节级主题。",
+    "source_refs": [
+      {
+        "page": 70,
+        "evidence_quote": "内陆边疆与明清易代"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:83a8a80cc572",
+    "subject": "历史",
+    "name": "第13课 清朝前中期的鼎盛与危机",
+    "canonical_name": "第13课 清朝前中期的鼎盛与危机",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "section",
+    "description": "第四单元课级结构。",
+    "source_refs": [
+      {
+        "page": 73,
+        "evidence_quote": "第13课 清朝前中期的鼎盛与危机"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9114430e4ce2",
+    "subject": "历史",
+    "name": "疆域的奠定",
+    "canonical_name": "疆域的奠定",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第13课节级主题。",
+    "source_refs": [
+      {
+        "page": 73,
+        "evidence_quote": "疆域的奠定"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9fb06a106d1f",
+    "subject": "历史",
+    "name": "康雍乾时期的君主专制",
+    "canonical_name": "康雍乾时期的君主专制",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第13课节级主题。",
+    "source_refs": [
+      {
+        "page": 73,
+        "evidence_quote": "康雍乾时期的君主专制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:b3222cab345c",
+    "subject": "历史",
+    "name": "统治危机的初显",
+    "canonical_name": "统治危机的初显",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第13课节级主题。",
+    "source_refs": [
+      {
+        "page": 75,
+        "evidence_quote": "统治危机的初显"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:0fefab22b5f4",
+    "subject": "历史",
+    "name": "社会经济的发展与局限",
+    "canonical_name": "社会经济的发展与局限",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第14课节级主题。",
+    "source_refs": [
+      {
+        "page": 77,
+        "evidence_quote": "社会经济的发展与局限"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:5ce8dde58356",
+    "subject": "历史",
+    "name": "第14课 明至清中叶的经济与文化",
+    "canonical_name": "第14课 明至清中叶的经济与文化",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "section",
+    "description": "第四单元课级结构。",
+    "source_refs": [
+      {
+        "page": 77,
+        "evidence_quote": "第14课 明至清中叶的经济与文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:436c6972a795",
+    "subject": "历史",
+    "name": "小说与戏曲",
+    "canonical_name": "小说与戏曲",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第14课节级主题。",
+    "source_refs": [
+      {
+        "page": 78,
+        "evidence_quote": "小说与戏曲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ec995202ed6a",
+    "subject": "历史",
+    "name": "思想领域的变化",
+    "canonical_name": "思想领域的变化",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第14课节级主题。",
+    "source_refs": [
+      {
+        "page": 78,
+        "evidence_quote": "思想领域的变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:6522950eb3e0",
+    "subject": "历史",
+    "name": "科技",
+    "canonical_name": "科技",
+    "parent_id": "cs01:历史:2bb206bc5ca1",
+    "structure_type": "topic",
+    "description": "第14课节级主题。",
+    "source_refs": [
+      {
+        "page": 79,
+        "evidence_quote": "科技"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:e3b250421cb226e1",
+    "subject": "历史",
+    "name": "第15课 两次鸦片战争",
+    "canonical_name": "第15课 两次鸦片战争",
+    "parent_id": "cs01:历史:86d84799aecd",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 81,
+        "printed_page": 62,
+        "evidence_quote": "目录：第15课 两次鸦片战争"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:3f6bf66302121c9a",
+    "subject": "历史",
+    "name": "第17课 挽救民族危亡的斗争",
+    "canonical_name": "第17课 挽救民族危亡的斗争",
+    "parent_id": "cs01:历史:86d84799aecd",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 89,
+        "printed_page": 70,
+        "evidence_quote": "目录：第17课 挽救民族危亡的斗争"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:5f7ac5913dfa7a7a",
+    "subject": "历史",
+    "name": "第18课 辛亥革命",
+    "canonical_name": "第18课 辛亥革命",
+    "parent_id": "cs01:历史:3f97337e500c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 94,
+        "printed_page": 75,
+        "evidence_quote": "目录：第18课 辛亥革命"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:9f191c921602e92d",
+    "subject": "历史",
+    "name": "第19课 北洋军阀统治时期的政治、经济与文化",
+    "canonical_name": "第19课 北洋军阀统治时期的政治、经济与文化",
+    "parent_id": "cs01:历史:3f97337e500c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 97,
+        "printed_page": 78,
+        "evidence_quote": "目录：第19课 北洋军阀统治时期的政治、经济与文化"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:58740a1b1eb3",
+    "subject": "历史",
+    "name": "第20课 五四运动与中国共产党的诞生",
+    "canonical_name": "第20课 五四运动与中国共产党的诞生",
+    "parent_id": "cs01:历史:3d4ca8d5d643",
+    "structure_type": "section",
+    "description": "包含五四运动、马克思主义传播、中共成立、国共合作与国民革命。",
+    "source_refs": [
+      {
+        "page": 103,
+        "evidence_quote": "第20课 五四运动与中国共产党的诞生"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:0ab81945cb58",
+    "subject": "历史",
+    "name": "第21课 南京国民政府的统治和中国共产党开辟革命新道路",
+    "canonical_name": "第21课 南京国民政府的统治和中国共产党开辟革命新道路",
+    "parent_id": "cs01:历史:3d4ca8d5d643",
+    "structure_type": "section",
+    "description": "包含南京国民政府统治、工农武装割据、红军长征。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "第21课 南京国民政府的统治和中国共产党开辟革命新道路"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3db7dcfd552a",
+    "subject": "历史",
+    "name": "第22课 从局部抗战到全国抗战",
+    "canonical_name": "第22课 从局部抗战到全国抗战",
+    "parent_id": "cs01:历史:55072994f46c",
+    "structure_type": "section",
+    "description": "包含局部抗战、全国抗战开始、抗日民族统一战线与日军侵华暴行。",
+    "source_refs": [
+      {
+        "page": 112,
+        "evidence_quote": "第22课 从局部抗战到全国抗战"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:b3366c3ce306",
+    "subject": "历史",
+    "name": "第23课 全民族浴血奋战与抗日战争的胜利",
+    "canonical_name": "第23课 全民族浴血奋战与抗日战争的胜利",
+    "parent_id": "cs01:历史:55072994f46c",
+    "structure_type": "section",
+    "description": "包含正面战场、敌后战场、东方主战场、中共七大与抗战胜利。",
+    "source_refs": [
+      {
+        "page": 115,
+        "evidence_quote": "第23课 全民族浴血奋战与抗日战争的胜利"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:dae916fabcae",
+    "subject": "历史",
+    "name": "第24课 人民解放战争",
+    "canonical_name": "第24课 人民解放战争",
+    "parent_id": "cs01:历史:55072994f46c",
+    "structure_type": "section",
+    "description": "包含争取和平民主、全面内战爆发、国民党统治危机与新民主主义革命胜利。",
+    "source_refs": [
+      {
+        "page": 119,
+        "evidence_quote": "第24课 人民解放战争"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:929262f45c41",
+    "subject": "历史",
+    "name": "第25课 中华人民共和国成立和向社会主义的过渡",
+    "canonical_name": "第25课 中华人民共和国成立和向社会主义的过渡",
+    "parent_id": "cs01:历史:0833ec2f4b47",
+    "structure_type": "section",
+    "description": "新中国成立、政权巩固、外交开创与社会主义基本制度建立。",
+    "source_refs": [
+      {
+        "page": 124,
+        "evidence_quote": "第25课 中华人民共和国成立和向社会主义的过渡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:de5ea9212db4",
+    "subject": "历史",
+    "name": "第26课 社会主义建设在探索中曲折发展",
+    "canonical_name": "第26课 社会主义建设在探索中曲折发展",
+    "parent_id": "cs01:历史:0833ec2f4b47",
+    "structure_type": "section",
+    "description": "全面建设社会主义时期的探索、失误与建设成就。",
+    "source_refs": [
+      {
+        "page": 129,
+        "evidence_quote": "第26课 社会主义建设在探索中曲折发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:344a64095bc9",
+    "subject": "历史",
+    "name": "第27课 中国特色社会主义的开创与发展",
+    "canonical_name": "第27课 中国特色社会主义的开创与发展",
+    "parent_id": "cs01:历史:5f045d31a82f",
+    "structure_type": "section",
+    "description": "十一届三中全会、改革开放进程与中国特色社会主义理论体系。",
+    "source_refs": [
+      {
+        "page": 134,
+        "evidence_quote": "第27课 中国特色社会主义的开创与发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:932ad3e916ae",
+    "subject": "历史",
+    "name": "第28课 改革开放和社会主义现代化建设的巨大成就",
+    "canonical_name": "第28课 改革开放和社会主义现代化建设的巨大成就",
+    "parent_id": "cs01:历史:5f045d31a82f",
+    "structure_type": "section",
+    "description": "综合国力、祖国统一大业与国际影响力。",
+    "source_refs": [
+      {
+        "page": 138,
+        "evidence_quote": "第28课 改革开放和社会主义现代化建设的巨大成就"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:b2fb10e204ce",
+    "subject": "历史",
+    "name": "21世纪以来的中国外交",
+    "canonical_name": "21世纪以来的中国外交",
+    "parent_id": "cs01:历史:5f045d31a82f",
+    "structure_type": "topic",
+    "description": "原文页141延续前一课内容，概述世纪之交及21世纪以来中国外交布局和活动。",
+    "source_refs": [
+      {
+        "page": 141,
+        "evidence_quote": "4.21 世纪以来"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:6a6b9abfe6fd",
+    "subject": "历史",
+    "name": "中外历史纲要（上）第十一单元 中国特色社会主义新时代",
+    "canonical_name": "中外历史纲要（上）第十一单元 中国特色社会主义新时代",
+    "parent_id": "cs01:历史:e0a9cac48a55",
+    "structure_type": "section",
+    "description": "教材第十一单元，围绕中国特色社会主义新时代的创新历程、指导思想和伟大成就。",
+    "source_refs": [
+      {
+        "page": 142,
+        "evidence_quote": "# 中外历史纲要（上） 第十一单元 中国特色社会主义新时代"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f25369d5606a",
+    "subject": "历史",
+    "name": "第29课 中国特色社会主义进入新时代",
+    "canonical_name": "第29课 中国特色社会主义进入新时代",
+    "parent_id": "cs01:历史:e0a9cac48a55",
+    "structure_type": "section",
+    "description": "讲述中共十八大、十九大、二十大及习近平新时代中国特色社会主义思想。",
+    "source_refs": [
+      {
+        "page": 143,
+        "evidence_quote": "# 第29课 中国特色社会主义进入新时代"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:62822e7d9dba",
+    "subject": "历史",
+    "name": "第30课 新时代中国特色社会主义的伟大成就",
+    "canonical_name": "第30课 新时代中国特色社会主义的伟大成就",
+    "parent_id": "cs01:历史:e0a9cac48a55",
+    "structure_type": "section",
+    "description": "讲述全面建成小康社会、综合国力提升、应对风险挑战和中国特色大国外交。",
+    "source_refs": [
+      {
+        "page": 145,
+        "evidence_quote": "# 第30课 新时代中国特色社会主义的伟大成就"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:90b5425cb904",
+    "subject": "历史",
+    "name": "中外历史纲要（下）第一单元 古代文明的产生与发展",
+    "canonical_name": "中外历史纲要（下）第一单元 古代文明的产生与发展",
+    "parent_id": "cs01:历史:aed120ffe55f",
+    "structure_type": "section",
+    "description": "教材下第一单元，包括文明产生、早期发展和古代帝国与文明交流。",
+    "source_refs": [
+      {
+        "page": 149,
+        "evidence_quote": "# 中外历史纲要（下） 第一单元 古代文明的产生与发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9f0211137a75",
+    "subject": "历史",
+    "name": "第1课 文明的产生与早期发展",
+    "canonical_name": "第1课 文明的产生与早期发展",
+    "parent_id": "cs01:历史:aed120ffe55f",
+    "structure_type": "section",
+    "description": "讲述人类文明产生的前提、标志和古代文明的多元特点。",
+    "source_refs": [
+      {
+        "page": 150,
+        "evidence_quote": "# 第1课 文明的产生与早期发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:4311cef37070",
+    "subject": "历史",
+    "name": "第2课 古代世界的帝国与文明的交流",
+    "canonical_name": "第2课 古代世界的帝国与文明的交流",
+    "parent_id": "cs01:历史:aed120ffe55f",
+    "structure_type": "section",
+    "description": "讲述古代文明扩展、古代世界帝国及文明交流。",
+    "source_refs": [
+      {
+        "page": 155,
+        "evidence_quote": "# 第2课 古代世界的帝国与文明的交流"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:19e20905defd",
+    "subject": "历史",
+    "name": "中古时期的亚洲",
+    "canonical_name": "中古时期的亚洲",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "单元概览中的西亚、南亚和东亚内容。",
+    "source_refs": [
+      {
+        "page": 159,
+        "evidence_quote": "## 中古时期的亚洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8ab4524a6f78",
+    "subject": "历史",
+    "name": "中外历史纲要（下）第二单元 中古时期的世界",
+    "canonical_name": "中外历史纲要（下）第二单元 中古时期的世界",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "section",
+    "description": "教材下第二单元，概览中古时期的欧洲、亚洲、非洲和美洲。",
+    "source_refs": [
+      {
+        "page": 159,
+        "evidence_quote": "# 中外历史纲要（下） 第二单元 中古时期的世界"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:aacc167b2313",
+    "subject": "历史",
+    "name": "古代美洲",
+    "canonical_name": "古代美洲",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "单元概览中的中美洲和南美洲内容。",
+    "source_refs": [
+      {
+        "page": 159,
+        "evidence_quote": "## 古代美洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c5973ebd2834",
+    "subject": "历史",
+    "name": "古代非洲",
+    "canonical_name": "古代非洲",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "单元概览中的西非、东非和南非内容。",
+    "source_refs": [
+      {
+        "page": 159,
+        "evidence_quote": "## 古代非洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c3b430dbce84",
+    "subject": "历史",
+    "name": "第3课 中古时期的欧洲",
+    "canonical_name": "第3课 中古时期的欧洲",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "section",
+    "description": "讲述5—15世纪中古时期的欧洲，重点为西欧封建社会。",
+    "source_refs": [
+      {
+        "page": 160,
+        "evidence_quote": "# 第3课 中古时期的欧洲 5—15世纪"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:06c65f588f41",
+    "subject": "历史",
+    "name": "中古西欧的王权、城市与教会",
+    "canonical_name": "中古西欧的王权、城市与教会",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "161页节标题，包含王权加强、城市兴起与自治、基督教会等内容。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "中古西欧的王权、城市与教会"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d9abf83eca84",
+    "subject": "历史",
+    "name": "中古西欧封建社会多元面貌",
+    "canonical_name": "中古西欧封建社会多元面貌",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "162—163页关键能力拓展主题，概括中古西欧多元社会结构、封君封臣体制、庄园、城市自治和宗教文化。",
+    "source_refs": [
+      {
+        "page": 162,
+        "evidence_quote": "中古西欧封建社会的多元面貌特征（趋势特征）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e61499ae6dc2",
+    "subject": "历史",
+    "name": "拜占庭与俄罗斯",
+    "canonical_name": "拜占庭与俄罗斯",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "162页节标题，包含拜占庭帝国与俄罗斯帝国。",
+    "source_refs": [
+      {
+        "page": 162,
+        "evidence_quote": "拜占庭与俄罗斯"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:89e41ae5fd4a",
+    "subject": "历史",
+    "name": "罗马法的影响",
+    "canonical_name": "罗马法的影响",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "163页关键能力拓展主题，综合评述罗马法对罗马帝国和后世的影响。",
+    "source_refs": [
+      {
+        "page": 163,
+        "evidence_quote": "罗马法的影响（综合评述）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:08b5c03d1f92",
+    "subject": "历史",
+    "name": "第4课 中古时期的亚洲",
+    "canonical_name": "第4课 中古时期的亚洲",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "section",
+    "description": "原文明确标示的课级标题，内容涉及阿拉伯帝国、奥斯曼帝国、南亚与东亚国家。",
+    "source_refs": [
+      {
+        "page": 164,
+        "evidence_quote": "第4课 中古时期的亚洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c6d3a03bbdeb",
+    "subject": "历史",
+    "name": "第5课 古代非洲与美洲",
+    "canonical_name": "第5课 古代非洲与美洲",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "section",
+    "description": "原文明确标示的课级标题，内容涉及古代非洲文明与古代美洲文明。",
+    "source_refs": [
+      {
+        "page": 167,
+        "evidence_quote": "第5课 古代非洲与美洲"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:82c8c20a888f",
+    "subject": "历史",
+    "name": "古代非洲和美洲文明发展的特点",
+    "canonical_name": "古代非洲和美洲文明发展的特点",
+    "parent_id": "cs01:历史:1c0202c50a6e",
+    "structure_type": "topic",
+    "description": "169页关键能力拓展主题，分析古代非洲和美洲文明发展的地理因素与特点。",
+    "source_refs": [
+      {
+        "page": 169,
+        "evidence_quote": "古代非洲和美洲文明发展的特点"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:5b4500335d6f",
+    "subject": "历史",
+    "name": "第6课 全球航路的开辟",
+    "canonical_name": "第6课 全球航路的开辟",
+    "parent_id": "cs01:历史:a2bb2bcd3273",
+    "structure_type": "section",
+    "description": "原文明确标示的课级标题，内容涉及新航路开辟的动因、条件、过程及其他航路。",
+    "source_refs": [
+      {
+        "page": 171,
+        "evidence_quote": "第6课 全球航路的开辟"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9b6c4ba94584",
+    "subject": "历史",
+    "name": "郑和下西洋与新航路开辟的比较",
+    "canonical_name": "郑和下西洋与新航路开辟的比较",
+    "parent_id": "cs01:历史:a2bb2bcd3273",
+    "structure_type": "topic",
+    "description": "173页关键能力拓展主题，从中外关联角度比较郑和下西洋与新航路开辟。",
+    "source_refs": [
+      {
+        "page": 173,
+        "evidence_quote": "郑和下西洋与新航路开辟的比较 （中外关联）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3bd539d69d3a",
+    "subject": "历史",
+    "name": "第7课 全球联系的初步建立与世界格局的演变",
+    "canonical_name": "第7课 全球联系的初步建立与世界格局的演变",
+    "parent_id": "cs01:历史:a2bb2bcd3273",
+    "structure_type": "section",
+    "description": "原文明确标示的课级标题，内容涉及人口迁移、物种交换、商品世界性流动与早期殖民扩张。",
+    "source_refs": [
+      {
+        "page": 174,
+        "evidence_quote": "第7课 全球联系的初步建立与世界格局的演变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3555f537d1d3",
+    "subject": "历史",
+    "name": "新航路开辟对世界历史的影响",
+    "canonical_name": "新航路开辟对世界历史的影响",
+    "parent_id": "cs01:历史:a2bb2bcd3273",
+    "structure_type": "topic",
+    "description": "176页关键能力拓展主题，综合评述新航路开辟对欧洲、亚非拉和世界的影响。",
+    "source_refs": [
+      {
+        "page": 176,
+        "evidence_quote": "新航路开辟对世界历史的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:2a6701427136",
+    "subject": "历史",
+    "name": "欧洲殖民扩张的影响",
+    "canonical_name": "欧洲殖民扩张的影响",
+    "parent_id": "cs01:历史:a2bb2bcd3273",
+    "structure_type": "topic",
+    "description": "177页关键能力拓展主题，综合评述欧洲殖民扩张对世界市场、殖民国家、殖民地和国际关系的影响。",
+    "source_refs": [
+      {
+        "page": 177,
+        "evidence_quote": "欧洲殖民扩张的影响 （综合评述）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e4d9255929af",
+    "subject": "历史",
+    "name": "第8课 欧洲的思想解放运动",
+    "canonical_name": "第8课 欧洲的思想解放运动",
+    "parent_id": "cs01:历史:b017e99df9ca",
+    "structure_type": "section",
+    "description": "原文明确标示的课级标题，内容涉及文艺复兴、宗教改革和近代科学兴起。",
+    "source_refs": [
+      {
+        "page": 179,
+        "evidence_quote": "第8课 欧洲的思想解放运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:0fe45a047685",
+    "subject": "历史",
+    "name": "启蒙运动",
+    "canonical_name": "启蒙运动",
+    "parent_id": "cs01:历史:b017e99df9ca",
+    "structure_type": "topic",
+    "description": "原文专题标题，涉及背景、含义、精神内核、代表人物及影响。",
+    "source_refs": [
+      {
+        "page": 181,
+        "evidence_quote": "## 4 启蒙运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ada956cb3c9f",
+    "subject": "历史",
+    "name": "西方人文主义的发展",
+    "canonical_name": "西方人文主义的发展",
+    "parent_id": "cs01:历史:b017e99df9ca",
+    "structure_type": "topic",
+    "description": "原文关键能力拓展专题，比较文艺复兴、宗教改革和启蒙运动的内涵。",
+    "source_refs": [
+      {
+        "page": 182,
+        "evidence_quote": "## 西方人文主义的发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:42bcd096aa64",
+    "subject": "历史",
+    "name": "第9课 资产阶级革命与资本主义制度的确立",
+    "canonical_name": "第9课 资产阶级革命与资本主义制度的确立",
+    "parent_id": "cs01:历史:b017e99df9ca",
+    "structure_type": "section",
+    "description": "原文课标题，包含英、美、法资产阶级革命、资本主义制度确立与资本主义扩展。",
+    "source_refs": [
+      {
+        "page": 183,
+        "evidence_quote": "## 第9课 资产阶级革命与资本主义制度的确立"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c61e397e66da",
+    "subject": "历史",
+    "name": "资本主义的扩展",
+    "canonical_name": "资本主义的扩展",
+    "parent_id": "cs01:历史:b017e99df9ca",
+    "structure_type": "topic",
+    "description": "原文节标题，包含俄国改革、美国南北战争、意大利统一、德意志统一、日本明治维新。",
+    "source_refs": [
+      {
+        "page": 185,
+        "evidence_quote": "## 3 资本主义的扩展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:2126537cb6ce",
+    "subject": "历史",
+    "name": "第10课 影响世界的工业革命",
+    "canonical_name": "第10课 影响世界的工业革命",
+    "parent_id": "cs01:历史:10f9eb450e95",
+    "structure_type": "section",
+    "description": "原文课标题，讲述工业革命背景、进程与影响。",
+    "source_refs": [
+      {
+        "page": 189,
+        "evidence_quote": "## 第10课 影响世界的工业革命"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:23357eefaf8c",
+    "subject": "历史",
+    "name": "第11课 马克思主义的诞生与传播",
+    "canonical_name": "第11课 马克思主义的诞生与传播",
+    "parent_id": "cs01:历史:10f9eb450e95",
+    "structure_type": "section",
+    "description": "原文课标题，讲述早期工人运动、马克思主义诞生、第一国际与巴黎公社。",
+    "source_refs": [
+      {
+        "page": 192,
+        "evidence_quote": "## 第11课 马克思主义的诞生与传播"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:cde0fafe7380",
+    "subject": "历史",
+    "name": "第12课 资本主义世界殖民体系的形成",
+    "canonical_name": "第12课 资本主义世界殖民体系的形成",
+    "parent_id": "cs01:历史:7f5fb7572689",
+    "structure_type": "section",
+    "description": "原文课标题，讲述拉丁美洲、亚洲、非洲的殖民地化及世界殖民体系形成。",
+    "source_refs": [
+      {
+        "page": 197,
+        "evidence_quote": "## 第12课 资本主义世界殖民体系的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9225e9acde42",
+    "subject": "历史",
+    "name": "第13课 亚非拉民族独立运动",
+    "canonical_name": "第13课 亚非拉民族独立运动",
+    "parent_id": "cs01:历史:7f5fb7572689",
+    "structure_type": "section",
+    "description": "原文课标题，概述亚非拉民族独立运动。",
+    "source_refs": [
+      {
+        "page": 200,
+        "evidence_quote": "## 第13课 亚非拉民族独立运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f247d13b3e51",
+    "subject": "历史",
+    "name": "亚非拉民族独立运动",
+    "canonical_name": "亚非拉民族独立运动",
+    "parent_id": "cs01:历史:7f5fb7572689",
+    "structure_type": "topic",
+    "description": "覆盖19世纪末20世纪初拉丁美洲独立运动、亚洲的觉醒、非洲抗争及其历史意义，原文未显示完整课次标题，按主题组织。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "## 4 亚非拉民族独立运动的历史意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:1ee2677acfcf",
+    "subject": "历史",
+    "name": "第14课 第一次世界大战与战后国际秩序",
+    "canonical_name": "第14课 第一次世界大战与战后国际秩序",
+    "parent_id": "cs01:历史:bf0588cdc5ba",
+    "structure_type": "section",
+    "description": "讲述一战背景、进程、凡尔赛—华盛顿体系和国际联盟。",
+    "source_refs": [
+      {
+        "page": 205,
+        "evidence_quote": "## 第14课 第一次世界大战与战后国际秩序"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:2a4ca6720f92",
+    "subject": "历史",
+    "name": "第15课 十月革命的胜利与苏联的社会主义实践",
+    "canonical_name": "第15课 十月革命的胜利与苏联的社会主义实践",
+    "parent_id": "cs01:历史:bf0588cdc5ba",
+    "structure_type": "section",
+    "description": "讲述列宁主义、十月革命、战时共产主义政策、新经济政策和苏联模式。",
+    "source_refs": [
+      {
+        "page": 209,
+        "evidence_quote": "## 第15课 十月革命的胜利与苏联的社会主义实践"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:45fe98ea5b0d",
+    "subject": "历史",
+    "name": "第16课 亚非拉民族民主运动的高涨",
+    "canonical_name": "第16课 亚非拉民族民主运动的高涨",
+    "parent_id": "cs01:历史:bf0588cdc5ba",
+    "structure_type": "section",
+    "description": "讲述一战后亚洲、非洲、拉丁美洲民族民主运动。",
+    "source_refs": [
+      {
+        "page": 213,
+        "evidence_quote": "## 第16课 亚非拉民族民主运动的高涨"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:22e7a91b21b5",
+    "subject": "历史",
+    "name": "第17课 第二次世界大战与战后国际秩序的形成",
+    "canonical_name": "第17课 第二次世界大战与战后国际秩序的形成",
+    "parent_id": "cs01:历史:bf0588cdc5ba",
+    "structure_type": "section",
+    "description": "讲述法西斯主义、二战进程、雅尔塔体系和联合国。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "## 第17课 第二次世界大战与战后国际秩序的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:57009566eb84",
+    "subject": "历史",
+    "name": "第18课 冷战与国际格局的演变",
+    "canonical_name": "第18课 冷战与国际格局的演变",
+    "parent_id": "cs01:历史:862c7cd77079",
+    "structure_type": "section",
+    "description": "讲述冷战含义、原因、表现、两极格局形成与瓦解及多极力量成长。",
+    "source_refs": [
+      {
+        "page": 223,
+        "evidence_quote": "# 第18课 冷战与国际格局的演变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a21525ccf88d",
+    "subject": "历史",
+    "name": "第19课 资本主义国家的新变化",
+    "canonical_name": "第19课 资本主义国家的新变化",
+    "parent_id": "cs01:历史:862c7cd77079",
+    "structure_type": "section",
+    "description": "讲述国家宏观调控、科技新发展、社会结构变化、福利国家与社会运动。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "# 第19课 资本主义国家的新变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d4c99f95f4a8",
+    "subject": "历史",
+    "name": "第20课 社会主义国家的发展与变化",
+    "canonical_name": "第20课 社会主义国家的发展与变化",
+    "parent_id": "cs01:历史:862c7cd77079",
+    "structure_type": "section",
+    "description": "讲述苏联改革与解体、东欧社会主义建设与剧变、中国社会主义发展。",
+    "source_refs": [
+      {
+        "page": 231,
+        "evidence_quote": "# 第20课 社会主义国家的发展与变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a99572ec8969",
+    "subject": "历史",
+    "name": "第21课 世界殖民体系的瓦解与新兴国家的发展",
+    "canonical_name": "第21课 世界殖民体系的瓦解与新兴国家的发展",
+    "parent_id": "cs01:历史:862c7cd77079",
+    "structure_type": "section",
+    "description": "讲述亚非拉民族独立、世界殖民体系崩溃、发展中国家成就与挑战。",
+    "source_refs": [
+      {
+        "page": 235,
+        "evidence_quote": "# 第21课 世界殖民体系的瓦解与新兴国家的发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:62b10dd0f6cb",
+    "subject": "历史",
+    "name": "第22课 世界多极化与经济全球化",
+    "canonical_name": "第22课 世界多极化与经济全球化",
+    "parent_id": "cs01:历史:8ef27e8f2d8f",
+    "structure_type": "section",
+    "description": "讲述世界多极化发展趋势、经济全球化进程、区域经济集团化、社会信息化与文化多样性。",
+    "source_refs": [
+      {
+        "page": 239,
+        "evidence_quote": "# 第22课 世界多极化与经济全球化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9d2d2620e45c",
+    "subject": "历史",
+    "name": "第23课 和平发展合作共赢的历史潮流",
+    "canonical_name": "第23课 和平发展合作共赢的历史潮流",
+    "parent_id": "cs01:历史:8ef27e8f2d8f",
+    "structure_type": "section",
+    "description": "本段开头的课程组织对象，主题为当今世界和平发展合作共赢的历史潮流。",
+    "source_refs": [
+      {
+        "page": 242,
+        "evidence_quote": "## 第23课 和平发展合作共赢的历史潮流"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:bbb54be8685b",
+    "subject": "历史",
+    "name": "第1课 中国古代政治制度的形成与发展",
+    "canonical_name": "第1课 中国古代政治制度的形成与发展",
+    "parent_id": "cs01:历史:8ef27e8f2d8f",
+    "structure_type": "section",
+    "description": "讲述先秦、秦朝及两汉至明清政治制度演变。",
+    "source_refs": [
+      {
+        "page": 246,
+        "evidence_quote": "## 第1课 中国古代政治制度的形成与发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8b6f883393a9",
+    "subject": "历史",
+    "name": "第2课 西方国家古代和近代政治制度的演变",
+    "canonical_name": "第2课 西方国家古代和近代政治制度的演变",
+    "parent_id": "cs01:历史:8ef27e8f2d8f",
+    "structure_type": "section",
+    "description": "讲述古希腊罗马、中古西欧及近代西方资本主义政治制度。",
+    "source_refs": [
+      {
+        "page": 250,
+        "evidence_quote": "## 第2课 西方国家古代和近代政治制度的演变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:6910aefa631f",
+    "subject": "历史",
+    "name": "第3课 中国近代至当代政治制度的演变",
+    "canonical_name": "第3课 中国近代至当代政治制度的演变",
+    "parent_id": "cs01:历史:8ef27e8f2d8f",
+    "structure_type": "section",
+    "description": "讲述民国时期、中国共产党根据地和解放区、中华人民共和国政治制度。",
+    "source_refs": [
+      {
+        "page": 254,
+        "evidence_quote": "## 第3课 中国近代至当代政治制度的演变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c050ae45c74c",
+    "subject": "历史",
+    "name": "第4课 中国历代变法和改革",
+    "canonical_name": "第4课 中国历代变法和改革",
+    "parent_id": "cs01:历史:ce4d12475eb2",
+    "structure_type": "section",
+    "description": "讲述中国古代重要变法和改革、中国近代改革探索。",
+    "source_refs": [
+      {
+        "page": 259,
+        "evidence_quote": "## 第4课 中国历代变法和改革"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:20408bbf2b93",
+    "subject": "历史",
+    "name": "新中国成立以来的重要改革",
+    "canonical_name": "新中国成立以来的重要改革",
+    "parent_id": "cs01:历史:ce4d12475eb2",
+    "structure_type": "topic",
+    "description": "原文第261页的独立专题，概述新中国成立以来土地改革、社会主义建设道路探索和改革开放等内容。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "## 3 新中国成立以来的重要改革"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:55a5ec270800",
+    "subject": "历史",
+    "name": "第5课 中国古代官员的选拔与管理",
+    "canonical_name": "第5课 中国古代官员的选拔与管理",
+    "parent_id": "cs01:历史:57e0348eafa9",
+    "structure_type": "section",
+    "description": "讲述秦汉至魏晋南北朝、隋唐至两宋、元明清的官员选拔、考核与监察。",
+    "source_refs": [
+      {
+        "page": 264,
+        "evidence_quote": "## 第5课 中国古代官员的选拔与管理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:53428ee925e4",
+    "subject": "历史",
+    "name": "第6课 西方的文官制度",
+    "canonical_name": "第6课 西方的文官制度",
+    "parent_id": "cs01:历史:57e0348eafa9",
+    "structure_type": "section",
+    "description": "讲述西方文官制度出现的背景、建立、特点与影响。",
+    "source_refs": [
+      {
+        "page": 268,
+        "evidence_quote": "## 第6课 西方的文官制度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e3b8cdc3b8d1",
+    "subject": "历史",
+    "name": "第7课 近代以来中国的官员选拔与管理",
+    "canonical_name": "第7课 近代以来中国的官员选拔与管理",
+    "parent_id": "cs01:历史:57e0348eafa9",
+    "structure_type": "section",
+    "description": "讲述晚清、民国时期及中华人民共和国的官员选拔与公务员制度。",
+    "source_refs": [
+      {
+        "page": 271,
+        "evidence_quote": "## 第7课 近代以来中国的官员选拔与管理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3d080ce8e7e3",
+    "subject": "历史",
+    "name": "第8课 中国古代的法治与教化",
+    "canonical_name": "第8课 中国古代的法治与教化",
+    "parent_id": "cs01:历史:9213c649b0cb",
+    "structure_type": "section",
+    "description": "讲述先秦德治法治之争、秦汉至隋唐法律与教化、宋元至明清法律与教化。",
+    "source_refs": [
+      {
+        "page": 275,
+        "evidence_quote": "## 第8课 中国古代的法治与教化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d6cd0b78cf25",
+    "subject": "历史",
+    "name": "第9课 近代西方的法律与教化",
+    "canonical_name": "第9课 近代西方的法律与教化",
+    "parent_id": "cs01:历史:9213c649b0cb",
+    "structure_type": "section",
+    "description": "讲述近代西方法律制度的渊源、发展、基本特征以及宗教伦理与教化。",
+    "source_refs": [
+      {
+        "page": 278,
+        "evidence_quote": "## 第9课 近代西方的法律与教化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f3b1a9ff1ce3",
+    "subject": "历史",
+    "name": "第10课 当代中国的法治与精神文明建设",
+    "canonical_name": "第10课 当代中国的法治与精神文明建设",
+    "parent_id": "cs01:历史:9213c649b0cb",
+    "structure_type": "section",
+    "description": "当代中国法治建设进程与社会主义精神文明建设。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "## 第10课 当代中国的法治与精神文明建设"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:77342a2843cd",
+    "subject": "历史",
+    "name": "第11课 中国古代的民族关系与对外交往",
+    "canonical_name": "第11课 中国古代的民族关系与对外交往",
+    "parent_id": "cs01:历史:9213c649b0cb",
+    "structure_type": "section",
+    "description": "中国古代各民族关系、边疆治理与对外交往。",
+    "source_refs": [
+      {
+        "page": 286,
+        "evidence_quote": "## 第11课 中国古代的民族关系与对外交往"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c9dcffbe151b",
+    "subject": "历史",
+    "name": "第12课 近代西方民族国家与国际法的发展",
+    "canonical_name": "第12课 近代西方民族国家与国际法的发展",
+    "parent_id": "cs01:历史:9213c649b0cb",
+    "structure_type": "section",
+    "description": "近代西方民族国家产生、国际法形成与外交制度建立及其发展。",
+    "source_refs": [
+      {
+        "page": 291,
+        "evidence_quote": "## 第12课 近代西方民族国家与国际法的发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:464c712ae74f7568",
+    "subject": "历史",
+    "name": "第13课 当代中国的民族政策",
+    "canonical_name": "第13课 当代中国的民族政策",
+    "parent_id": "cs01:历史:7a1e7848b69c",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 294,
+        "printed_page": 275,
+        "evidence_quote": "目录：第13课 当代中国的民族政策"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:c9e2d169a4e2",
+    "subject": "历史",
+    "name": "第10课 当代中国的民族政策",
+    "canonical_name": "第10课 当代中国的民族政策",
+    "parent_id": "cs01:历史:7a1e7848b69c",
+    "structure_type": "section",
+    "description": "当代中国民族区域自治制度的建立、发展、完善及铸牢中华民族共同体意识。",
+    "source_refs": [
+      {
+        "page": 295,
+        "evidence_quote": "## 第10课 当代中国的民族政策"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:dda4a92d8fa1",
+    "subject": "历史",
+    "name": "第14课 当代中国的外交",
+    "canonical_name": "第14课 当代中国的外交",
+    "parent_id": "cs01:历史:7a1e7848b69c",
+    "structure_type": "section",
+    "description": "新中国独立自主和平外交、改革开放后外交成就及中共十八大以来的中国特色大国外交。",
+    "source_refs": [
+      {
+        "page": 298,
+        "evidence_quote": "## 第14课 当代中国的外交"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:173ed552486a",
+    "subject": "历史",
+    "name": "第15课 货币的使用与世界货币体系的形成",
+    "canonical_name": "第15课 货币的使用与世界货币体系的形成",
+    "parent_id": "cs01:历史:d33bb2f478c7",
+    "structure_type": "section",
+    "description": "讲述中国货币演进历程与世界货币体系形成。",
+    "source_refs": [
+      {
+        "page": 303,
+        "evidence_quote": "第15课 货币的使用与世界货币体系的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:6e5c5c5eb179",
+    "subject": "历史",
+    "name": "第16课 中国赋税制度的演变",
+    "canonical_name": "第16课 中国赋税制度的演变",
+    "parent_id": "cs01:历史:d33bb2f478c7",
+    "structure_type": "section",
+    "description": "讲述中国古代赋役制度、关税与个人所得税制度演变。",
+    "source_refs": [
+      {
+        "page": 306,
+        "evidence_quote": "第16课 中国赋税制度的演变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:历史:s:8d3af4954f4e073d",
+    "subject": "历史",
+    "name": "第17课 中国古代的户籍制度与社会治理",
+    "canonical_name": "第17课 中国古代的户籍制度与社会治理",
+    "parent_id": "cs01:历史:9ad2e2606496",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 310,
+        "printed_page": 291,
+        "evidence_quote": "目录：第17课 中国古代的户籍制度与社会治理"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e352a3f6b90b",
+    "subject": "历史",
+    "name": "第1/课 中国古代的户籍制度与社会治理",
+    "canonical_name": "第1/课 中国古代的户籍制度与社会治理",
+    "parent_id": "cs01:历史:9ad2e2606496",
+    "structure_type": "topic",
+    "description": "讲述中国古代户籍制度、基层组织与社会治理、社会救济与优抚政策。OCR标题作“第1/课”。",
+    "source_refs": [
+      {
+        "page": 311,
+        "evidence_quote": "第1/课 中国古代的户籍制度与社会治理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ed56c0ebc55e",
+    "subject": "历史",
+    "name": "第18课 世界主要国家的基层治理与社会保障",
+    "canonical_name": "第18课 世界主要国家的基层治理与社会保障",
+    "parent_id": "cs01:历史:9ad2e2606496",
+    "structure_type": "section",
+    "description": "讲述西方主要国家基层治理与现代社会保障制度。",
+    "source_refs": [
+      {
+        "page": 314,
+        "evidence_quote": "第18课 世界主要国家的基层治理与社会保障"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:56810561b977",
+    "subject": "历史",
+    "name": "第1课 从食物采集到食物生产",
+    "canonical_name": "第1课 从食物采集到食物生产",
+    "parent_id": "cs01:历史:fae283084fe4",
+    "structure_type": "section",
+    "description": "讲述人类早期生产生活、不同地区食物生产与社会生活、生产关系变化。",
+    "source_refs": [
+      {
+        "page": 318,
+        "evidence_quote": "第1课 从食物采集到食物生产"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3c7a64ceee33",
+    "subject": "历史",
+    "name": "第2课 新航路开辟后的食物物种交流",
+    "canonical_name": "第2课 新航路开辟后的食物物种交流",
+    "parent_id": "cs01:历史:fae283084fe4",
+    "structure_type": "section",
+    "description": "讲述美洲物种外传、其他地区物种在美洲推广、食物物种交流影响及明清时期物种引入。",
+    "source_refs": [
+      {
+        "page": 322,
+        "evidence_quote": "第2课 新航路开辟后的食物物种交流"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:dc52de299011",
+    "subject": "历史",
+    "name": "第3课 现代食物的生产、储备与食品安全",
+    "canonical_name": "第3课 现代食物的生产、储备与食品安全",
+    "parent_id": "cs01:历史:fae283084fe4",
+    "structure_type": "section",
+    "description": "讲述食物生产现代化、食物储备技术进步、消除饥饿与食品安全。",
+    "source_refs": [
+      {
+        "page": 325,
+        "evidence_quote": "第3课 现代食物的生产、储备与食品安全"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:846c74c40f84",
+    "subject": "历史",
+    "name": "第4课 古代的生产工具与劳作",
+    "canonical_name": "第4课 古代的生产工具与劳作",
+    "parent_id": "cs01:历史:6f223dd8791f",
+    "structure_type": "section",
+    "description": "讲述农业工具变化、纺织陶瓷金属冶炼工具、劳作方式发展。",
+    "source_refs": [
+      {
+        "page": 330,
+        "evidence_quote": "第4课 古代的生产工具与劳作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8622137f7239",
+    "subject": "历史",
+    "name": "第5课 工业革命与工厂制度",
+    "canonical_name": "第5课 工业革命与工厂制度",
+    "parent_id": "cs01:历史:6f223dd8791f",
+    "structure_type": "section",
+    "description": "讲述机器大生产与工厂制度、工业革命后生活方式变化。",
+    "source_refs": [
+      {
+        "page": 334,
+        "evidence_quote": "第5课 工业革命与工厂制度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:1c96b8c65219",
+    "subject": "历史",
+    "name": "第6课 现代科技进步与人类社会发展",
+    "canonical_name": "第6课 现代科技进步与人类社会发展",
+    "parent_id": "cs01:历史:6f223dd8791f",
+    "structure_type": "section",
+    "description": "讲述现代科学技术发展、现代科技进步的革命性意义、人工智能对人类劳动的影响。",
+    "source_refs": [
+      {
+        "page": 337,
+        "evidence_quote": "第6课 现代科技进步与人类社会发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:9746f0c5e774",
+    "subject": "历史",
+    "name": "第7课 古代的商业贸易",
+    "canonical_name": "第7课 古代的商业贸易",
+    "parent_id": "cs01:历史:4f5ee498cb01",
+    "structure_type": "section",
+    "description": "原文第341页开始的课，包含商业贸易起源与发展、货币信贷商业契约等内容。",
+    "source_refs": [
+      {
+        "page": 341,
+        "evidence_quote": "## 第7课 古代的商业贸易"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:5fd1fe238b86",
+    "subject": "历史",
+    "name": "第8课 世界市场与商业贸易",
+    "canonical_name": "第8课 世界市场与商业贸易",
+    "parent_id": "cs01:历史:4f5ee498cb01",
+    "structure_type": "section",
+    "description": "原文第345页开始的课，包含世界市场形成与近代商业贸易变化等内容。",
+    "source_refs": [
+      {
+        "page": 345,
+        "evidence_quote": "## 第8课 世界市场与商业贸易"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:36015065811e",
+    "subject": "历史",
+    "name": "第9课 20世纪以来人类的经济与生活",
+    "canonical_name": "第9课 20世纪以来人类的经济与生活",
+    "parent_id": "cs01:历史:4f5ee498cb01",
+    "structure_type": "section",
+    "description": "原文第349页开始的课，包含世界经济发展、国际贸易、国际金融等内容。",
+    "source_refs": [
+      {
+        "page": 349,
+        "evidence_quote": "## 第9课 20世纪以来人类的经济与生活"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f84ac45533fd",
+    "subject": "历史",
+    "name": "第10课 古代的村落、集镇和城市",
+    "canonical_name": "第10课 古代的村落、集镇和城市",
+    "parent_id": "cs01:历史:5d8a5629e2e7",
+    "structure_type": "section",
+    "description": "原文第355页开始的课，包含村落、集镇、城市和世界各地民居等内容。",
+    "source_refs": [
+      {
+        "page": 355,
+        "evidence_quote": "## 第10课 古代的村落、集镇和城市"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:7d2d5a888b60",
+    "subject": "历史",
+    "name": "第11课 近代以来的城市化进程",
+    "canonical_name": "第11课 近代以来的城市化进程",
+    "parent_id": "cs01:历史:5d8a5629e2e7",
+    "structure_type": "section",
+    "description": "原文第359页开始的课，包含城市化演进、居住条件改善、基础设施和城市问题等内容。",
+    "source_refs": [
+      {
+        "page": 359,
+        "evidence_quote": "## 第11课 近代以来的城市化进程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8e48f5fedb70",
+    "subject": "历史",
+    "name": "城市化进程的影响、应对措施",
+    "canonical_name": "城市化进程的影响、应对措施",
+    "parent_id": "cs01:历史:5d8a5629e2e7",
+    "structure_type": "topic",
+    "description": "原文第361页关键能力拓展专题，上级单元未在原文显示。",
+    "source_refs": [
+      {
+        "page": 361,
+        "evidence_quote": "## 城市化进程的影响、应对措施"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e207f2abea1d",
+    "subject": "历史",
+    "name": "现代中国城市化的基本历程、问题",
+    "canonical_name": "现代中国城市化的基本历程、问题",
+    "parent_id": "cs01:历史:5d8a5629e2e7",
+    "structure_type": "topic",
+    "description": "原文第362页综合评述专题，上级单元未在原文显示。",
+    "source_refs": [
+      {
+        "page": 362,
+        "evidence_quote": "## 2 现代中国城市化的基本历程、问题（综合评述）★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:261e97cef58c",
+    "subject": "历史",
+    "name": "第12课 水陆交通的变迁",
+    "canonical_name": "第12课 水陆交通的变迁",
+    "parent_id": "cs01:历史:d6d8cfa883ba",
+    "structure_type": "section",
+    "description": "讲述古代陆路与水路交通、海洋探索、工业革命与交通发展、交通与社会变迁。",
+    "source_refs": [
+      {
+        "page": 364,
+        "evidence_quote": "# 第12课 水陆交通的变迁"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8595e599dae2",
+    "subject": "历史",
+    "name": "第13课 现代交通运输的新变化",
+    "canonical_name": "第13课 现代交通运输的新变化",
+    "parent_id": "cs01:历史:d6d8cfa883ba",
+    "structure_type": "section",
+    "description": "讲述陆海交通发展、航空发展、现代交通与社会生活。",
+    "source_refs": [
+      {
+        "page": 369,
+        "evidence_quote": "## 第13课 现代交通运输的新变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:21624a26a657",
+    "subject": "历史",
+    "name": "第14课 历史上的疫病与医学成就",
+    "canonical_name": "第14课 历史上的疫病与医学成就",
+    "parent_id": "cs01:历史:a5a1877b26ef",
+    "structure_type": "section",
+    "description": "讲述历史上的疫病、古代防治措施、近代医学成就、中医药成就与西医传播。",
+    "source_refs": [
+      {
+        "page": 373,
+        "evidence_quote": "## 第14课 历史上的疫病与医学成就"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e6e13a2768f1",
+    "subject": "历史",
+    "name": "第15课 现代医疗卫生体系与社会生活",
+    "canonical_name": "第15课 现代医疗卫生体系与社会生活",
+    "parent_id": "cs01:历史:a5a1877b26ef",
+    "structure_type": "section",
+    "description": "讲述现代医疗卫生体系建立及其对社会生活的影响。",
+    "source_refs": [
+      {
+        "page": 377,
+        "evidence_quote": "## 第15课 现代医疗卫生体系与社会生活"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:134f0246b130",
+    "subject": "历史",
+    "name": "第1课 中华优秀传统文化的内涵与特点",
+    "canonical_name": "第1课 中华优秀传统文化的内涵与特点",
+    "parent_id": "cs01:历史:a5a1877b26ef",
+    "structure_type": "section",
+    "description": "讲述中华文化发展历程、中华优秀传统文化内涵、特点与价值。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "第1课 中华优秀传统文化的内涵与特点"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f49eef68e5d5",
+    "subject": "历史",
+    "name": "中华文化的发展历程",
+    "canonical_name": "中华文化的发展历程",
+    "parent_id": "cs01:历史:a5a1877b26ef",
+    "structure_type": "topic",
+    "description": "从多元起源到近代救亡图存的文化发展脉络。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "1 中华文化的发展历程 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:eb0db0a23331",
+    "subject": "历史",
+    "name": "中华优秀传统文化的内涵",
+    "canonical_name": "中华优秀传统文化的内涵",
+    "parent_id": "cs01:历史:a5a1877b26ef",
+    "structure_type": "topic",
+    "description": "以人为本、天人合一、家国情怀、崇德尚贤、自强不息、和而不同等内涵。",
+    "source_refs": [
+      {
+        "page": 382,
+        "evidence_quote": "2 中华优秀传统文化的内涵"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:1836b5df408c",
+    "subject": "历史",
+    "name": "中华优秀传统文化的特点和价值",
+    "canonical_name": "中华优秀传统文化的特点和价值",
+    "parent_id": "cs01:历史:a5a1877b26ef",
+    "structure_type": "topic",
+    "description": "本土性、多样性、包容性、凝聚性、连续性及其历史与现实价值。",
+    "source_refs": [
+      {
+        "page": 383,
+        "evidence_quote": "3 中华优秀传统文化的特点和价值 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:d7bc9cbec5c4",
+    "subject": "历史",
+    "name": "第2课 中华文化的世界意义",
+    "canonical_name": "第2课 中华文化的世界意义",
+    "parent_id": "cs01:历史:c9e75dac843c",
+    "structure_type": "section",
+    "description": "讲述中华文化在交流中发展及其对世界的影响。",
+    "source_refs": [
+      {
+        "page": 385,
+        "evidence_quote": "第2课 中华文化的世界意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:eb51e38b9487",
+    "subject": "历史",
+    "name": "中华文化在交流中发展",
+    "canonical_name": "中华文化在交流中发展",
+    "parent_id": "cs01:历史:c9e75dac843c",
+    "structure_type": "topic",
+    "description": "佛教传入与融合、西学东渐等文化交流过程。",
+    "source_refs": [
+      {
+        "page": 385,
+        "evidence_quote": "1 中华文化在交流中发展 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:aef81fc710b4",
+    "subject": "历史",
+    "name": "中华文化对世界的影响",
+    "canonical_name": "中华文化对世界的影响",
+    "parent_id": "cs01:历史:c9e75dac843c",
+    "structure_type": "topic",
+    "description": "汉字、儒学、佛教、政治制度、四大发明等外传及对世界的影响。",
+    "source_refs": [
+      {
+        "page": 386,
+        "evidence_quote": "2 中华文化对世界的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:071b2343e26f",
+    "subject": "历史",
+    "name": "古代埃及文化",
+    "canonical_name": "古代埃及文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "尼罗河流域文明成就，包括象形文字、文学、建筑、科技等。",
+    "source_refs": [
+      {
+        "page": 389,
+        "evidence_quote": "2 古代埃及文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:8f2993e2db36",
+    "subject": "历史",
+    "name": "第3课 古代西亚、非洲文化",
+    "canonical_name": "第3课 古代西亚、非洲文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "section",
+    "description": "讲述古代西亚、古代埃及和阿拉伯文化。",
+    "source_refs": [
+      {
+        "page": 389,
+        "evidence_quote": "第3课 古代西亚、非洲文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:998afcbc600e",
+    "subject": "历史",
+    "name": "古代西亚文化",
+    "canonical_name": "古代西亚文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "两河流域文明成就，包括楔形文字、史诗、建筑法律等。",
+    "source_refs": [
+      {
+        "page": 389,
+        "evidence_quote": "1 古代西亚文化 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:3735035048e3",
+    "subject": "历史",
+    "name": "阿拉伯文化",
+    "canonical_name": "阿拉伯文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "阿拉伯人融合东西方文化遗产而形成的文化及其成就。",
+    "source_refs": [
+      {
+        "page": 390,
+        "evidence_quote": "3 阿拉伯文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:6b65729bec3d",
+    "subject": "历史",
+    "name": "第4课 欧洲文化的形成",
+    "canonical_name": "第4课 欧洲文化的形成",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "section",
+    "description": "讲述古典希腊罗马文化、中古西欧文化、拜占庭与俄罗斯文化。",
+    "source_refs": [
+      {
+        "page": 391,
+        "evidence_quote": "第4课 欧洲文化的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:255c3ae0a01b",
+    "subject": "历史",
+    "name": "古典希腊文化与罗马文化",
+    "canonical_name": "古典希腊文化与罗马文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "古希腊哲学、文学、雕塑、建筑、史学及古罗马法律、文学、史学、建筑、历法。",
+    "source_refs": [
+      {
+        "page": 392,
+        "evidence_quote": "1 古典希腊文化与罗马文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:46caa7f5607f",
+    "subject": "历史",
+    "name": "拜占庭、俄罗斯文化",
+    "canonical_name": "拜占庭、俄罗斯文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "东正教文明区域内的拜占庭文化与俄罗斯文化。",
+    "source_refs": [
+      {
+        "page": 393,
+        "evidence_quote": "3 拜占庭、俄罗斯文化 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:99733bf2bb40",
+    "subject": "历史",
+    "name": "中古西欧文化",
+    "canonical_name": "中古西欧文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "以基督教文化为特征的中古西欧文化及其成就与评价。",
+    "source_refs": [
+      {
+        "page": 393,
+        "evidence_quote": "2 中古西欧文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a56c5ae91810",
+    "subject": "历史",
+    "name": "第5课 南亚、东亚与美洲的文化",
+    "canonical_name": "第5课 南亚、东亚与美洲的文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "section",
+    "description": "讲述古代印度、古代朝鲜与日本、美洲印第安文化。",
+    "source_refs": [
+      {
+        "page": 395,
+        "evidence_quote": "第5课 南亚、东亚与美洲的文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:a8fa7e2ca9fb",
+    "subject": "历史",
+    "name": "古代印度文化",
+    "canonical_name": "古代印度文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "种姓制度、宗教、文字、史诗、艺术、数学及对外传播。",
+    "source_refs": [
+      {
+        "page": 395,
+        "evidence_quote": "1 古代印度文化 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:761ec3912def",
+    "subject": "历史",
+    "name": "美洲印第安文化",
+    "canonical_name": "美洲印第安文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "玛雅、阿兹特克、印加文化及其共同特征与毁灭。",
+    "source_refs": [
+      {
+        "page": 396,
+        "evidence_quote": "3 美洲印第安文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:abcf7e35ac6a",
+    "subject": "历史",
+    "name": "古代朝鲜与日本文化",
+    "canonical_name": "古代朝鲜与日本文化",
+    "parent_id": "cs01:历史:dee5ce7e84dd",
+    "structure_type": "topic",
+    "description": "古代朝鲜和日本的文化成就及中华文化影响。",
+    "source_refs": [
+      {
+        "page": 396,
+        "evidence_quote": "2 古代朝鲜与日本文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:397beebae519",
+    "subject": "历史",
+    "name": "印欧人的迁徙及其对早期区域文化的影响",
+    "canonical_name": "印欧人的迁徙及其对早期区域文化的影响",
+    "parent_id": "cs01:历史:a606964254c8",
+    "structure_type": "topic",
+    "description": "印欧人起源、迁徙概况及对赫梯、波斯、希腊、印度的影响。",
+    "source_refs": [
+      {
+        "page": 399,
+        "evidence_quote": "1 印欧人的迁徙及其对早期区域文化的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:65b94871ce4d",
+    "subject": "历史",
+    "name": "第6课 古代人类的迁徙和区域文化的形成",
+    "canonical_name": "第6课 古代人类的迁徙和区域文化的形成",
+    "parent_id": "cs01:历史:a606964254c8",
+    "structure_type": "section",
+    "description": "讲述印欧人迁徙和亚欧游牧民族大迁徙对区域文化的影响。",
+    "source_refs": [
+      {
+        "page": 399,
+        "evidence_quote": "第6课 古代人类的迁徙和区域文化的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:5b4e96c1949b",
+    "subject": "历史",
+    "name": "亚欧游牧民族大迁徙对区域文化发展的影响",
+    "canonical_name": "亚欧游牧民族大迁徙对区域文化发展的影响",
+    "parent_id": "cs01:历史:a606964254c8",
+    "structure_type": "topic",
+    "description": "两次亚欧游牧民族大迁徙及其对区域政治与文化的影响。",
+    "source_refs": [
+      {
+        "page": 400,
+        "evidence_quote": "2 亚欧游牧民族大迁徙对区域文化发展的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:389a1e0042e2",
+    "subject": "历史",
+    "name": "第7课 近代殖民活动和人口的跨地域转移",
+    "canonical_name": "第7课 近代殖民活动和人口的跨地域转移",
+    "parent_id": "cs01:历史:a606964254c8",
+    "structure_type": "section",
+    "description": "原文页402开始，讲述殖民扩张、美洲与大洋洲族群变化及华工。",
+    "source_refs": [
+      {
+        "page": 402,
+        "evidence_quote": "第7课 近代殖民活动和人口的跨地域转移"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:b917d0fd9c9e",
+    "subject": "历史",
+    "name": "第8课 现代社会的移民和多元文化",
+    "canonical_name": "第8课 现代社会的移民和多元文化",
+    "parent_id": "cs01:历史:a606964254c8",
+    "structure_type": "section",
+    "description": "原文页405开始，讲述全球劳动力流动、难民与移民社会多元文化。",
+    "source_refs": [
+      {
+        "page": 405,
+        "evidence_quote": "第8课 现代社会的移民和多元文化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f083259c40a4",
+    "subject": "历史",
+    "name": "第9课 古代的商路、贸易与文化交流",
+    "canonical_name": "第9课 古代的商路、贸易与文化交流",
+    "parent_id": "cs01:历史:a204e0ffd4da",
+    "structure_type": "section",
+    "description": "讲述丝绸之路、欧亚其他商路及古代商路上的中西文化交流。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "第9课 古代的商路、贸易与文化交流"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:f5213209cd6d",
+    "subject": "历史",
+    "name": "第10课 近代以来的世界贸易与文化交流的扩展",
+    "canonical_name": "第10课 近代以来的世界贸易与文化交流的扩展",
+    "parent_id": "cs01:历史:a204e0ffd4da",
+    "structure_type": "section",
+    "description": "讲述全球贸易网形成与商品流动中的文化交流国际化。",
+    "source_refs": [
+      {
+        "page": 412,
+        "evidence_quote": "第10课 近代以来的世界贸易与文化交流的扩展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:993e6b5a4918",
+    "subject": "历史",
+    "name": "第11课 古代战争与地域文化的演变",
+    "canonical_name": "第11课 古代战争与地域文化的演变",
+    "parent_id": "cs01:历史:71e0cb68e12e",
+    "structure_type": "section",
+    "description": "讲述亚历山大远征与希腊化时代、蒙古西征与东西方交流。",
+    "source_refs": [
+      {
+        "page": 416,
+        "evidence_quote": "第11课 古代战争与地域文化的演变"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:e8bfb0c310aa",
+    "subject": "历史",
+    "name": "第12课 近代战争与西方文化的扩张",
+    "canonical_name": "第12课 近代战争与西方文化的扩张",
+    "parent_id": "cs01:历史:71e0cb68e12e",
+    "structure_type": "section",
+    "description": "讲述独立战争后美国与拉丁美洲文化、拿破仑战争后欧洲文化重构。",
+    "source_refs": [
+      {
+        "page": 419,
+        "evidence_quote": "第12课 近代战争与西方文化的扩张"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:0c6e4bd50dc9",
+    "subject": "历史",
+    "name": "第13课 现代战争与不同文化的碰撞和交流",
+    "canonical_name": "第13课 现代战争与不同文化的碰撞和交流",
+    "parent_id": "cs01:历史:71e0cb68e12e",
+    "structure_type": "section",
+    "description": "原文明确显示第13课标题；其所属单元在本段中未显示。",
+    "source_refs": [
+      {
+        "page": 423,
+        "evidence_quote": "第13课 现代战争与不同文化的碰撞和交流"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:ba6b94cd8a01",
+    "subject": "历史",
+    "name": "第14课 文化传承的多种载体及其发展",
+    "canonical_name": "第14课 文化传承的多种载体及其发展",
+    "parent_id": "cs01:历史:cad39405b6ef",
+    "structure_type": "section",
+    "description": "原文明确显示第14课标题，属于第六单元。",
+    "source_refs": [
+      {
+        "page": 427,
+        "evidence_quote": "第14课 文化传承的多种载体及其发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:历史:1c2a938639d3",
+    "subject": "历史",
+    "name": "第15课 文化遗产：全人类共同的财富",
+    "canonical_name": "第15课 文化遗产：全人类共同的财富",
+    "parent_id": "cs01:历史:cad39405b6ef",
+    "structure_type": "section",
+    "description": "原文明确显示第15课标题，属于第六单元。",
+    "source_refs": [
+      {
+        "page": 432,
+        "evidence_quote": "第15课 文化遗产：全人类共同的财富"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

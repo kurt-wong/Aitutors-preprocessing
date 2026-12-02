@@ -1,0 +1,417 @@
+{
+  "subject": "生物",
+  "batch": 13,
+  "request_ids": [
+    "kfch:生物:85d104bfbd563afd",
+    "kfch:生物:b10e610b577329d0",
+    "kfch:生物:b35c07d2b295ae86",
+    "kfch:生物:b8554c6c447cb081",
+    "kfch:生物:ba2fde6eee7663cf",
+    "kfch:生物:bb9e7766dbf9027f",
+    "kfch:生物:bdd49970b2c18d9e",
+    "kfch:生物:bfe9549f679d5d93",
+    "kfch:生物:c54c2c411b9347a8",
+    "kfch:生物:d06499f8d10123b5",
+    "kfch:生物:d18f6e4e057cf2b8",
+    "kfch:生物:d1f38d647abbee9e",
+    "kfch:生物:d29ea78b5c4aff93",
+    "kfch:生物:d7f90ded369d0aee",
+    "kfch:生物:e330b79681d45b34",
+    "kfch:生物:e426838aa93a2c02",
+    "kfch:生物:ec5fc955f846366e",
+    "kfch:生物:f68a62fd6e072594",
+    "kfch:生物:0283d7d917571656",
+    "kfch:生物:03cbc6e8a7f59054",
+    "kfch:生物:0c99fdd2ed42a86f",
+    "kfch:生物:303ec675f3076e9a",
+    "kfch:生物:46ed2578fa4c25b4",
+    "kfch:生物:57a95347ce78e9ff",
+    "kfch:生物:61a70c197722bc1e",
+    "kfch:生物:624e6cbd2f39a927",
+    "kfch:生物:6859c09b68c22d2d",
+    "kfch:生物:6dfd007d9d44089d",
+    "kfch:生物:85a47d84c45de355",
+    "kfch:生物:8879ed8c710d708e"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:85d104bfbd563afd",
+      "canonical_name": "排尿反射",
+      "node_type": "process",
+      "definition": "排尿反射是在脊髓排尿中枢和大脑皮层分级调控下完成的一种非条件反射，并受交感神经和副交感神经双重支配。",
+      "scope": "研究对象为排尿活动的神经调控；脊髓低级中枢可完成基本反射，但无大脑皮层调控时排尿不完全。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:b10e610b577329d0",
+      "canonical_name": "神经递质",
+      "node_type": "concept",
+      "definition": "神经递质是突触前膜释放、在突触处传递信息的化学物质，与突触后膜受体结合后引起离子通道变化而不进入突触后膜。",
+      "scope": "适用于神经元之间或神经元与效应器之间的突触传递；其种类包括乙酰胆碱、氨基酸类、5-羟色胺、多巴胺、去甲肾上腺素和肾上腺素等。",
+      "aliases": [
+        "递质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b35c07d2b295ae86",
+      "canonical_name": "条件反射",
+      "node_type": "concept",
+      "definition": "条件反射是出生后通过学习和训练形成、需要高级中枢参与的反射。",
+      "scope": "其建立依赖无关刺激与非条件刺激多次结合；与生来就有、无需训练的非条件反射相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:b8554c6c447cb081",
+      "canonical_name": "反射",
+      "node_type": "process",
+      "definition": "反射是在中枢神经系统参与下，机体对内外刺激所产生的规律性应答反应，是神经调节的基本方式。",
+      "scope": "反射正常进行需完整反射弧和适宜强度刺激；引起反射的最小刺激强度称为阈值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:ba2fde6eee7663cf",
+      "canonical_name": "神经系统对内脏活动的分级调节",
+      "node_type": "process",
+      "definition": "神经系统对内脏活动的分级调节指内脏活动受脊髓、脑干、下丘脑和大脑皮层等不同层级中枢调控，其中大脑皮层是高级调节者。",
+      "scope": "适用于自主神经系统对内脏活动的调控分析；低级中枢可完成基本活动，高级中枢对低级中枢具有调节作用。",
+      "aliases": [
+        "内脏活动的分级调节"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:bb9e7766dbf9027f",
+      "canonical_name": "脊蛙屈腿反射实验",
+      "node_type": "experiment",
+      "definition": "脊蛙屈腿反射实验是用去除脑但保留脊髓的蛙探究屈腿反射及其反射弧传导路径的实验。",
+      "scope": "适用条件为保留脊髓、破坏脑的脊蛙；可观察屈腿反射和搔扒反射，并用于判断传入、传出神经及麻醉药起效差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:bdd49970b2c18d9e",
+      "canonical_name": "大脑皮层第一运动区",
+      "node_type": "concept",
+      "definition": "大脑皮层第一运动区是大脑皮层中与躯体运动有关的区域，又称中央前回或运动中枢。",
+      "scope": "其皮层代表区与躯体各部分关系总体倒置而头面部正置，代表区范围与运动精细程度相关，且对躯体运动多为交叉支配。",
+      "aliases": [
+        "中央前回",
+        "运动中枢"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:bfe9549f679d5d93",
+      "canonical_name": "突触",
+      "node_type": "concept",
+      "definition": "突触是突触小体与其他神经元的胞体或树突等相接近共同形成的结构，是兴奋在神经元之间传递的结构基础。",
+      "scope": "突触处兴奋传递具有单向传递和突触延搁，速度比在神经纤维上传导慢；区别于神经纤维上的局部电流传导。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:c54c2c411b9347a8",
+      "canonical_name": "副交感神经",
+      "node_type": "concept",
+      "definition": "副交感神经是自主神经系统的组成部分，与交感神经对同一器官的作用通常相反。",
+      "scope": "主要参与不受意识支配的内脏、血管和腺体活动的调节；与交感神经共同维持器官活动的协调。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:d06499f8d10123b5",
+      "canonical_name": "反射弧",
+      "node_type": "concept",
+      "definition": "反射弧是完成反射的结构基础，通常包括感受器、传入神经、神经中枢、传出神经和效应器；效应器由传出神经末梢及其支配的肌肉或腺体等组成。",
+      "scope": "反射弧完整是反射正常进行的必要条件；传入神经和传出神经可依据神经节、脊髓灰质结构和切断实验等判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d18f6e4e057cf2b8",
+      "canonical_name": "电表指针偏转",
+      "node_type": "method",
+      "definition": "电表指针偏转法是依据电流方向与指针偏转方向相同，分析兴奋传导或传递中电位变化方向和次数的方法。",
+      "scope": "用于神经纤维上兴奋传导和突触处兴奋传递的电位测定；指针偏转次数取决于两电极所在部位是否先后兴奋或同时兴奋。",
+      "aliases": [
+        "电表偏转法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:d1f38d647abbee9e",
+      "canonical_name": "非条件反射",
+      "node_type": "concept",
+      "definition": "非条件反射是出生后无须训练就具有的反射，神经中枢在大脑皮层以下。",
+      "scope": "缩手反射、眨眼反射、膝跳反射和排尿反射等属于非条件反射；与经学习和训练形成的条件反射相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d29ea78b5c4aff93",
+      "canonical_name": "中枢神经系统",
+      "node_type": "concept",
+      "definition": "中枢神经系统是神经系统的主要部分，包括颅腔内的脑和椎管内的脊髓。",
+      "scope": "脑和脊髓分别位于颅腔和椎管内；脊髓是脑与躯干、内脏之间的联系通路，也是调节运动的低级中枢。",
+      "aliases": [
+        "CNS"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d7f90ded369d0aee",
+      "canonical_name": "自主神经系统",
+      "node_type": "concept",
+      "definition": "自主神经系统是支配内脏、血管和腺体的传出神经，其活动不受意识支配，由交感神经和副交感神经组成。",
+      "scope": "与躯体运动神经相区分；交感神经和副交感神经对同一器官的作用通常相反。",
+      "aliases": [
+        "植物性神经系统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e330b79681d45b34",
+      "canonical_name": "膜电位测量",
+      "node_type": "method",
+      "definition": "膜电位测量是通过测定细胞膜内外电位差，分析静息电位、动作电位及其与离子浓度关系的方法。",
+      "scope": "电表指针偏转方向与电流方向相同；细胞外液K+浓度影响静息电位绝对值，Na+浓度影响动作电位峰值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:e426838aa93a2c02",
+      "canonical_name": "外周神经系统",
+      "node_type": "concept",
+      "definition": "外周神经系统是由与脑相连的脑神经和与脊髓相连的脊神经组成的神经系统部分。",
+      "scope": "与中枢神经系统相区分；其范围包括脑神经和脊神经及其分支。",
+      "aliases": [
+        "周围神经系统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:ec5fc955f846366e",
+      "canonical_name": "条件反射的消退",
+      "node_type": "process",
+      "definition": "条件反射的消退是反复只给予条件刺激而不给予非条件刺激，使已建立的条件反射逐渐减弱以至完全不出现的过程。",
+      "scope": "该过程不是条件反射的简单丧失，而是需要大脑皮层参与、把兴奋性信号转变为抑制性信号的新学习过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:f68a62fd6e072594",
+      "canonical_name": "可卡因",
+      "node_type": "concept",
+      "definition": "可卡因是一种兴奋剂和毒品，能使多巴胺转运体失去回收多巴胺的功能，导致突触间隙多巴胺持续作用并使突触后膜多巴胺受体减少。",
+      "scope": "用于说明药物成瘾的突触机制；药效失去后因受体已减少，正常神经活动受影响而需继续服药，形成恶性循环。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:0283d7d917571656",
+      "canonical_name": "外分泌腺",
+      "node_type": "concept",
+      "definition": "外分泌腺是有导管、分泌物可由导管输送到体外或消化腔的腺体。",
+      "scope": "与无导管、分泌物直接进入血液的内分泌腺相区分；其分泌物不主要作为激素经血液循环起作用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:03cbc6e8a7f59054",
+      "canonical_name": "激素调节",
+      "node_type": "concept",
+      "definition": "激素调节是由内分泌器官或细胞分泌的激素进行调节的方式。",
+      "scope": "属于体液调节的重要形式；激素经体液运输作用于靶细胞，与神经调节相配合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:0c99fdd2ed42a86f",
+      "canonical_name": "体温调节",
+      "node_type": "concept",
+      "definition": "体温调节是机体通过神经—体液调节调节产热和散热，使体温维持相对恒定的过程。",
+      "scope": "体温相对恒定取决于产热量等于散热量；寒冷和炎热环境中分别通过增加产热或增加散热等途径维持平衡。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:303ec675f3076e9a",
+      "canonical_name": "激素作用机制",
+      "node_type": "concept",
+      "definition": "激素作用机制指激素与靶细胞受体结合后引发细胞内信号转导或基因表达变化而发挥调节作用的途径。",
+      "scope": "含氮激素多通过第二信使学说发挥作用；类固醇激素可自由扩散进入细胞，经基因表达学说影响基因表达。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:46ed2578fa4c25b4",
+      "canonical_name": "下丘脑",
+      "node_type": "concept",
+      "definition": "下丘脑是中枢神经系统的一部分，其中某些神经细胞具有内分泌功能，并含有体温、血糖和水盐调节中枢。",
+      "scope": "下丘脑不属于内分泌腺；它通过神经和激素途径参与内脏活动、体温、血糖和水盐平衡等的调节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:57a95347ce78e9ff",
+      "canonical_name": "胰高血糖素",
+      "node_type": "concept",
+      "definition": "胰高血糖素是胰岛A细胞分泌的多肽类激素，主要作用于肝脏，能升高血糖浓度。",
+      "scope": "与胰岛素降低血糖的作用相拮抗；其分泌受血糖浓度等因素调节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:61a70c197722bc1e",
+      "canonical_name": "水盐平衡调节",
+      "node_type": "concept",
+      "definition": "水盐平衡调节是机体通过神经—体液调节维持水和无机盐平衡的过程，主要通过肾完成。",
+      "scope": "以细胞外液渗透压升高为例，抗利尿激素分泌增多，促进肾小管和集合管对水的重吸收。",
+      "aliases": [
+        "水盐调节"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:624e6cbd2f39a927",
+      "canonical_name": "甲状腺激素",
+      "node_type": "concept",
+      "definition": "甲状腺激素是甲状腺分泌的氨基酸衍生物，作用于几乎全身细胞，能调节有机物代谢、促进生长发育和提高神经兴奋性。",
+      "scope": "其分泌受下丘脑—垂体—甲状腺轴分级调节和反馈调节；与促甲状腺激素等调控关系相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:6859c09b68c22d2d",
+      "canonical_name": "分级调节",
+      "node_type": "concept",
+      "definition": "分级调节是下丘脑、垂体和靶腺体之间存在的分层调控，可放大激素调节效应并形成多级反馈调节。",
+      "scope": "适用于甲状腺激素等内分泌轴的调控分析；与神经系统的分级调节属于不同调节系统中的同名表述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:6dfd007d9d44089d",
+      "canonical_name": "内分泌腺",
+      "node_type": "concept",
+      "definition": "内分泌腺是无导管、其分泌物激素直接进入腺体内毛细血管并经血液循环输送至全身各处的腺体。",
+      "scope": "与外分泌腺相区分；下丘脑虽含内分泌细胞，但不等同于内分泌腺。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:85a47d84c45de355",
+      "canonical_name": "促胰液素",
+      "node_type": "concept",
+      "definition": "促胰液素是小肠黏膜在盐酸作用下分泌的化学物质，可促进胰腺分泌胰液。",
+      "scope": "由斯他林和贝利斯的实验发现；其发现说明胰液分泌可受化学物质调节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:8879ed8c710d708e",
+      "canonical_name": "神经调节与体液调节的关系",
+      "node_type": "concept",
+      "definition": "神经调节与体液调节的关系指不少内分泌腺直接或间接受中枢神经系统调节，而激素也可影响神经系统发育和功能，二者配合维持稳态。",
+      "scope": "用于分析机体各器官系统活动协调一致的调节基础；神经调节和体液调节各有作用途径和特点但相互联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

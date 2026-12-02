@@ -1,0 +1,420 @@
+{
+  "subject": "化学",
+  "batch": 21,
+  "request_ids": [
+    "kfch:化学:e0e4ab222e403d93",
+    "kfch:化学:ed0c3f2b33142793",
+    "kfch:化学:f566d46f39fde334",
+    "kfch:化学:00a0e3c331b541c6",
+    "kfch:化学:022417712ba91df4",
+    "kfch:化学:03a4f81a2cc34bea",
+    "kfch:化学:14480e421d372232",
+    "kfch:化学:1787d064bb1eecec",
+    "kfch:化学:17a41c582e4cfc1b",
+    "kfch:化学:1b0952828fb1fb1c",
+    "kfch:化学:2344690fe70e0125",
+    "kfch:化学:264e1cdabbc40494",
+    "kfch:化学:38c5466a26eaec8f",
+    "kfch:化学:3e14a0e635fff5e2",
+    "kfch:化学:3e6f474cead609e2",
+    "kfch:化学:4954280caab3dc09",
+    "kfch:化学:4edda66fb75da70b",
+    "kfch:化学:583a18e6554a08a6",
+    "kfch:化学:65529d46272bbc6c",
+    "kfch:化学:6c0d1e9504a21b3a",
+    "kfch:化学:75501d8a6ae0b853",
+    "kfch:化学:779f12ae5afc9c16",
+    "kfch:化学:7d86e050fba45a1b",
+    "kfch:化学:8448124c1c8c3341",
+    "kfch:化学:8e84e00425d71643",
+    "kfch:化学:a878dfbe71a8f187",
+    "kfch:化学:ba27986f9270159d",
+    "kfch:化学:c1507b357803300b",
+    "kfch:化学:c8ef7e26ef4373c0",
+    "kfch:化学:d2a8bf0293a5a3ee"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:e0e4ab222e403d93",
+      "canonical_name": "醇",
+      "node_type": "concept",
+      "definition": "醇是烃分子中饱和碳原子上的氢被羟基取代形成的化合物，官能团为羟基（—OH）。饱和一元醇的通式为CnH2n+1OH。",
+      "scope": "通常讨论饱和一元醇的结构和性质；羟基直接连在饱和碳上，区别于酚和醚。",
+      "aliases": [
+        "醇类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:ed0c3f2b33142793",
+      "canonical_name": "卤代烃消去反应",
+      "node_type": "reaction",
+      "definition": "卤代烃在NaOH的乙醇溶液中加热脱去HX，生成含不饱和键化合物的反应。",
+      "scope": "适用于与卤素相连碳的相邻碳上带有氢的卤代烃，至少含两个碳原子；与卤代烃取代反应的条件相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:f566d46f39fde334",
+      "canonical_name": "羟醛缩合反应",
+      "node_type": "reaction",
+      "definition": "具有α-H的醛在碱催化下与另一分子醛或酮发生亲核加成，生成β-羟基醛，可进一步脱水生成α,β-不饱和醛。",
+      "scope": "用于含α-H的醛增长碳链；无α-H的醛不能作为该反应的醛组分。",
+      "aliases": [
+        "羟醛缩合"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:00a0e3c331b541c6",
+      "canonical_name": "蛋白质变性",
+      "node_type": "property",
+      "definition": "蛋白质在物理或化学因素作用下性质和生理功能发生改变，且不可逆的过程。",
+      "scope": "变性后不能恢复原有溶解性和生理活性，可用于杀菌消毒；与可逆的盐析相区别。",
+      "aliases": [
+        "蛋白质变性作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:022417712ba91df4",
+      "canonical_name": "蔗糖、麦芽糖还原性实验探究",
+      "node_type": "experiment",
+      "definition": "通过银氨溶液和新制Cu(OH)2检验蔗糖、麦芽糖及其水解产物是否具有还原性的实验探究。",
+      "scope": "蔗糖本身无明显还原性，麦芽糖有还原性；水解产物需在碱性条件下检验。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:03a4f81a2cc34bea",
+      "canonical_name": "麦芽糖",
+      "node_type": "concept",
+      "definition": "麦芽糖是二糖，分子中含醛基，属于还原糖，水解生成葡萄糖。",
+      "scope": "能与银氨溶液、新制Cu(OH)2反应；与蔗糖的非还原性相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:14480e421d372232",
+      "canonical_name": "核酸",
+      "node_type": "concept",
+      "definition": "核酸是由核苷酸聚合而成的生物大分子，按戊糖不同分为DNA和RNA，是遗传信息的载体。",
+      "scope": "组成元素为C、H、O、N、P，可在酶作用下水解；包括DNA和RNA两类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:1787d064bb1eecec",
+      "canonical_name": "糖类水解",
+      "node_type": "reaction",
+      "definition": "二糖和多糖在酸或酶催化下发生水解，最终生成单糖的反应。",
+      "scope": "蔗糖水解生成葡萄糖和果糖，麦芽糖水解生成葡萄糖，淀粉和纤维素水解最终生成葡萄糖；单糖不能水解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:17a41c582e4cfc1b",
+      "canonical_name": "肽键",
+      "node_type": "concept",
+      "definition": "肽键是成肽反应中氨基酸的氨基与羧基缩合脱水形成的—CONH—结构。",
+      "scope": "肽键连接氨基酸单元，存在于二肽、多肽和蛋白质中；在肽链语境下对应酰胺键结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:1b0952828fb1fb1c",
+      "canonical_name": "非还原糖",
+      "node_type": "concept",
+      "definition": "不能发生银镜反应或不与新制Cu(OH)2反应、不具有还原性的糖。",
+      "scope": "酮糖通常属于非还原糖；蔗糖是常见非还原二糖，区别于含醛基的还原糖。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:2344690fe70e0125",
+      "canonical_name": "多糖",
+      "node_type": "concept",
+      "definition": "多糖是1 mol水解后能产生10 mol以上单糖的糖类，如淀粉、纤维素和糖原。",
+      "scope": "属于生物大分子，水解最终生成单糖；与寡糖、二糖按水解产生单糖的量区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:264e1cdabbc40494",
+      "canonical_name": "二糖",
+      "node_type": "concept",
+      "definition": "二糖是1 mol水解生成2 mol单糖的糖类，常见有麦芽糖、乳糖和蔗糖。",
+      "scope": "属于寡糖中水解生成2 mol单糖的一类；麦芽糖为还原糖，蔗糖为非还原糖。",
+      "aliases": [
+        "双糖"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:38c5466a26eaec8f",
+      "canonical_name": "果糖",
+      "node_type": "concept",
+      "definition": "果糖分子式为C6H12O6，是多羟基酮，属于酮糖，与葡萄糖互为同分异构体。",
+      "scope": "分子中无醛基，但在碱性条件下可产生含醛基物质，能发生银镜反应；需与葡萄糖的醛糖结构区分。",
+      "aliases": [
+        "左旋糖"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:3e14a0e635fff5e2",
+      "canonical_name": "核糖",
+      "node_type": "concept",
+      "definition": "核糖是分子式为C5H10O5的戊糖，是RNA的重要组成部分。",
+      "scope": "属于单糖中的戊糖，参与构成核糖核苷酸；与脱氧核糖相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:3e6f474cead609e2",
+      "canonical_name": "DNA",
+      "node_type": "concept",
+      "definition": "DNA是脱氧核糖核酸，一般由两条多聚核苷酸链盘绕成双螺旋，是绝大多数生物的遗传物质。",
+      "scope": "脱氧核糖和磷酸交替连接在外侧，碱基在内侧，A与T配对、G与C配对；通过复制传递遗传信息。",
+      "aliases": [
+        "脱氧核糖核酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:化学:4954280caab3dc09",
+      "canonical_name": "淀粉水解程度判断",
+      "node_type": "method",
+      "definition": "用银氨溶液或新制Cu(OH)2检验淀粉是否水解，用碘水检验淀粉是否水解完全的方法。",
+      "scope": "用碘水检验时应直接取水解后混合液；若取中和液，I2与NaOH反应会干扰检验。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:4edda66fb75da70b",
+      "canonical_name": "多肽",
+      "node_type": "concept",
+      "definition": "多肽是由多个氨基酸分子缩合生成、常呈链状的化合物，也称肽链。",
+      "scope": "多肽不一定具有生物学活性；相对分子质量在10000以上并具有特定空间结构的多肽称为蛋白质。",
+      "aliases": [
+        "肽链"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:583a18e6554a08a6",
+      "canonical_name": "寡糖",
+      "node_type": "concept",
+      "definition": "寡糖是1 mol水解后能产生2至10 mol单糖的糖类。",
+      "scope": "其中水解生成2 mol单糖的称为二糖；与多糖按水解产生单糖数量区分。",
+      "aliases": [
+        "低聚糖"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:65529d46272bbc6c",
+      "canonical_name": "核酸的生物功能",
+      "node_type": "concept",
+      "definition": "核酸是生物体遗传信息的载体；DNA决定性状，RNA传递、翻译和表达DNA携带的遗传信息。",
+      "scope": "说明核酸在遗传信息储存和表达中的作用；与核酸的组成和结构对象相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:6c0d1e9504a21b3a",
+      "canonical_name": "有机物鉴别常用方法",
+      "node_type": "method",
+      "definition": "利用溶解性、密度、燃烧和官能团反应等性质鉴别有机化合物的方法。",
+      "scope": "官能团法按官能团到性质再到试剂或方法选择；适用于常见有机物的定性鉴别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:75501d8a6ae0b853",
+      "canonical_name": "还原糖",
+      "node_type": "concept",
+      "definition": "还原糖是含醛基、能被银氨溶液或新制Cu(OH)2氧化而具有还原性的糖。",
+      "scope": "麦芽糖、葡萄糖等属于还原糖；蔗糖等非还原糖不能直接发生上述反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:779f12ae5afc9c16",
+      "canonical_name": "碱基互补配对原则",
+      "node_type": "principle",
+      "definition": "核酸中碱基按A与T或U、G与C的对应关系通过氢键配对的原则。",
+      "scope": "DNA中A与T配对、G与C配对，RNA中A与U配对、G与C配对；是遗传信息传递的结构基础。",
+      "aliases": [
+        "碱基配对原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:7d86e050fba45a1b",
+      "canonical_name": "核苷酸",
+      "node_type": "concept",
+      "definition": "核苷酸是核酸的基本单元，由磷酸、戊糖和碱基组成，分为核糖核苷酸和脱氧核糖核苷酸。",
+      "scope": "RNA中碱基主要有A、G、C、U，DNA中主要有A、G、C、T；多个核苷酸聚合形成核酸。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:8448124c1c8c3341",
+      "canonical_name": "单糖",
+      "node_type": "concept",
+      "definition": "单糖是不能水解的糖，如葡萄糖、果糖、核糖及脱氧核糖。",
+      "scope": "属于糖类中最简单的单元；与二糖、寡糖和多糖按能否水解及水解产物区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:8e84e00425d71643",
+      "canonical_name": "蛋白质四级结构",
+      "node_type": "concept",
+      "definition": "蛋白质四级结构是蛋白质高级结构中的一个层次，由多条肽链按特定方式缔合形成，对蛋白质性质和功能有影响。",
+      "scope": "并非所有蛋白质都有四级结构；它与一级、二级、三级结构共同描述蛋白质空间结构层次。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:a878dfbe71a8f187",
+      "canonical_name": "糖类还原性检验",
+      "node_type": "method",
+      "definition": "利用银镜反应或新制Cu(OH)2反应检验糖类是否具有还原性的方法。",
+      "scope": "若糖类水解在酸性条件下进行，检验葡萄糖前须先加NaOH使溶液呈碱性；不能反应则判为非还原糖。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:ba27986f9270159d",
+      "canonical_name": "基因",
+      "node_type": "concept",
+      "definition": "基因是有一定碱基排列顺序的DNA片段，含有特定遗传信息。",
+      "scope": "基因是DNA上的功能片段；与整个DNA分子和核苷酸单元相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:c1507b357803300b",
+      "canonical_name": "RNA",
+      "node_type": "concept",
+      "definition": "RNA是核糖核酸，一般由一条核糖核苷酸链构成，参与遗传信息的传递和表达。",
+      "scope": "由核糖核苷酸连接而成，碱基主要有A、G、C、U；与DNA的双螺旋结构和碱基组成相区别。",
+      "aliases": [
+        "核糖核酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:化学:c8ef7e26ef4373c0",
+      "canonical_name": "二肽",
+      "node_type": "concept",
+      "definition": "二肽是由两个氨基酸分子缩合形成的含肽键化合物。",
+      "scope": "含一个肽键，是肽类中最简单的成员；与多肽和蛋白质按氨基酸单元数量区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:d2a8bf0293a5a3ee",
+      "canonical_name": "成肽反应",
+      "node_type": "reaction",
+      "definition": "成肽反应是氨基酸的氨基与羧基缩合脱水形成肽键的反应。",
+      "scope": "两个氨基酸成二肽；n个氨基酸生成一条肽链时生成n−1个水分子和n−1个肽键。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

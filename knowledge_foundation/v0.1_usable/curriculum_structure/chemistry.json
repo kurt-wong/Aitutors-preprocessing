@@ -1,0 +1,2525 @@
+[
+  {
+    "structure_id": "cs01:化学:8ff19c99a558",
+    "subject": "化学",
+    "name": "必修第一册",
+    "canonical_name": "必修第一册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录页列出的教材模块。",
+    "source_refs": [
+      {
+        "page": 18,
+        "evidence_quote": "目录：必修第一册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 18,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:8305f1fc4d4f",
+    "subject": "化学",
+    "name": "必修第二册",
+    "canonical_name": "必修第二册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录页列出的教材模块。",
+    "source_refs": [
+      {
+        "page": 100,
+        "evidence_quote": "目录：必修第二册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 84,
+    "ocr_page": 100,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:29b2938dba96",
+    "subject": "化学",
+    "name": "选择性必修1 化学反应原理",
+    "canonical_name": "选择性必修1 化学反应原理",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录页列出的教材模块。",
+    "source_refs": [
+      {
+        "page": 188,
+        "evidence_quote": "目录：选择性必修1 化学反应原理"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 172,
+    "ocr_page": 188,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:e14e55888587",
+    "subject": "化学",
+    "name": "选择性必修2 物质结构与性质",
+    "canonical_name": "选择性必修2 物质结构与性质",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录页列出的教材模块。",
+    "source_refs": [
+      {
+        "page": 280,
+        "evidence_quote": "目录：选择性必修2 物质结构与性质"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 264,
+    "ocr_page": 280,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:c93396af72cd",
+    "subject": "化学",
+    "name": "选择性必修3 有机化学基础",
+    "canonical_name": "选择性必修3 有机化学基础",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "目录页列出的教材模块。",
+    "source_refs": [
+      {
+        "page": 338,
+        "evidence_quote": "目录：选择性必修3 有机化学基础"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 322,
+    "ocr_page": 338,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:cdecf44e64d3",
+    "subject": "化学",
+    "name": "实验化学",
+    "canonical_name": "实验化学",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "书籍模块名，目录中列有化学实验相关节。",
+    "source_refs": [
+      {
+        "page": 431,
+        "evidence_quote": "目录：实验化学"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 415,
+    "ocr_page": 431,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:cb36b5ef5c0f",
+    "subject": "化学",
+    "name": "第一章 物质及其变化",
+    "canonical_name": "第一章 物质及其变化",
+    "parent_id": "cs01:化学:8ff19c99a558",
+    "structure_type": "chapter",
+    "description": "必修第一册第一章，目录中列出其节次。",
+    "source_refs": [
+      {
+        "page": 18,
+        "printed_page": 2,
+        "evidence_quote": "目录：第一章 物质及其变化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 18,
+    "ocr_page_end": 40,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:a09df4a657b4",
+    "subject": "化学",
+    "name": "第二章 海水中的重要元素——钠和氯",
+    "canonical_name": "第二章 海水中的重要元素——钠和氯",
+    "parent_id": "cs01:化学:8ff19c99a558",
+    "structure_type": "chapter",
+    "description": "本章围绕钠、氯及物质的量展开。",
+    "source_refs": [
+      {
+        "page": 41,
+        "printed_page": 25,
+        "evidence_quote": "目录：第二章 海水中的重要元素——钠和氯"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 25,
+    "ocr_page_start": 41,
+    "ocr_page_end": 61,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:5ecc8dae5207",
+    "subject": "化学",
+    "name": "第三章 铁 金属材料",
+    "canonical_name": "第三章 铁 金属材料",
+    "parent_id": "cs01:化学:8ff19c99a558",
+    "structure_type": "chapter",
+    "description": "第三章主题为铁及其化合物和金属材料，包括铁及其化合物、金属材料两节。",
+    "source_refs": [
+      {
+        "page": 62,
+        "printed_page": 46,
+        "evidence_quote": "目录：第三章 铁 金属材料"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 46,
+    "ocr_page_start": 62,
+    "ocr_page_end": 76,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:249fe82d9792",
+    "subject": "化学",
+    "name": "第四章 物质结构 元素周期律",
+    "canonical_name": "第四章 物质结构 元素周期律",
+    "parent_id": "cs01:化学:8ff19c99a558",
+    "structure_type": "chapter",
+    "description": "第四章主题为物质结构与元素周期律，包括原子结构与元素周期表等节。",
+    "source_refs": [
+      {
+        "page": 77,
+        "printed_page": 61,
+        "evidence_quote": "目录：第四章 物质结构 元素周期律"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 61,
+    "ocr_page_start": 77,
+    "ocr_page_end": 99,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:ebf88401ac1e",
+    "subject": "化学",
+    "name": "第五章 化工生产中的重要非金属元素",
+    "canonical_name": "第五章 化工生产中的重要非金属元素",
+    "parent_id": "cs01:化学:8305f1fc4d4f",
+    "structure_type": "chapter",
+    "description": "必修第二册第五章，本段仅出现章首、无机非金属材料及碳氮氧氟/硅磷硫氯信息。",
+    "source_refs": [
+      {
+        "page": 100,
+        "printed_page": 84,
+        "evidence_quote": "目录：第五章 化工生产中的重要非金属元素"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 84,
+    "ocr_page_start": 100,
+    "ocr_page_end": 127,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:87e0bbef66ba",
+    "subject": "化学",
+    "name": "第六章 化学反应与能量",
+    "canonical_name": "第六章 化学反应与能量",
+    "parent_id": "cs01:化学:8305f1fc4d4f",
+    "structure_type": "chapter",
+    "description": "必修第二册第六章。",
+    "source_refs": [
+      {
+        "page": 128,
+        "printed_page": 112,
+        "evidence_quote": "目录：第六章 化学反应与能量"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 112,
+    "ocr_page_start": 128,
+    "ocr_page_end": 143,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:484d44e2a435",
+    "subject": "化学",
+    "name": "第七章 有机化合物",
+    "canonical_name": "第七章 有机化合物",
+    "parent_id": "cs01:化学:8305f1fc4d4f",
+    "structure_type": "chapter",
+    "description": "必修第二册第七章，包含认识有机化合物、乙烯与有机高分子材料两节。",
+    "source_refs": [
+      {
+        "page": 144,
+        "printed_page": 128,
+        "evidence_quote": "目录：第七章 有机化合物"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 128,
+    "ocr_page_start": 144,
+    "ocr_page_end": 172,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:86b8abd41145",
+    "subject": "化学",
+    "name": "第八章 化学与可持续发展",
+    "canonical_name": "第八章 化学与可持续发展",
+    "parent_id": "cs01:化学:8305f1fc4d4f",
+    "structure_type": "chapter",
+    "description": "原文明确标出的章级课程组织对象，统领自然资源的开发利用和化学品的合理使用两节。",
+    "source_refs": [
+      {
+        "page": 173,
+        "printed_page": 157,
+        "evidence_quote": "目录：第八章 化学与可持续发展"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 157,
+    "ocr_page_start": 173,
+    "ocr_page_end": 187,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:08aaabcdb6a0",
+    "subject": "化学",
+    "name": "第一章 化学反应的热效应",
+    "canonical_name": "第一章 化学反应的热效应",
+    "parent_id": "cs01:化学:29b2938dba96",
+    "structure_type": "chapter",
+    "description": "包含反应热、反应热的计算两节。",
+    "source_refs": [
+      {
+        "page": 188,
+        "printed_page": 172,
+        "evidence_quote": "目录：第一章 化学反应的热效应"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 172,
+    "ocr_page_start": 188,
+    "ocr_page_end": 197,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:cffd1c743655",
+    "subject": "化学",
+    "name": "第二章 化学反应速率与化学平衡",
+    "canonical_name": "第二章 化学反应速率与化学平衡",
+    "parent_id": "cs01:化学:29b2938dba96",
+    "structure_type": "chapter",
+    "description": "原文出现的章标题，本段只覆盖第一节化学反应速率。",
+    "source_refs": [
+      {
+        "page": 198,
+        "printed_page": 182,
+        "evidence_quote": "目录：第二章 化学反应速率与化学平衡"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 182,
+    "ocr_page_start": 198,
+    "ocr_page_end": 229,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:a2ebcd0e0a8a",
+    "subject": "化学",
+    "name": "第三章 水溶液中的离子反应与平衡",
+    "canonical_name": "第三章 水溶液中的离子反应与平衡",
+    "parent_id": "cs01:化学:29b2938dba96",
+    "structure_type": "chapter",
+    "description": "本章概览水的电离、溶液的pH、盐类水解、沉淀溶解平衡等内容。",
+    "source_refs": [
+      {
+        "page": 230,
+        "printed_page": 214,
+        "evidence_quote": "目录：第三章 水溶液中的离子反应与平衡"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 214,
+    "ocr_page_start": 230,
+    "ocr_page_end": 258,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:da63451f7b88",
+    "subject": "化学",
+    "name": "第四章 化学反应与电能",
+    "canonical_name": "第四章 化学反应与电能",
+    "parent_id": "cs01:化学:29b2938dba96",
+    "structure_type": "chapter",
+    "description": "原文明确标出的章标题。",
+    "source_refs": [
+      {
+        "page": 259,
+        "printed_page": 243,
+        "evidence_quote": "目录：第四章 化学反应与电能"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 243,
+    "ocr_page_start": 259,
+    "ocr_page_end": 279,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:ac8a03bb198c",
+    "subject": "化学",
+    "name": "第一章 原子结构与性质",
+    "canonical_name": "第一章 原子结构与性质",
+    "parent_id": "cs01:化学:e14e55888587",
+    "structure_type": "chapter",
+    "description": "页280为第一章开头，涉及原子结构、元素性质、原子半径、元素周期表与元素周期系。",
+    "source_refs": [
+      {
+        "page": 280,
+        "printed_page": 264,
+        "evidence_quote": "目录：第一章 原子结构与性质"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 264,
+    "ocr_page_start": 280,
+    "ocr_page_end": 295,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:f0971c008aad",
+    "subject": "化学",
+    "name": "第二章 分子结构与性质",
+    "canonical_name": "第二章 分子结构与性质",
+    "parent_id": "cs01:化学:e14e55888587",
+    "structure_type": "chapter",
+    "description": "原文第296页明确出现第二章标题，章首清单列出分子极性、范德华力、氢键、溶解性、分子手性等。",
+    "source_refs": [
+      {
+        "page": 296,
+        "printed_page": 280,
+        "evidence_quote": "目录：第二章 分子结构与性质"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 280,
+    "ocr_page_start": 296,
+    "ocr_page_end": 313,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:c:3cf68731b8ac2171",
+    "subject": "化学",
+    "name": "第三章 晶体结构与性质",
+    "canonical_name": "第三章 晶体结构与性质",
+    "parent_id": "cs01:化学:e14e55888587",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 314,
+        "printed_page": 298,
+        "evidence_quote": "目录：第三章 晶体结构与性质"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 298,
+    "ocr_page_start": 314,
+    "ocr_page_end": 337,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:db7526da2617",
+    "subject": "化学",
+    "name": "第一章 有机化合物的结构特点与研究方法",
+    "canonical_name": "第一章 有机化合物的结构特点与研究方法",
+    "parent_id": "cs01:化学:c93396af72cd",
+    "structure_type": "chapter",
+    "description": "章级组织对象，包含有机化合物分类、共价键和结构研究方法等。",
+    "source_refs": [
+      {
+        "page": 338,
+        "printed_page": 322,
+        "evidence_quote": "目录：第一章 有机化合物的结构特点与研究方法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 322,
+    "ocr_page_start": 338,
+    "ocr_page_end": 349,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:3652801905ed",
+    "subject": "化学",
+    "name": "第二章 烃",
+    "canonical_name": "第二章 烃",
+    "parent_id": "cs01:化学:c93396af72cd",
+    "structure_type": "chapter",
+    "description": "烃一章，含烷烃、烯烃、炔烃等内容。",
+    "source_refs": [
+      {
+        "page": 350,
+        "printed_page": 334,
+        "evidence_quote": "目录：第二章 烃"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 334,
+    "ocr_page_start": 350,
+    "ocr_page_end": 368,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:18c13b59d41d",
+    "subject": "化学",
+    "name": "第三章 烃的衍生物",
+    "canonical_name": "第三章 烃的衍生物",
+    "parent_id": "cs01:化学:c93396af72cd",
+    "structure_type": "chapter",
+    "description": "原文页眉出现选择性必修3有机化学基础第三章烃的衍生物，作为卤代烃和醇酚的上位章节。",
+    "source_refs": [
+      {
+        "page": 369,
+        "printed_page": 353,
+        "evidence_quote": "目录：第三章 烃的衍生物"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 353,
+    "ocr_page_start": 369,
+    "ocr_page_end": 405,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:91c51a6f9f1d",
+    "subject": "化学",
+    "name": "第四章 生物大分子",
+    "canonical_name": "第四章 生物大分子",
+    "parent_id": "cs01:化学:c93396af72cd",
+    "structure_type": "chapter",
+    "description": "生物大分子章，包含糖类、蛋白质、核酸。",
+    "source_refs": [
+      {
+        "page": 406,
+        "printed_page": 390,
+        "evidence_quote": "目录：第四章 生物大分子"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 390,
+    "ocr_page_start": 406,
+    "ocr_page_end": 418,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:82b625583a8a",
+    "subject": "化学",
+    "name": "第五章 合成高分子",
+    "canonical_name": "第五章 合成高分子",
+    "parent_id": "cs01:化学:c93396af72cd",
+    "structure_type": "chapter",
+    "description": "合成高分子章，包含合成高分子的基本方法等。",
+    "source_refs": [
+      {
+        "page": 419,
+        "printed_page": 403,
+        "evidence_quote": "目录：第五章 合成高分子"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 403,
+    "ocr_page_start": 419,
+    "ocr_page_end": 430,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:c:1165c865d49c9416",
+    "subject": "化学",
+    "name": "实验化学",
+    "canonical_name": "实验化学",
+    "parent_id": "cs01:化学:cdecf44e64d3",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 431,
+        "printed_page": 415,
+        "evidence_quote": "目录：实验化学"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 415,
+    "ocr_page_start": 431,
+    "ocr_page_end": 467,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6f18305bf2d0",
+    "subject": "化学",
+    "name": "第一节 物质的分类及转化",
+    "canonical_name": "第一节 物质的分类及转化",
+    "parent_id": "cs01:化学:cb36b5ef5c0f",
+    "structure_type": "section",
+    "description": "本段正文开始展开的节，含物质的组成、分类、分散系等内容。",
+    "source_refs": [
+      {
+        "page": 19,
+        "evidence_quote": "## 第一节 物质的分类及转化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:ef154191d5aa",
+    "subject": "化学",
+    "name": "胶体的分类、制备与性质",
+    "canonical_name": "胶体的分类、制备与性质",
+    "parent_id": "cs01:化学:cb36b5ef5c0f",
+    "structure_type": "topic",
+    "description": "围绕胶体定义、分类、Fe(OH)3胶体制备、丁达尔效应及胶体性质展开的教材主题。",
+    "source_refs": [
+      {
+        "page": 21,
+        "evidence_quote": "## 4 胶体的分类、制备与性质 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:c7d3d8b729b0",
+    "subject": "化学",
+    "name": "物质的性质与转化",
+    "canonical_name": "物质的性质与转化",
+    "parent_id": "cs01:化学:cb36b5ef5c0f",
+    "structure_type": "topic",
+    "description": "围绕酸、碱、盐的主要化学性质及物质转化关系、工业生产方法选择展开的教材主题。",
+    "source_refs": [
+      {
+        "page": 22,
+        "evidence_quote": "## 5 物质的性质与转化 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:859af797984c",
+    "subject": "化学",
+    "name": "第二节 离子反应",
+    "canonical_name": "第二节 离子反应",
+    "parent_id": "cs01:化学:cb36b5ef5c0f",
+    "structure_type": "section",
+    "description": "教材节标题，包含电解质与非电解质、电离、离子反应、离子方程式、离子共存等内容。",
+    "source_refs": [
+      {
+        "page": 25,
+        "evidence_quote": "## 第二节 离子反应"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:cbdc9b5f779d",
+    "subject": "化学",
+    "name": "第三节 氧化还原反应",
+    "canonical_name": "第三节 氧化还原反应",
+    "parent_id": "cs01:化学:cb36b5ef5c0f",
+    "structure_type": "section",
+    "description": "教材节标题，包含氧化还原反应概念、氧化剂还原剂、强弱比较、基本规律、配平及应用。",
+    "source_refs": [
+      {
+        "page": 33,
+        "evidence_quote": "## 第三节 氧化还原反应"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:c39dded0a5a4",
+    "subject": "化学",
+    "name": "第一节 钠及其化合物",
+    "canonical_name": "第一节 钠及其化合物",
+    "parent_id": "cs01:化学:a09df4a657b4",
+    "structure_type": "section",
+    "description": "包含钠、氧化钠、过氧化钠、碳酸钠、碳酸氢钠、焰色试验等。",
+    "source_refs": [
+      {
+        "page": 42,
+        "evidence_quote": "## 第一节 钠及其化合物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:118bcbd5677a",
+    "subject": "化学",
+    "name": "第二节 氯及其化合物",
+    "canonical_name": "第二节 氯及其化合物",
+    "parent_id": "cs01:化学:a09df4a657b4",
+    "structure_type": "section",
+    "description": "包含氯气、氯水、次氯酸、漂白粉、氯离子检验等。",
+    "source_refs": [
+      {
+        "page": 50,
+        "evidence_quote": "## 第二节 氯及其化合物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:04489ac27bea",
+    "subject": "化学",
+    "name": "第三节 物质的量",
+    "canonical_name": "第三节 物质的量",
+    "parent_id": "cs01:化学:a09df4a657b4",
+    "structure_type": "section",
+    "description": "包含物质的量、阿伏加德罗常数、摩尔质量、气体摩尔体积、物质的量浓度及溶液配制。",
+    "source_refs": [
+      {
+        "page": 55,
+        "evidence_quote": "## 第三节 物质的量"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:fff5320c009b",
+    "subject": "化学",
+    "name": "第一节 铁及其化合物",
+    "canonical_name": "第一节 铁及其化合物",
+    "parent_id": "cs01:化学:5ecc8dae5207",
+    "structure_type": "section",
+    "description": "第一节介绍铁的单质、氧化物、氢氧化物、铁盐和亚铁盐，并拓展高铁酸钾、铜及其化合物等。",
+    "source_refs": [
+      {
+        "page": 63,
+        "evidence_quote": "## 第一节 铁及其化合物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:3ec8ab600639",
+    "subject": "化学",
+    "name": "第二节 金属材料",
+    "canonical_name": "第二节 金属材料",
+    "parent_id": "cs01:化学:5ecc8dae5207",
+    "structure_type": "section",
+    "description": "第二节介绍合金、铁合金、铝和铝合金、新型合金，以及物质的量在化学方程式计算中的应用和化学工艺流程题方法。",
+    "source_refs": [
+      {
+        "page": 70,
+        "evidence_quote": "## 第二节 金属材料"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:18872f31717a",
+    "subject": "化学",
+    "name": "第一节 原子结构与元素周期表",
+    "canonical_name": "第一节 原子结构与元素周期表",
+    "parent_id": "cs01:化学:249fe82d9792",
+    "structure_type": "section",
+    "description": "第一节介绍原子的构成、原子核外电子排布、元素周期表。",
+    "source_refs": [
+      {
+        "page": 78,
+        "evidence_quote": "## 第一节 原子结构与元素周期表"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:519d18470c56",
+    "subject": "化学",
+    "name": "原子结构与元素性质——碱金属元素",
+    "canonical_name": "原子结构与元素性质——碱金属元素",
+    "parent_id": "cs01:化学:249fe82d9792",
+    "structure_type": "topic",
+    "description": "以碱金属元素为例讨论原子结构与元素性质，包含原子结构、单质化学性质、物理性质及递变规律。",
+    "source_refs": [
+      {
+        "page": 82,
+        "evidence_quote": "## 5 原子结构与元素性质——碱金属元素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:671451796586",
+    "subject": "化学",
+    "name": "原子结构与元素性质——卤族元素",
+    "canonical_name": "原子结构与元素性质——卤族元素",
+    "parent_id": "cs01:化学:249fe82d9792",
+    "structure_type": "topic",
+    "description": "以卤族元素为例讨论原子结构与元素性质，包含原子结构、单质物理性质、化学性质及递变规律。",
+    "source_refs": [
+      {
+        "page": 84,
+        "evidence_quote": "## 6 原子结构与元素性质——卤族元素 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:32ba1fddc4a4",
+    "subject": "化学",
+    "name": "第二节 元素周期律",
+    "canonical_name": "第二节 元素周期律",
+    "parent_id": "cs01:化学:249fe82d9792",
+    "structure_type": "section",
+    "description": "教材第二节，内容涵盖元素性质的周期性变化、元素周期律及周期表和周期律的应用。",
+    "source_refs": [
+      {
+        "page": 88,
+        "evidence_quote": "## 第二节 元素周期律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6422455138b3",
+    "subject": "化学",
+    "name": "第三节 化学键",
+    "canonical_name": "第三节 化学键",
+    "parent_id": "cs01:化学:249fe82d9792",
+    "structure_type": "section",
+    "description": "教材第三节，内容涵盖离子键、共价键、化学键。",
+    "source_refs": [
+      {
+        "page": 94,
+        "evidence_quote": "## 第三节 化学键"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:1a88dc4cb029f846",
+    "subject": "化学",
+    "name": "第一节 硫及其化合物",
+    "canonical_name": "第一节 硫及其化合物",
+    "parent_id": "cs01:化学:ebf88401ac1e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 100,
+        "printed_page": 84,
+        "evidence_quote": "目录：第一节 硫及其化合物"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:695a36b328e2f922",
+    "subject": "化学",
+    "name": "第二节 氮及其化合物",
+    "canonical_name": "第二节 氮及其化合物",
+    "parent_id": "cs01:化学:ebf88401ac1e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 112,
+        "printed_page": 96,
+        "evidence_quote": "目录：第二节 氮及其化合物"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:60ce059c581f4f18",
+    "subject": "化学",
+    "name": "第三节 无机非金属材料",
+    "canonical_name": "第三节 无机非金属材料",
+    "parent_id": "cs01:化学:ebf88401ac1e",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 123,
+        "printed_page": 107,
+        "evidence_quote": "目录：第三节 无机非金属材料"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:0ab7c6591d0d",
+    "subject": "化学",
+    "name": "无机非金属材料",
+    "canonical_name": "无机非金属材料",
+    "parent_id": "cs01:化学:ebf88401ac1e",
+    "structure_type": "section",
+    "description": "原文显示为第三节，所属章名未在本段出现。",
+    "source_refs": [
+      {
+        "page": 124,
+        "evidence_quote": "## 第三节 无机非金属材料"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:4886cc656e3e7379",
+    "subject": "化学",
+    "name": "第一节 化学反应与能量变化",
+    "canonical_name": "第一节 化学反应与能量变化",
+    "parent_id": "cs01:化学:87e0bbef66ba",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 128,
+        "printed_page": 112,
+        "evidence_quote": "目录：第一节 化学反应与能量变化"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6b01a1eeec1e",
+    "subject": "化学",
+    "name": "化学反应与能量变化",
+    "canonical_name": "化学反应与能量变化",
+    "parent_id": "cs01:化学:87e0bbef66ba",
+    "structure_type": "section",
+    "description": "第六章第一节。",
+    "source_refs": [
+      {
+        "page": 129,
+        "evidence_quote": "## 第一节 化学反应与能量变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:3c491838912e752a",
+    "subject": "化学",
+    "name": "第二节 化学反应的速率与限度",
+    "canonical_name": "第二节 化学反应的速率与限度",
+    "parent_id": "cs01:化学:87e0bbef66ba",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 136,
+        "printed_page": 120,
+        "evidence_quote": "目录：第二节 化学反应的速率与限度"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6e4c151bf03d",
+    "subject": "化学",
+    "name": "化学反应的速率与限度",
+    "canonical_name": "化学反应的速率与限度",
+    "parent_id": "cs01:化学:87e0bbef66ba",
+    "structure_type": "section",
+    "description": "第六章第二节。",
+    "source_refs": [
+      {
+        "page": 137,
+        "evidence_quote": "## 第二节 化学反应的速率与限度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:5cf691333cf4",
+    "subject": "化学",
+    "name": "化学反应速率与化学平衡关键能力拓展",
+    "canonical_name": "化学反应速率与化学平衡关键能力拓展",
+    "parent_id": "cs01:化学:87e0bbef66ba",
+    "structure_type": "topic",
+    "description": "第141-144页的关键能力拓展专题，围绕化学反应速率影响因素、速率图像、化学平衡状态判断和三段式计算展开。",
+    "source_refs": [
+      {
+        "page": 141,
+        "evidence_quote": "# 关键能力 拓展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:17be8928f1a7",
+    "subject": "化学",
+    "name": "第一节 认识有机化合物",
+    "canonical_name": "第一节 认识有机化合物",
+    "parent_id": "cs01:化学:484d44e2a435",
+    "structure_type": "section",
+    "description": "介绍有机化合物中碳原子成键特点、甲烷结构与性质、烷烃、同系物、同分异构体、有机物表示方法等。",
+    "source_refs": [
+      {
+        "page": 145,
+        "evidence_quote": "## 第一节 认识有机化合物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:03ce19077e11",
+    "subject": "化学",
+    "name": "第二节 乙烯与有机高分子材料",
+    "canonical_name": "第二节 乙烯与有机高分子材料",
+    "parent_id": "cs01:化学:484d44e2a435",
+    "structure_type": "section",
+    "description": "介绍乙烯组成结构与性质、烃、有机高分子材料，并拓展乙烯催熟作用和苯的结构与性质。",
+    "source_refs": [
+      {
+        "page": 153,
+        "evidence_quote": "## 第二节 乙烯与有机高分子材料"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:a3943d7508cb",
+    "subject": "化学",
+    "name": "第三节 乙醇与乙酸",
+    "canonical_name": "第三节 乙醇与乙酸",
+    "parent_id": "cs01:化学:484d44e2a435",
+    "structure_type": "section",
+    "description": "原文标出的节级课程组织对象，围绕乙醇、乙酸、酯、烃的衍生物与官能团展开。原文未显示其所属章名。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "第三节 乙醇与乙酸"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:0e87ddd9897a",
+    "subject": "化学",
+    "name": "第四节 基本营养物质",
+    "canonical_name": "第四节 基本营养物质",
+    "parent_id": "cs01:化学:484d44e2a435",
+    "structure_type": "section",
+    "description": "原文标出的节级课程组织对象，围绕糖类、蛋白质、氨基酸和油脂展开。原文未显示其所属章名。",
+    "source_refs": [
+      {
+        "page": 167,
+        "evidence_quote": "第四节 基本营养物质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:d5744b77b718",
+    "subject": "化学",
+    "name": "第一节 自然资源的开发利用",
+    "canonical_name": "第一节 自然资源的开发利用",
+    "parent_id": "cs01:化学:86b8abd41145",
+    "structure_type": "section",
+    "description": "第八章下的第一节，包含金属矿物、海水资源、煤、天然气和石油的综合利用等内容。",
+    "source_refs": [
+      {
+        "page": 174,
+        "evidence_quote": "第一节 自然资源的开发利用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:1c4d6cb994db",
+    "subject": "化学",
+    "name": "第二节 化学品的合理使用",
+    "canonical_name": "第二节 化学品的合理使用",
+    "parent_id": "cs01:化学:86b8abd41145",
+    "structure_type": "section",
+    "description": "第八章下的第二节，包含化肥、农药的合理施用等内容。",
+    "source_refs": [
+      {
+        "page": 180,
+        "evidence_quote": "第二节 化学品的合理使用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:51ebeb4a499b",
+    "subject": "化学",
+    "name": "第三节 环境保护与绿色化学",
+    "canonical_name": "第三节 环境保护与绿色化学",
+    "parent_id": "cs01:化学:86b8abd41145",
+    "structure_type": "section",
+    "description": "原文只出现节标题，所属章名未在本段出现。",
+    "source_refs": [
+      {
+        "page": 185,
+        "evidence_quote": "第三节 环境保护与绿色化学"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:b203b5868c19",
+    "subject": "化学",
+    "name": "第一节 反应热",
+    "canonical_name": "第一节 反应热",
+    "parent_id": "cs01:化学:08aaabcdb6a0",
+    "structure_type": "section",
+    "description": "包含反应热及其测定、焓变、热化学方程式、燃烧热等内容。",
+    "source_refs": [
+      {
+        "page": 189,
+        "evidence_quote": "第一节 反应热"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:cbe6ccc9d3af",
+    "subject": "化学",
+    "name": "第二节 反应热的计算",
+    "canonical_name": "第二节 反应热的计算",
+    "parent_id": "cs01:化学:08aaabcdb6a0",
+    "structure_type": "section",
+    "description": "包含盖斯定律、反应热的计算和反应热大小比较等内容。",
+    "source_refs": [
+      {
+        "page": 194,
+        "evidence_quote": "第二节 反应热的计算"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6b1a7d78954b",
+    "subject": "化学",
+    "name": "第一节 化学反应速率",
+    "canonical_name": "第一节 化学反应速率",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "section",
+    "description": "包含化学反应速率、化学反应速率的测定等内容。",
+    "source_refs": [
+      {
+        "page": 199,
+        "evidence_quote": "第一节 化学反应速率"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6f15a3dd0a78",
+    "subject": "化学",
+    "name": "化学反应速率",
+    "canonical_name": "化学反应速率",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "本段前半部分围绕化学反应速率的测定、影响因素、有效碰撞与活化能、外界条件影响及速率图像等组织。",
+    "source_refs": [
+      {
+        "page": 201,
+        "evidence_quote": "3. 影响化学反应速率的因素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:03c135a7cd14",
+    "subject": "化学",
+    "name": "有效碰撞 活化分子 活化能",
+    "canonical_name": "有效碰撞 活化分子 活化能",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "组织基元反应、反应历程、有效碰撞模型、活化分子与活化能等内容。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "## 3 有效碰撞 活化分子 活化能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:0e7b28cde591",
+    "subject": "化学",
+    "name": "外界条件对化学反应速率的影响",
+    "canonical_name": "外界条件对化学反应速率的影响",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "组织浓度、温度、压强、催化剂及其他因素对化学反应速率的影响。",
+    "source_refs": [
+      {
+        "page": 203,
+        "evidence_quote": "## 4 外界条件对化学反应速率的影响"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:971a4752abe4",
+    "subject": "化学",
+    "name": "第二节 化学平衡",
+    "canonical_name": "第二节 化学平衡",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "section",
+    "description": "原文明确标为第二节，组织化学平衡状态、平衡常数、平衡移动、勒夏特列原理、计算与等效平衡。",
+    "source_refs": [
+      {
+        "page": 211,
+        "evidence_quote": "## 第二节 化学平衡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:7445dd99fe90",
+    "subject": "化学",
+    "name": "化学平衡的移动",
+    "canonical_name": "化学平衡的移动",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "组织浓度、压强、温度、催化剂对化学平衡的影响及平衡移动判断。",
+    "source_refs": [
+      {
+        "page": 214,
+        "evidence_quote": "## 3 化学平衡的移动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:2b9cebdd1d56",
+    "subject": "化学",
+    "name": "化学平衡的图像（方法技巧）",
+    "canonical_name": "化学平衡的图像（方法技巧）",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "归纳化学平衡常规图像、特殊图像及解题步骤与方法。",
+    "source_refs": [
+      {
+        "page": 221,
+        "evidence_quote": "4 化学平衡的图像（方法技巧）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:77c9ea22607b",
+    "subject": "化学",
+    "name": "用平衡分压计算平衡常数（知识拓展）",
+    "canonical_name": "用平衡分压计算平衡常数（知识拓展）",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "介绍气体分压、分压定律与压强平衡常数Kp的计算。",
+    "source_refs": [
+      {
+        "page": 222,
+        "evidence_quote": "5 用平衡分压计算平衡常数（知识拓展）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:a603b1c9bf7a",
+    "subject": "化学",
+    "name": "第三节 化学反应的方向",
+    "canonical_name": "第三节 化学反应的方向",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "section",
+    "description": "讨论自发过程、焓判据、熵判据与复合判据。",
+    "source_refs": [
+      {
+        "page": 225,
+        "evidence_quote": "第三节 化学反应的方向"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:dcc361df5eb4",
+    "subject": "化学",
+    "name": "第四节 化学反应的调控",
+    "canonical_name": "第四节 化学反应的调控",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "section",
+    "description": "以合成氨为例讨论反应条件选择与化工生产调控。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "第四节 化学反应的调控"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:29c2c286e979",
+    "subject": "化学",
+    "name": "工业合成氨的催化历程（版本融合）",
+    "canonical_name": "工业合成氨的催化历程（版本融合）",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "介绍合成氨在催化剂表面经历的五个步骤及速率控制因素。",
+    "source_refs": [
+      {
+        "page": 229,
+        "evidence_quote": "2 工业合成氨的催化历程（版本融合）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:4dd151af19ed",
+    "subject": "化学",
+    "name": "合成氨生产的工业流程探究（知识应用）",
+    "canonical_name": "合成氨生产的工业流程探究（知识应用）",
+    "parent_id": "cs01:化学:cffd1c743655",
+    "structure_type": "topic",
+    "description": "介绍合成氨生产流程及各流程作用。",
+    "source_refs": [
+      {
+        "page": 229,
+        "evidence_quote": "1 合成氨生产的工业流程探究（知识应用）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:02ca2d439a7c",
+    "subject": "化学",
+    "name": "盐类水解（章概览）",
+    "canonical_name": "盐类水解（章概览）",
+    "parent_id": "cs01:化学:a2ebcd0e0a8a",
+    "structure_type": "topic",
+    "description": "章首知识图谱呈现盐类水解的酸碱性原因、影响因素与应用，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 230,
+        "evidence_quote": "盐类水解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:f42e6a4039ac",
+    "subject": "化学",
+    "name": "沉淀溶解平衡（章概览）",
+    "canonical_name": "沉淀溶解平衡（章概览）",
+    "parent_id": "cs01:化学:a2ebcd0e0a8a",
+    "structure_type": "topic",
+    "description": "章首知识图谱呈现沉淀溶解平衡、溶度积常数及应用，正文本段未展开。",
+    "source_refs": [
+      {
+        "page": 230,
+        "evidence_quote": "沉淀溶解平衡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:7d36b3be1eed",
+    "subject": "化学",
+    "name": "第一节 电离平衡",
+    "canonical_name": "第一节 电离平衡",
+    "parent_id": "cs01:化学:a2ebcd0e0a8a",
+    "structure_type": "section",
+    "description": "介绍强电解质和弱电解质、弱电解质电离平衡、电离常数与电离度。",
+    "source_refs": [
+      {
+        "page": 231,
+        "evidence_quote": "第一节 电离平衡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:893d531ba811",
+    "subject": "化学",
+    "name": "第二节 水的电离和溶液的 pH",
+    "canonical_name": "第二节 水的电离和溶液的 pH",
+    "parent_id": "cs01:化学:a2ebcd0e0a8a",
+    "structure_type": "section",
+    "description": "介绍水的电离、水的离子积、溶液酸碱性与pH、酸碱中和滴定。",
+    "source_refs": [
+      {
+        "page": 236,
+        "evidence_quote": "第二节 水的电离和溶液的 pH"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:4d2b6b3bc273",
+    "subject": "化学",
+    "name": "第三节 盐类的水解",
+    "canonical_name": "第三节 盐类的水解",
+    "parent_id": "cs01:化学:a2ebcd0e0a8a",
+    "structure_type": "section",
+    "description": "原文以第三节呈现，所属章名在本段未标明。",
+    "source_refs": [
+      {
+        "page": 244,
+        "evidence_quote": "第三节 盐类的水解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:748f878f8eb5",
+    "subject": "化学",
+    "name": "第四节 沉淀溶解平衡",
+    "canonical_name": "第四节 沉淀溶解平衡",
+    "parent_id": "cs01:化学:a2ebcd0e0a8a",
+    "structure_type": "section",
+    "description": "原文以第四节呈现，所属章名在本段未标明。",
+    "source_refs": [
+      {
+        "page": 252,
+        "evidence_quote": "第四节 沉淀溶解平衡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:13db359a34e0",
+    "subject": "化学",
+    "name": "第一节 原电池",
+    "canonical_name": "第一节 原电池",
+    "parent_id": "cs01:化学:da63451f7b88",
+    "structure_type": "section",
+    "description": "第四章下的第一节，内容为原电池知识图谱与工作原理。",
+    "source_refs": [
+      {
+        "page": 260,
+        "evidence_quote": "第一节 原电池"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:f58a8832bdbc",
+    "subject": "化学",
+    "name": "原电池",
+    "canonical_name": "原电池",
+    "parent_id": "cs01:化学:da63451f7b88",
+    "structure_type": "topic",
+    "description": "页261-267围绕原电池原理、组成条件、正负极判断、应用、化学电源、燃料电池及电极反应式书写展开。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "4. 原电池正、负极的判断方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:9976a321944a",
+    "subject": "化学",
+    "name": "第二节 电解池",
+    "canonical_name": "第二节 电解池",
+    "parent_id": "cs01:化学:da63451f7b88",
+    "structure_type": "section",
+    "description": "页268-276围绕电解原理、电解原理应用、离子交换膜、多池串联、惰性电极电解规律和电解计算展开。",
+    "source_refs": [
+      {
+        "page": 268,
+        "evidence_quote": "## 第二节 电解池"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:16870c83aae6",
+    "subject": "化学",
+    "name": "第三节 金属的腐蚀与防护",
+    "canonical_name": "第三节 金属的腐蚀与防护",
+    "parent_id": "cs01:化学:da63451f7b88",
+    "structure_type": "section",
+    "description": "页277-279围绕金属腐蚀分类、吸氧腐蚀与析氢腐蚀、金属防护方法及牺牲阳极法实验展开。",
+    "source_refs": [
+      {
+        "page": 277,
+        "evidence_quote": "## 第三节 金属的腐蚀与防护"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:04bab98bb3bb",
+    "subject": "化学",
+    "name": "元素性质",
+    "canonical_name": "元素性质",
+    "parent_id": "cs01:化学:ac8a03bb198c",
+    "structure_type": "topic",
+    "description": "页280列出第一电离能、电负性、原子半径等元素性质。",
+    "source_refs": [
+      {
+        "page": 280,
+        "evidence_quote": "元素性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:b6fe09dc0e22",
+    "subject": "化学",
+    "name": "原子结构",
+    "canonical_name": "原子结构",
+    "parent_id": "cs01:化学:ac8a03bb198c",
+    "structure_type": "topic",
+    "description": "页280图示涉及氢原子1s电子概率密度分布和p能级原子轨道。",
+    "source_refs": [
+      {
+        "page": 280,
+        "evidence_quote": "原子结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:d0643374ed6e",
+    "subject": "化学",
+    "name": "元素周期表",
+    "canonical_name": "元素周期表",
+    "parent_id": "cs01:化学:ac8a03bb198c",
+    "structure_type": "topic",
+    "description": "页280提及元素周期系唯一、元素周期表多种多样。",
+    "source_refs": [
+      {
+        "page": 280,
+        "evidence_quote": "元素周期表"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:56ff8fe6e933",
+    "subject": "化学",
+    "name": "第一节 原子结构",
+    "canonical_name": "第一节 原子结构",
+    "parent_id": "cs01:化学:ac8a03bb198c",
+    "structure_type": "section",
+    "description": "包含能层与能级、基态与激发态、原子光谱、构造原理、电子排布式、电子云、原子轨道、泡利原理、洪特规则、能量最低原理等。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "第一节 原子结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6a702ee1122a",
+    "subject": "化学",
+    "name": "第二节 原子结构与元素的性质",
+    "canonical_name": "第二节 原子结构与元素的性质",
+    "parent_id": "cs01:化学:ac8a03bb198c",
+    "structure_type": "section",
+    "description": "包含原子结构与元素周期表、元素周期律、原子半径、电离能、电负性及元素性质判断方法等。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "第二节 原子结构与元素的性质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:abbc11b16d95",
+    "subject": "化学",
+    "name": "第一节 共价键",
+    "canonical_name": "第一节 共价键",
+    "parent_id": "cs01:化学:f0971c008aad",
+    "structure_type": "section",
+    "description": "包含共价键概念、饱和性与方向性、σ键与π键、键参数、大π键、等电子原理等。",
+    "source_refs": [
+      {
+        "page": 297,
+        "evidence_quote": "第一节 共价键"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:69c62d3fc35e56d8",
+    "subject": "化学",
+    "name": "第二节 分子的空间结构",
+    "canonical_name": "第二节 分子的空间结构",
+    "parent_id": "cs01:化学:f0971c008aad",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 300,
+        "printed_page": 284,
+        "evidence_quote": "目录：第二节 分子的空间结构"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:2b12a774d9bf48c2",
+    "subject": "化学",
+    "name": "第三节 分子结构与物质的性质",
+    "canonical_name": "第三节 分子结构与物质的性质",
+    "parent_id": "cs01:化学:f0971c008aad",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 307,
+        "printed_page": 291,
+        "evidence_quote": "目录：第三节 分子结构与物质的性质"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:270ba10aa245c761",
+    "subject": "化学",
+    "name": "第一节 物质的聚集状态与晶体的常识",
+    "canonical_name": "第一节 物质的聚集状态与晶体的常识",
+    "parent_id": "csf:化学:c:3cf68731b8ac2171",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 314,
+        "printed_page": 298,
+        "evidence_quote": "目录：第一节 物质的聚集状态与晶体的常识"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:16d4fd32133f",
+    "subject": "化学",
+    "name": "第二节 分子晶体与共价晶体",
+    "canonical_name": "第二节 分子晶体与共价晶体",
+    "parent_id": "csf:化学:c:3cf68731b8ac2171",
+    "structure_type": "section",
+    "description": "本节组织分子晶体、共价晶体、典型晶体结构及熔沸点比较等内容。",
+    "source_refs": [
+      {
+        "page": 321,
+        "evidence_quote": "## 第二节 分子晶体与共价晶体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:bb7f270d336a",
+    "subject": "化学",
+    "name": "第三节 金属晶体与离子晶体",
+    "canonical_name": "第三节 金属晶体与离子晶体",
+    "parent_id": "csf:化学:c:3cf68731b8ac2171",
+    "structure_type": "section",
+    "description": "本节组织金属键与金属晶体、离子晶体、过渡晶体和混合型晶体等内容。",
+    "source_refs": [
+      {
+        "page": 326,
+        "evidence_quote": "## 第三节 金属晶体与离子晶体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:56239c6cac77",
+    "subject": "化学",
+    "name": "第四节 配合物与超分子",
+    "canonical_name": "第四节 配合物与超分子",
+    "parent_id": "csf:化学:c:3cf68731b8ac2171",
+    "structure_type": "section",
+    "description": "本节组织配位键、配合物、超分子及其应用实例。",
+    "source_refs": [
+      {
+        "page": 334,
+        "evidence_quote": "## 第四节 配合物与超分子"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:93c55e469264",
+    "subject": "化学",
+    "name": "第一节 有机化合物的结构特点",
+    "canonical_name": "第一节 有机化合物的结构特点",
+    "parent_id": "cs01:化学:db7526da2617",
+    "structure_type": "section",
+    "description": "节级组织对象，包含有机化合物分类方法和共价键类型。",
+    "source_refs": [
+      {
+        "page": 339,
+        "evidence_quote": "## 第一节 有机化合物的结构特点"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:22426a7ed84d",
+    "subject": "化学",
+    "name": "第二节 研究有机化合物的一般方法",
+    "canonical_name": "第二节 研究有机化合物的一般方法",
+    "parent_id": "cs01:化学:db7526da2617",
+    "structure_type": "section",
+    "description": "原文仅见节标题，所属章标题未在本段出现；内容包括分离提纯、元素分析、波谱分析等。",
+    "source_refs": [
+      {
+        "page": 344,
+        "evidence_quote": "第二节 研究有机化合物的一般方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:d33e5f16a072",
+    "subject": "化学",
+    "name": "第一节 烷烃",
+    "canonical_name": "第一节 烷烃",
+    "parent_id": "cs01:化学:3652801905ed",
+    "structure_type": "section",
+    "description": "烷烃的结构、性质与命名。",
+    "source_refs": [
+      {
+        "page": 351,
+        "evidence_quote": "第一节 烷烃"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:cddfab94edfd",
+    "subject": "化学",
+    "name": "第二节 烯烃 炔烃",
+    "canonical_name": "第二节 烯烃 炔烃",
+    "parent_id": "cs01:化学:3652801905ed",
+    "structure_type": "section",
+    "description": "烯烃、炔烃的结构、性质、命名及拓展。",
+    "source_refs": [
+      {
+        "page": 355,
+        "evidence_quote": "第二节 烯烃 炔烃"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:d178ee10739c50c1",
+    "subject": "化学",
+    "name": "第三节 芳香烃",
+    "canonical_name": "第三节 芳香烃",
+    "parent_id": "cs01:化学:3652801905ed",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 360,
+        "printed_page": 344,
+        "evidence_quote": "目录：第三节 芳香烃"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:b4e410dc8bf7",
+    "subject": "化学",
+    "name": "芳香烃",
+    "canonical_name": "芳香烃",
+    "parent_id": "cs01:化学:3652801905ed",
+    "structure_type": "topic",
+    "description": "第三节芳香烃，包含苯、苯的同系物及其性质、制法、命名、同分异构体和共面共线判断等内容。",
+    "source_refs": [
+      {
+        "page": 361,
+        "evidence_quote": "## 第三节 芳香烃"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:cd87c1807f7b1876",
+    "subject": "化学",
+    "name": "第一节 卤代烃",
+    "canonical_name": "第一节 卤代烃",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 369,
+        "printed_page": 353,
+        "evidence_quote": "目录：第一节 卤代烃"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:9242a2c5e3ee",
+    "subject": "化学",
+    "name": "卤代烃",
+    "canonical_name": "卤代烃",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "topic",
+    "description": "第一节卤代烃，包含溴乙烷、卤代烃分类性质、卤素检验、命名和有机合成应用等。",
+    "source_refs": [
+      {
+        "page": 370,
+        "evidence_quote": "## 第一节 卤代烃"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:c09f1053bc66de4e",
+    "subject": "化学",
+    "name": "第二节 醇 酚",
+    "canonical_name": "第二节 醇 酚",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 374,
+        "printed_page": 358,
+        "evidence_quote": "目录：第二节 醇 酚"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:f45c10e61ea6",
+    "subject": "化学",
+    "name": "醇 酚",
+    "canonical_name": "醇 酚",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "topic",
+    "description": "第二节醇酚，包含醇、酚的概念结构、物理性质、化学性质及反应规律。",
+    "source_refs": [
+      {
+        "page": 375,
+        "evidence_quote": "## 第二节 醇 酚"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:6a4f0fbcc493",
+    "subject": "化学",
+    "name": "脂肪醇、芳香醇、酚的比较",
+    "canonical_name": "脂肪醇、芳香醇、酚的比较",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "topic",
+    "description": "上一节中的比较性小节，比较脂肪醇、芳香醇和酚的结构与性质。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "2. 脂肪醇、芳香醇、酚的比较"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:6649732dc1ab717e",
+    "subject": "化学",
+    "name": "第三节 醛 酮",
+    "canonical_name": "第三节 醛 酮",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 381,
+        "printed_page": 365,
+        "evidence_quote": "目录：第三节 醛 酮"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:03a2895f3cbf",
+    "subject": "化学",
+    "name": "醛 酮",
+    "canonical_name": "醛 酮",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "第三节，包含乙醛、醛类、酮及醛基检验、甲醛性质、醛的合成应用等内容。",
+    "source_refs": [
+      {
+        "page": 382,
+        "evidence_quote": "第三节 醛 酮"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:8eff48dd2d1c4734",
+    "subject": "化学",
+    "name": "第四节 羧酸 羧酸衍生物",
+    "canonical_name": "第四节 羧酸 羧酸衍生物",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 386,
+        "printed_page": 370,
+        "evidence_quote": "目录：第四节 羧酸 羧酸衍生物"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:dd40f42091c2",
+    "subject": "化学",
+    "name": "羧酸 羧酸衍生物",
+    "canonical_name": "羧酸 羧酸衍生物",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "第四节，包含羧酸、酯、油脂、胺和酰胺等内容。",
+    "source_refs": [
+      {
+        "page": 387,
+        "evidence_quote": "第四节 羧酸 羧酸衍生物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:16ce639a94b4f7b8",
+    "subject": "化学",
+    "name": "第五节 有机合成",
+    "canonical_name": "第五节 有机合成",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 394,
+        "printed_page": 378,
+        "evidence_quote": "目录：第五节 有机合成"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:33d1448942eb",
+    "subject": "化学",
+    "name": "有机合成",
+    "canonical_name": "有机合成",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "section",
+    "description": "第五节，包含有机合成主要任务、路线设计与实施、常见反应类型和信息反应。",
+    "source_refs": [
+      {
+        "page": 395,
+        "evidence_quote": "第五节 有机合成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:5f62df00297d",
+    "subject": "化学",
+    "name": "有机合成与推断（方法技巧）",
+    "canonical_name": "有机合成与推断（方法技巧）",
+    "parent_id": "cs01:化学:18c13b59d41d",
+    "structure_type": "topic",
+    "description": "涵盖信息反应、有机合成路线设计、有机推断突破口及综合题解题策略的方法技巧专题。",
+    "source_refs": [
+      {
+        "page": 402,
+        "evidence_quote": "## 3 有机合成路线的设计（方法技巧）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:f2294b9f85ca",
+    "subject": "化学",
+    "name": "第一节 糖类",
+    "canonical_name": "第一节 糖类",
+    "parent_id": "cs01:化学:91c51a6f9f1d",
+    "structure_type": "section",
+    "description": "糖类的组成、分类及葡萄糖、果糖、二糖、多糖等知识。",
+    "source_refs": [
+      {
+        "page": 407,
+        "evidence_quote": "## 第一节 糖类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:ae5ad6178bd7",
+    "subject": "化学",
+    "name": "第二节 蛋白质",
+    "canonical_name": "第二节 蛋白质",
+    "parent_id": "cs01:化学:91c51a6f9f1d",
+    "structure_type": "section",
+    "description": "氨基酸、肽、蛋白质及酶的知识。",
+    "source_refs": [
+      {
+        "page": 411,
+        "evidence_quote": "## 第二节 蛋白质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:1a3c8cc09651",
+    "subject": "化学",
+    "name": "第三节 核酸",
+    "canonical_name": "第三节 核酸",
+    "parent_id": "cs01:化学:91c51a6f9f1d",
+    "structure_type": "section",
+    "description": "核酸的组成、结构、生物功能。",
+    "source_refs": [
+      {
+        "page": 416,
+        "evidence_quote": "## 第三节 核酸"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:8ab95ec7f4f7",
+    "subject": "化学",
+    "name": "第一节 合成高分子的基本方法",
+    "canonical_name": "第一节 合成高分子的基本方法",
+    "parent_id": "cs01:化学:82b625583a8a",
+    "structure_type": "section",
+    "description": "有机高分子概念、加聚反应和缩聚反应等。",
+    "source_refs": [
+      {
+        "page": 420,
+        "evidence_quote": "## 第一节 合成高分子的基本方法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:051d87c14a2a",
+    "subject": "化学",
+    "name": "加聚反应与缩聚反应",
+    "canonical_name": "加聚反应与缩聚反应",
+    "parent_id": "cs01:化学:82b625583a8a",
+    "structure_type": "topic",
+    "description": "原文421-424页围绕加聚反应、缩聚反应、加聚与缩聚产物和单体的相互推断展开；该部分未出现显式章标题，故不强行归属上级章节。",
+    "source_refs": [
+      {
+        "page": 421,
+        "evidence_quote": "丙烯的加聚反应"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:03c6cb202032",
+    "subject": "化学",
+    "name": "第二节 高分子材料",
+    "canonical_name": "第二节 高分子材料",
+    "parent_id": "cs01:化学:82b625583a8a",
+    "structure_type": "section",
+    "description": "原文425页起进入“第二节 高分子材料”，介绍高分子材料、通用高分子材料和功能高分子材料。",
+    "source_refs": [
+      {
+        "page": 425,
+        "evidence_quote": "第二节 高分子材料"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:fd7be6ffef4f",
+    "subject": "化学",
+    "name": "通用高分子材料",
+    "canonical_name": "通用高分子材料",
+    "parent_id": "cs01:化学:82b625583a8a",
+    "structure_type": "topic",
+    "description": "包括塑料、合成纤维、合成橡胶等通用高分子材料。",
+    "source_refs": [
+      {
+        "page": 426,
+        "evidence_quote": "2 通用高分子材料"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:c3aff14ca2f9",
+    "subject": "化学",
+    "name": "功能高分子材料",
+    "canonical_name": "功能高分子材料",
+    "parent_id": "cs01:化学:82b625583a8a",
+    "structure_type": "topic",
+    "description": "包括高吸水性树脂、高分子分离膜等功能高分子材料。",
+    "source_refs": [
+      {
+        "page": 430,
+        "evidence_quote": "3 功能高分子材料"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:318f4f8550a0",
+    "subject": "化学",
+    "name": "第一节 化学常用仪器及基本操作",
+    "canonical_name": "第一节 化学常用仪器及基本操作",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "section",
+    "description": "介绍化学常用仪器、仪器创新使用、实验安全、试剂保存和实验基本操作。",
+    "source_refs": [
+      {
+        "page": 432,
+        "evidence_quote": "第一节 化学常用仪器及基本操作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:5da8beec0c1f1261",
+    "subject": "化学",
+    "name": "第二节 物质的检验、分离与提纯",
+    "canonical_name": "第二节 物质的检验、分离与提纯",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 440,
+        "printed_page": 424,
+        "evidence_quote": "目录：第二节 物质的检验、分离与提纯"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:4cf2f105e1aaa12a",
+    "subject": "化学",
+    "name": "第三节 常见气体的制备",
+    "canonical_name": "第三节 常见气体的制备",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 448,
+        "printed_page": 432,
+        "evidence_quote": "目录：第三节 常见气体的制备"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:化学:s:c25ba9ae1305f2e5",
+    "subject": "化学",
+    "name": "第四节 实验探究与实验方案评价",
+    "canonical_name": "第四节 实验探究与实验方案评价",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 452,
+        "printed_page": 436,
+        "evidence_quote": "目录：第四节 实验探究与实验方案评价"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:894fb222efd7",
+    "subject": "化学",
+    "name": "附录8 某些共价键的键能",
+    "canonical_name": "附录8 某些共价键的键能",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "topic",
+    "description": "常见共价键键能数据表，单位为kJ·mol−1，跨461—462页。",
+    "source_refs": [
+      {
+        "page": 461,
+        "evidence_quote": "附录 8 某些共价键的键能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:9effc235b21f",
+    "subject": "化学",
+    "name": "附录6 常见难溶电解质的溶度积常数",
+    "canonical_name": "附录6 常见难溶电解质的溶度积常数",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "topic",
+    "description": "25℃下常见难溶电解质的Ksp数据表。",
+    "source_refs": [
+      {
+        "page": 461,
+        "evidence_quote": "附录 6 常见难溶电解质的溶度积常数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:e9bbb592476e",
+    "subject": "化学",
+    "name": "附录7 某些共价键的键长",
+    "canonical_name": "附录7 某些共价键的键长",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "topic",
+    "description": "常见共价键键长数据表，单位为pm。",
+    "source_refs": [
+      {
+        "page": 461,
+        "evidence_quote": "附录 7 某些共价键的键长"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:98f6f4b97476",
+    "subject": "化学",
+    "name": "附录9 高中化学常用公式",
+    "canonical_name": "附录9 高中化学常用公式",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "topic",
+    "description": "汇总物质的量、溶液、溶解度、平均摩尔质量、反应速率、化学平衡、pH、结构周期律和分子式确定等常用公式。",
+    "source_refs": [
+      {
+        "page": 462,
+        "evidence_quote": "附录 9 高中化学常用公式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:化学:caf67d27da64",
+    "subject": "化学",
+    "name": "附录10 元素周期表",
+    "canonical_name": "附录10 元素周期表",
+    "parent_id": "csf:化学:c:1165c865d49c9416",
+    "structure_type": "topic",
+    "description": "元素周期表附录，OCR表格严重错乱，仅能确认标题及部分镧系、锕系信息。",
+    "source_refs": [
+      {
+        "page": 465,
+        "evidence_quote": "附录 10 元素周期表"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

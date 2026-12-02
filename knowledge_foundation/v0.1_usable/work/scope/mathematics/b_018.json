@@ -1,0 +1,444 @@
+{
+  "subject": "数学",
+  "batch": 18,
+  "request_ids": [
+    "kfch2:数学:f85032d470562851",
+    "kfch2:数学:081d0233a557d521",
+    "kfch2:数学:26fa5c32e3d5fd84",
+    "kfch2:数学:2fd56d8d307ec81b",
+    "kfch2:数学:327bd004e94541d8",
+    "kfch2:数学:3d49c90a9f6fa9d4",
+    "kfch2:数学:4326d03b493eba97",
+    "kfch2:数学:5357a3b4605b5030",
+    "kfch2:数学:54a95a5767c3c337",
+    "kfch2:数学:562056eb0c1cee31",
+    "kfch2:数学:5640df1020be0cc5",
+    "kfch2:数学:5beaef01fe0bdf7c",
+    "kfch2:数学:5d271a8eca651917",
+    "kfch2:数学:63b917df560eda0b",
+    "kfch2:数学:6ecae74a33bd95ce",
+    "kfch2:数学:70c52a7b2ae323a2",
+    "kfch2:数学:70d5a1b8c7fcb77b",
+    "kfch2:数学:72de7e657eb11ae0",
+    "kfch2:数学:7321015b5c7dfa50",
+    "kfch2:数学:7716c81c02dfc488",
+    "kfch2:数学:7836b9e76e295626",
+    "kfch2:数学:8157bbf7dd2352a6",
+    "kfch2:数学:98bf926c41be4249",
+    "kfch2:数学:ab881999e0e8b11f",
+    "kfch2:数学:c2bcd1a87a28d075",
+    "kfch2:数学:c55d4b1564dbdca9",
+    "kfch2:数学:c60aa9c46368cf81",
+    "kfch2:数学:c68ce51d2f763624",
+    "kfch2:数学:ccd0f4ebb33392ec",
+    "kfch2:数学:d2d183d3115b6fa1"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:f85032d470562851",
+      "canonical_name": "椭圆的标准方程",
+      "node_type": "formula",
+      "definition": "椭圆的标准方程是中心在原点、焦点在坐标轴上的椭圆方程，焦点在x轴时为x^2/a^2+y^2/b^2=1且a>b>0，焦点在y轴时相应交换分母。",
+      "scope": "适用于中心在原点且对称轴为坐标轴的椭圆；使用前需根据焦点位置选择形式并满足a>b>0。",
+      "aliases": [
+        "椭圆标准方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:081d0233a557d521",
+      "canonical_name": "数列的项",
+      "node_type": "concept",
+      "definition": "数列的项是数列中按序号排列的每一个数，第n项记作a_n，第1项称为首项。",
+      "scope": "讨论项时以正整数序号n为位置，项是具体数值，与整个数列的项集不同。",
+      "aliases": [
+        "项"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:26fa5c32e3d5fd84",
+      "canonical_name": "等差数列的性质",
+      "node_type": "property",
+      "definition": "等差数列的性质是等差数列在通项、项和及等距项上表现出的固定规律，如a_n=a_m+(n-m)d和m+n=p+q时a_m+a_n=a_p+a_q。",
+      "scope": "仅对公差为常数的等差数列成立；用于简化通项、求和或判定，不等同于等差数列的定义。",
+      "aliases": [
+        "等差数列性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:2fd56d8d307ec81b",
+      "canonical_name": "等差数列的公差",
+      "node_type": "concept",
+      "definition": "等差数列的公差是相邻两项之差，通常记作d，即a_{n+1}-a_n=d，且d为与n无关的常数。",
+      "scope": "公差刻画等差数列的步长；d>0递增，d<0递减，d=0为常数列。",
+      "aliases": [
+        "公差",
+        "d"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:327bd004e94541d8",
+      "canonical_name": "等比数列的判定方法",
+      "node_type": "method",
+      "definition": "等比数列的判定方法是判断一个数列是否为等比数列的常用方法，包括定义法、等比中项法、通项公式法和前n项和公式法。",
+      "scope": "适用前提是各项及公比有意义，定义法要求从第二项起后项与前项之比为同一非零常数；证明题常用定义法或等比中项法。",
+      "aliases": [
+        "等比数列判定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:3d49c90a9f6fa9d4",
+      "canonical_name": "数列的最大项与最小项",
+      "node_type": "method",
+      "definition": "数列的最大项与最小项是数列所有项中数值最大和最小的项，常用单调性或相邻项不等式组来确定。",
+      "scope": "适用于项可比较大小的实数列；求法需同时比较相邻项，不能把连续函数的极值直接等同于离散数列的最值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:4326d03b493eba97",
+      "canonical_name": "数列与函数的关系",
+      "node_type": "property",
+      "definition": "数列与函数的关系是指数列可视为定义在正整数集或其有限子集上的函数，自变量为序号n，函数值为a_n=f(n)。",
+      "scope": "这种关系用于借用函数的单调性、图像等研究数列；但数列定义域离散，不能直接套用连续函数的所有结论。",
+      "aliases": [
+        "数列的函数表示"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:5357a3b4605b5030",
+      "canonical_name": "由Sn求an的方法",
+      "node_type": "method",
+      "definition": "由S_n求a_n的方法是利用前n项和与通项的关系求通项，先由a_1=S_1确定首项，n≥2时用a_n=S_n-S_{n-1}，最后检验首项能否并入同一式子。",
+      "scope": "适用于已知前n项和S_n且需要求a_n的数列；必须单独处理n=1，不能忽略检验。",
+      "aliases": [
+        "由前n项和求通项"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:54a95a5767c3c337",
+      "canonical_name": "数学归纳法证明恒等式",
+      "node_type": "method",
+      "definition": "数学归纳法证明恒等式是用数学归纳法证明与正整数n有关的等式的方法，第二步需建立f(k+1)与f(k)的递推关系并代入归纳假设。",
+      "scope": "适用于含正整数参数n的恒等式；证明时必须使用归纳假设并完成n=k到n=k+1的恒等变形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:562056eb0c1cee31",
+      "canonical_name": "数学归纳法证明整除问题",
+      "node_type": "method",
+      "definition": "数学归纳法证明整除问题是用数学归纳法证明某个整式或数能被指定除数整除的方法，关键是把n=k+1时的式子分解出n=k时的结构。",
+      "scope": "适用于含正整数n的整除命题；过渡时需保证提取出的部分含归纳假设中的整除结构并说明剩余部分仍为整数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:5640df1020be0cc5",
+      "canonical_name": "倒序相加法",
+      "node_type": "method",
+      "definition": "倒序相加法是把一个求和式正写与倒写后相加，利用与首末等距离两项之和相等来求和方法。",
+      "scope": "常用于等差数列求和或具有对称配对结构的数列；若项数奇偶导致中间项需特殊处理，应单独说明。",
+      "aliases": [
+        "倒序求和法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:5beaef01fe0bdf7c",
+      "canonical_name": "等比数列前n项积",
+      "node_type": "formula",
+      "definition": "等比数列前n项积是等比数列前n项相乘所得的量，记作T_n，且T_n=a_1^n q^{n(n-1)/2}。",
+      "scope": "适用于公比和各项有定义的等比数列；计算时需注意q=0或含零项等特殊情况，并与前n项和区分。",
+      "aliases": [
+        "等比数列前n项之积"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:5d271a8eca651917",
+      "canonical_name": "错位相减法",
+      "node_type": "method",
+      "definition": "错位相减法是求等差乘等比型数列和的方法，将和式乘以公比后与原和式错位相减，转化为可求和形式。",
+      "scope": "适用于通项为等差因子与等比因子乘积的数列求和；相减后要处理首尾项和公比是否为1等情形。",
+      "aliases": [
+        "错位相减"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:63b917df560eda0b",
+      "canonical_name": "累乘法求通项公式",
+      "node_type": "method",
+      "definition": "累乘法求通项公式是对形如a_{n+1}=a_n f(n)的递推关系，把相邻项之比逐项相乘来求通项的方法。",
+      "scope": "适用于后项与前项之比可表示为n的函数且乘积易求的递推数列；需保证各分母不为零并检验首项。",
+      "aliases": [
+        "累乘法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:6ecae74a33bd95ce",
+      "canonical_name": "观察法求数列通项公式",
+      "node_type": "method",
+      "definition": "观察法求数列通项公式是由前几项观察符号、拆分、分子分母及相邻变化，归纳出一个通项公式的方法。",
+      "scope": "适用于项有明显规律且可猜出通项的数列；所得公式通常还需用数学归纳法或其他方法验证。",
+      "aliases": [
+        "观察法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:70c52a7b2ae323a2",
+      "canonical_name": "数学归纳法证明几何问题",
+      "node_type": "method",
+      "definition": "数学归纳法证明几何问题是用数学归纳法处理与正整数n有关的几何计数或结构命题的方法，关键是找n=k到n=k+1时图形变化及新增部分数量。",
+      "scope": "适用于几何对象随n递推增加的情形；必须说明新增区域、交点或线段等与归纳假设的联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:70d5a1b8c7fcb77b",
+      "canonical_name": "构造法求通项公式",
+      "node_type": "method",
+      "definition": "构造法求通项公式是通过待定系数等手段构造等差或等比辅助数列，先求辅助数列再还原原数列通项的方法。",
+      "scope": "适用于递推式可变形为等差或等比结构的数列；构造目标需使辅助数列的递推关系简单且可解。",
+      "aliases": [
+        "构造法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:72de7e657eb11ae0",
+      "canonical_name": "等差数列前n项和最值的求法",
+      "node_type": "method",
+      "definition": "等差数列前n项和最值的求法是求S_n最大值或最小值的常用方法，可通过通项正负转折、二次函数配方或S_n≥S_{n±1}的不等式组来处理。",
+      "scope": "适用于公差非零或可分析单调性的等差数列；需根据d的符号判断最值在何处取得，并注意n为正整数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:7321015b5c7dfa50",
+      "canonical_name": "数列的结构不良问题",
+      "node_type": "method",
+      "definition": "数列的结构不良问题是在多个备选条件中选择适当条件补充题干，再求通项或证明结论的问题。",
+      "scope": "适用于条件不完整或条件可选的数列题；解题边界是所选条件必须与题干相容且足以推出所求结论。",
+      "aliases": [
+        "结构不良数列问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:7716c81c02dfc488",
+      "canonical_name": "等比数列的实际应用模型",
+      "node_type": "model",
+      "definition": "等比数列的实际应用模型是当从第2项起后一量与前一个量的比为固定常数时，用等比数列刻画实际问题的模型。",
+      "scope": "适用于增长率固定、复利、细胞分裂等按固定比例变化的情境；建模时需明确首项、公比和项数的实际含义。",
+      "aliases": [
+        "等比数列应用模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:7836b9e76e295626",
+      "canonical_name": "等比数列前n项和的性质",
+      "node_type": "property",
+      "definition": "等比数列前n项和的性质是等比数列部分和之间的一些固定关系，如S_{m+n}=S_m+q^m S_n，以及q≠-1时S_k与S_{2k}-S_k成等比。",
+      "scope": "适用于公比q有定义且相关和存在的等比数列；使用分段和性质时要注意q=1与q=-1等特殊情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:8157bbf7dd2352a6",
+      "canonical_name": "数列与不等式的交汇问题",
+      "node_type": "method",
+      "definition": "数列与不等式的交汇问题是综合运用数列通项、求和与不等式工具处理数列中恒成立或证明不等关系的问题。",
+      "scope": "常通过构造函数、利用单调性与最值或放缩法处理；适用时需保证放缩方向正确并检验等号条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:98bf926c41be4249",
+      "canonical_name": "归纳法",
+      "node_type": "method",
+      "definition": "归纳法是由一系列有限特殊事件得出一般结论的推理方法，分为完全归纳法和不完全归纳法。",
+      "scope": "归纳法用于发现规律和形成猜想，所得一般结论不一定自动成立；与数学归纳法这种证明方法不同。",
+      "aliases": [
+        "归纳推理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ab881999e0e8b11f",
+      "canonical_name": "数列的单调性",
+      "node_type": "property",
+      "definition": "数列的单调性是指数列各项随序号增大而递增、递减或保持不变的特性，可用a_{n+1}-a_n的符号或a_{n+1}/a_n与1的大小判断。",
+      "scope": "适用于项可比较大小的实数列；作商法需各项同号且不为零，单调性不等同于数列有界性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c2bcd1a87a28d075",
+      "canonical_name": "数学归纳法",
+      "node_type": "method",
+      "definition": "数学归纳法是证明与正整数n有关命题的方法，包括归纳奠基和归纳递推两步。",
+      "scope": "适用于从某个正整数n0开始的所有正整数命题；证明时必须先验证起始情形，再在递推步骤中使用归纳假设。",
+      "aliases": [
+        "归纳证明法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:c55d4b1564dbdca9",
+      "canonical_name": "裂项相消法",
+      "node_type": "method",
+      "definition": "裂项相消法是把通项裂成两项差，使求和时中间项相互抵消的方法。",
+      "scope": "适用于通项可拆成相邻结构之差且中间项能成对消去的数列；求和时需注意裂项系数和剩余项。",
+      "aliases": [
+        "裂项法",
+        "裂项求和法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:c60aa9c46368cf81",
+      "canonical_name": "an与Sn的关系",
+      "node_type": "formula",
+      "definition": "a_n与S_n的关系是数列通项与前n项和之间的基本关系，即a_1=S_1，n≥2时a_n=S_n-S_{n-1}。",
+      "scope": "适用于已知前n项和或需在通项与和之间转化的问题；n=1必须单独处理，不能直接套用n≥2的差式。",
+      "aliases": [
+        "通项与前n项和的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:c68ce51d2f763624",
+      "canonical_name": "公式法求和",
+      "node_type": "method",
+      "definition": "公式法求和是直接应用等差、等比数列求和公式或常见前n项和公式来求数列和的方法。",
+      "scope": "适用于通项能对应已知求和公式的数列；使用前需核对公式条件，如等比数列公比是否为1。",
+      "aliases": [
+        "公式求和法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ccd0f4ebb33392ec",
+      "canonical_name": "累加法求通项公式",
+      "node_type": "method",
+      "definition": "累加法求通项公式是对形如a_{n+1}-a_n=f(n)的递推关系，把差逐项累加来求通项的方法。",
+      "scope": "适用于相邻项之差可表示为n的函数且累加易求的递推数列；累加后需用首项确定常数并检验结果。",
+      "aliases": [
+        "累加法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:d2d183d3115b6fa1",
+      "canonical_name": "数学归纳法证明不等式",
+      "node_type": "method",
+      "definition": "数学归纳法证明不等式是用数学归纳法证明与正整数n有关的不等式的方法，由n=k过渡到n=k+1时常结合放缩、基本不等式或分析法。",
+      "scope": "适用于含正整数n的不等式命题；过渡时必须使用归纳假设，放缩要保证方向正确且不破坏目标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

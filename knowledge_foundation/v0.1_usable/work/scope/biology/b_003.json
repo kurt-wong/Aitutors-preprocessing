@@ -1,0 +1,440 @@
+{
+  "subject": "生物",
+  "batch": 3,
+  "request_ids": [
+    "kfch:生物:580a0e931e04289c",
+    "kfch:生物:5ac4d92022eb67a1",
+    "kfch:生物:67088eb6fb673649",
+    "kfch:生物:783946aefc0a2577",
+    "kfch:生物:85632163f6c3e90c",
+    "kfch:生物:9358175bbfad1b6d",
+    "kfch:生物:9b55ea98de8b1435",
+    "kfch:生物:9d6b93dff27ee2f6",
+    "kfch:生物:a8f8ac7e509cca75",
+    "kfch:生物:ac4515ee40773114",
+    "kfch:生物:b4f50e637e7e5380",
+    "kfch:生物:b68d3c802ef0e4e0",
+    "kfch:生物:b9b1ca036dec4350",
+    "kfch:生物:c2de50ce6d9ba72c",
+    "kfch:生物:c98dada79e858c73",
+    "kfch:生物:d3a9aefc1a079cb0",
+    "kfch:生物:dc5dab9dc0a143f8",
+    "kfch:生物:dd0222186e84c493",
+    "kfch:生物:eb99d8822889a1f8",
+    "kfch:生物:01d3dc2ea7862ed3",
+    "kfch:生物:10a67de9e8c79fac",
+    "kfch:生物:12462672b5a7f453",
+    "kfch:生物:1de55cf6abf5e7fc",
+    "kfch:生物:20b1aeb13a38d8de",
+    "kfch:生物:314837ab4e899de5",
+    "kfch:生物:3f1941088aada000",
+    "kfch:生物:46052c4ad3f657d0",
+    "kfch:生物:5313363260195b2d",
+    "kfch:生物:59bb97361e04ce36",
+    "kfch:生物:5d250d49b10661f2"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:580a0e931e04289c",
+      "canonical_name": "离子通道",
+      "node_type": "concept",
+      "definition": "离子通道是膜上的一类转运蛋白，对特定离子具有选择性，开放时使离子顺电化学梯度跨膜，属于协助扩散。",
+      "scope": "研究对象为离子跨膜运输；按其开放方式分为门控通道与非门控通道。与载体蛋白的区别在于转运时不与溶质结合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:5ac4d92022eb67a1",
+      "canonical_name": "协助扩散",
+      "node_type": "concept",
+      "definition": "协助扩散是物质顺浓度梯度跨膜运输、需要转运蛋白协助但不消耗能量的被动运输方式。",
+      "scope": "适用范围为不能自由通过脂双层的分子或离子；与自由扩散的边界在于是否需要转运蛋白，与主动运输的边界在于是否消耗能量、是否逆浓度梯度。",
+      "aliases": [
+        "易化扩散"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:67088eb6fb673649",
+      "canonical_name": "生物膜的流动性",
+      "node_type": "concept",
+      "definition": "生物膜的流动性是指构成膜的磷脂分子和大多数蛋白质分子可以运动的特性。",
+      "scope": "该特性是胞吞、胞吐及膜融合的结构基础；与选择透过性并列，二者共同体现生物膜的功能特点，不能相互替代。",
+      "aliases": [
+        "膜的流动性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:783946aefc0a2577",
+      "canonical_name": "钠钾泵",
+      "node_type": "concept",
+      "definition": "钠钾泵是一种ATP驱动泵，水解ATP将Na+泵出细胞、将K+泵入细胞，维持膜内外Na+和K+的浓度差。",
+      "scope": "属于ATP驱动泵的一种，见于动物细胞膜；其活性可被乌本苷抑制。与协同转运蛋白的区别在于直接消耗ATP而非借助其他物质的梯度。",
+      "aliases": [
+        "Na+-K+泵",
+        "钠钾ATP酶",
+        "Na+-K+-ATP酶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:85632163f6c3e90c",
+      "canonical_name": "光驱动泵",
+      "node_type": "concept",
+      "definition": "光驱动泵是存在于某些细菌细胞膜上、将溶质主动运输与光能输入相偶联的转运蛋白。",
+      "scope": "研究对象为细菌的跨膜运输；典型实例为菌紫红质利用光能驱动H+转运，与利用ATP水解供能的ATP驱动泵相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:9358175bbfad1b6d",
+      "canonical_name": "选择透过性膜",
+      "node_type": "concept",
+      "definition": "选择透过性膜是具有生物活性的膜，能由膜上转运蛋白决定不同物质能否通过，因而对物质吸收具有选择性。",
+      "scope": "适用于活细胞膜等具生物活性的膜；细胞死亡后选择透过性丧失，此时只剩物理意义上的半透性。与半透膜是包含关系而非同义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:9b55ea98de8b1435",
+      "canonical_name": "载体蛋白",
+      "node_type": "concept",
+      "definition": "载体蛋白是能与特定分子或离子结合、通过自身构象改变将其转运过膜的转运蛋白。",
+      "scope": "适用于协助扩散和主动运输；与通道蛋白的区别在于转运时与溶质结合且具有饱和性，转运速率受载体数量限制。",
+      "aliases": [
+        "载体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9d6b93dff27ee2f6",
+      "canonical_name": "ATP驱动泵",
+      "node_type": "concept",
+      "definition": "ATP驱动泵是直接水解ATP供能、使离子或小分子逆浓度梯度或电化学梯度跨膜运输的载体蛋白，同时具有催化ATP水解的酶活性。",
+      "scope": "与协同转运蛋白、光驱动泵相区别，其能量直接来自ATP水解；常见类型有钠钾泵、钙泵和质子泵。",
+      "aliases": [
+        "ATP泵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a8f8ac7e509cca75",
+      "canonical_name": "主动运输",
+      "node_type": "process",
+      "definition": "主动运输是物质逆浓度梯度跨膜运输、需要载体蛋白协助并消耗细胞代谢释放能量的运输方式。",
+      "scope": "与被动运输的边界在于是否逆浓度梯度并耗能；与胞吞胞吐的边界在于是否以跨膜方式转运小分子或离子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ac4515ee40773114",
+      "canonical_name": "水通道蛋白",
+      "node_type": "concept",
+      "definition": "水通道蛋白是膜上高度特异性、只允许水分子通过的亲水通道蛋白。",
+      "scope": "介导水分子顺水势梯度扩散，属协助扩散；与允许离子通过的离子通道相区别，一般不允许离子或其他小分子溶质通过。",
+      "aliases": [
+        "水孔蛋白"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b4f50e637e7e5380",
+      "canonical_name": "被动运输",
+      "node_type": "concept",
+      "definition": "被动运输是物质以扩散方式顺浓度梯度进出细胞、不消耗细胞代谢释放能量的跨膜运输方式。",
+      "scope": "包括自由扩散和协助扩散两种类型；与主动运输的边界在于是否逆浓度梯度、是否耗能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b68d3c802ef0e4e0",
+      "canonical_name": "胞吐",
+      "node_type": "process",
+      "definition": "胞吐是大分子物质被包裹于囊泡中，囊泡与细胞膜融合后将物质排出细胞的过程。",
+      "scope": "适用于分泌蛋白等大分子的排出，需消耗能量并依赖膜的流动性；与胞吞方向相反，均不通过转运蛋白跨膜。",
+      "aliases": [
+        "外排作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b9b1ca036dec4350",
+      "canonical_name": "植物细胞的吸水和失水",
+      "node_type": "process",
+      "definition": "植物细胞的吸水和失水是成熟植物细胞以原生质层为半透膜、依据细胞液与外界溶液的浓度差而吸水或失水的过程。",
+      "scope": "发生前提是活且成熟的植物细胞具有中央大液泡，原生质层伸缩性大于细胞壁；失水程度超过一定程度时发生质壁分离。",
+      "aliases": [
+        "植物细胞的渗透吸水与失水"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:c2de50ce6d9ba72c",
+      "canonical_name": "渗透作用",
+      "node_type": "process",
+      "definition": "渗透作用是水分子或其他溶剂分子通过半透膜的扩散过程。",
+      "scope": "发生条件是存在半透膜且半透膜两侧存在浓度差；是解释细胞吸水失水的原理，本身不等于细胞吸水和失水。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c98dada79e858c73",
+      "canonical_name": "胞吞",
+      "node_type": "process",
+      "definition": "胞吞是大分子物质与膜上蛋白质结合后，细胞膜内陷并分离形成囊泡，将物质摄入细胞内的过程。",
+      "scope": "适用于大分子或颗粒物质的摄入，需要膜蛋白参与、消耗能量并依赖膜的流动性；与胞吐方向相反，均不经转运蛋白跨膜。",
+      "aliases": [
+        "内吞作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:d3a9aefc1a079cb0",
+      "canonical_name": "协同转运蛋白",
+      "node_type": "concept",
+      "definition": "协同转运蛋白是使一种物质逆浓度梯度或电化学梯度的转运与另一种物质顺梯度转运相偶联的转运蛋白。",
+      "scope": "包括同向协同转运和反向协同转运两种方式；其能量间接来自其他物质的梯度，与直接水解ATP的ATP驱动泵相区别。",
+      "aliases": [
+        "协同运输蛋白",
+        "偶联转运蛋白"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:dc5dab9dc0a143f8",
+      "canonical_name": "自由扩散",
+      "node_type": "concept",
+      "definition": "自由扩散是物质顺浓度梯度通过细胞膜、既不需要转运蛋白也不需要消耗能量的被动运输方式。",
+      "scope": "适用于O2、CO2及甘油、乙醇、苯、性激素等脂溶性小分子；与协助扩散的边界在于是否需要转运蛋白协助。",
+      "aliases": [
+        "简单扩散"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:dd0222186e84c493",
+      "canonical_name": "动物细胞的吸水和失水",
+      "node_type": "process",
+      "definition": "动物细胞的吸水和失水是细胞以细胞膜为半透膜、依据细胞质与外界溶液的浓度差而吸水、失水或保持形态的过程。",
+      "scope": "常以哺乳动物成熟红细胞为例；细胞质浓度高于、低于或等于外界溶液时分别表现为吸水膨胀、失水皱缩和形态不变。",
+      "aliases": [
+        "动物细胞的渗透吸水与失水"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:eb99d8822889a1f8",
+      "canonical_name": "物质出入细胞方式的判定",
+      "node_type": "method",
+      "definition": "物质出入细胞方式的判定是依据运输方向、是否需要转运蛋白及是否消耗能量等指标比较，确定物质跨膜运输方式的方法。",
+      "scope": "适用于小分子、离子及大分子出入细胞方式的判断；需注意存在反例，不能仅凭单一指标下结论。",
+      "aliases": [
+        "物质跨膜运输方式的判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:生物:01d3dc2ea7862ed3",
+      "canonical_name": "pH对酶活性的影响",
+      "node_type": "concept",
+      "definition": "pH对酶活性的影响是指酶的催化作用需要适宜pH，pH偏低或偏高都会使酶活性下降甚至失活。",
+      "scope": "每种酶有其最适pH；过酸过碱会破坏酶的空间结构造成永久失活。探究该影响时应先分别调节酶液与底物的pH再混合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:10a67de9e8c79fac",
+      "canonical_name": "酶的抑制剂",
+      "node_type": "concept",
+      "definition": "酶的抑制剂是能降低或使酶活性丧失的物质。",
+      "scope": "按作用方式分为竞争性抑制剂和非竞争性抑制剂；前者可与底物竞争酶的活性部位，增大底物浓度可减弱其作用，后者不能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:12462672b5a7f453",
+      "canonical_name": "ATP与ADP相互转化",
+      "node_type": "concept",
+      "definition": "ATP与ADP相互转化是细胞内ATP水解为ADP和Pi、ADP又接受能量重新合成ATP的往复过程。",
+      "scope": "转化迅速，使细胞内ATP与ADP含量处于动态平衡；因所需酶、能量来源与去路、反应场所不同，二者不构成可逆反应。",
+      "aliases": [
+        "ATP和ADP的相互转化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:1de55cf6abf5e7fc",
+      "canonical_name": "活化能",
+      "node_type": "concept",
+      "definition": "活化能是化学反应中反应物分子由常态转变为容易发生反应的活跃状态所需的能量。",
+      "scope": "酶通过降低化学反应的活化能来加快反应速率，而不是为反应物提供能量或改变反应的平衡点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:20b1aeb13a38d8de",
+      "canonical_name": "酶促反应速率的影响因素",
+      "node_type": "concept",
+      "definition": "酶促反应速率的影响因素是指底物浓度、酶浓度、温度、pH和抑制剂等条件改变时引起酶促反应速率变化的规律。",
+      "scope": "底物浓度和酶浓度通过影响底物与酶的接触影响速率而不改变酶活性；温度、pH和抑制剂则通过影响酶活性起作用。",
+      "aliases": [
+        "影响酶促反应速率的因素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:314837ab4e899de5",
+      "canonical_name": "光呼吸",
+      "node_type": "concept",
+      "definition": "光呼吸是植物叶肉细胞在强光、高浓度O2条件下吸收O2并释放CO2的现象，与光合作用同时进行。",
+      "scope": "其本质是RuBP加氧酶催化的反应，与光合作用的羧化反应竞争同一底物C5；会降低有机物产量，但可消耗光反应产生的多余NADPH和ATP。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:3f1941088aada000",
+      "canonical_name": "温度对酶活性的影响",
+      "node_type": "concept",
+      "definition": "温度对酶活性的影响是指酶的催化作用需要适宜温度，温度过高或过低都会使酶活性降低。",
+      "scope": "高温使酶空间结构破坏而永久失活，低温只抑制活性、回升温度后可恢复。探究时应让底物与酶分别达到设定温度后再混合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:46052c4ad3f657d0",
+      "canonical_name": "细胞呼吸原理的应用",
+      "node_type": "application",
+      "definition": "细胞呼吸原理的应用是依据有氧呼吸和无氧呼吸的规律指导运动健身、作物栽培、食品保存和伤口处理等实践。",
+      "scope": "涉及农业生产与日常生活情境，如提倡有氧运动、稻田定期排水、中耕松土、低温低氧贮藏果蔬等。",
+      "aliases": [
+        "细胞呼吸原理在生产和生活中的应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:生物:5313363260195b2d",
+      "canonical_name": "ATP",
+      "node_type": "concept",
+      "definition": "ATP即腺苷三磷酸，结构简式为A—P～P～P，是驱动细胞生命活动的直接能源物质。",
+      "scope": "元素组成为C、H、O、N、P；与ADP相互转化而充当能量通货，其能量主要来自细胞呼吸，也可来自光合作用。",
+      "aliases": [
+        "腺苷三磷酸",
+        "三磷酸腺苷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:59bb97361e04ce36",
+      "canonical_name": "无氧呼吸",
+      "node_type": "concept",
+      "definition": "无氧呼吸是在没有氧气参与的情况下，葡萄糖等有机物经不完全分解并释放少量能量的过程。",
+      "scope": "其产物为酒精和CO2或乳酸；与有氧呼吸的边界在于是否需要氧气、有机物是否彻底分解及释放能量的多少。",
+      "aliases": [
+        "厌氧呼吸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:5d250d49b10661f2",
+      "canonical_name": "C3植物、C4植物和CAM植物",
+      "node_type": "concept",
+      "definition": "C3植物、C4植物和CAM植物是按CO2固定方式不同划分的三类植物。",
+      "scope": "C4植物具有花环型结构和浓缩CO2的机制，CAM植物气孔白天关闭、夜间开放固定CO2；与C3植物相比均能提高低浓度CO2下的光合效率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际并列包含C3植物、C4植物和CAM植物三个相对独立的对象，宜分别立条。",
+      "object_kind": "knowledge",
+      "confidence": 0.8
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

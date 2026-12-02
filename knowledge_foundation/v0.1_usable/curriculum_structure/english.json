@@ -1,0 +1,3204 @@
+[
+  {
+    "structure_id": "csf:英语:m:12e456e9fa2a0e57",
+    "subject": "英语",
+    "name": "高中英语知识清单",
+    "canonical_name": "高中英语知识清单",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 17,
+        "evidence_quote": "目录：高中英语知识清单"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 17,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2fe134eb1e44",
+    "subject": "英语",
+    "name": "第1章 词法",
+    "canonical_name": "第1章 词法",
+    "parent_id": "csf:英语:m:12e456e9fa2a0e57",
+    "structure_type": "chapter",
+    "description": "词法章，目录列名词、动词、形容词、副词、代词、数词、介词、连词、冠词、感叹词等内容。",
+    "source_refs": [
+      {
+        "page": 17,
+        "printed_page": 2,
+        "evidence_quote": "目录：第1章 词法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 17,
+    "ocr_page_end": 116,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:848d2cb40ec4",
+    "subject": "英语",
+    "name": "第2章 构词法",
+    "canonical_name": "第2章 构词法",
+    "parent_id": "csf:英语:m:12e456e9fa2a0e57",
+    "structure_type": "chapter",
+    "description": "构词法章，目录列派生法、转化法、合成法、缩写和简写。",
+    "source_refs": [
+      {
+        "page": 117,
+        "printed_page": 102,
+        "evidence_quote": "目录：第2章 构词法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 102,
+    "ocr_page_start": 117,
+    "ocr_page_end": 126,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:4682f8660a20",
+    "subject": "英语",
+    "name": "第3章 句法",
+    "canonical_name": "第3章 句法",
+    "parent_id": "csf:英语:m:12e456e9fa2a0e57",
+    "structure_type": "chapter",
+    "description": "句法章，目录列句子种类、句子成分、基本句型、时态、被动语态、非谓语形式、主谓一致、复合句、省略、倒装、强调、虚拟语气等。",
+    "source_refs": [
+      {
+        "page": 127,
+        "printed_page": 112,
+        "evidence_quote": "目录：第3章 句法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 112,
+    "ocr_page_start": 127,
+    "ocr_page_end": 233,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7f4ac4efbc3a",
+    "subject": "英语",
+    "name": "第4章 题型与方法",
+    "canonical_name": "第4章 题型与方法",
+    "parent_id": "csf:英语:m:12e456e9fa2a0e57",
+    "structure_type": "chapter",
+    "description": "题型与方法章，目录列听力、阅读理解、七选五阅读、完形填空、语法填空、单项填空、短文改错、阅读表达、书面表达。",
+    "source_refs": [
+      {
+        "page": 234,
+        "printed_page": 219,
+        "evidence_quote": "目录：第4章 题型与方法"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 219,
+    "ocr_page_start": 234,
+    "ocr_page_end": 328,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:bf0e56cd7d80",
+    "subject": "英语",
+    "name": "第5章 词汇",
+    "canonical_name": "第5章 词汇",
+    "parent_id": "csf:英语:m:12e456e9fa2a0e57",
+    "structure_type": "chapter",
+    "description": "词汇章，依据课程标准编写，含派生词、用法搭配、漫画辨析。",
+    "source_refs": [
+      {
+        "page": 329,
+        "printed_page": 314,
+        "evidence_quote": "目录：第5章 词汇"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 314,
+    "ocr_page_start": 329,
+    "ocr_page_end": 415,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:f3940ade3d09",
+    "subject": "英语",
+    "name": "一、名词",
+    "canonical_name": "一、名词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "词法章下的名词专题，正文从名词分类、可数名词及其单复数开始。",
+    "source_refs": [
+      {
+        "page": 18,
+        "evidence_quote": "# 一、名词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:403da39d4bae",
+    "subject": "英语",
+    "name": "名词",
+    "canonical_name": "名词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "本段前半部分围绕名词的数、不可数名词转化、专有名词、所有格和句法功能展开。",
+    "source_refs": [
+      {
+        "page": 21,
+        "evidence_quote": "### 5. 通常用复数形式的名词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:f3427c88ba8c59a5",
+    "subject": "英语",
+    "name": "二、动词",
+    "canonical_name": "二、动词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 25,
+        "printed_page": 10,
+        "evidence_quote": "目录：二、动词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:a2356a422b35",
+    "subject": "英语",
+    "name": "动词",
+    "canonical_name": "动词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "本段后半部分以“二、动词”开始，涵盖动词基本形式、及物与不及物、延续性、系动词、助动词和情态动词。",
+    "source_refs": [
+      {
+        "page": 26,
+        "evidence_quote": "二、 动词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:10a5eef7ba90",
+    "subject": "英语",
+    "name": "情态动词",
+    "canonical_name": "情态动词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "涵盖had better、need、dare的用法，以及“情态动词+have done”结构。",
+    "source_refs": [
+      {
+        "page": 41,
+        "evidence_quote": "8 ) had better 的用法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:0992868e973a",
+    "subject": "英语",
+    "name": "短语动词",
+    "canonical_name": "短语动词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "讲解短语动词的构成类型及介词与副词的区分。",
+    "source_refs": [
+      {
+        "page": 43,
+        "evidence_quote": "7 短语动词 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:155807351a51780e",
+    "subject": "英语",
+    "name": "三、形容词",
+    "canonical_name": "三、形容词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 44,
+        "printed_page": 29,
+        "evidence_quote": "目录：三、形容词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:d784d08c9cdd",
+    "subject": "英语",
+    "name": "形容词",
+    "canonical_name": "形容词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "涵盖形容词的基本形式、比较等级、功能及作定语时的位置。",
+    "source_refs": [
+      {
+        "page": 45,
+        "evidence_quote": "三、 形容词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:11ff376a7e1f2736",
+    "subject": "英语",
+    "name": "四、副词",
+    "canonical_name": "四、副词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 54,
+        "printed_page": 39,
+        "evidence_quote": "目录：四、副词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e3e7beffca8c",
+    "subject": "英语",
+    "name": "副词",
+    "canonical_name": "副词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "涵盖副词的分类、基本形式、功能、比较等级和位置。",
+    "source_refs": [
+      {
+        "page": 55,
+        "evidence_quote": "四、 副词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:6d5a80398ac88997",
+    "subject": "英语",
+    "name": "五、代词",
+    "canonical_name": "五、代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 60,
+        "printed_page": 45,
+        "evidence_quote": "目录：五、代词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7e3dddce0825",
+    "subject": "英语",
+    "name": "代词",
+    "canonical_name": "代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "原文“五、代词”章节，知识清单列出9类代词，并给出代词定义：指代人或事物，替代名词及起名词作用的短语或句子以避免重复。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "五、 代词\n\n## 知识清单\n\n1 人称代词\n\n4 指示代词\n\n2 物主代词\n\n7 相互代词\n\n5 不定代词\n\n8 连接代词和关系代词 😍\n\n3 反身代词\n\n6 疑问代词\n\n9 it 的用法 😍"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8e0bbf262af6",
+    "subject": "英语",
+    "name": "几个副词同时出现在一个句子中时的先后位置",
+    "canonical_name": "几个副词同时出现在一个句子中时的先后位置",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "原文“拓展”下的副词排序规则，包括方式—地点—时间顺序、go/run/drive后地点先于方式、同类副词具体在前笼统在后、两个方式副词短前长后。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "## 拓展\n\n## 几个副词同时出现在一个句子中时的先后位置"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:d313a0e88bce",
+    "subject": "英语",
+    "name": "人称代词",
+    "canonical_name": "人称代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第1类，讲解人称代词的形式、主要用法、使用规律与并列顺序。",
+    "source_refs": [
+      {
+        "page": 61,
+        "evidence_quote": "## 人称代词\n\n1. 人称代词的形式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8ecb1c241140",
+    "subject": "英语",
+    "name": "物主代词",
+    "canonical_name": "物主代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第2类，讲解物主代词形式、形容词性物主代词和名词性物主代词。",
+    "source_refs": [
+      {
+        "page": 63,
+        "evidence_quote": "## 2 物主代词 ★★☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:61c9e610d2a0",
+    "subject": "英语",
+    "name": "反身代词",
+    "canonical_name": "反身代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第3类，讲解反身代词概念、形式、句法功能及常用短语。",
+    "source_refs": [
+      {
+        "page": 64,
+        "evidence_quote": "## 3 反身代词 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8ddf6c4c304c",
+    "subject": "英语",
+    "name": "指示代词",
+    "canonical_name": "指示代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第4类，讲解this/that/these/those以及such、so、same的用法。",
+    "source_refs": [
+      {
+        "page": 65,
+        "evidence_quote": "## 4 指示代词 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:5bf66fd7d638",
+    "subject": "英语",
+    "name": "不定代词",
+    "canonical_name": "不定代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第5类，讲解one、none、all/both、each/every、another/other、either/neither、some/any、many/much、little/few、复合不定代词等。",
+    "source_refs": [
+      {
+        "page": 68,
+        "evidence_quote": "## 不定代词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2ae66b5ec8a9",
+    "subject": "英语",
+    "name": "疑问代词",
+    "canonical_name": "疑问代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第6类，讲解who/whom、whose、which/what、what与who指人区别、whatever/whoever。",
+    "source_refs": [
+      {
+        "page": 77,
+        "evidence_quote": "## 6 疑问代词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:23428ba941da",
+    "subject": "英语",
+    "name": "连接代词和关系代词",
+    "canonical_name": "连接代词和关系代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第8类，原文仅给出定义并说明详细用法在名词性从句和定语从句专项中讲解。",
+    "source_refs": [
+      {
+        "page": 78,
+        "evidence_quote": "## 8 连接代词和关系代词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:cb4322345a8e",
+    "subject": "英语",
+    "name": "相互代词",
+    "canonical_name": "相互代词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第7类，讲解each other和one another及其所有格。",
+    "source_refs": [
+      {
+        "page": 78,
+        "evidence_quote": "## 7 相互代词 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2ebb6ffba8ec",
+    "subject": "英语",
+    "name": "it的用法",
+    "canonical_name": "it的用法",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "代词知识清单第9类，讲解it的指代、形式宾语、形式主语、强调句型及常用句型。",
+    "source_refs": [
+      {
+        "page": 79,
+        "evidence_quote": "## 9 it的用法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:506a351e2f98",
+    "subject": "英语",
+    "name": "基数词",
+    "canonical_name": "基数词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "基数词的构成、用法及与某些词的位置关系。",
+    "source_refs": [
+      {
+        "page": 82,
+        "evidence_quote": "## 基数词 $ ^{☆} $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8d01455a49ae",
+    "subject": "英语",
+    "name": "六、数词",
+    "canonical_name": "六、数词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "数词包括基数词和序数词，表示数目多少或顺序，并可在句中作主语、宾语、表语、定语、同位语等。",
+    "source_refs": [
+      {
+        "page": 82,
+        "evidence_quote": "## 六、 数词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ceddbe5a0cbd",
+    "subject": "英语",
+    "name": "序数词",
+    "canonical_name": "序数词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "序数词的构成与用法。",
+    "source_refs": [
+      {
+        "page": 83,
+        "evidence_quote": "## 2 序数词 ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:fb4af5a73dd0",
+    "subject": "英语",
+    "name": "数词的句法功能",
+    "canonical_name": "数词的句法功能",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "基数词和序数词在句中可作主语、表语、宾语、定语、同位语等。",
+    "source_refs": [
+      {
+        "page": 84,
+        "evidence_quote": "## 3 数词的句法功能 ⭐"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:9562992d5dde",
+    "subject": "英语",
+    "name": "数词的应用",
+    "canonical_name": "数词的应用",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "序号、时间、年龄、算式、长宽高、温度、倍数、每隔等的表示。",
+    "source_refs": [
+      {
+        "page": 85,
+        "evidence_quote": "## 5 数词的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e64e29efd912",
+    "subject": "英语",
+    "name": "分数、百分数和小数",
+    "canonical_name": "分数、百分数和小数",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "分数、百分数和小数的读法与表示。",
+    "source_refs": [
+      {
+        "page": 85,
+        "evidence_quote": "## 4 分数、百分数和小数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:1700fe2ab95a",
+    "subject": "英语",
+    "name": "七、介词",
+    "canonical_name": "七、介词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "介词表明名词、代词或相当于名词的成分与句中其他成分的关系，是虚词，不能单独作句子成分。",
+    "source_refs": [
+      {
+        "page": 89,
+        "evidence_quote": "# 七、介词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:61940cfcac7c",
+    "subject": "英语",
+    "name": "介词的分类",
+    "canonical_name": "介词的分类",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "按构成和意义对介词进行分类。",
+    "source_refs": [
+      {
+        "page": 89,
+        "evidence_quote": "## 1 介词的分类 $ ^{☆} $"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:08a80e2511f3",
+    "subject": "英语",
+    "name": "介词短语的构成",
+    "canonical_name": "介词短语的构成",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "介词加宾语构成介词短语，宾语可为名词、代词、数词、动名词、从句等。",
+    "source_refs": [
+      {
+        "page": 90,
+        "evidence_quote": "## 2 介词短语的构成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2a147dfa51d7",
+    "subject": "英语",
+    "name": "介词短语的句法功能",
+    "canonical_name": "介词短语的句法功能",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "介词短语可作定语、状语、表语、宾语补足语等。",
+    "source_refs": [
+      {
+        "page": 90,
+        "evidence_quote": "## 3 介词短语的句法功能★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8e61f3cc6dc8",
+    "subject": "英语",
+    "name": "常见介词的用法",
+    "canonical_name": "常见介词的用法",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "about、above、against、as、at、beyond、by、for、from、in、of、on、over、under、with等介词的用法。",
+    "source_refs": [
+      {
+        "page": 90,
+        "evidence_quote": "## 4 常见介词的用法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:5511e19cb678",
+    "subject": "英语",
+    "name": "常见易混介词（短语）辨析",
+    "canonical_name": "常见易混介词（短语）辨析",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "对位置、时间、方位、原因、方式等易混介词或短语进行辨析。",
+    "source_refs": [
+      {
+        "page": 96,
+        "evidence_quote": "## 5 常见易混介词（短语）辨析"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:c3459b0886bb478b",
+    "subject": "英语",
+    "name": "八、连词",
+    "canonical_name": "八、连词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 102,
+        "printed_page": 87,
+        "evidence_quote": "目录：八、连词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:213731f06d75",
+    "subject": "英语",
+    "name": "并列连词",
+    "canonical_name": "并列连词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "连词中表示并列、转折对比、选择、因果、时间等关系的类别。",
+    "source_refs": [
+      {
+        "page": 103,
+        "evidence_quote": "## 1 并列连词 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ac08533854f7",
+    "subject": "英语",
+    "name": "连词",
+    "canonical_name": "连词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "词法专题，分为并列连词和从属连词。",
+    "source_refs": [
+      {
+        "page": 103,
+        "evidence_quote": "## 八、 连词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:03fc6c6a7a0c",
+    "subject": "英语",
+    "name": "从属连词",
+    "canonical_name": "从属连词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "引导状语从句和名词性从句的连词。",
+    "source_refs": [
+      {
+        "page": 106,
+        "evidence_quote": "## 2 从属连词★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:6c67e1362d2463d5",
+    "subject": "英语",
+    "name": "九、冠词",
+    "canonical_name": "九、冠词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 106,
+        "printed_page": 91,
+        "evidence_quote": "目录：九、冠词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:25edb3537162",
+    "subject": "英语",
+    "name": "不定冠词 a/an",
+    "canonical_name": "不定冠词 a/an",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "不定冠词a/an的读音、基本用法、特殊惯用法、固定搭配和位置。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "## 1 不定冠词 a/an ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:842c0253e863",
+    "subject": "英语",
+    "name": "冠词",
+    "canonical_name": "冠词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "词法专题，包括不定冠词、定冠词、零冠词及有无冠词的区别。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "## 九、 冠词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:14be358c03e2",
+    "subject": "英语",
+    "name": "定冠词 the",
+    "canonical_name": "定冠词 the",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "定冠词the的概述、基本用法、其他用法、固定搭配和位置。",
+    "source_refs": [
+      {
+        "page": 110,
+        "evidence_quote": "## 2 定冠词 the ★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:1304bff572ae",
+    "subject": "英语",
+    "name": "零冠词",
+    "canonical_name": "零冠词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "不用冠词的情况及零冠词固定搭配。",
+    "source_refs": [
+      {
+        "page": 112,
+        "evidence_quote": "## 3 零冠词 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:9042f7bb691d",
+    "subject": "英语",
+    "name": "有无冠词的区别",
+    "canonical_name": "有无冠词的区别",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "对比不用冠词与使用冠词意义不同的短语。",
+    "source_refs": [
+      {
+        "page": 114,
+        "evidence_quote": "## 4 有无冠词的区别"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:ccb6b1a4c698db29",
+    "subject": "英语",
+    "name": "十、感叹词",
+    "canonical_name": "十、感叹词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 114,
+        "printed_page": 99,
+        "evidence_quote": "目录：十、感叹词"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:1fc907526142",
+    "subject": "英语",
+    "name": "常见的感叹词的用法",
+    "canonical_name": "常见的感叹词的用法",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "oh、ah、hello、come、dear、well、there、man、boy等常见感叹词的用法。",
+    "source_refs": [
+      {
+        "page": 115,
+        "evidence_quote": "## 常见的感叹词的用法★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:35c4e8008128",
+    "subject": "英语",
+    "name": "感叹词",
+    "canonical_name": "感叹词",
+    "parent_id": "cs01:英语:2fe134eb1e44",
+    "structure_type": "topic",
+    "description": "词法专题，介绍常见感叹词的用法。",
+    "source_refs": [
+      {
+        "page": 115,
+        "evidence_quote": "## 十、 感叹词"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:c168d246ed46",
+    "subject": "英语",
+    "name": "构词法",
+    "canonical_name": "构词法",
+    "parent_id": "cs01:英语:848d2cb40ec4",
+    "structure_type": "topic",
+    "description": "第2章，介绍派生法、转化法、合成法及缩写和简写。",
+    "source_refs": [
+      {
+        "page": 117,
+        "evidence_quote": "# 第2章 构词法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:33051974460b",
+    "subject": "英语",
+    "name": "前缀",
+    "canonical_name": "前缀",
+    "parent_id": "cs01:英语:848d2cb40ec4",
+    "structure_type": "topic",
+    "description": "改变词义的前缀，按否定、时间序列位置、程度数量、距离、特殊意义等分类。",
+    "source_refs": [
+      {
+        "page": 118,
+        "evidence_quote": "### 1. 前缀"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:4b0648614fef",
+    "subject": "英语",
+    "name": "派生法",
+    "canonical_name": "派生法",
+    "parent_id": "cs01:英语:848d2cb40ec4",
+    "structure_type": "topic",
+    "description": "在词根前后加词缀构成新词的方法，包括前缀和后缀。",
+    "source_refs": [
+      {
+        "page": 118,
+        "evidence_quote": "## 1 派生法 ★☆☆"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b124476d2172",
+    "subject": "英语",
+    "name": "后缀",
+    "canonical_name": "后缀",
+    "parent_id": "cs01:英语:848d2cb40ec4",
+    "structure_type": "topic",
+    "description": "常改变词性的后缀，本段主要介绍动词派生为名词的后缀。",
+    "source_refs": [
+      {
+        "page": 120,
+        "evidence_quote": "### 2. 后缀"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:41e8cb22f9a1",
+    "subject": "英语",
+    "name": "句子的种类和成分",
+    "canonical_name": "句子的种类和成分",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "第127页总览句法内容，包括句子的种类和句子的成分（按结构、按功能分类）。",
+    "source_refs": [
+      {
+        "page": 127,
+        "evidence_quote": "## 句子的种类和成分"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:37ad62292a41670a",
+    "subject": "英语",
+    "name": "一、句子种类",
+    "canonical_name": "一、句子种类",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 127,
+        "printed_page": 112,
+        "evidence_quote": "目录：一、句子种类"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:d0925b35b016",
+    "subject": "英语",
+    "name": "句子种类",
+    "canonical_name": "句子种类",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "第128页“一、句子种类”，包括陈述句、疑问句、祈使句、感叹句。",
+    "source_refs": [
+      {
+        "page": 128,
+        "evidence_quote": "## 一、 句子种类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:05be0dd3a43171f1",
+    "subject": "英语",
+    "name": "二、句子成分：按结构分类",
+    "canonical_name": "二、句子成分：按结构分类",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 135,
+        "printed_page": 120,
+        "evidence_quote": "目录：二、句子成分：按结构分类"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:9ce41d6b2ae4",
+    "subject": "英语",
+    "name": "句子成分：按结构分类",
+    "canonical_name": "句子成分：按结构分类",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "第136页“二、句子成分：按结构分类”，包括名词短语、动词短语、形容词短语、副词短语、介词短语。",
+    "source_refs": [
+      {
+        "page": 136,
+        "evidence_quote": "## 二、 句子成分：按结构分类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:5f95fab7897f9f8e",
+    "subject": "英语",
+    "name": "三、句子成分：按功能分类",
+    "canonical_name": "三、句子成分：按功能分类",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 138,
+        "printed_page": 123,
+        "evidence_quote": "目录：三、句子成分：按功能分类"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:304fd14181cc",
+    "subject": "英语",
+    "name": "句子成分：按功能分类",
+    "canonical_name": "句子成分：按功能分类",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "第139页“三、句子成分：按功能分类”，包括主语、谓语、宾语、补足语、状语、表语、定语、同位语等。",
+    "source_refs": [
+      {
+        "page": 139,
+        "evidence_quote": "# 三、句子成分：按功能分类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b6be0584d37e",
+    "subject": "英语",
+    "name": "句子成分",
+    "canonical_name": "句子成分",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "本段涉及状语、表语、定语、同位语等句子成分。",
+    "source_refs": [
+      {
+        "page": 141,
+        "evidence_quote": "## 5 状语（A）★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:f9ffffc3d743ee5e",
+    "subject": "英语",
+    "name": "四、基本句型",
+    "canonical_name": "四、基本句型",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 142,
+        "printed_page": 127,
+        "evidence_quote": "目录：四、基本句型"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8ba04812999d",
+    "subject": "英语",
+    "name": "基本句型",
+    "canonical_name": "基本句型",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "简单句的基本构成形式及 there be 句型。",
+    "source_refs": [
+      {
+        "page": 143,
+        "evidence_quote": "## 四、 基本句型"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:d53261acae564d3f",
+    "subject": "英语",
+    "name": "五、谓语动词的时态",
+    "canonical_name": "五、谓语动词的时态",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 144,
+        "printed_page": 129,
+        "evidence_quote": "目录：五、谓语动词的时态"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:d3b1d2564138",
+    "subject": "英语",
+    "name": "谓语动词的时态",
+    "canonical_name": "谓语动词的时态",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "英语谓语动词时态的构成与用法。",
+    "source_refs": [
+      {
+        "page": 145,
+        "evidence_quote": "## 五、 谓语动词的时态"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:4c69d5a379cd6e16",
+    "subject": "英语",
+    "name": "六、被动语态",
+    "canonical_name": "六、被动语态",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 155,
+        "printed_page": 140,
+        "evidence_quote": "目录：六、被动语态"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ae3b124fe80c",
+    "subject": "英语",
+    "name": "被动语态",
+    "canonical_name": "被动语态",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "被动语态的构成、使用情况、主动被动转换及主动形式表被动等。",
+    "source_refs": [
+      {
+        "page": 156,
+        "evidence_quote": "## 六、 被动语态"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:6d8bbccd6bef0e29",
+    "subject": "英语",
+    "name": "七、动词的非谓语形式",
+    "canonical_name": "七、动词的非谓语形式",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 160,
+        "printed_page": 145,
+        "evidence_quote": "目录：七、动词的非谓语形式"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2a98659e2125",
+    "subject": "英语",
+    "name": "动词不定式",
+    "canonical_name": "动词不定式",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解动词不定式的形式、意义、句法功能、省略及主动形式表被动等内容。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "## 2 动词不定式 ★★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:a18dc723366b",
+    "subject": "英语",
+    "name": "动词的非谓语形式",
+    "canonical_name": "动词的非谓语形式",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "第七章语法知识，系统讲解非谓语动词的分类、形式、句法功能及独立主格结构。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "# 七、动词的非谓语形式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:d668ccc2ba87",
+    "subject": "英语",
+    "name": "动词的非谓语形式概述",
+    "canonical_name": "动词的非谓语形式概述",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "介绍非谓语动词的定义、分类、句法功能和时间参照特点。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "## 1 动词的非谓语形式概述"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:3a6691da3ca2",
+    "subject": "英语",
+    "name": "动词-ing形式",
+    "canonical_name": "动词-ing形式",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解动名词和现在分词的形式与句法功能。",
+    "source_refs": [
+      {
+        "page": 167,
+        "evidence_quote": "## 3 动词-ing 形式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:617bae388a39",
+    "subject": "英语",
+    "name": "动词-ed形式",
+    "canonical_name": "动词-ed形式",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解过去分词的形式、句法功能及与现在分词的区别。",
+    "source_refs": [
+      {
+        "page": 171,
+        "evidence_quote": "## 4 动词-ed形式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:c73f93580fe0",
+    "subject": "英语",
+    "name": "动词的非谓语形式作相同句子成分的区别",
+    "canonical_name": "动词的非谓语形式作相同句子成分的区别",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "比较不定式、现在分词、过去分词、动名词作定语、宾补、状语、主语、宾语、表语时的差异。",
+    "source_refs": [
+      {
+        "page": 173,
+        "evidence_quote": "## 5 动词的非谓语形式作相同句子成分的区别"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:f9e6adc34b26",
+    "subject": "英语",
+    "name": "独立主格结构",
+    "canonical_name": "独立主格结构",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解独立主格结构的构成、特点和状语功能。",
+    "source_refs": [
+      {
+        "page": 177,
+        "evidence_quote": "## 6 独立主格结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:8c47842b6ac7693a",
+    "subject": "英语",
+    "name": "八、主谓一致",
+    "canonical_name": "八、主谓一致",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 177,
+        "printed_page": 162,
+        "evidence_quote": "目录：八、主谓一致"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:49f8ad4e7e2d",
+    "subject": "英语",
+    "name": "主谓一致三原则",
+    "canonical_name": "主谓一致三原则",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "介绍语法一致、意义一致和就近一致三原则。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "## 1 主谓一致三原则 ★★"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:76b75af472f9",
+    "subject": "英语",
+    "name": "主谓一致应注意的问题",
+    "canonical_name": "主谓一致应注意的问题",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "分别说明代词作主语和名词作主语时的主谓一致细节。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "## 2 主谓一致应注意的问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b307e64ded7f",
+    "subject": "英语",
+    "name": "主谓一致",
+    "canonical_name": "主谓一致",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "第八章语法知识，讲解谓语动词与主语在人称和数上保持一致的原则及注意问题。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "# 八、主谓一致"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:9db23158f47a90f1",
+    "subject": "英语",
+    "name": "九、并列复合句",
+    "canonical_name": "九、并列复合句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 185,
+        "printed_page": 170,
+        "evidence_quote": "目录：九、并列复合句"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:894eefa5bfd2",
+    "subject": "英语",
+    "name": "并列复合句",
+    "canonical_name": "并列复合句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "由并列连词把两个或两个以上分句连在一起的句子；本段列出并列、转折、因果、选择等常见并列连词，并说明 when、while 的并列用法。",
+    "source_refs": [
+      {
+        "page": 186,
+        "evidence_quote": "由并列连词把两个或两个以上的分句(简单句或主从复合句)连在一起的句子叫并列复合句。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:a418ff5c58d5af93",
+    "subject": "英语",
+    "name": "十、主从复合句",
+    "canonical_name": "十、主从复合句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 186,
+        "printed_page": 171,
+        "evidence_quote": "目录：十、主从复合句"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2a03e6e52603",
+    "subject": "英语",
+    "name": "状语从句",
+    "canonical_name": "状语从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "在句中作状语的从句，修饰主句中的动词、形容词或整个主句；本段介绍九类状语从句及时间、地点、原因、目的、结果、条件、让步、比较、方式状语从句和省略。",
+    "source_refs": [
+      {
+        "page": 187,
+        "evidence_quote": "在句中作状语的从句叫状语从句，状语从句修饰主句中的动词、形容词或整个主句"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7de9e63d4c52",
+    "subject": "英语",
+    "name": "主从复合句",
+    "canonical_name": "主从复合句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "由一个主句和一个或一个以上从句构成；原文列出状语从句、定语从句及名词性从句（主语从句、宾语从句、表语从句、同位语从句），本段主要展开状语从句和定语从句开头。",
+    "source_refs": [
+      {
+        "page": 187,
+        "evidence_quote": "主从复合句由一个主句和一个或一个以上的从句构成。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b8435ede6253",
+    "subject": "英语",
+    "name": "定语从句",
+    "canonical_name": "定语从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "在主从复合句中作定语的从句；本段介绍先行词、关系词分类、限制性与非限制性定语从句，以及 that、who/whom、whose 的用法。",
+    "source_refs": [
+      {
+        "page": 198,
+        "evidence_quote": "在主从复合句中作定语的从句称为定语从句。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:126e025cbd5b",
+    "subject": "英语",
+    "name": "名词性从句",
+    "canonical_name": "名词性从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "按句法功能分为主语从句、宾语从句、表语从句和同位语从句。",
+    "source_refs": [
+      {
+        "page": 208,
+        "evidence_quote": "名词性从句是在句子中起名词作用的句子，其功能相当于名词词组，在句中能充当主语、宾语、表语、同位语。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:45f91f813cb4",
+    "subject": "英语",
+    "name": "主语从句",
+    "canonical_name": "主语从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "在主从复合句中作主语的从句。",
+    "source_refs": [
+      {
+        "page": 208,
+        "evidence_quote": "在主从复合句中作主语的从句称为主语从句。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e0dafd4a89d0",
+    "subject": "英语",
+    "name": "宾语从句",
+    "canonical_name": "宾语从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "在主从复合句中作宾语的从句。",
+    "source_refs": [
+      {
+        "page": 210,
+        "evidence_quote": "在主从复合句中作宾语的从句称为宾语从句。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:cc7f11188fba",
+    "subject": "英语",
+    "name": "表语从句",
+    "canonical_name": "表语从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "在主从复合句中作表语的从句。",
+    "source_refs": [
+      {
+        "page": 214,
+        "evidence_quote": "在主从复合句中作表语的从句称为表语从句。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:312b0f340002",
+    "subject": "英语",
+    "name": "同位语从句",
+    "canonical_name": "同位语从句",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "在主从复合句中作同位语的从句，用来对前面的名词进行解释说明。",
+    "source_refs": [
+      {
+        "page": 216,
+        "evidence_quote": "在主从复合句中作同位语的从句称为同位语从句。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:3ceb7d910d8b3ebd",
+    "subject": "英语",
+    "name": "十一、省略",
+    "canonical_name": "十一、省略",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 216,
+        "printed_page": 201,
+        "evidence_quote": "目录：十一、省略"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:41116e095bb9",
+    "subject": "英语",
+    "name": "省略",
+    "canonical_name": "省略",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "为避免重复或根据语法要求，在不引起歧义的前提下省略句中的功能词或成分，使语言简洁、重点突出。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "有时为了避免重复或根据语法要求，在不引起歧义的前提下，可省略句中的一些功能词或成分。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:c3f7f8fafb73",
+    "subject": "英语",
+    "name": "词法的省略",
+    "canonical_name": "词法的省略",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "包括冠词、家庭成员称谓、名词所有格后名词、介词、连词和从句引导词、不定式等的省略。",
+    "source_refs": [
+      {
+        "page": 217,
+        "evidence_quote": "1. 冠词的省略"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:82b808d65eb1",
+    "subject": "英语",
+    "name": "句法的省略",
+    "canonical_name": "句法的省略",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "包括简单句中的省略等句法层面的省略。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "2 句法的省略"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b26a21c0b8be",
+    "subject": "英语",
+    "name": "十二、倒装",
+    "canonical_name": "十二、倒装",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解部分倒装、全部倒装和形式倒装。",
+    "source_refs": [
+      {
+        "page": 223,
+        "evidence_quote": "## 十二、 倒装"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:4c1fd22f536e",
+    "subject": "英语",
+    "name": "十三、强调",
+    "canonical_name": "十三、强调",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解强调句型、强调谓语、What从句表强调及其他强调方式。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "# 十三、强调"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:80bc0a10ba2b",
+    "subject": "英语",
+    "name": "十四、虚拟语气",
+    "canonical_name": "十四、虚拟语气",
+    "parent_id": "cs01:英语:4682f8660a20",
+    "structure_type": "topic",
+    "description": "讲解虚拟语气在条件句、从句及其他结构中的用法。",
+    "source_refs": [
+      {
+        "page": 230,
+        "evidence_quote": "# 十四、虚拟语气"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:9d46d7bc56c8",
+    "subject": "英语",
+    "name": "一、听力",
+    "canonical_name": "一、听力",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "听力题型解读、材料特点、设问方式与解题技巧。",
+    "source_refs": [
+      {
+        "page": 235,
+        "evidence_quote": "## 一、 听力"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:4a6f432600465488",
+    "subject": "英语",
+    "name": "二、阅读理解",
+    "canonical_name": "二、阅读理解",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 241,
+        "printed_page": 226,
+        "evidence_quote": "目录：二、阅读理解"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:29707c2feb48",
+    "subject": "英语",
+    "name": "细节理解题",
+    "canonical_name": "细节理解题",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "阅读理解中的细节理解题型，下分直接信息题、间接信息题、综合信息题、数字信息题、细节排序题、正误判断题。",
+    "source_refs": [
+      {
+        "page": 242,
+        "evidence_quote": "### 1. 细节理解题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7cdaf6921fab",
+    "subject": "英语",
+    "name": "阅读理解",
+    "canonical_name": "阅读理解",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "阅读理解题型总章，包含细节理解题、推理判断题、主旨大意题、推测词义题等。",
+    "source_refs": [
+      {
+        "page": 242,
+        "evidence_quote": "## 二、 阅读理解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:cfdddb78dd58",
+    "subject": "英语",
+    "name": "推理判断题",
+    "canonical_name": "推理判断题",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "阅读理解中的推理判断题型，下分隐含信息推断、文章出处/类型、写作意图/手法、观点态度、人物形象/事物特点、作者身份/目标读者、下文推断等。",
+    "source_refs": [
+      {
+        "page": 246,
+        "evidence_quote": "### 2. 推理判断题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:acae2b86c6f4",
+    "subject": "英语",
+    "name": "主旨大意题",
+    "canonical_name": "主旨大意题",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "阅读理解中的主旨大意题型，含最佳标题类、段落大意类、文章主旨类，并介绍结构法、主题句法、关键词法等。",
+    "source_refs": [
+      {
+        "page": 252,
+        "evidence_quote": "# 3. 主旨大意题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:5622875e48ba",
+    "subject": "英语",
+    "name": "推测词义题",
+    "canonical_name": "推测词义题",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "阅读理解中的推测词义题型，含词义猜测题与代词指代题，并介绍逻辑关系法、词汇线索法、具体语境法、追根溯源法。",
+    "source_refs": [
+      {
+        "page": 256,
+        "evidence_quote": "### 4. 推测词义题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:8dd92b847c73653f",
+    "subject": "英语",
+    "name": "三、七选五阅读",
+    "canonical_name": "三、七选五阅读",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 257,
+        "printed_page": 242,
+        "evidence_quote": "目录：三、七选五阅读"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ea8605fab11a",
+    "subject": "英语",
+    "name": "七选五阅读",
+    "canonical_name": "七选五阅读",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "七选五阅读题型总章，介绍主旨句、过渡句、细节句三类设空及词汇衔接法、逻辑衔接法。",
+    "source_refs": [
+      {
+        "page": 258,
+        "evidence_quote": "## 三、 七选五阅读"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b5916c72fef1",
+    "subject": "英语",
+    "name": "七选五（阅读填空）解题技巧",
+    "canonical_name": "七选五（阅读填空）解题技巧",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "承接七选五解题指导，介绍结构衔接法及标题、句式、问答式线索法。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "结构衔接具有启发、推进或引出下文的特点，有多种体现形式。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:53c1bd5d5d1199cd",
+    "subject": "英语",
+    "name": "四、完形填空",
+    "canonical_name": "四、完形填空",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 262,
+        "printed_page": 247,
+        "evidence_quote": "目录：四、完形填空"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:39be203a2d27",
+    "subject": "英语",
+    "name": "完形填空",
+    "canonical_name": "完形填空",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "介绍完形填空的题型解读、考查角度、解题步骤和解题技巧。",
+    "source_refs": [
+      {
+        "page": 263,
+        "evidence_quote": "四、完形填空"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:d393c72828b0c9b3",
+    "subject": "英语",
+    "name": "五、语法填空",
+    "canonical_name": "五、语法填空",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 268,
+        "printed_page": 253,
+        "evidence_quote": "目录：五、语法填空"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:3d46620ae39f",
+    "subject": "英语",
+    "name": "语法填空",
+    "canonical_name": "语法填空",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "介绍语法填空的题型解读、解题步骤，以及有提示词和无提示词填空技巧。",
+    "source_refs": [
+      {
+        "page": 269,
+        "evidence_quote": "五、 语法填空"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:715514254824a055",
+    "subject": "英语",
+    "name": "六、单项填空（天津卷）",
+    "canonical_name": "六、单项填空（天津卷）",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 274,
+        "printed_page": 259,
+        "evidence_quote": "目录：六、单项填空（天津卷）"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:a30d624e0043",
+    "subject": "英语",
+    "name": "单项填空（天津卷）",
+    "canonical_name": "单项填空（天津卷）",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "介绍天津卷单项填空的词义辨析型、语法型和情景交际型试题。",
+    "source_refs": [
+      {
+        "page": 275,
+        "evidence_quote": "六、 单项填空（天津卷）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:英语:s:92009fe4762362d9",
+    "subject": "英语",
+    "name": "七、短文改错",
+    "canonical_name": "七、短文改错",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 278,
+        "printed_page": 263,
+        "evidence_quote": "目录：七、短文改错"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:57832ac8576d",
+    "subject": "英语",
+    "name": "短文改错",
+    "canonical_name": "短文改错",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "介绍短文改错的题型解读、设错特点、解题步骤、解题原则和错误类型。",
+    "source_refs": [
+      {
+        "page": 279,
+        "evidence_quote": "七、 短文改错"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:62d09b031b39",
+    "subject": "英语",
+    "name": "错误类型2: 句法错误",
+    "canonical_name": "错误类型2: 句法错误",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "短文改错中的句法错误归纳，包含时态语态、主谓一致、非谓语动词、从句引导词和句型结构等。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "错误类型2: 句法错误"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7e16eddc4a5b",
+    "subject": "英语",
+    "name": "错误类型3：行文逻辑错误",
+    "canonical_name": "错误类型3：行文逻辑错误",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "短文改错中的行文逻辑错误，涉及并列连词和信息重复。",
+    "source_refs": [
+      {
+        "page": 283,
+        "evidence_quote": "错误类型3：行文逻辑错误"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:68ff64aca2da",
+    "subject": "英语",
+    "name": "八、阅读表达",
+    "canonical_name": "八、阅读表达",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "阅读表达题型解读、命题类型、解题指导及六类题型。",
+    "source_refs": [
+      {
+        "page": 284,
+        "evidence_quote": "## 八、 阅读表达"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:45267b89efae",
+    "subject": "英语",
+    "name": "九、书面表达",
+    "canonical_name": "九、书面表达",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "书面表达的题型解读及写作类型，重点为应用文写作。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "## 九、 书面表达"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:93d9200f9382",
+    "subject": "英语",
+    "name": "应用文写作",
+    "canonical_name": "应用文写作",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "实用文体写作，主要包括书信/邮件、通知、演讲稿、宣传稿等。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "应用文属于实用文体，主要包括书信/邮件、通知、演讲稿、宣传稿等。"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b781ca3ad28d",
+    "subject": "英语",
+    "name": "书信/邮件",
+    "canonical_name": "书信/邮件",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "近年书面表达主要考查形式，包含邀请信、申请信、告知信、建议信/推荐信、求助信、感谢信、道歉信等。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "## 1 书信/邮件"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:1514c2a6393e",
+    "subject": "英语",
+    "name": "通知",
+    "canonical_name": "通知",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "用于布置工作、传达信息或宣布即将发生的事情，分为口头通知和书面通知。",
+    "source_refs": [
+      {
+        "page": 300,
+        "evidence_quote": "## 2 通知"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:06861f41eb02",
+    "subject": "英语",
+    "name": "写作指导",
+    "canonical_name": "写作指导",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "本段开头的写作指导总标题，统领后续多种写作类型。",
+    "source_refs": [
+      {
+        "page": 301,
+        "evidence_quote": "## 写作指导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8590b8c37713",
+    "subject": "英语",
+    "name": "演讲稿/发言稿/致辞稿/宣传稿",
+    "canonical_name": "演讲稿/发言稿/致辞稿/宣传稿",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文以“3 演讲稿/发言稿/致辞稿/宣传稿”标出的写作类型。",
+    "source_refs": [
+      {
+        "page": 302,
+        "evidence_quote": "## 3 演讲稿/发言稿/致辞稿/宣传稿"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:20362c17b02e",
+    "subject": "英语",
+    "name": "叙事类记叙文",
+    "canonical_name": "叙事类记叙文",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "以叙事为主、按时间线索叙述事件经过的记叙文写作类型。",
+    "source_refs": [
+      {
+        "page": 303,
+        "evidence_quote": "### 1. 叙事类记叙文"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:9217c72c8e61",
+    "subject": "英语",
+    "name": "记叙/议论/说明/报道类写作",
+    "canonical_name": "记叙/议论/说明/报道类写作",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文标出的记叙、议论、说明、报道类写作总类。",
+    "source_refs": [
+      {
+        "page": 303,
+        "evidence_quote": "## 记叙/议论/说明/报道类写作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:cd51ef6dfcec",
+    "subject": "英语",
+    "name": "记叙文",
+    "canonical_name": "记叙文",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文标出的记叙文写作大类。",
+    "source_refs": [
+      {
+        "page": 303,
+        "evidence_quote": "## 1 记叙文"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:64c7042f73e8",
+    "subject": "英语",
+    "name": "记人类记叙文",
+    "canonical_name": "记人类记叙文",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "以介绍和描述人物为主的记叙文写作类型。",
+    "source_refs": [
+      {
+        "page": 305,
+        "evidence_quote": "### 2. 记人类记叙文"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:746ea7ac8047",
+    "subject": "英语",
+    "name": "议论文",
+    "canonical_name": "议论文",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文标出的议论文写作类型。",
+    "source_refs": [
+      {
+        "page": 306,
+        "evidence_quote": "## 2 议论文"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2a0d70585b26",
+    "subject": "英语",
+    "name": "说明文",
+    "canonical_name": "说明文",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文标出的说明文写作类型。",
+    "source_refs": [
+      {
+        "page": 308,
+        "evidence_quote": "## 3 说明文"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b4d46c1555f3",
+    "subject": "英语",
+    "name": "报道",
+    "canonical_name": "报道",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文标出的报道写作类型，由标题、导语、主体和结语构成。",
+    "source_refs": [
+      {
+        "page": 309,
+        "evidence_quote": "## 4 报道"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:094848635e4d",
+    "subject": "英语",
+    "name": "读后续写",
+    "canonical_name": "读后续写",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "原文标出的读后续写专题，包含题型解读、写作步骤和分类示例。",
+    "source_refs": [
+      {
+        "page": 311,
+        "evidence_quote": "## 读后续写"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:a88c4d34f3a7",
+    "subject": "英语",
+    "name": "读后续写写作步骤",
+    "canonical_name": "读后续写写作步骤",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "读后续写的文本分析、预测情节发展、遣词造句三个步骤。",
+    "source_refs": [
+      {
+        "page": 311,
+        "evidence_quote": "## 写作步骤"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ad3d7b8aa16e",
+    "subject": "英语",
+    "name": "校园生活类",
+    "canonical_name": "校园生活类",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "读后续写中校园生活类示例，围绕David参加越野赛跑。",
+    "source_refs": [
+      {
+        "page": 311,
+        "evidence_quote": "## 1 校园生活类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:d467acb8ca70",
+    "subject": "英语",
+    "name": "读后续写题型解读",
+    "canonical_name": "读后续写题型解读",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "读后续写的考查能力、篇幅、分值、主题语境和体裁说明。",
+    "source_refs": [
+      {
+        "page": 311,
+        "evidence_quote": "## 题型解读"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:c968f41adf02",
+    "subject": "英语",
+    "name": "家庭温情类",
+    "canonical_name": "家庭温情类",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "读后续写中家庭温情类示例，围绕双胞胎母亲节做早餐。",
+    "source_refs": [
+      {
+        "page": 314,
+        "evidence_quote": "## 2 家庭温情类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7dfc66a20544",
+    "subject": "英语",
+    "name": "善行义举类",
+    "canonical_name": "善行义举类",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "读后续写中善行义举类示例，围绕作者在施粥所做义工。",
+    "source_refs": [
+      {
+        "page": 317,
+        "evidence_quote": "## 善行义举类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:c3830c6b17ae",
+    "subject": "英语",
+    "name": "关爱动物类",
+    "canonical_name": "关爱动物类",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "读后续写中关爱动物类示例，围绕救助蜂鸟。",
+    "source_refs": [
+      {
+        "page": 320,
+        "evidence_quote": "## 关爱动物类"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:136f70775d0c",
+    "subject": "英语",
+    "name": "写作指导（读后续写）",
+    "canonical_name": "写作指导（读后续写）",
+    "parent_id": "cs01:英语:7f4ac4efbc3a",
+    "structure_type": "topic",
+    "description": "围绕读后续写展开的写作指导板块，含文本分析、情节预测、遣词造句与示例范文。",
+    "source_refs": [
+      {
+        "page": 321,
+        "evidence_quote": "## 写作指导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:361fe08f67d6",
+    "subject": "英语",
+    "name": "概要写作",
+    "canonical_name": "概要写作",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "概要写作题型解读、写作步骤、示例与同义替换素材。",
+    "source_refs": [
+      {
+        "page": 330,
+        "evidence_quote": "# 概要写作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e4adc0076daa",
+    "subject": "英语",
+    "name": "课标词汇分类详解",
+    "canonical_name": "课标词汇分类详解",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "section",
+    "description": "按A-Z字母范围编排的课标词汇分类详解，本段覆盖A、B部分。",
+    "source_refs": [
+      {
+        "page": 333,
+        "evidence_quote": "## 课标词汇分类详解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:049e43b043a8",
+    "subject": "英语",
+    "name": "P字母词汇",
+    "canonical_name": "P字母词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "P字母词汇总节，下含初中、高中必修、高中选择性必修三个层级。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "## P"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:58a7cb065b0d",
+    "subject": "英语",
+    "name": "P-初中英语词汇",
+    "canonical_name": "P-初中英语词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "P字母下的初中英语词汇，从Pacific至put。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "## 初中英语词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:fb6d4e5ad85e",
+    "subject": "英语",
+    "name": "O字母词汇（页381起始节选）",
+    "canonical_name": "O字母词汇（页381起始节选）",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "页面381开头至owe为O字母词条，未出现显式O标题，按词形和后续P标题推断为O字母词汇表尾部节选。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "oppose/əˈpəʊz/vt.反对；与……角逐"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:28d68493c107",
+    "subject": "英语",
+    "name": "P-高中必修词汇",
+    "canonical_name": "P-高中必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "P字母下的高中必修词汇，从package至pudding。",
+    "source_refs": [
+      {
+        "page": 384,
+        "evidence_quote": "## 高中必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e0fc2dab29e5",
+    "subject": "英语",
+    "name": "P-高中选择性必修词汇",
+    "canonical_name": "P-高中选择性必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "P字母下的高中选择性必修词汇，从pace至pursue。",
+    "source_refs": [
+      {
+        "page": 385,
+        "evidence_quote": "高中选择性必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:4785a07b29e9",
+    "subject": "英语",
+    "name": "Q-初中英语词汇",
+    "canonical_name": "Q-初中英语词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "Q字母下的初中英语词汇，从quarter至quit。",
+    "source_refs": [
+      {
+        "page": 386,
+        "evidence_quote": "## 初中英语词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:bec76180f4a2",
+    "subject": "英语",
+    "name": "Q字母词汇",
+    "canonical_name": "Q字母词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "Q字母词汇总节。",
+    "source_refs": [
+      {
+        "page": 386,
+        "evidence_quote": "## Q"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:83eed2709a6d",
+    "subject": "英语",
+    "name": "R字母词汇",
+    "canonical_name": "R字母词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "R字母词汇总节。",
+    "source_refs": [
+      {
+        "page": 387,
+        "evidence_quote": "R"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:99fe0a67501d",
+    "subject": "英语",
+    "name": "R-初中英语词汇",
+    "canonical_name": "R-初中英语词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "R字母下的初中英语词汇，从rabbit至Russian。",
+    "source_refs": [
+      {
+        "page": 387,
+        "evidence_quote": "## 初中英语词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:9ff8bb850aa1",
+    "subject": "英语",
+    "name": "Q-高中选择性必修词汇",
+    "canonical_name": "Q-高中选择性必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "Q字母下的高中选择性必修词汇，从qualify至quote；本段未见Q高中必修词汇标题。",
+    "source_refs": [
+      {
+        "page": 387,
+        "evidence_quote": "## 高中选择性必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:30e1dd7488c9",
+    "subject": "英语",
+    "name": "R-高中必修词汇",
+    "canonical_name": "R-高中必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "R字母下的高中必修词汇，从range至romantic/racial等。",
+    "source_refs": [
+      {
+        "page": 388,
+        "evidence_quote": "## 高中必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e49996f2320c",
+    "subject": "英语",
+    "name": "R-高中选择性必修词汇",
+    "canonical_name": "R-高中选择性必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "R字母下的高中选择性必修词汇，从radiation至rural。",
+    "source_refs": [
+      {
+        "page": 389,
+        "evidence_quote": "高中选择性必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:77ffe76ec83d",
+    "subject": "英语",
+    "name": "S-初中英语词汇",
+    "canonical_name": "S-初中英语词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "S字母下的初中英语词汇，从sad至swimming。",
+    "source_refs": [
+      {
+        "page": 391,
+        "evidence_quote": "## 初中英语词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:8d0464c6850a",
+    "subject": "英语",
+    "name": "S字母词汇",
+    "canonical_name": "S字母词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "S字母词汇总节。",
+    "source_refs": [
+      {
+        "page": 391,
+        "evidence_quote": "## S"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:2192aee5ee6a",
+    "subject": "英语",
+    "name": "S-高中必修词汇",
+    "canonical_name": "S-高中必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "S字母下的高中必修词汇，从satisfaction至system。",
+    "source_refs": [
+      {
+        "page": 395,
+        "evidence_quote": "## 高中必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b881c5efa8c3",
+    "subject": "英语",
+    "name": "S-高中选择性必修词汇",
+    "canonical_name": "S-高中选择性必修词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "S字母下的高中选择性必修词汇，从sail至symphony。",
+    "source_refs": [
+      {
+        "page": 397,
+        "evidence_quote": "高中选择性必修词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:59b86918d37f",
+    "subject": "英语",
+    "name": "T-初中英语词汇",
+    "canonical_name": "T-初中英语词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "T字母下的初中英语词汇，从table至本段末尾time等词条。",
+    "source_refs": [
+      {
+        "page": 399,
+        "evidence_quote": "## 初中英语词汇"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:e543c2e33555",
+    "subject": "英语",
+    "name": "T字母词汇",
+    "canonical_name": "T字母词汇",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "T字母词汇总节。",
+    "source_refs": [
+      {
+        "page": 399,
+        "evidence_quote": "## T"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:7b10668b9892",
+    "subject": "英语",
+    "name": "T-Z词汇表",
+    "canonical_name": "T-Z词汇表",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "本段主体为按字母顺序排列的T-Z词条，包含词性、释义、搭配和真题例句；原文未给出统一的章节标题，仅有重复出现的词汇分级标签。",
+    "source_refs": [
+      {
+        "page": 401,
+        "evidence_quote": "too/tu:/adv.也,还,又,太,过于,很,非常"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b870c7c454e3",
+    "subject": "英语",
+    "name": "词汇分级标签（初中/高中必修/高中选择性必修）",
+    "canonical_name": "词汇分级标签（初中/高中必修/高中选择性必修）",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "词汇表中用“初中英语词汇”“高中必修词汇”“高中选择性必修词汇”标签标注词条层级，标签在本段多次重复出现。",
+    "source_refs": [
+      {
+        "page": 402,
+        "evidence_quote": "## 高中必修词汇\n\ntalent/ˈtælənt/n. 天才, 天赋"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:118c10f6993d",
+    "subject": "英语",
+    "name": "附录1 语音",
+    "canonical_name": "附录1 语音",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "语音附录，包含字母、音标、音素、音节等内容。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "## 附录1 语音"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:5d0b7b7677fe",
+    "subject": "英语",
+    "name": "4. 音节",
+    "canonical_name": "4. 音节",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "语音附录中关于音节的内容。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "### 4. 音节"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ad52aa748c96",
+    "subject": "英语",
+    "name": "3. 音素",
+    "canonical_name": "3. 音素",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "语音附录中关于音素的内容。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "### 3. 音素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:b26a20a017a1",
+    "subject": "英语",
+    "name": "1. 字母",
+    "canonical_name": "1. 字母",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "语音附录中关于字母的内容。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "### 1. 字母"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:ed4b9e42fc99",
+    "subject": "英语",
+    "name": "附录",
+    "canonical_name": "附录",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "本段后部进入附录，包含语音和不规则动词表。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "## 附录"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:f4e7da6972d0",
+    "subject": "英语",
+    "name": "2. 音标",
+    "canonical_name": "2. 音标",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "语音附录中关于音标的内容。",
+    "source_refs": [
+      {
+        "page": 409,
+        "evidence_quote": "### 2. 音标"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:英语:22fe710805d9",
+    "subject": "英语",
+    "name": "附录2 常见不规则动词的过去式和过去分词巧记表",
+    "canonical_name": "附录2 常见不规则动词的过去式和过去分词巧记表",
+    "parent_id": "cs01:英语:bf0e56cd7d80",
+    "structure_type": "topic",
+    "description": "不规则动词过去式和过去分词巧记表，按AAA、ABA、ABC、ABB、AAB、有两种形式、情态动词等分类。",
+    "source_refs": [
+      {
+        "page": 411,
+        "evidence_quote": "## 附录2 常见不规则动词的过去式和过去分词巧记表"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

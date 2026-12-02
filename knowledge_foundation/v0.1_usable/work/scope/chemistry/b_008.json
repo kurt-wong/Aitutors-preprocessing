@@ -1,0 +1,426 @@
+{
+  "subject": "化学",
+  "batch": 8,
+  "request_ids": [
+    "kfch:化学:50f4af7a98fb532a",
+    "kfch:化学:5a8a8318d19967a6",
+    "kfch:化学:681882475f3bec20",
+    "kfch:化学:764e8d87681ac7d9",
+    "kfch:化学:773cbcac03290fac",
+    "kfch:化学:7ea900cb200adbfd",
+    "kfch:化学:8081a10538dd02c1",
+    "kfch:化学:8fd9afb7fb00d585",
+    "kfch:化学:985676ee98665007",
+    "kfch:化学:9d39215765d7a46f",
+    "kfch:化学:a283be79bc59a797",
+    "kfch:化学:b21f921a2892590a",
+    "kfch:化学:c57d0fb7f2dd2856",
+    "kfch:化学:cb2045818bfc860d",
+    "kfch:化学:ccfc1de05aeef406",
+    "kfch:化学:d86700194871f5b7",
+    "kfch:化学:e394e21b420acd0c",
+    "kfch:化学:edab4580eac6eae1",
+    "kfch:化学:f7afe92bac746703",
+    "kfch:化学:f863ccda55804488",
+    "kfch:化学:f8e81db740702392",
+    "kfch:化学:0853c3e81db28db4",
+    "kfch:化学:1062120d25f1f4e8",
+    "kfch:化学:12eb138311229a80",
+    "kfch:化学:17beff79329c63e0",
+    "kfch:化学:1b916dc5dea7c4ac",
+    "kfch:化学:25cba6337fb5e409",
+    "kfch:化学:274048e39c00aae6",
+    "kfch:化学:457708bfa1958784",
+    "kfch:化学:57ddcade69dc3bf0"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:50f4af7a98fb532a",
+      "canonical_name": "蛋白质",
+      "node_type": "concept",
+      "definition": "由氨基酸通过肽键连接而成的一类非常复杂的天然有机高分子，是构成细胞的基本物质，主要由C、H、O、N、S等元素组成。",
+      "scope": "研究对象为天然蛋白质及其水解（最终生成氨基酸）、变性、显色和灼烧鉴别等性质；氨基酸、多肽属于不同层次的对象，不并入蛋白质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:5a8a8318d19967a6",
+      "canonical_name": "官能团",
+      "node_type": "concept",
+      "definition": "决定有机化合物化学特性的原子或原子团，如碳碳双键、碳碳三键、羟基、醛基、羧基、酯基等。",
+      "scope": "用于有机物分类与性质预测；按此可将有机物归为烯烃、炔烃、卤代烃、醇、醛、羧酸、酯等，烷烃与苯环不视为典型官能团。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:681882475f3bec20",
+      "canonical_name": "苯",
+      "node_type": "concept",
+      "definition": "分子式为C6H6的芳香烃，12个原子共平面、键角120°，分子中碳碳键是介于碳碳单键与碳碳双键之间的独特化学键。",
+      "scope": "对象限于苯分子本身的结构与物理性质（无色有特殊气味的液体、不溶于水、密度比水小、熔点5.5℃、沸点80.1℃）；苯的同系物及其他芳香烃不在其内。",
+      "aliases": [
+        "C6H6"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:764e8d87681ac7d9",
+      "canonical_name": "同系物",
+      "node_type": "concept",
+      "definition": "结构相似、在分子组成上相差一个或若干个CH2原子团的化合物互称同系物。",
+      "scope": "判定需同时满足“同类物质、结构相似、组成相差(CH2)n”三点；与同分异构体（分子式相同、结构不同）互为边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:773cbcac03290fac",
+      "canonical_name": "烃",
+      "node_type": "concept",
+      "definition": "仅含碳和氢两种元素的有机化合物，又称碳氢化合物。",
+      "scope": "按碳骨架可分为链状烃与环状烃，按饱和程度可分为饱和烃与不饱和烃；含氧、氮、卤素等杂原子的化合物属于烃的衍生物，不属烃。",
+      "aliases": [
+        "碳氢化合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7ea900cb200adbfd",
+      "canonical_name": "有机化合物",
+      "node_type": "concept",
+      "definition": "通常指大多数含碳元素的化合物，简称有机物，多数主要含碳、氢元素，部分含氧、氮、硫、卤素、磷等。",
+      "scope": "碳的氧化物、硫化物、碳酸、碳酸盐、氰化物等虽含碳，但因结构与性质与无机物相似，一般归为无机物。",
+      "aliases": [
+        "有机物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:8081a10538dd02c1",
+      "canonical_name": "甲烷",
+      "node_type": "concept",
+      "definition": "最简单的有机化合物，分子式CH4，为正四面体结构，4个C—H键完全等同，键角109°28′。",
+      "scope": "涵盖甲烷的结构、物理性质（无色无味气体、难溶于水、密度小于空气）及燃烧、光照下与氯气取代、高温分解等性质；天然气、沼气是含甲烷的混合物，不属本对象。",
+      "aliases": [
+        "CH4"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:8fd9afb7fb00d585",
+      "canonical_name": "加聚反应",
+      "node_type": "concept",
+      "definition": "含不饱和键（如碳碳双键）的单体通过加成方式相互结合成相对分子质量很大的聚合物的反应，乙烯的聚合即属此类。",
+      "scope": "必要条件是单体含不饱和键且聚合过程中不析出小分子，如乙烯、氯乙烯的聚合；与生成小分子副产物的缩聚反应相对。",
+      "aliases": [
+        "加成聚合反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "内容还涉及单体、链节、聚合度、聚合物等可独立成条的概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:985676ee98665007",
+      "canonical_name": "油脂",
+      "node_type": "concept",
+      "definition": "由高级脂肪酸和甘油通过酯化反应生成的一类酯，属于重要的营养物质，室温下呈液态的称油、呈固态的称脂肪。",
+      "scope": "组成元素为C、H、O，密度比水小、难溶于水、易溶于有机溶剂，可发生氢化与皂化；与成分为烃类的矿物油不同，不属于高分子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:9d39215765d7a46f",
+      "canonical_name": "酯",
+      "node_type": "concept",
+      "definition": "羧酸分子中羧基的—OH被—OR′取代后生成的产物，可简写为RCOOR′，官能团为酯基。",
+      "scope": "涵盖酯的组成、物理性质（难溶于水、密度一般比水小、低级酯有芳香气味）及水解反应；油脂虽属酯类，但作为天然高级脂肪酸甘油酯单独成条。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a283be79bc59a797",
+      "canonical_name": "有机高分子材料",
+      "node_type": "concept",
+      "definition": "以相对分子质量很大的有机高分子为基本成分制成的材料，常见类型有塑料、橡胶、纤维等。",
+      "scope": "按来源分为天然有机高分子材料与合成有机高分子材料；塑料以合成树脂为主要成分，并可含增塑剂、防老剂、增强材料、着色剂等助剂。",
+      "aliases": [
+        "高分子材料"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:b21f921a2892590a",
+      "canonical_name": "加成反应",
+      "node_type": "concept",
+      "definition": "有机物分子中的不饱和碳原子（双键或三键）与其他原子或原子团直接结合生成新化合物的反应。",
+      "scope": "特点是“断一加二”，产物只有一种有机物；与取代反应（有原子或原子团被替代）及加聚反应（生成高分子）相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c57d0fb7f2dd2856",
+      "canonical_name": "碳原子的成键特点",
+      "node_type": "concept",
+      "definition": "碳原子最外层有4个电子，能与其他原子形成4个共价键，碳原子之间可形成单键、双键或三键。",
+      "scope": "描述碳骨架可呈链状或环状且可带支链、碳原子数目灵活，以及H、卤素成1键，O、S成2键，N一般成3键的成键规律；是有机物种类繁多的结构原因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:cb2045818bfc860d",
+      "canonical_name": "糖类",
+      "node_type": "concept",
+      "definition": "一般由C、H、O三种元素组成、组成多可用通式Cn(H2O)m表示的一类有机化合物，包括单糖、二糖和多糖。",
+      "scope": "单糖中葡萄糖与果糖互为同分异构体，二糖中蔗糖与麦芽糖互为同分异构体，多糖中淀粉与纤维素通式(C6H10O5)n但不互为同分异构体；糖类不都有甜味，有甜味的不都是糖。",
+      "aliases": [
+        "碳水化合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:ccfc1de05aeef406",
+      "canonical_name": "纤维素",
+      "node_type": "concept",
+      "definition": "由葡萄糖单元构成的多糖，通式(C6H10O5)n，在稀酸催化下水解最终生成葡萄糖。",
+      "scope": "属于天然有机高分子；人体内没有纤维素水解酶，不能吸收利用，但食物中的纤维素可刺激肠道蠕动、促进消化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d86700194871f5b7",
+      "canonical_name": "取代反应",
+      "node_type": "concept",
+      "definition": "有机物分子里的某些原子或原子团被其他原子或原子团替代的反应。",
+      "scope": "典型实例为甲烷与氯气在光照下连续取代生成一氯甲烷至四氯化碳和HCl；与加成反应的区别在于产物不止一种且伴有原子或原子团的“上”与“下”。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e394e21b420acd0c",
+      "canonical_name": "乙炔",
+      "node_type": "concept",
+      "definition": "最简单的炔烃，分子式C2H2，碳原子间以碳碳三键相连，2个碳原子与2个氢原子在同一直线上，键角180°。",
+      "scope": "对象限于乙炔的结构与性质，重点是碳碳三键的加成反应（如与足量溴的四氯化碳溶液加成生成1,1,2,2-四溴乙烷）；其他炔烃不在其内。",
+      "aliases": [
+        "C2H2",
+        "电石气"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:edab4580eac6eae1",
+      "canonical_name": "同分异构体",
+      "node_type": "concept",
+      "definition": "分子式相同而结构不同的化合物互称同分异构体，这种具有相同分子式但结构不同的现象称为同分异构现象。",
+      "scope": "判定要求分子式相同与结构不同二者兼备；相对分子质量相等的物质分子式不一定相同（如CO与C2H4），同分异构体与同系物、同素异形体、同位素互为边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f7afe92bac746703",
+      "canonical_name": "烃的衍生物",
+      "node_type": "concept",
+      "definition": "烃分子中的氢原子被其他原子或原子团取代而生成的一系列新的不同类别的化合物，如一氯甲烷、1,2-二溴乙烷、乙醇、乙酸等。",
+      "scope": "包括卤代烃、醇、酚、醚、醛、酮、羧酸、酯、胺、酰胺等，其类别与化学特性由所含官能团决定；仅含C、H的烃本身不属衍生物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:f863ccda55804488",
+      "canonical_name": "蔗糖",
+      "node_type": "concept",
+      "definition": "一种二糖，分子式C12H22O11，水解后生成葡萄糖和果糖。",
+      "scope": "分子中无醛基，属非还原糖，不与银氨溶液、新制Cu(OH)2反应；与麦芽糖互为同分异构体，但麦芽糖水解只生成葡萄糖。",
+      "aliases": [
+        "C12H22O11"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:f8e81db740702392",
+      "canonical_name": "烷烃",
+      "node_type": "concept",
+      "definition": "只含C、H两种元素、碳原子之间均以单键结合、剩余价键全部与氢原子结合使碳化合价达到饱和的链状有机化合物，通式CnH2n+2（n≥1）。",
+      "scope": "涵盖烷烃的命名与物理性质递变规律（熔沸点随碳原子数增加而升高、同碳数支链越多越低，n≤4时为气态，密度比水小、难溶于水）；含双键、三键的不饱和烃不属其内。",
+      "aliases": [
+        "饱和烃"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:0853c3e81db28db4",
+      "canonical_name": "煤的综合利用",
+      "node_type": "concept",
+      "definition": "以煤为原料，通过干馏、气化、液化等途径获得清洁燃料和多种化工原料的过程。",
+      "scope": "煤是由有机物和少量无机物组成的复杂混合物，以碳元素为主，还含氢、氧、氮、硫等；与石油的综合利用（分馏、裂化、重整等）属不同资源路线。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:1062120d25f1f4e8",
+      "canonical_name": "青蒿素",
+      "node_type": "concept",
+      "definition": "屠呦呦从黄花蒿中分离出的抗疟有效成分，为无色针状晶体，味苦。",
+      "scope": "属于天然药物，易溶于丙酮、乙酸乙酯、氯仿等有机溶剂，在水中几乎不溶；其提取与结构修饰属于药物研发范畴，与合理用药原则不同层面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:化学:12eb138311229a80",
+      "canonical_name": "固体废弃物处理",
+      "node_type": "method",
+      "definition": "对工业废渣和生活垃圾等固体废物，按无害化、减量化、资源化原则进行处置的方法。",
+      "scope": "处理对象限于固体废物，目标是减少环境污染并回收利用资源；废水、废气处理不属本方法范围。",
+      "aliases": [
+        "固体废物处理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:17beff79329c63e0",
+      "canonical_name": "海水资源的开发利用",
+      "node_type": "concept",
+      "definition": "对海水中的水资源和化学资源进行开发利用的总体，包括海水淡化、海水直接利用以及制盐、提溴、提镁、提碘等。",
+      "scope": "海水化学资源具有元素种类多、总储量大但富集程度低（多样性、分散性）的特点；提溴、提镁等具体流程是其下属对象，不与之等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:1b916dc5dea7c4ac",
+      "canonical_name": "海水提溴",
+      "node_type": "process",
+      "definition": "先将海水中的Br⁻富集，再用Cl₂将其氧化为Br₂，经空气吹出、SO₂吸收再次富集后提取溴的工艺过程。",
+      "scope": "适用于溴浓度低的海水体系，需先酸化浓缩富集以减少试剂用量；与海水提镁的沉淀—电解路线不同。",
+      "aliases": [
+        "海水提溴工艺"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:25cba6337fb5e409",
+      "canonical_name": "合理用药",
+      "node_type": "principle",
+      "definition": "在医生、药师指导下，遵循安全、有效、经济、适当等原则选择和使用药物，避免滥用的用药原则。",
+      "scope": "药物按来源分为天然药物与合成药物，按使用严格程度分为处方药(Rx)和非处方药(OTC)；本原则针对用药行为，不涉及药物本身的合成与提取。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:化学:274048e39c00aae6",
+      "canonical_name": "豆腐的制作",
+      "node_type": "application",
+      "definition": "利用盐卤中的电解质使豆浆中大豆蛋白胶体聚沉，经泡豆、磨豆、过滤、煮浆、点卤、静置压制得到豆腐的胶体聚沉应用。",
+      "scope": "关键条件为点卤温度约80℃、pH约6.0~6.5，卤水缓慢加入并搅拌，出现约80%絮状物时停止加卤水并静置20~25 min；属于胶体性质的应用实例。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:457708bfa1958784",
+      "canonical_name": "从海水中提取镁",
+      "node_type": "process",
+      "definition": "以海水为原料，用石灰乳沉淀Mg²⁺得到Mg(OH)₂，经盐酸转化为MgCl₂并浓缩结晶，最后电解熔融MgCl₂制得金属镁的工艺流程。",
+      "scope": "必要条件是对熔融态MgCl₂电解（水溶液中无法得到镁）；与海水提溴的氧化—吹出路线属不同富集与转化原理。",
+      "aliases": [
+        "海水提镁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:57ddcade69dc3bf0",
+      "canonical_name": "常见环境问题",
+      "node_type": "concept",
+      "definition": "由人类活动排放的污染物引起的温室效应、酸雨、臭氧层破坏、光化学烟雾、白色污染、赤潮和水华、雾霾等环境问题的总称。",
+      "scope": "主要涉及大气污染、水体污染与固体废物污染，每类问题对应特定主要污染物及其危害；与单一污染物（如SO₂、CO₂、氟氯代烷、氮氧化物）分属不同层次。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称下并列举了多种彼此独立的环境问题，可按大气、水体、固废分别成条。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    }
+  ],
+  "error": null
+}

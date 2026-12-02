@@ -1,0 +1,2833 @@
+[
+  {
+    "structure_id": "cs01:生物:3383d36879d7",
+    "subject": "生物",
+    "name": "必修1 分子与细胞",
+    "canonical_name": "必修1 分子与细胞",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中生物必修模块一，内容涵盖分子与细胞。",
+    "source_refs": [
+      {
+        "page": 16,
+        "evidence_quote": "目录：必修1 分子与细胞"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 16,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:8965ea37085a",
+    "subject": "生物",
+    "name": "必修2 遗传与进化",
+    "canonical_name": "必修2 遗传与进化",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中生物必修模块二，内容涵盖遗传与进化。",
+    "source_refs": [
+      {
+        "page": 120,
+        "evidence_quote": "目录：必修2 遗传与进化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 106,
+    "ocr_page": 120,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b36d1f253318",
+    "subject": "生物",
+    "name": "选择性必修1 稳态与调节",
+    "canonical_name": "选择性必修1 稳态与调节",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中生物选择性必修模块一，内容涵盖稳态与调节。",
+    "source_refs": [
+      {
+        "page": 214,
+        "evidence_quote": "目录：选择性必修1 稳态与调节"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 200,
+    "ocr_page": 214,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:7d8b8fb7c85e",
+    "subject": "生物",
+    "name": "选择性必修2 生物与环境",
+    "canonical_name": "选择性必修2 生物与环境",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中生物选择性必修模块二，内容涵盖生物与环境。",
+    "source_refs": [
+      {
+        "page": 293,
+        "evidence_quote": "目录：选择性必修2 生物与环境"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 279,
+    "ocr_page": 293,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:61a32041ea3e",
+    "subject": "生物",
+    "name": "选择性必修3 生物技术与工程",
+    "canonical_name": "选择性必修3 生物技术与工程",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "高中生物选择性必修模块三，内容涵盖生物技术与工程。",
+    "source_refs": [
+      {
+        "page": 350,
+        "evidence_quote": "目录：选择性必修3 生物技术与工程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 336,
+    "ocr_page": 350,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:a234e52febc1",
+    "subject": "生物",
+    "name": "第1章 走近细胞",
+    "canonical_name": "第1章 走近细胞",
+    "parent_id": "cs01:生物:3383d36879d7",
+    "structure_type": "chapter",
+    "description": "必修1第1章，包含细胞是生命活动的基本单位、细胞的多样性和统一性两节。",
+    "source_refs": [
+      {
+        "page": 16,
+        "printed_page": 2,
+        "evidence_quote": "目录：第1章 走近细胞"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 16,
+    "ocr_page_end": 25,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b1fdad38fe56",
+    "subject": "生物",
+    "name": "第2章 组成细胞的分子",
+    "canonical_name": "第2章 组成细胞的分子",
+    "parent_id": "cs01:生物:3383d36879d7",
+    "structure_type": "chapter",
+    "description": "原文明确标出的章级标题。",
+    "source_refs": [
+      {
+        "page": 26,
+        "printed_page": 12,
+        "evidence_quote": "目录：第2章 组成细胞的分子"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 12,
+    "ocr_page_start": 26,
+    "ocr_page_end": 45,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:19193ecb1fae",
+    "subject": "生物",
+    "name": "第3章 细胞的基本结构",
+    "canonical_name": "第3章 细胞的基本结构",
+    "parent_id": "cs01:生物:3383d36879d7",
+    "structure_type": "chapter",
+    "description": "章级组织对象，统摄细胞膜、细胞器和细胞核三节。",
+    "source_refs": [
+      {
+        "page": 46,
+        "printed_page": 32,
+        "evidence_quote": "目录：第3章 细胞的基本结构"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 32,
+    "ocr_page_start": 46,
+    "ocr_page_end": 61,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:107be45e49bf",
+    "subject": "生物",
+    "name": "第4章 细胞的物质输入和输出",
+    "canonical_name": "第4章 细胞的物质输入和输出",
+    "parent_id": "cs01:生物:3383d36879d7",
+    "structure_type": "chapter",
+    "description": "围绕水进出细胞原理、被动运输、主动运输与胞吞胞吐展开。",
+    "source_refs": [
+      {
+        "page": 62,
+        "printed_page": 48,
+        "evidence_quote": "目录：第4章 细胞的物质输入和输出"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 48,
+    "ocr_page_start": 62,
+    "ocr_page_end": 73,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:63b03194551c",
+    "subject": "生物",
+    "name": "第5章 细胞的能量供应和利用",
+    "canonical_name": "第5章 细胞的能量供应和利用",
+    "parent_id": "cs01:生物:3383d36879d7",
+    "structure_type": "chapter",
+    "description": "本段仅涉及第1节降低化学反应活化能的酶及其拓展。",
+    "source_refs": [
+      {
+        "page": 74,
+        "printed_page": 60,
+        "evidence_quote": "目录：第5章 细胞的能量供应和利用"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 60,
+    "ocr_page_start": 74,
+    "ocr_page_end": 105,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:857f9cbd0b09",
+    "subject": "生物",
+    "name": "第6章 细胞的生命历程",
+    "canonical_name": "第6章 细胞的生命历程",
+    "parent_id": "cs01:生物:3383d36879d7",
+    "structure_type": "chapter",
+    "description": "必修1第6章，涵盖细胞的增殖、分化、衰老和死亡。",
+    "source_refs": [
+      {
+        "page": 106,
+        "printed_page": 92,
+        "evidence_quote": "目录：第6章 细胞的生命历程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 92,
+    "ocr_page_start": 106,
+    "ocr_page_end": 119,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:977c43dc3af6",
+    "subject": "生物",
+    "name": "第1章 遗传因子的发现",
+    "canonical_name": "第1章 遗传因子的发现",
+    "parent_id": "cs01:生物:8965ea37085a",
+    "structure_type": "chapter",
+    "description": "原文仅出现章节标题和整页图片，未给出可提取的正文知识。",
+    "source_refs": [
+      {
+        "page": 120,
+        "printed_page": 106,
+        "evidence_quote": "目录：第1章 遗传因子的发现"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 106,
+    "ocr_page_start": 120,
+    "ocr_page_end": 136,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b1a69edc5451",
+    "subject": "生物",
+    "name": "第2章 基因和染色体的关系",
+    "canonical_name": "第2章 基因和染色体的关系",
+    "parent_id": "cs01:生物:8965ea37085a",
+    "structure_type": "chapter",
+    "description": "本章从第137页开始，包含第1节减数分裂和受精作用。",
+    "source_refs": [
+      {
+        "page": 137,
+        "printed_page": 123,
+        "evidence_quote": "目录：第2章 基因和染色体的关系"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 123,
+    "ocr_page_start": 137,
+    "ocr_page_end": 155,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b944041b2ef8",
+    "subject": "生物",
+    "name": "第3章 基因的本质",
+    "canonical_name": "第3章 基因的本质",
+    "parent_id": "cs01:生物:8965ea37085a",
+    "structure_type": "chapter",
+    "description": "原文明确出现“第3章 基因的本质”，包含DNA是主要遗传物质、DNA结构、复制和基因概念等内容。",
+    "source_refs": [
+      {
+        "page": 156,
+        "printed_page": 142,
+        "evidence_quote": "目录：第3章 基因的本质"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 142,
+    "ocr_page_start": 156,
+    "ocr_page_end": 171,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:0268c886d8fa",
+    "subject": "生物",
+    "name": "第4章 基因的表达",
+    "canonical_name": "第4章 基因的表达",
+    "parent_id": "cs01:生物:8965ea37085a",
+    "structure_type": "chapter",
+    "description": "原文第172页起的章标题。",
+    "source_refs": [
+      {
+        "page": 172,
+        "printed_page": 158,
+        "evidence_quote": "目录：第4章 基因的表达"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 158,
+    "ocr_page_start": 172,
+    "ocr_page_end": 182,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:816b2b12de99",
+    "subject": "生物",
+    "name": "第5章 基因突变及其他变异",
+    "canonical_name": "第5章 基因突变及其他变异",
+    "parent_id": "cs01:生物:8965ea37085a",
+    "structure_type": "chapter",
+    "description": "必修2第5章，涵盖基因突变、基因重组、染色体变异和人类遗传病。",
+    "source_refs": [
+      {
+        "page": 183,
+        "printed_page": 169,
+        "evidence_quote": "目录：第5章 基因突变及其他变异"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 169,
+    "ocr_page_start": 183,
+    "ocr_page_end": 198,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:4c44ca567a73",
+    "subject": "生物",
+    "name": "第6章 生物的进化",
+    "canonical_name": "第6章 生物的进化",
+    "parent_id": "cs01:生物:8965ea37085a",
+    "structure_type": "chapter",
+    "description": "必修2第6章，介绍生物进化证据和现代生物进化理论。",
+    "source_refs": [
+      {
+        "page": 199,
+        "printed_page": 185,
+        "evidence_quote": "目录：第6章 生物的进化"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 185,
+    "ocr_page_start": 199,
+    "ocr_page_end": 213,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:2c4554f727ff",
+    "subject": "生物",
+    "name": "第1章 人体的内环境与稳态",
+    "canonical_name": "第1章 人体的内环境与稳态",
+    "parent_id": "cs01:生物:b36d1f253318",
+    "structure_type": "chapter",
+    "description": "围绕内环境组成、细胞外液成分与理化性质、内环境稳态展开。",
+    "source_refs": [
+      {
+        "page": 214,
+        "printed_page": 200,
+        "evidence_quote": "目录：第1章 人体的内环境与稳态"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 200,
+    "ocr_page_start": 214,
+    "ocr_page_end": 223,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:3940797cb6c1",
+    "subject": "生物",
+    "name": "第2章 神经调节",
+    "canonical_name": "第2章 神经调节",
+    "parent_id": "cs01:生物:b36d1f253318",
+    "structure_type": "chapter",
+    "description": "本章讨论神经调节的结构基础、基本方式、神经冲动的产生和传导、分级调节。",
+    "source_refs": [
+      {
+        "page": 224,
+        "printed_page": 210,
+        "evidence_quote": "目录：第2章 神经调节"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 210,
+    "ocr_page_start": 224,
+    "ocr_page_end": 243,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:2c58cf370ae2",
+    "subject": "生物",
+    "name": "第3章 体液调节",
+    "canonical_name": "第3章 体液调节",
+    "parent_id": "cs01:生物:b36d1f253318",
+    "structure_type": "chapter",
+    "description": "本段中的章级组织对象。",
+    "source_refs": [
+      {
+        "page": 244,
+        "printed_page": 230,
+        "evidence_quote": "目录：第3章 体液调节"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 230,
+    "ocr_page_start": 244,
+    "ocr_page_end": 259,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:018febbe5b9b",
+    "subject": "生物",
+    "name": "第4章 免疫调节",
+    "canonical_name": "第4章 免疫调节",
+    "parent_id": "cs01:生物:b36d1f253318",
+    "structure_type": "chapter",
+    "description": "本段末尾出现的章标题，正文仅有图片。",
+    "source_refs": [
+      {
+        "page": 260,
+        "printed_page": 246,
+        "evidence_quote": "目录：第4章 免疫调节"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 246,
+    "ocr_page_start": 260,
+    "ocr_page_end": 280,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:8c6c5546fd44",
+    "subject": "生物",
+    "name": "第5章 植物生命活动的调节",
+    "canonical_name": "第5章 植物生命活动的调节",
+    "parent_id": "cs01:生物:b36d1f253318",
+    "structure_type": "chapter",
+    "description": "植物生命活动调节章。",
+    "source_refs": [
+      {
+        "page": 281,
+        "printed_page": 267,
+        "evidence_quote": "目录：第5章 植物生命活动的调节"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 267,
+    "ocr_page_start": 281,
+    "ocr_page_end": 292,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:e5662f5917e8",
+    "subject": "生物",
+    "name": "第1章 种群及其动态",
+    "canonical_name": "第1章 种群及其动态",
+    "parent_id": "cs01:生物:7d8b8fb7c85e",
+    "structure_type": "chapter",
+    "description": "原文页293出现的章标题，内容涉及种群数量特征和数量变化。",
+    "source_refs": [
+      {
+        "page": 293,
+        "printed_page": 279,
+        "evidence_quote": "目录：第1章 种群及其动态"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 279,
+    "ocr_page_start": 293,
+    "ocr_page_end": 306,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:50a7527ae686",
+    "subject": "生物",
+    "name": "第2章 群落及其演替",
+    "canonical_name": "第2章 群落及其演替",
+    "parent_id": "cs01:生物:7d8b8fb7c85e",
+    "structure_type": "chapter",
+    "description": "原文页眉显式出现的章标题。",
+    "source_refs": [
+      {
+        "page": 307,
+        "printed_page": 293,
+        "evidence_quote": "目录：第2章 群落及其演替"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 293,
+    "ocr_page_start": 307,
+    "ocr_page_end": 319,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:7929fb7359e3",
+    "subject": "生物",
+    "name": "第3章 生态系统及其稳定性",
+    "canonical_name": "第3章 生态系统及其稳定性",
+    "parent_id": "cs01:生物:7d8b8fb7c85e",
+    "structure_type": "chapter",
+    "description": "原文页眉显式出现的章标题，但该段仅有知识图谱与营养结构图。",
+    "source_refs": [
+      {
+        "page": 320,
+        "printed_page": 306,
+        "evidence_quote": "目录：第3章 生态系统及其稳定性"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 306,
+    "ocr_page_start": 320,
+    "ocr_page_end": 339,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:eff5f19326e0",
+    "subject": "生物",
+    "name": "第4章 人与环境",
+    "canonical_name": "第4章 人与环境",
+    "parent_id": "cs01:生物:7d8b8fb7c85e",
+    "structure_type": "chapter",
+    "description": "原文第340页出现的章标题，后接生态工程相关要点。",
+    "source_refs": [
+      {
+        "page": 340,
+        "printed_page": 326,
+        "evidence_quote": "目录：第4章 人与环境"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 326,
+    "ocr_page_start": 340,
+    "ocr_page_end": 349,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:c:c8d383947d4e0cb6",
+    "subject": "生物",
+    "name": "第1章 发酵工程",
+    "canonical_name": "第1章 发酵工程",
+    "parent_id": "cs01:生物:61a32041ea3e",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 350,
+        "printed_page": 336,
+        "evidence_quote": "目录：第1章 发酵工程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 336,
+    "ocr_page_start": 350,
+    "ocr_page_end": 366,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:9b6b2afa6ecc",
+    "subject": "生物",
+    "name": "第2章 细胞工程",
+    "canonical_name": "第2章 细胞工程",
+    "parent_id": "cs01:生物:61a32041ea3e",
+    "structure_type": "chapter",
+    "description": "细胞工程章，包含植物细胞工程和动物细胞工程两节。",
+    "source_refs": [
+      {
+        "page": 367,
+        "printed_page": 353,
+        "evidence_quote": "目录：第2章 细胞工程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 353,
+    "ocr_page_start": 367,
+    "ocr_page_end": 385,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:49baab205fe0",
+    "subject": "生物",
+    "name": "第3章 基因工程",
+    "canonical_name": "第3章 基因工程",
+    "parent_id": "cs01:生物:61a32041ea3e",
+    "structure_type": "chapter",
+    "description": "基因工程章，包括重组DNA技术的基本工具、基本操作程序和应用。",
+    "source_refs": [
+      {
+        "page": 386,
+        "printed_page": 372,
+        "evidence_quote": "目录：第3章 基因工程"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 372,
+    "ocr_page_start": 386,
+    "ocr_page_end": 404,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:15e7b63b7e01",
+    "subject": "生物",
+    "name": "第4章 生物技术的安全性与伦理问题",
+    "canonical_name": "第4章 生物技术的安全性与伦理问题",
+    "parent_id": "cs01:生物:61a32041ea3e",
+    "structure_type": "chapter",
+    "description": "讨论转基因产品安全性、生殖性克隆人和禁止生物武器等安全性与伦理问题。",
+    "source_refs": [
+      {
+        "page": 405,
+        "printed_page": 391,
+        "evidence_quote": "目录：第4章 生物技术的安全性与伦理问题"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 391,
+    "ocr_page_start": 405,
+    "ocr_page_end": 427,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:56ced9d142d70566",
+    "subject": "生物",
+    "name": "第1节 细胞是生命活动的基本单位",
+    "canonical_name": "第1节 细胞是生命活动的基本单位",
+    "parent_id": "cs01:生物:a234e52febc1",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 16,
+        "printed_page": 2,
+        "evidence_quote": "目录：第1节 细胞是生命活动的基本单位"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:6f0a2b2370cbf091",
+    "subject": "生物",
+    "name": "第2节 细胞的多样性和统一性",
+    "canonical_name": "第2节 细胞的多样性和统一性",
+    "parent_id": "cs01:生物:a234e52febc1",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 19,
+        "printed_page": 5,
+        "evidence_quote": "目录：第2节 细胞的多样性和统一性"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:f60e0d22802d",
+    "subject": "生物",
+    "name": "高倍显微镜的使用",
+    "canonical_name": "高倍显微镜的使用",
+    "parent_id": "cs01:生物:a234e52febc1",
+    "structure_type": "topic",
+    "description": "第21—22页围绕显微镜结构、使用、成像与计算展开的主题。",
+    "source_refs": [
+      {
+        "page": 21,
+        "evidence_quote": "1 高倍显微镜的使用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:60a0d538592b",
+    "subject": "生物",
+    "name": "原核细胞和真核细胞",
+    "canonical_name": "原核细胞和真核细胞",
+    "parent_id": "cs01:生物:a234e52febc1",
+    "structure_type": "topic",
+    "description": "第23—24页比较原核细胞与真核细胞并介绍常见原核生物。",
+    "source_refs": [
+      {
+        "page": 23,
+        "evidence_quote": "2 原核细胞和真核细胞"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:9489ff1a701d",
+    "subject": "生物",
+    "name": "细胞的多样性和统一性",
+    "canonical_name": "细胞的多样性和统一性",
+    "parent_id": "cs01:生物:a234e52febc1",
+    "structure_type": "topic",
+    "description": "第24页归纳细胞多样性与统一性。",
+    "source_refs": [
+      {
+        "page": 24,
+        "evidence_quote": "3 细胞的多样性和统一性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fa269157509b",
+    "subject": "生物",
+    "name": "第1节 细胞中的元素和化合物",
+    "canonical_name": "第1节 细胞中的元素和化合物",
+    "parent_id": "cs01:生物:b1fdad38fe56",
+    "structure_type": "section",
+    "description": "第2章下的节级组织对象。",
+    "source_refs": [
+      {
+        "page": 27,
+        "evidence_quote": "第1节 细胞中的元素和化合物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:9c290f4055b8",
+    "subject": "生物",
+    "name": "第2节 细胞中的无机物",
+    "canonical_name": "第2节 细胞中的无机物",
+    "parent_id": "cs01:生物:b1fdad38fe56",
+    "structure_type": "section",
+    "description": "第2章下的节级组织对象。",
+    "source_refs": [
+      {
+        "page": 31,
+        "evidence_quote": "第2节 细胞中的无机物"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:07b8c5a4a711",
+    "subject": "生物",
+    "name": "第3节 细胞中的糖类和脂质",
+    "canonical_name": "第3节 细胞中的糖类和脂质",
+    "parent_id": "cs01:生物:b1fdad38fe56",
+    "structure_type": "section",
+    "description": "第2章下的节级组织对象。",
+    "source_refs": [
+      {
+        "page": 34,
+        "evidence_quote": "第3节 细胞中的糖类和脂质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:57d80bfc4b60",
+    "subject": "生物",
+    "name": "第4节 蛋白质是生命活动的主要承担者",
+    "canonical_name": "第4节 蛋白质是生命活动的主要承担者",
+    "parent_id": "cs01:生物:b1fdad38fe56",
+    "structure_type": "section",
+    "description": "第2章下的节级组织对象。",
+    "source_refs": [
+      {
+        "page": 38,
+        "evidence_quote": "第4节 蛋白质是生命活动的主要承担者"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fff5911bf816",
+    "subject": "生物",
+    "name": "血红蛋白功能及相关分子病",
+    "canonical_name": "血红蛋白功能及相关分子病",
+    "parent_id": "cs01:生物:b1fdad38fe56",
+    "structure_type": "topic",
+    "description": "深度拓展主题，包含血红蛋白结构功能及镰状细胞贫血、地中海贫血。",
+    "source_refs": [
+      {
+        "page": 41,
+        "evidence_quote": "血红蛋白功能及相关分子病"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:bc47eae3f410",
+    "subject": "生物",
+    "name": "第5节 核酸是遗传信息的携带者",
+    "canonical_name": "第5节 核酸是遗传信息的携带者",
+    "parent_id": "cs01:生物:b1fdad38fe56",
+    "structure_type": "section",
+    "description": "节级组织对象，原文未在给定片段中明确其所属章，故父结构暂不指定。",
+    "source_refs": [
+      {
+        "page": 42,
+        "evidence_quote": "第5节 核酸是遗传信息的携带者"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:90c1c5c593c8",
+    "subject": "生物",
+    "name": "第1节 细胞膜的结构和功能",
+    "canonical_name": "第1节 细胞膜的结构和功能",
+    "parent_id": "cs01:生物:19193ecb1fae",
+    "structure_type": "section",
+    "description": "节级组织对象，包含细胞膜功能、探索历程、成分结构、特性及验证方法等。",
+    "source_refs": [
+      {
+        "page": 47,
+        "evidence_quote": "第1节 细胞膜的结构和功能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:ed7830a09929",
+    "subject": "生物",
+    "name": "第2节 细胞器之间的分工合作",
+    "canonical_name": "第2节 细胞器之间的分工合作",
+    "parent_id": "cs01:生物:19193ecb1fae",
+    "structure_type": "section",
+    "description": "节级组织对象，包含细胞器分工、分泌蛋白、生物膜系统、观察叶绿体和细胞质流动等。",
+    "source_refs": [
+      {
+        "page": 51,
+        "evidence_quote": "第2节 细胞器之间的分工合作"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:2e65c47bd93b",
+    "subject": "生物",
+    "name": "第3节 细胞核的结构和功能",
+    "canonical_name": "第3节 细胞核的结构和功能",
+    "parent_id": "cs01:生物:19193ecb1fae",
+    "structure_type": "section",
+    "description": "节级组织对象，包含细胞核功能实验、结构和生物模型等。",
+    "source_refs": [
+      {
+        "page": 59,
+        "evidence_quote": "第3节 细胞核的结构和功能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fb30931ee271",
+    "subject": "生物",
+    "name": "第1节 被动运输",
+    "canonical_name": "第1节 被动运输",
+    "parent_id": "cs01:生物:107be45e49bf",
+    "structure_type": "section",
+    "description": "包括渗透作用、植物和动物细胞吸水和失水、质壁分离与复原、自由扩散和协助扩散。",
+    "source_refs": [
+      {
+        "page": 63,
+        "evidence_quote": "第1节 被动运输"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:f15c466c9969",
+    "subject": "生物",
+    "name": "第2节 主动运输与胞吞、胞吐",
+    "canonical_name": "第2节 主动运输与胞吞、胞吐",
+    "parent_id": "cs01:生物:107be45e49bf",
+    "structure_type": "section",
+    "description": "包括主动运输、胞吞和胞吐，以及高考常考的主动运输类型。",
+    "source_refs": [
+      {
+        "page": 70,
+        "evidence_quote": "第2节 主动运输与胞吞、胞吐"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:e70214b054d3",
+    "subject": "生物",
+    "name": "第1节 降低化学反应活化能的酶",
+    "canonical_name": "第1节 降低化学反应活化能的酶",
+    "parent_id": "cs01:生物:63b03194551c",
+    "structure_type": "section",
+    "description": "包括酶的作用、本质、特性、影响因素、抑制剂和相关实验探究。",
+    "source_refs": [
+      {
+        "page": 75,
+        "evidence_quote": "第1节 降低化学反应活化能的酶"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fe71da97b92d",
+    "subject": "生物",
+    "name": "第2节 细胞的能量“货币”ATP",
+    "canonical_name": "第2节 细胞的能量“货币”ATP",
+    "parent_id": "cs01:生物:63b03194551c",
+    "structure_type": "section",
+    "description": "教材节次，组织ATP分子结构与功能、ATP与ADP相互转化、ATP利用及相关拓展内容。",
+    "source_refs": [
+      {
+        "page": 82,
+        "evidence_quote": "第2节 细胞的能量 “货币” ATP"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:57eb4a449780",
+    "subject": "生物",
+    "name": "第3节 细胞呼吸的原理和应用",
+    "canonical_name": "第3节 细胞呼吸的原理和应用",
+    "parent_id": "cs01:生物:63b03194551c",
+    "structure_type": "section",
+    "description": "教材节次，组织探究酵母菌细胞呼吸方式、有氧呼吸、无氧呼吸、细胞呼吸影响因素与应用等内容。",
+    "source_refs": [
+      {
+        "page": 85,
+        "evidence_quote": "第3节 细胞呼吸的原理和应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:e6e976565f4f",
+    "subject": "生物",
+    "name": "第4节 光合作用与能量转化",
+    "canonical_name": "第4节 光合作用与能量转化",
+    "parent_id": "cs01:生物:63b03194551c",
+    "structure_type": "section",
+    "description": "教材节次，组织绿叶中色素提取和分离、捕获光能的色素和结构、光合作用过程、环境影响及速率辨析等内容。",
+    "source_refs": [
+      {
+        "page": 93,
+        "evidence_quote": "第4节 光合作用与能量转化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:4f2c5599a4da",
+    "subject": "生物",
+    "name": "光合作用及其相关专题",
+    "canonical_name": "光合作用及其相关专题",
+    "parent_id": "cs01:生物:63b03194551c",
+    "structure_type": "topic",
+    "description": "page101-105围绕光合作用曲线、光合速率测定、光系统、光呼吸及C3/C4/CAM植物展开的复习专题，原文未标明其教材章节归属。",
+    "source_refs": [
+      {
+        "page": 101,
+        "evidence_quote": "4 光合作用曲线中关键点的移动规律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:151d245e061e",
+    "subject": "生物",
+    "name": "第1节 细胞的增殖",
+    "canonical_name": "第1节 细胞的增殖",
+    "parent_id": "cs01:生物:857f9cbd0b09",
+    "structure_type": "section",
+    "description": "细胞增殖、细胞周期、有丝分裂、观察根尖分生区组织细胞有丝分裂、无丝分裂等。",
+    "source_refs": [
+      {
+        "page": 107,
+        "evidence_quote": "第1节 细胞的增殖"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:3ac1bd6eee2a",
+    "subject": "生物",
+    "name": "第2节 细胞的分化",
+    "canonical_name": "第2节 细胞的分化",
+    "parent_id": "cs01:生物:857f9cbd0b09",
+    "structure_type": "section",
+    "description": "细胞分化、细胞全能性和干细胞等内容。",
+    "source_refs": [
+      {
+        "page": 114,
+        "evidence_quote": "第2节 细胞的分化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:cd027a5ac28f",
+    "subject": "生物",
+    "name": "第3节 细胞的衰老和死亡",
+    "canonical_name": "第3节 细胞的衰老和死亡",
+    "parent_id": "cs01:生物:857f9cbd0b09",
+    "structure_type": "section",
+    "description": "细胞衰老、细胞凋亡、细胞坏死、细胞自噬等内容。",
+    "source_refs": [
+      {
+        "page": 117,
+        "evidence_quote": "第3节 细胞的衰老和死亡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:202a6180f07a",
+    "subject": "生物",
+    "name": "第1节 孟德尔的豌豆杂交实验（一）",
+    "canonical_name": "第1节 孟德尔的豌豆杂交实验（一）",
+    "parent_id": "cs01:生物:977c43dc3af6",
+    "structure_type": "section",
+    "description": "原文页码121—129，讲分离定律及相关概念、实验与方法。原文未显示其上级‘第1章’标题。",
+    "source_refs": [
+      {
+        "page": 121,
+        "evidence_quote": "第1节 孟德尔的豌豆杂交实验（一）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:5de28cb588a2",
+    "subject": "生物",
+    "name": "第2节 孟德尔的豌豆杂交实验（二）",
+    "canonical_name": "第2节 孟德尔的豌豆杂交实验（二）",
+    "parent_id": "cs01:生物:977c43dc3af6",
+    "structure_type": "section",
+    "description": "原文页码130—136，讲自由组合定律及相关应用、计算与验证。原文未显示其上级‘第1章’标题。",
+    "source_refs": [
+      {
+        "page": 130,
+        "evidence_quote": "第2节 孟德尔的豌豆杂交实验（二）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:252568f2e852",
+    "subject": "生物",
+    "name": "第1节 减数分裂和受精作用",
+    "canonical_name": "第1节 减数分裂和受精作用",
+    "parent_id": "cs01:生物:b1a69edc5451",
+    "structure_type": "section",
+    "description": "原文页码138—140，介绍减数分裂、精卵形成、配子多样性和受精作用。",
+    "source_refs": [
+      {
+        "page": 138,
+        "evidence_quote": "第1节 减数分裂和受精作用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:1d9aa897244f",
+    "subject": "生物",
+    "name": "减数分裂和受精作用",
+    "canonical_name": "减数分裂和受精作用",
+    "parent_id": "cs01:生物:b1a69edc5451",
+    "structure_type": "topic",
+    "description": "原文第141页出现“减数分裂和受精作用的意义”，并围绕受精结果、减数分裂意义、观察装片、细胞分裂图像判断、数量变化模型、配子与异常配子、特殊减数分裂展开。",
+    "source_refs": [
+      {
+        "page": 141,
+        "evidence_quote": "减数分裂和受精作用的意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fdc3781f9d04",
+    "subject": "生物",
+    "name": "第2节 基因在染色体上",
+    "canonical_name": "第2节 基因在染色体上",
+    "parent_id": "cs01:生物:b1a69edc5451",
+    "structure_type": "section",
+    "description": "原文第147页明确出现“第2节 基因在染色体上”，包含萨顿假说、摩尔根实验、孟德尔规律现代解释、连锁互换和基因位置探究等。",
+    "source_refs": [
+      {
+        "page": 147,
+        "evidence_quote": "第2节 基因在染色体上"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:0f7836f60a37",
+    "subject": "生物",
+    "name": "第3节 伴性遗传",
+    "canonical_name": "第3节 伴性遗传",
+    "parent_id": "cs01:生物:b1a69edc5451",
+    "structure_type": "section",
+    "description": "原文第150页明确出现“第3节 伴性遗传”，包含性染色体与性别决定、伴性遗传类型、实践应用、系谱图分析、基因位置推断和致死缺失等。",
+    "source_refs": [
+      {
+        "page": 150,
+        "evidence_quote": "第3节 伴性遗传"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:3e5673a8d862",
+    "subject": "生物",
+    "name": "第1节 DNA是主要的遗传物质",
+    "canonical_name": "第1节 DNA是主要的遗传物质",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "原文第157页明确出现“第1节 DNA是主要的遗传物质”，包含遗传物质特点、肺炎链球菌转化实验、T2噬菌体侵染实验、RNA是遗传物质的证据等。",
+    "source_refs": [
+      {
+        "page": 157,
+        "evidence_quote": "第1节 DNA是主要的遗传物质"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:6c58ec9cc21fb3c4",
+    "subject": "生物",
+    "name": "第2节 DNA的结构",
+    "canonical_name": "第2节 DNA的结构",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 161,
+        "printed_page": 147,
+        "evidence_quote": "目录：第2节 DNA的结构"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:f5271606a855",
+    "subject": "生物",
+    "name": "DNA的结构",
+    "canonical_name": "DNA的结构",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "原文第162页的节标题。",
+    "source_refs": [
+      {
+        "page": 162,
+        "evidence_quote": "## 第2节 DNA的结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:eb3e67782ff4466b",
+    "subject": "生物",
+    "name": "第3节 DNA的复制",
+    "canonical_name": "第3节 DNA的复制",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 165,
+        "printed_page": 151,
+        "evidence_quote": "目录：第3节 DNA的复制"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:7bf68b6330b4",
+    "subject": "生物",
+    "name": "DNA的复制",
+    "canonical_name": "DNA的复制",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "原文第166页的节标题。",
+    "source_refs": [
+      {
+        "page": 166,
+        "evidence_quote": "## 第3节 DNA的复制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:5493959e868ab796",
+    "subject": "生物",
+    "name": "第4节 基因通常是有遗传效应的DNA片段",
+    "canonical_name": "第4节 基因通常是有遗传效应的DNA片段",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 169,
+        "printed_page": 155,
+        "evidence_quote": "目录：第4节 基因通常是有遗传效应的DNA片段"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:3ffc98d82030",
+    "subject": "生物",
+    "name": "基因通常是有遗传效应的DNA片段",
+    "canonical_name": "基因通常是有遗传效应的DNA片段",
+    "parent_id": "cs01:生物:b944041b2ef8",
+    "structure_type": "section",
+    "description": "原文第170页的节标题。",
+    "source_refs": [
+      {
+        "page": 170,
+        "evidence_quote": "## 第4节 基因通常是有遗传效应的 DNA 片段"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:f8eabf2080d0",
+    "subject": "生物",
+    "name": "第1节 基因指导蛋白质的合成",
+    "canonical_name": "第1节 基因指导蛋白质的合成",
+    "parent_id": "cs01:生物:0268c886d8fa",
+    "structure_type": "section",
+    "description": "第4章下的节。",
+    "source_refs": [
+      {
+        "page": 173,
+        "evidence_quote": "## 第1节 基因指导蛋白质的合成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:8e1db9b3b9c5",
+    "subject": "生物",
+    "name": "第2节 基因表达与性状的关系",
+    "canonical_name": "第2节 基因表达与性状的关系",
+    "parent_id": "cs01:生物:0268c886d8fa",
+    "structure_type": "section",
+    "description": "第4章下的节。",
+    "source_refs": [
+      {
+        "page": 178,
+        "evidence_quote": "## 第2节 基因表达与性状的关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:af534fec1a38",
+    "subject": "生物",
+    "name": "第1节 基因突变和基因重组",
+    "canonical_name": "第1节 基因突变和基因重组",
+    "parent_id": "cs01:生物:816b2b12de99",
+    "structure_type": "section",
+    "description": "第5章第1节，介绍基因突变、细胞癌变、基因重组及杂交育种、诱变育种等。",
+    "source_refs": [
+      {
+        "page": 184,
+        "evidence_quote": "## 第1节 基因突变和基因重组"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:35ebff6528a2",
+    "subject": "生物",
+    "name": "第2节 染色体变异",
+    "canonical_name": "第2节 染色体变异",
+    "parent_id": "cs01:生物:816b2b12de99",
+    "structure_type": "section",
+    "description": "第5章第2节，介绍染色体数目变异、染色体结构变异及相关实验和育种应用。",
+    "source_refs": [
+      {
+        "page": 190,
+        "evidence_quote": "## 第2节 染色体变异"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:43d353cd28a4",
+    "subject": "生物",
+    "name": "第3节 人类遗传病",
+    "canonical_name": "第3节 人类遗传病",
+    "parent_id": "cs01:生物:816b2b12de99",
+    "structure_type": "section",
+    "description": "第5章第3节，介绍人类常见遗传病、调查及检测预防。",
+    "source_refs": [
+      {
+        "page": 195,
+        "evidence_quote": "## 第3节 人类遗传病"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:d46d5f00b2b1",
+    "subject": "生物",
+    "name": "第1节 生物有共同祖先的证据",
+    "canonical_name": "第1节 生物有共同祖先的证据",
+    "parent_id": "cs01:生物:4c44ca567a73",
+    "structure_type": "section",
+    "description": "第6章第1节，介绍化石、比较解剖学等生物进化证据。",
+    "source_refs": [
+      {
+        "page": 200,
+        "evidence_quote": "## 第1节 生物有共同祖先的证据"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:886ecd2b2f0b",
+    "subject": "生物",
+    "name": "第2节 自然选择与适应的形成",
+    "canonical_name": "第2节 自然选择与适应的形成",
+    "parent_id": "cs01:生物:4c44ca567a73",
+    "structure_type": "section",
+    "description": "围绕适应的普遍性和相对性、拉马克进化学说、达尔文自然选择学说及其比较展开。",
+    "source_refs": [
+      {
+        "page": 202,
+        "evidence_quote": "## 第2节 自然选择与适应的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:1f4486775337",
+    "subject": "生物",
+    "name": "第3节 种群基因组成的变化与物种的形成",
+    "canonical_name": "第3节 种群基因组成的变化与物种的形成",
+    "parent_id": "cs01:生物:4c44ca567a73",
+    "structure_type": "section",
+    "description": "围绕种群和种群基因库、基因频率变化、自然选择、抗生素选择实验、隔离与物种形成展开。",
+    "source_refs": [
+      {
+        "page": 205,
+        "evidence_quote": "## 第3节 种群基因组成的变化与物种的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:3507c90fb5fb",
+    "subject": "生物",
+    "name": "第4节 协同进化与生物多样性的形成",
+    "canonical_name": "第4节 协同进化与生物多样性的形成",
+    "parent_id": "cs01:生物:4c44ca567a73",
+    "structure_type": "section",
+    "description": "围绕协同进化、生物多样性形成及生物进化理论发展展开。",
+    "source_refs": [
+      {
+        "page": 212,
+        "evidence_quote": "## 第4节 协同进化与生物多样性的形成"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fae98a67dcff",
+    "subject": "生物",
+    "name": "第1节 细胞生活的环境",
+    "canonical_name": "第1节 细胞生活的环境",
+    "parent_id": "cs01:生物:2c4554f727ff",
+    "structure_type": "section",
+    "description": "包括内环境及其组成、细胞外液成分、内环境理化性质以及细胞通过内环境与外界环境进行物质交换。",
+    "source_refs": [
+      {
+        "page": 215,
+        "evidence_quote": "## 第1节 细胞生活的环境"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:a85342dac994",
+    "subject": "生物",
+    "name": "第2节 内环境的稳态",
+    "canonical_name": "第2节 内环境的稳态",
+    "parent_id": "cs01:生物:2c4554f727ff",
+    "structure_type": "section",
+    "description": "包括内环境稳态的概念、实质及模拟生物体维持pH稳定的实验。",
+    "source_refs": [
+      {
+        "page": 220,
+        "evidence_quote": "## 第2节 内环境的稳态"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b63739e37cd1",
+    "subject": "生物",
+    "name": "内环境稳态的调节机制",
+    "canonical_name": "内环境稳态的调节机制",
+    "parent_id": "cs01:生物:2c4554f727ff",
+    "structure_type": "topic",
+    "description": "讨论内环境稳态调节的基础和主要调节机制。",
+    "source_refs": [
+      {
+        "page": 221,
+        "evidence_quote": "2 内环境稳态的调节机制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:405031510fb8",
+    "subject": "生物",
+    "name": "内环境稳态的重要意义",
+    "canonical_name": "内环境稳态的重要意义",
+    "parent_id": "cs01:生物:2c4554f727ff",
+    "structure_type": "topic",
+    "description": "说明内环境稳态是机体进行正常生命活动的必要条件。",
+    "source_refs": [
+      {
+        "page": 222,
+        "evidence_quote": "3 内环境稳态的重要意义"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:997d29d4326b",
+    "subject": "生物",
+    "name": "内环境稳态失调",
+    "canonical_name": "内环境稳态失调",
+    "parent_id": "cs01:生物:2c4554f727ff",
+    "structure_type": "topic",
+    "description": "讨论稳态失调的原因及引起的疾病。",
+    "source_refs": [
+      {
+        "page": 222,
+        "evidence_quote": "3. 内环境稳态失调"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:489acc65a633",
+    "subject": "生物",
+    "name": "第1节 神经调节的结构基础",
+    "canonical_name": "第1节 神经调节的结构基础",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "section",
+    "description": "介绍神经系统的基本结构和组成神经系统的细胞。",
+    "source_refs": [
+      {
+        "page": 225,
+        "evidence_quote": "第1节 神经调节的结构基础"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:775c364fc600",
+    "subject": "生物",
+    "name": "神经系统的基本结构",
+    "canonical_name": "神经系统的基本结构",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍中枢神经系统、外周神经系统和自主神经系统。",
+    "source_refs": [
+      {
+        "page": 225,
+        "evidence_quote": "1 神经系统的基本结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:8448fd2d2551",
+    "subject": "生物",
+    "name": "反射和反射弧",
+    "canonical_name": "反射和反射弧",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍反射的概念、反射弧及反射弧受损分析。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "1 反射和反射弧"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:d4ca3bc2ab90",
+    "subject": "生物",
+    "name": "第2节 神经调节的基本方式",
+    "canonical_name": "第2节 神经调节的基本方式",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "section",
+    "description": "介绍反射、反射弧、条件反射和非条件反射。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "第2节 神经调节的基本方式"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:e6561a374fdd",
+    "subject": "生物",
+    "name": "组成神经系统的细胞",
+    "canonical_name": "组成神经系统的细胞",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍神经元和神经胶质细胞。",
+    "source_refs": [
+      {
+        "page": 227,
+        "evidence_quote": "2 组成神经系统的细胞"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:89ada3d3fe4b",
+    "subject": "生物",
+    "name": "非条件反射和条件反射",
+    "canonical_name": "非条件反射和条件反射",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "比较非条件反射和条件反射，说明条件反射的建立与消退。",
+    "source_refs": [
+      {
+        "page": 229,
+        "evidence_quote": "2 非条件反射和条件反射"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:60d2f00408cb",
+    "subject": "生物",
+    "name": "第3节 神经冲动的产生和传导",
+    "canonical_name": "第3节 神经冲动的产生和传导",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "section",
+    "description": "介绍兴奋在神经纤维上的传导、在神经元之间的传递及兴奋剂毒品危害。",
+    "source_refs": [
+      {
+        "page": 231,
+        "evidence_quote": "第3节 神经冲动的产生和传导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:26819e3281d9",
+    "subject": "生物",
+    "name": "兴奋在神经纤维上的传导",
+    "canonical_name": "兴奋在神经纤维上的传导",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍静息电位、动作电位及兴奋在神经纤维上的传导特点。",
+    "source_refs": [
+      {
+        "page": 232,
+        "evidence_quote": "兴奋在神经纤维上的传导"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:515fb78d3b25",
+    "subject": "生物",
+    "name": "兴奋在神经元之间的传递",
+    "canonical_name": "兴奋在神经元之间的传递",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍突触结构、神经递质和突触传递特点。",
+    "source_refs": [
+      {
+        "page": 232,
+        "evidence_quote": "2 兴奋在神经元之间的传递"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:dcdd44ce56f4",
+    "subject": "生物",
+    "name": "滥用兴奋剂、吸食毒品的危害",
+    "canonical_name": "滥用兴奋剂、吸食毒品的危害",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍兴奋剂、毒品及可卡因致瘾机理。",
+    "source_refs": [
+      {
+        "page": 233,
+        "evidence_quote": "3 滥用兴奋剂、吸食毒品的危害"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:206e9f7b9c2f",
+    "subject": "生物",
+    "name": "神经系统对躯体运动的分级调节",
+    "canonical_name": "神经系统对躯体运动的分级调节",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍大脑皮层第一运动区及躯体运动的分级调节。",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "1 神经系统对躯体运动的分级调节"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:2f7d5f2b4644",
+    "subject": "生物",
+    "name": "第4节 神经系统的分级调节",
+    "canonical_name": "第4节 神经系统的分级调节",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "section",
+    "description": "介绍神经系统对躯体运动和内脏活动的分级调节。",
+    "source_refs": [
+      {
+        "page": 237,
+        "evidence_quote": "第4节 神经系统的分级调节"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:ba2fde6eee76",
+    "subject": "生物",
+    "name": "神经系统对内脏活动的分级调节",
+    "canonical_name": "神经系统对内脏活动的分级调节",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "topic",
+    "description": "介绍排尿反射、内脏活动中枢及呼吸运动调节等。",
+    "source_refs": [
+      {
+        "page": 238,
+        "evidence_quote": "2 神经系统对内脏活动的分级调节"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:1e038c905b3f",
+    "subject": "生物",
+    "name": "第5节 人脑的高级功能",
+    "canonical_name": "第5节 人脑的高级功能",
+    "parent_id": "cs01:生物:3940797cb6c1",
+    "structure_type": "section",
+    "description": "原文出现的一节，未给出所属章名。",
+    "source_refs": [
+      {
+        "page": 241,
+        "evidence_quote": "## 第5节 人脑的高级功能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:9e156132365a",
+    "subject": "生物",
+    "name": "第1节 激素与内分泌系统",
+    "canonical_name": "第1节 激素与内分泌系统",
+    "parent_id": "cs01:生物:2c58cf370ae2",
+    "structure_type": "section",
+    "description": "第3章下的节。",
+    "source_refs": [
+      {
+        "page": 245,
+        "evidence_quote": "## 第1节 激素与内分泌系统"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:34cd054e7220",
+    "subject": "生物",
+    "name": "第2节 激素调节的过程",
+    "canonical_name": "第2节 激素调节的过程",
+    "parent_id": "cs01:生物:2c58cf370ae2",
+    "structure_type": "section",
+    "description": "第3章下的节。",
+    "source_refs": [
+      {
+        "page": 250,
+        "evidence_quote": "## 第2节 激素调节的过程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fe68ee1c1e88",
+    "subject": "生物",
+    "name": "第3节 体液调节与神经调节的关系",
+    "canonical_name": "第3节 体液调节与神经调节的关系",
+    "parent_id": "cs01:生物:2c58cf370ae2",
+    "structure_type": "section",
+    "description": "第3章下的节。",
+    "source_refs": [
+      {
+        "page": 254,
+        "evidence_quote": "## 第3节 体液调节与神经调节的关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:bf8369ffcf03",
+    "subject": "生物",
+    "name": "第1节 免疫系统的组成和功能",
+    "canonical_name": "第1节 免疫系统的组成和功能",
+    "parent_id": "cs01:生物:018febbe5b9b",
+    "structure_type": "section",
+    "description": "免疫部分第一节；所属章标题在原文中未显式出现。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "第1节 免疫系统的组成和功能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:34c0f7355742",
+    "subject": "生物",
+    "name": "第2节 特异性免疫",
+    "canonical_name": "第2节 特异性免疫",
+    "parent_id": "cs01:生物:018febbe5b9b",
+    "structure_type": "section",
+    "description": "体液免疫、细胞免疫及其联系。",
+    "source_refs": [
+      {
+        "page": 265,
+        "evidence_quote": "第2节 特异性免疫"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:ee5112dc87d2",
+    "subject": "生物",
+    "name": "第3节 免疫失调",
+    "canonical_name": "第3节 免疫失调",
+    "parent_id": "cs01:生物:018febbe5b9b",
+    "structure_type": "section",
+    "description": "过敏反应、自身免疫病和免疫缺陷病。",
+    "source_refs": [
+      {
+        "page": 269,
+        "evidence_quote": "第3节 免疫失调"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:f8ae843ca2bd",
+    "subject": "生物",
+    "name": "第4节 免疫学的应用",
+    "canonical_name": "第4节 免疫学的应用",
+    "parent_id": "cs01:生物:018febbe5b9b",
+    "structure_type": "section",
+    "description": "疫苗、器官移植和免疫学临床实践应用。",
+    "source_refs": [
+      {
+        "page": 273,
+        "evidence_quote": "第4节 免疫学的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:605790550e0b",
+    "subject": "生物",
+    "name": "第1节 植物生长素",
+    "canonical_name": "第1节 植物生长素",
+    "parent_id": "cs01:生物:018febbe5b9b",
+    "structure_type": "section",
+    "description": "植物生长素的发现、合成运输分布与生理作用。",
+    "source_refs": [
+      {
+        "page": 277,
+        "evidence_quote": "第1节 植物生长素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b36de0fa0de3",
+    "subject": "生物",
+    "name": "第2节 其他植物激素",
+    "canonical_name": "第2节 其他植物激素",
+    "parent_id": "cs01:生物:8c6c5546fd44",
+    "structure_type": "section",
+    "description": "原文页282出现的节标题，内容涉及其他植物激素种类、作用及相互作用。",
+    "source_refs": [
+      {
+        "page": 282,
+        "evidence_quote": "## 第2节 其他植物激素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:074ea5d6f68a",
+    "subject": "生物",
+    "name": "第3节 植物生长调节剂的应用",
+    "canonical_name": "第3节 植物生长调节剂的应用",
+    "parent_id": "cs01:生物:8c6c5546fd44",
+    "structure_type": "section",
+    "description": "原文页286出现的节标题，内容涉及植物生长调节剂概念、应用及实验。",
+    "source_refs": [
+      {
+        "page": 286,
+        "evidence_quote": "## 第3节 植物生长调节剂的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:c41aeec4235e3562",
+    "subject": "生物",
+    "name": "第4节 环境因素参与调节植物的生命活动",
+    "canonical_name": "第4节 环境因素参与调节植物的生命活动",
+    "parent_id": "cs01:生物:8c6c5546fd44",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 289,
+        "printed_page": 275,
+        "evidence_quote": "目录：第4节 环境因素参与调节植物的生命活动"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:fd709160fbf1",
+    "subject": "生物",
+    "name": "第4节 环境因素参与调节植物生命活动的",
+    "canonical_name": "第4节 环境因素参与调节植物生命活动的",
+    "parent_id": "cs01:生物:8c6c5546fd44",
+    "structure_type": "section",
+    "description": "原文页290出现的节标题，内容涉及光、温度、重力对植物生命活动的调节。",
+    "source_refs": [
+      {
+        "page": 290,
+        "evidence_quote": "## 第4节 环境因素参与调节植物生命活动的"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:6f2bd47a50be",
+    "subject": "生物",
+    "name": "第1节 种群的数量特征",
+    "canonical_name": "第1节 种群的数量特征",
+    "parent_id": "cs01:生物:e5662f5917e8",
+    "structure_type": "section",
+    "description": "原文页294出现的节标题，内容涉及种群密度、出生率死亡率、年龄结构、性别比例等。",
+    "source_refs": [
+      {
+        "page": 294,
+        "evidence_quote": "## 第1节 种群的数量特征"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:4cbe2c86effa",
+    "subject": "生物",
+    "name": "第2节 种群数量的变化",
+    "canonical_name": "第2节 种群数量的变化",
+    "parent_id": "cs01:生物:e5662f5917e8",
+    "structure_type": "section",
+    "description": "原文页298出现的节标题，内容涉及数学模型、J形增长、S形增长和K值。",
+    "source_refs": [
+      {
+        "page": 298,
+        "evidence_quote": "## 第2节 种群数量的变化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:c91d0440052f",
+    "subject": "生物",
+    "name": "第3节 影响种群数量变化的因素",
+    "canonical_name": "第3节 影响种群数量变化的因素",
+    "parent_id": "cs01:生物:e5662f5917e8",
+    "structure_type": "section",
+    "description": "原文显式节标题；该段未显式给出其所属章名。",
+    "source_refs": [
+      {
+        "page": 304,
+        "evidence_quote": "第3节 影响种群数量变化的因素"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:323afbbdcec0",
+    "subject": "生物",
+    "name": "第1节 群落的结构",
+    "canonical_name": "第1节 群落的结构",
+    "parent_id": "cs01:生物:50a7527ae686",
+    "structure_type": "section",
+    "description": "原文显式节标题。",
+    "source_refs": [
+      {
+        "page": 308,
+        "evidence_quote": "第1节 群落的结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:0366ea08ca9d",
+    "subject": "生物",
+    "name": "第2节 群落的主要类型",
+    "canonical_name": "第2节 群落的主要类型",
+    "parent_id": "cs01:生物:50a7527ae686",
+    "structure_type": "section",
+    "description": "原文显式节标题。",
+    "source_refs": [
+      {
+        "page": 314,
+        "evidence_quote": "第2节 群落的主要类型"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:d3f5809aff31",
+    "subject": "生物",
+    "name": "第3节 群落的演替",
+    "canonical_name": "第3节 群落的演替",
+    "parent_id": "cs01:生物:50a7527ae686",
+    "structure_type": "section",
+    "description": "原文显式节标题。",
+    "source_refs": [
+      {
+        "page": 316,
+        "evidence_quote": "第3节 群落的演替"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:b80c69de067f151d",
+    "subject": "生物",
+    "name": "第1节 生态系统的结构",
+    "canonical_name": "第1节 生态系统的结构",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 320,
+        "printed_page": 306,
+        "evidence_quote": "目录：第1节 生态系统的结构"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:22e3dc11e1ab",
+    "subject": "生物",
+    "name": "生态系统的结构",
+    "canonical_name": "生态系统的结构",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "topic",
+    "description": "第1节标题；原文未给出其所属章标题。",
+    "source_refs": [
+      {
+        "page": 321,
+        "evidence_quote": "第1节 生态系统的结构"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:f3f1346e901e8042",
+    "subject": "生物",
+    "name": "第2节 生态系统的能量流动",
+    "canonical_name": "第2节 生态系统的能量流动",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 324,
+        "printed_page": 310,
+        "evidence_quote": "目录：第2节 生态系统的能量流动"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:93c71b926725",
+    "subject": "生物",
+    "name": "生态系统的能量流动",
+    "canonical_name": "生态系统的能量流动",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "topic",
+    "description": "第2节标题；原文未给出其所属章标题。",
+    "source_refs": [
+      {
+        "page": 325,
+        "evidence_quote": "第2节 生态系统的能量流动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:e7ff2d5ed6f37699",
+    "subject": "生物",
+    "name": "第3节 生态系统的物质循环",
+    "canonical_name": "第3节 生态系统的物质循环",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 329,
+        "printed_page": 315,
+        "evidence_quote": "目录：第3节 生态系统的物质循环"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:76bece9cc9f3",
+    "subject": "生物",
+    "name": "生态系统的物质循环",
+    "canonical_name": "生态系统的物质循环",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "topic",
+    "description": "第3节标题；原文未给出其所属章标题。",
+    "source_refs": [
+      {
+        "page": 330,
+        "evidence_quote": "第3节 生态系统的物质循环"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:63f7b9584b858bac",
+    "subject": "生物",
+    "name": "第4节 生态系统的信息传递",
+    "canonical_name": "第4节 生态系统的信息传递",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 333,
+        "printed_page": 319,
+        "evidence_quote": "目录：第4节 生态系统的信息传递"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:901fd384a694",
+    "subject": "生物",
+    "name": "生态系统的信息传递",
+    "canonical_name": "生态系统的信息传递",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "topic",
+    "description": "第4节标题；原文未给出其所属章标题。",
+    "source_refs": [
+      {
+        "page": 334,
+        "evidence_quote": "第4节 生态系统的信息传递"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:419852481f4a40a2",
+    "subject": "生物",
+    "name": "第5节 生态系统的稳定性",
+    "canonical_name": "第5节 生态系统的稳定性",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 335,
+        "printed_page": 321,
+        "evidence_quote": "目录：第5节 生态系统的稳定性"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:57063d153351",
+    "subject": "生物",
+    "name": "生态系统的稳定性",
+    "canonical_name": "生态系统的稳定性",
+    "parent_id": "cs01:生物:7929fb7359e3",
+    "structure_type": "topic",
+    "description": "第5节标题；原文未给出其所属章标题。",
+    "source_refs": [
+      {
+        "page": 336,
+        "evidence_quote": "第5节 生态系统的稳定性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:e5cf34006358ff16",
+    "subject": "生物",
+    "name": "第1节 人类活动对生态环境的影响",
+    "canonical_name": "第1节 人类活动对生态环境的影响",
+    "parent_id": "cs01:生物:eff5f19326e0",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 340,
+        "printed_page": 326,
+        "evidence_quote": "目录：第1节 人类活动对生态环境的影响"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:d512391f957bfd04",
+    "subject": "生物",
+    "name": "第2节 生物多样性及其保护",
+    "canonical_name": "第2节 生物多样性及其保护",
+    "parent_id": "cs01:生物:eff5f19326e0",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 342,
+        "printed_page": 328,
+        "evidence_quote": "目录：第2节 生物多样性及其保护"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:e9e569f2c5cf8a7c",
+    "subject": "生物",
+    "name": "第3节 生态工程",
+    "canonical_name": "第3节 生态工程",
+    "parent_id": "cs01:生物:eff5f19326e0",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 344,
+        "printed_page": 330,
+        "evidence_quote": "目录：第3节 生态工程"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:7946f4642bec5b2c",
+    "subject": "生物",
+    "name": "第1节 传统发酵技术的应用",
+    "canonical_name": "第1节 传统发酵技术的应用",
+    "parent_id": "csf:生物:c:c8d383947d4e0cb6",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 350,
+        "printed_page": 336,
+        "evidence_quote": "目录：第1节 传统发酵技术的应用"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:0c610d64fcb112e9",
+    "subject": "生物",
+    "name": "第2节 微生物的培养技术及应用",
+    "canonical_name": "第2节 微生物的培养技术及应用",
+    "parent_id": "csf:生物:c:c8d383947d4e0cb6",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 354,
+        "printed_page": 340,
+        "evidence_quote": "目录：第2节 微生物的培养技术及应用"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:c825e73da0b3",
+    "subject": "生物",
+    "name": "筛选微生物时遇到的“四种圈”",
+    "canonical_name": "筛选微生物时遇到的“四种圈”",
+    "parent_id": "csf:生物:c:c8d383947d4e0cb6",
+    "structure_type": "topic",
+    "description": "情境化学习材料1，讨论透明圈、变色圈、抑菌圈和生长圈。",
+    "source_refs": [
+      {
+        "page": 361,
+        "evidence_quote": "筛选微生物时遇到的“四种圈”"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:0b52a58fcaaa",
+    "subject": "生物",
+    "name": "影印法",
+    "canonical_name": "影印法",
+    "parent_id": "csf:生物:c:c8d383947d4e0cb6",
+    "structure_type": "topic",
+    "description": "情境化学习材料2，介绍影印法及其应用。",
+    "source_refs": [
+      {
+        "page": 362,
+        "evidence_quote": "影印法"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:a46486d9e693",
+    "subject": "生物",
+    "name": "第3节 发酵工程及其应用",
+    "canonical_name": "第3节 发酵工程及其应用",
+    "parent_id": "csf:生物:c:c8d383947d4e0cb6",
+    "structure_type": "section",
+    "description": "发酵工程及其应用节，原文未标明所属章名。",
+    "source_refs": [
+      {
+        "page": 363,
+        "evidence_quote": "第3节 发酵工程及其应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b3f21874c0dc",
+    "subject": "生物",
+    "name": "第1节 植物细胞工程",
+    "canonical_name": "第1节 植物细胞工程",
+    "parent_id": "cs01:生物:9b6b2afa6ecc",
+    "structure_type": "section",
+    "description": "植物细胞工程节，包含植物组织培养、植物体细胞杂交及植物细胞工程应用。",
+    "source_refs": [
+      {
+        "page": 368,
+        "evidence_quote": "第1节 植物细胞工程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:29896c90b87b",
+    "subject": "生物",
+    "name": "第2节 动物细胞工程",
+    "canonical_name": "第2节 动物细胞工程",
+    "parent_id": "cs01:生物:9b6b2afa6ecc",
+    "structure_type": "section",
+    "description": "动物细胞工程节，包含动物细胞培养、干细胞、动物细胞融合、单克隆抗体和核移植。",
+    "source_refs": [
+      {
+        "page": 373,
+        "evidence_quote": "第2节 动物细胞工程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:生物:s:6faecb14f7b74695",
+    "subject": "生物",
+    "name": "第3节 胚胎工程",
+    "canonical_name": "第3节 胚胎工程",
+    "parent_id": "cs01:生物:9b6b2afa6ecc",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 380,
+        "printed_page": 366,
+        "evidence_quote": "目录：第3节 胚胎工程"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:db14bbac3392",
+    "subject": "生物",
+    "name": "胚胎工程",
+    "canonical_name": "胚胎工程",
+    "parent_id": "cs01:生物:9b6b2afa6ecc",
+    "structure_type": "topic",
+    "description": "第3节胚胎工程，涉及受精、胚胎早期发育、体外受精、胚胎移植、胚胎分割等。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "第3节 胚胎工程"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:35f6638f98be",
+    "subject": "生物",
+    "name": "第1节 重组DNA技术的基本工具",
+    "canonical_name": "第1节 重组DNA技术的基本工具",
+    "parent_id": "cs01:生物:49baab205fe0",
+    "structure_type": "section",
+    "description": "介绍重组DNA技术的基本工具：限制酶、DNA连接酶、载体及DNA粗提取与鉴定。",
+    "source_refs": [
+      {
+        "page": 387,
+        "evidence_quote": "第1节 重组 DNA 技术的基本工具"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:3ecbbee02e83",
+    "subject": "生物",
+    "name": "第2节 基因工程的基本操作程序",
+    "canonical_name": "第2节 基因工程的基本操作程序",
+    "parent_id": "cs01:生物:49baab205fe0",
+    "structure_type": "section",
+    "description": "基因工程基本操作程序：目的基因筛选与获取、基因表达载体构建、导入受体细胞、检测与鉴定、PCR扩增与电泳鉴定。",
+    "source_refs": [
+      {
+        "page": 391,
+        "evidence_quote": "第2节 基因工程的基本操作程序"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:81bcb47d5569",
+    "subject": "生物",
+    "name": "第3节 基因工程的应用",
+    "canonical_name": "第3节 基因工程的应用",
+    "parent_id": "cs01:生物:49baab205fe0",
+    "structure_type": "section",
+    "description": "基因工程在农牧业、医药卫生、食品工业等方面的应用。",
+    "source_refs": [
+      {
+        "page": 398,
+        "evidence_quote": "第3节 基因工程的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:b2ae563075bb",
+    "subject": "生物",
+    "name": "第4节 蛋白质工程的原理和应用",
+    "canonical_name": "第4节 蛋白质工程的原理和应用",
+    "parent_id": "cs01:生物:49baab205fe0",
+    "structure_type": "section",
+    "description": "介绍蛋白质工程的概念、缘由、基本原理、基本思路、应用及与基因工程的对比。",
+    "source_refs": [
+      {
+        "page": 401,
+        "evidence_quote": "第4节 蛋白质工程的原理和应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:2e325529ec90",
+    "subject": "生物",
+    "name": "第1节 转基因产品的安全性",
+    "canonical_name": "第1节 转基因产品的安全性",
+    "parent_id": "cs01:生物:15e7b63b7e01",
+    "structure_type": "section",
+    "description": "讨论转基因成果、对转基因产品安全性的争论及理性看待转基因技术。",
+    "source_refs": [
+      {
+        "page": 406,
+        "evidence_quote": "第1节 转基因产品的安全性"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:4fce80becea3",
+    "subject": "生物",
+    "name": "第2节 关注生殖性克隆人",
+    "canonical_name": "第2节 关注生殖性克隆人",
+    "parent_id": "cs01:生物:15e7b63b7e01",
+    "structure_type": "section",
+    "description": "讨论生殖性克隆人面临的伦理问题及我国禁止生殖性克隆人的态度。",
+    "source_refs": [
+      {
+        "page": 408,
+        "evidence_quote": "第2节 关注生殖性克隆人"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:f9cdc8bae5e8",
+    "subject": "生物",
+    "name": "第3节 禁止生物武器",
+    "canonical_name": "第3节 禁止生物武器",
+    "parent_id": "cs01:生物:15e7b63b7e01",
+    "structure_type": "section",
+    "description": "介绍生物武器的种类、传播途径、特点及禁止生物武器的态度。",
+    "source_refs": [
+      {
+        "page": 411,
+        "evidence_quote": "第3节 禁止生物武器"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:ff21b1b4dcc4",
+    "subject": "生物",
+    "name": "附录1 高考常考的生物学重要史实归纳",
+    "canonical_name": "附录1 高考常考的生物学重要史实归纳",
+    "parent_id": "cs01:生物:15e7b63b7e01",
+    "structure_type": "section",
+    "description": "按必修1、必修2、选择性必修1、选择性必修2、选择性必修3归纳高考常考生物学重要史实。",
+    "source_refs": [
+      {
+        "page": 422,
+        "evidence_quote": "附录 1 高考常考的生物学重要史实归纳"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:34fca009009b",
+    "subject": "生物",
+    "name": "附录2 常考易混的生物学方法与思维",
+    "canonical_name": "附录2 常考易混的生物学方法与思维",
+    "parent_id": "cs01:生物:15e7b63b7e01",
+    "structure_type": "section",
+    "description": "归纳高中生物常考易混的生物学方法与思维。",
+    "source_refs": [
+      {
+        "page": 424,
+        "evidence_quote": "附录2 常考易混的生物学方法与思维"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:生物:8f4c80ff4f42",
+    "subject": "生物",
+    "name": "附录3 常用的生物技术手段",
+    "canonical_name": "附录3 常用的生物技术手段",
+    "parent_id": "cs01:生物:15e7b63b7e01",
+    "structure_type": "section",
+    "description": "归纳显微操作、临时装片切片涂片、研磨过滤、恒温、纸层析、对照实验设计、PCR等常用生物技术手段。",
+    "source_refs": [
+      {
+        "page": 424,
+        "evidence_quote": "附录 3 常用的生物技术手段"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

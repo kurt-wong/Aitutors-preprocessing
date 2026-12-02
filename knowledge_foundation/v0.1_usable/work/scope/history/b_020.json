@@ -1,0 +1,457 @@
+{
+  "subject": "历史",
+  "batch": 20,
+  "request_ids": [
+    "kfch:历史:008f034828e676ba",
+    "kfch:历史:054f0f8d9fe33e3b",
+    "kfch:历史:0fe45a0476859032",
+    "kfch:历史:13b8d47a4a78c6dd",
+    "kfch:历史:1708bd81246242d8",
+    "kfch:历史:1818ebaedf947e59",
+    "kfch:历史:2372dcda63f4bc78",
+    "kfch:历史:2528cc1d320461a0",
+    "kfch:历史:38bf228d8033a1ac",
+    "kfch:历史:3d48b216f6a6007d",
+    "kfch:历史:498d2d591f6fec5f",
+    "kfch:历史:4e78700912b1e1b1",
+    "kfch:历史:4e84d4d653afabe8",
+    "kfch:历史:4ea7ed6cccd58911",
+    "kfch:历史:5335d18c01170fee",
+    "kfch:历史:58210b0e0cf7e3a6",
+    "kfch:历史:5e9813118ea91759",
+    "kfch:历史:5ea9d4541eafbebc",
+    "kfch:历史:607db1c91325b282",
+    "kfch:历史:64e79996502532bf",
+    "kfch:历史:6a067beb240951e3",
+    "kfch:历史:7271ff5998267c67",
+    "kfch:历史:72f912d941210e0d",
+    "kfch:历史:78a731a6eeb5a1a3",
+    "kfch:历史:79bd69c8ee9bffa6",
+    "kfch:历史:905b602c9dfef8b4",
+    "kfch:历史:9b77e4fc7ce4813d",
+    "kfch:历史:a29c3792de2de887",
+    "kfch:历史:ada956cb3c9f99e6",
+    "kfch:历史:bc14e2da72d85e93"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:008f034828e676ba",
+      "canonical_name": "光荣革命",
+      "node_type": "concept",
+      "definition": "1688年英国发生的推翻詹姆士二世统治、由威廉和玛丽共同即位的政变，因未发生大规模流血冲突而被称为不流血革命，巩固了英国资产阶级革命成果。",
+      "scope": "属于英国资产阶级革命后期事件，与1640年革命、1689年《权利法案》及责任内阁制形成相衔接；不等同于整个英国资产阶级革命。",
+      "aliases": [
+        "不流血革命",
+        "Glorious Revolution"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:054f0f8d9fe33e3b",
+      "canonical_name": "因信称义",
+      "node_type": "concept",
+      "definition": "基督教新教救赎论的核心主张，认为人得救凭对上帝的信仰而非善功或教会仪式，强调信徒在上帝面前平等。",
+      "scope": "宗教改革时期路德宗等新教派别的核心教义，与天主教的因行称义相对；不涵盖全部宗教改革主张。",
+      "aliases": [
+        "唯信称义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0fe45a0476859032",
+      "canonical_name": "启蒙运动",
+      "node_type": "concept",
+      "definition": "17—18世纪欧洲以理性为核心的思想解放运动，批判君主专制和教会权威，提出天赋人权、自由平等、法治和权力制衡等政治主张。",
+      "scope": "主要发生在英法等国并影响欧美资产阶级革命；与文艺复兴、宗教改革同属近代思想解放潮流，但批判对象和理论建树不同。",
+      "aliases": [
+        "Enlightenment"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:13b8d47a4a78c6dd",
+      "canonical_name": "资本主义政治制度",
+      "node_type": "institution",
+      "definition": "资本主义国家以君主立宪制或共和制为政体，并以分权制衡、政党政治和法治原则组织国家权力的制度体系。",
+      "scope": "适用于近代资产阶级革命后确立的英美法等国政治制度；与资本主义经济制度并列，不包含具体国家的全部政治史。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1708bd81246242d8",
+      "canonical_name": "新贵族",
+      "node_type": "concept",
+      "definition": "英国资产阶级革命前在农村按资本主义方式经营牧场或农场，有的兼营工商业，并具有资产阶级倾向的贵族阶层。",
+      "scope": "主要适用于16—17世纪英国农村经济与阶级分析；与旧贵族、农民和城市资产阶级相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1818ebaedf947e59",
+      "canonical_name": "近代科学的兴起",
+      "node_type": "concept",
+      "definition": "16—17世纪欧洲在天文学、物理学等领域取得重大突破，并以实验和理性方法认识自然的科学变革，通常被称为科学革命。",
+      "scope": "涵盖哥白尼日心说、牛顿力学体系等近代科学兴起过程；与文艺复兴、宗教改革和启蒙运动相区别又相互促进。",
+      "aliases": [
+        "科学革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2372dcda63f4bc78",
+      "canonical_name": "《宅地法》",
+      "node_type": "concept",
+      "definition": "美国南北战争期间林肯领导的联邦政府于1862年颁布的土地法令，规定公民可无偿或低价获得西部土地，以争取民众支持。",
+      "scope": "适用于美国内战时期联邦政府的战时政策；与《解放黑人奴隶宣言》同属战争措施，但内容分别涉及土地和奴隶制。",
+      "aliases": [
+        "宅地法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:2528cc1d320461a0",
+      "canonical_name": "《独立宣言》",
+      "node_type": "concept",
+      "definition": "1776年7月4日北美大陆会议发表的文献，宣布北美殖民地脱离英国独立，并阐述天赋人权和人民主权思想。",
+      "scope": "美国独立战争的政治宣言和建国文献；与1787年美国宪法不同，前者宣告独立，后者构建联邦制度。",
+      "aliases": [
+        "美国独立宣言",
+        "独立宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:38bf228d8033a1ac",
+      "canonical_name": "科学革命",
+      "node_type": "concept",
+      "definition": "以哥白尼日心说和牛顿力学体系等为代表的近代科学变革，强调实验、观察和理性推理。",
+      "scope": "与近代科学的兴起为同一历史过程；区别于具体学说日心说和具体科学家成就。",
+      "aliases": [
+        "近代科学革命"
+      ],
+      "duplicate_of": "kfch:历史:1818ebaedf947e59",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:3d48b216f6a6007d",
+      "canonical_name": "政党制度",
+      "node_type": "institution",
+      "definition": "资本主义国家中代表不同资产阶级利益集团的政党通过定期选举轮流执政的制度，常见形式为两党制或多党制。",
+      "scope": "属于资本主义政治制度的组成部分；与选举制度、议会制度和责任内阁制相关但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:498d2d591f6fec5f",
+      "canonical_name": "《人权宣言》",
+      "node_type": "concept",
+      "definition": "1789年法国制宪议会颁布的纲领性文件，宣布人权、自由、平等、法治、人民主权和保护私有财产等原则。",
+      "scope": "法国大革命初期的重要文献；与1791年宪法和《拿破仑法典》相区别，主要确立基本原则而非全部制度设计。",
+      "aliases": [
+        "人权和公民权宣言",
+        "法国人权宣言"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:4e78700912b1e1b1",
+      "canonical_name": "法兰西第一帝国",
+      "node_type": "concept",
+      "definition": "1804年拿破仑称帝后建立的法国帝国政权，实行军事独裁统治，1815年拿破仑帝国覆灭。",
+      "scope": "法国大革命后拿破仑统治时期的国家形态；应区分其维护资产阶级革命成果的国内作用与对外战争的两面性。",
+      "aliases": [
+        "拿破仑帝国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:4e84d4d653afabe8",
+      "canonical_name": "责任内阁制",
+      "node_type": "institution",
+      "definition": "英国形成的由内阁掌握行政权、集体对议会负责并受议会监督的政府体制。",
+      "scope": "英国君主立宪制的核心制度之一，18世纪20年代开始形成并逐渐发展；与总统制、三权分立体制不同。",
+      "aliases": [
+        "责任内阁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:4ea7ed6cccd58911",
+      "canonical_name": "《权利法案》",
+      "node_type": "concept",
+      "definition": "1689年英国议会通过的法律文件，限制国王权力、扩大议会权力，确立议会至上和君主立宪的基本原则。",
+      "scope": "英国资产阶级革命后确立君主立宪制的重要法律保障；与《大宪章》不同，后者是中世纪限制王权的文件。",
+      "aliases": [
+        "权利法案"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:5335d18c01170fee",
+      "canonical_name": "日心说",
+      "node_type": "concept",
+      "definition": "哥白尼提出的天文学说，认为太阳是宇宙中心、地球和其他行星围绕太阳运行，否定地心说并建立新的宇宙观。",
+      "scope": "近代天文学革命的开端性学说；与牛顿力学体系不同，后者解释天体运动规律而非宇宙中心问题。",
+      "aliases": [
+        "地动说",
+        "日心体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:58210b0e0cf7e3a6",
+      "canonical_name": "英国资产阶级革命",
+      "node_type": "concept",
+      "definition": "1640年爆发的英国议会与王权之间的革命，经内战、共和国、军事独裁、王朝复辟和1688年光荣革命，最终巩固资产阶级革命成果。",
+      "scope": "涵盖17世纪英国从内战到光荣革命的整个革命进程；光荣革命是其后期阶段而非全部。",
+      "aliases": [
+        "清教徒革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:5e9813118ea91759",
+      "canonical_name": "宗教改革",
+      "node_type": "concept",
+      "definition": "16世纪欧洲兴起的新教改革运动，主张因信称义、建立民族教会和简化仪式，否定罗马教廷的绝对权威。",
+      "scope": "主要发生于德意志、瑞士、英国等地；与文艺复兴和启蒙运动同属近代思想解放潮流但诉求不同。",
+      "aliases": [
+        "新教改革",
+        "宗教改革运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:5ea9d4541eafbebc",
+      "canonical_name": "俄国1861年农奴制改革",
+      "node_type": "concept",
+      "definition": "1861年俄国沙皇亚历山大二世推行的自上而下改革，使农奴获得人身自由并可通过赎买得到土地，同时进行地方自治、司法和教育等改革。",
+      "scope": "俄国近代化的重要改革；促进资本主义发展但保留沙皇专制和大量农奴制残余，与日本明治维新路径不同。",
+      "aliases": [
+        "1861年改革",
+        "亚历山大二世改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:607db1c91325b282",
+      "canonical_name": "法国大革命",
+      "node_type": "concept",
+      "definition": "1789年爆发的法国资产阶级革命，颁布《人权宣言》和1791年宪法，推翻封建专制制度并经历共和制与君主制反复。",
+      "scope": "涵盖1789年至拿破仑帝国时期的法国革命进程；与英国光荣革命相比更具彻底性和曲折性。",
+      "aliases": [
+        "法国资产阶级革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:64e79996502532bf",
+      "canonical_name": "人文主义",
+      "node_type": "concept",
+      "definition": "文艺复兴时期形成的以人为中心的思想核心，肯定人的价值和尊严，反对禁欲主义和教会腐败，追求现世幸福与个性解放。",
+      "scope": "文艺复兴的精神内核；与启蒙运动的理性主义不同，后者更强调政治批判和制度设计。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:6a067beb240951e3",
+      "canonical_name": "妥协与渐进",
+      "node_type": "concept",
+      "definition": "指英国光荣革命后形成的以政治妥协和逐步变革代替暴力冲突的政治发展模式。",
+      "scope": "用于概括英国近代政治转型的特点；不等同于光荣革命事件本身，也不适用于所有国家革命道路。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:7271ff5998267c67",
+      "canonical_name": "三权分立",
+      "node_type": "concept",
+      "definition": "国家权力分为立法、行政、司法三部分，分别由议会、总统和法院掌握并相互制衡的政治原则和制度。",
+      "scope": "以美国1787年宪法为典型实践；属于资本主义政治制度的分权原则，与英国议会至上和责任内阁制不同。",
+      "aliases": [
+        "三权分立制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:72f912d941210e0d",
+      "canonical_name": "德意志统一",
+      "node_type": "concept",
+      "definition": "19世纪中后期普鲁士通过三次王朝战争击败丹麦、奥地利和法国，统一除奥地利以外德意志各邦并建立德意志帝国的历史过程。",
+      "scope": "主要发生于1864—1871年；与意大利统一同属19世纪民族国家构建，但领导力量和道路不同。",
+      "aliases": [
+        "德国统一"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:78a731a6eeb5a1a3",
+      "canonical_name": "理性",
+      "node_type": "concept",
+      "definition": "启蒙运动的精神内核，强调独立思考与自主判断，以人的理性作为判断是非的标准，并相信科学和教育能推动社会进步。",
+      "scope": "启蒙运动的核心观念；与人文主义相比更突出理性批判和未来社会制度构想。",
+      "aliases": [
+        "理性精神"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:79bd69c8ee9bffa6",
+      "canonical_name": "意大利统一",
+      "node_type": "concept",
+      "definition": "19世纪通过革命和反侵略战争，1861年建立意大利王国并于1870年完成的国家统一过程，统一后实行君主立宪制。",
+      "scope": "主要涉及撒丁王国领导下的统一运动；与德意志统一相比保留君主制并面临奥地利和法国干涉。",
+      "aliases": [
+        "意大利王国统一"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:905b602c9dfef8b4",
+      "canonical_name": "资本主义经济制度",
+      "node_type": "institution",
+      "definition": "以资本主义私有制和雇佣劳动为基础，随资产阶级革命成功而逐渐确立的经济制度。",
+      "scope": "与资本主义政治制度并列，属于近代资本主义制度的经济层面；不涵盖具体经济政策或工业革命全过程。",
+      "aliases": [
+        "资本主义经济体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:9b77e4fc7ce4813d",
+      "canonical_name": "美国独立战争",
+      "node_type": "concept",
+      "definition": "1775—1783年北美十三殖民地反抗英国殖民统治、争取独立的战争，1776年发表《独立宣言》，1783年英国承认美国独立。",
+      "scope": "既是民族独立运动也是资产阶级革命；与法国大革命不同，首要任务是摆脱殖民统治并建立新国家。",
+      "aliases": [
+        "北美独立战争",
+        "美国革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:a29c3792de2de887",
+      "canonical_name": "文艺复兴",
+      "node_type": "concept",
+      "definition": "14—17世纪欧洲新兴资产阶级借助古希腊罗马文化宣扬人文主义的思想解放运动。",
+      "scope": "首先兴起于意大利并扩展至西欧；与宗教改革、启蒙运动相区别，核心是人文主义而非宗教或政治制度批判。",
+      "aliases": [
+        "文艺复兴运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:ada956cb3c9f99e6",
+      "canonical_name": "西方人文主义的发展",
+      "node_type": "concept",
+      "definition": "指西方人文精神从文艺复兴、宗教改革到启蒙运动不断深化的历史过程，从肯定人的价值和尊严发展到批判封建专制并构建资产阶级理性王国。",
+      "scope": "作为整体发展线索，统领人文主义、宗教改革和启蒙运动等具体对象；不等同于单一人文主义概念。",
+      "aliases": [
+        "西方人文精神的发展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:bc14e2da72d85e93",
+      "canonical_name": "日本明治维新",
+      "node_type": "concept",
+      "definition": "1868年日本推翻幕府统治后进行的自上而下改革，加强中央集权、废除封建等级制度，推行富国强兵、殖产兴业和文明开化，并仿效西方制定宪法。",
+      "scope": "日本近代化的重要改革；促进资本主义发展但保留大量封建势力，成为军国主义的社会基础。",
+      "aliases": [
+        "明治维新"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

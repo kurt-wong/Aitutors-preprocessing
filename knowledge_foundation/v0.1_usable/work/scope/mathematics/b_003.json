@@ -1,0 +1,430 @@
+{
+  "subject": "数学",
+  "batch": 3,
+  "request_ids": [
+    "kfch2:数学:086ab2bb693058e8",
+    "kfch2:数学:12ace3aa2a58ddc3",
+    "kfch2:数学:131ffd22a561fc43",
+    "kfch2:数学:1a61508c62454d4c",
+    "kfch2:数学:1b0d3553456f9550",
+    "kfch2:数学:2e90debc8b41cd48",
+    "kfch2:数学:368668d5e028032f",
+    "kfch2:数学:381cdaf4805c5d7b",
+    "kfch2:数学:3922d766f30fb285",
+    "kfch2:数学:4648c4e75c5c3aac",
+    "kfch2:数学:4f2f11c150d53ea7",
+    "kfch2:数学:5032d939c699f1ee",
+    "kfch2:数学:52cf8ae1c8c1576d",
+    "kfch2:数学:57e732f5d07f793d",
+    "kfch2:数学:59203fb8b6290720",
+    "kfch2:数学:5d233f7042140b84",
+    "kfch2:数学:5f9dfa24a145828e",
+    "kfch2:数学:64fb02414bc360b2",
+    "kfch2:数学:664872f4223609ef",
+    "kfch2:数学:67213960905181dc",
+    "kfch2:数学:68119ec3f53f8ba3",
+    "kfch2:数学:6b7307e44d2f478d",
+    "kfch2:数学:6ea7e9555270bd69",
+    "kfch2:数学:74d0fd6328e2a6b4",
+    "kfch2:数学:7951185463b9e578",
+    "kfch2:数学:79e0bd237c8a956a",
+    "kfch2:数学:7ab0974428840854",
+    "kfch2:数学:7af53f23a88f2b49",
+    "kfch2:数学:7eb37a5674f0d391",
+    "kfch2:数学:82f2c778e4992e98"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:086ab2bb693058e8",
+      "canonical_name": "二次函数零点分布",
+      "node_type": "property",
+      "definition": "指二次函数零点相对于某区间或某实数m的位置关系，可通过判别式、对称轴位置和区间端点函数值符号判定。",
+      "scope": "适用于实系数二次函数在给定区间内零点个数与位置的讨论，常需结合图象和不等式组。",
+      "aliases": [
+        "二次方程根的分布"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:12ace3aa2a58ddc3",
+      "canonical_name": "实数指数幂运算性质",
+      "node_type": "property",
+      "definition": "对任意实数r和s，在底数大于0时成立a^r a^s=a^(r+s)、(a^r)^s=a^(rs)、(ab)^r=a^r b^r。",
+      "scope": "适用范围为a>0、b>0且r、s为任意实数，用于指数式化简与运算。",
+      "aliases": [
+        "实数指数幂的运算法则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:131ffd22a561fc43",
+      "canonical_name": "函数零点个数问题",
+      "node_type": "method",
+      "definition": "研究判断函数零点个数以及由零点个数确定参数的一类问题。",
+      "scope": "常用解方程、图象交点、奇偶性、零点存在定理结合单调性处理；与具体求零点值或单纯证明存在性不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:1a61508c62454d4c",
+      "canonical_name": "函数零点存在定理",
+      "node_type": "theorem",
+      "definition": "若函数f(x)在闭区间[a,b]上的图象连续不断且f(a)f(b)<0，则(a,b)内至少存在一个零点。",
+      "scope": "该定理只保证零点存在，不保证零点个数或唯一性；使用时需满足闭区间连续和端点函数值异号。",
+      "aliases": [
+        "零点存在性定理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:1b0d3553456f9550",
+      "canonical_name": "函数模型应用",
+      "node_type": "application",
+      "definition": "利用已知函数模型或根据实际数据建立函数模型来解决实际问题。",
+      "scope": "通常按审题、建模、求模、还原的步骤进行，适用于预测、优化等实际情境；不等同于常见函数模型本身。",
+      "aliases": [
+        "函数模型的实际应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:2e90debc8b41cd48",
+      "canonical_name": "二分法",
+      "node_type": "method",
+      "definition": "对连续且区间端点函数值异号的函数，不断取区间中点缩小区间，使端点逐步逼近零点的方法。",
+      "scope": "用于求方程或函数零点的近似值，需满足连续和端点异号条件，并按精确度ε停止。",
+      "aliases": [
+        "二分法求方程近似解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:368668d5e028032f",
+      "canonical_name": "n次方根",
+      "node_type": "concept",
+      "definition": "如果x^n=a，那么x叫做a的n次方根，其中n>1且n∈N*。",
+      "scope": "在实数范围内讨论，负数奇次方根为负，负数偶次方根无意义；是根式和分数指数幂的基础。",
+      "aliases": [
+        "n次根"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:381cdaf4805c5d7b",
+      "canonical_name": "指数函数实际应用",
+      "node_type": "application",
+      "definition": "根据指数增长或指数衰减模型列式并解决浓度、时间、人口等实际问题。",
+      "scope": "需由已知数据确定模型参数，常利用同底指数幂比较或取对数解不等式；模型限定为指数型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:3922d766f30fb285",
+      "canonical_name": "对数型函数定义域值域",
+      "node_type": "method",
+      "definition": "求形如y=log_a g(x)的对数型函数定义域和值域的方法。",
+      "scope": "定义域需保证真数大于0且底数合法；值域先确定内层函数值域，再按外层对数函数单调性确定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:4648c4e75c5c3aac",
+      "canonical_name": "对数运算性质",
+      "node_type": "property",
+      "definition": "当a>0且a≠1，M>0，N>0时，有log_a(MN)=log_aM+log_aN、log_a(M/N)=log_aM-log_aN、log_a M^n=n log_a M。",
+      "scope": "用于对数式化简、求值和证明，使用时必须保证底数合法且真数为正。",
+      "aliases": [
+        "对数的运算法则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:4f2f11c150d53ea7",
+      "canonical_name": "底数对指数函数图象的影响",
+      "node_type": "property",
+      "definition": "描述指数函数y=a^x的底数a变化时，图象在第一象限高低及与直线x=1交点位置的变化规律。",
+      "scope": "仅讨论a>0且a≠1的指数函数，规律可概括为底大图高。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:5032d939c699f1ee",
+      "canonical_name": "对数函数",
+      "node_type": "concept",
+      "definition": "一般地，函数y=log_a x（a>0且a≠1）叫对数函数，其中x是自变量。",
+      "scope": "定义域为(0,+∞)，值域为R；与指数函数互为反函数，区别于对数型复合函数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:52cf8ae1c8c1576d",
+      "canonical_name": "换底公式",
+      "node_type": "formula",
+      "definition": "log_a b=log_c b/log_c a，其中a>0且a≠1，b>0，c>0且c≠1。",
+      "scope": "用于不同底对数之间的互化和化简求值，使用时需保证各对数有意义。",
+      "aliases": [
+        "对数换底公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:57e732f5d07f793d",
+      "canonical_name": "指数函数",
+      "node_type": "concept",
+      "definition": "一般地，函数y=a^x（a>0且a≠1）叫指数函数，其中指数x是自变量。",
+      "scope": "定义域为R，值域为(0,+∞)；与幂函数的区别在于自变量位于指数位置。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:59203fb8b6290720",
+      "canonical_name": "带附加条件的指数对数问题",
+      "node_type": "method",
+      "definition": "在已知指数式或对数式条件下求值或证明恒等式的一类问题处理方法。",
+      "scope": "常用指对互化、换底公式和整体思想，把已知条件转化为可表示所求式子的形式；区别于无条件化简求值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.91
+    },
+    {
+      "id": "kfch2:数学:5d233f7042140b84",
+      "canonical_name": "常用对数与自然对数",
+      "node_type": "concept",
+      "definition": "以10为底的对数叫常用对数，记作lg N；以e为底的对数叫自然对数，记作ln N，其中e≈2.71828。",
+      "scope": "用于简化对数的书写和计算，常用对数和自然对数分别以10和e为底。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:5f9dfa24a145828e",
+      "canonical_name": "指数与对数互化",
+      "node_type": "formula",
+      "definition": "当a>0且a≠1时，a^x=N等价于x=log_a N。",
+      "scope": "要求N>0，用于指数式与对数式之间的转化，是解指数方程和对数方程的基础。",
+      "aliases": [
+        "指对互化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:64fb02414bc360b2",
+      "canonical_name": "对数恒等式",
+      "node_type": "formula",
+      "definition": "a^(log_a N)=N，其中a>0且a≠1，N>0。",
+      "scope": "是恒等式而非方程，可用于含对数指数式的化简与求值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:664872f4223609ef",
+      "canonical_name": "分数指数幂",
+      "node_type": "formula",
+      "definition": "规定a^(m/n)=n次根号a^m，a^(-m/n)=1/(n次根号a^m)，其中a>0，m,n∈N*，n>1。",
+      "scope": "用于把根式转化为幂的形式，负分数指数幂表示相应正分数指数幂的倒数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:67213960905181dc",
+      "canonical_name": "函数零点",
+      "node_type": "concept",
+      "definition": "对于函数y=f(x)，使f(x)=0的实数x叫函数y=f(x)的零点。",
+      "scope": "零点是实数而不是点，与方程f(x)=0的实根、函数图象与x轴交点的横坐标等价。",
+      "aliases": [
+        "函数的零点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:68119ec3f53f8ba3",
+      "canonical_name": "对数不等式",
+      "node_type": "method",
+      "definition": "含对数的不等式的求解方法。",
+      "scope": "同底对数不等式利用对数函数单调性求解并保证真数大于0；底数不确定时分类讨论，不同底可结合图象或换底公式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:6b7307e44d2f478d",
+      "canonical_name": "换底公式推论",
+      "node_type": "formula",
+      "definition": "由换底公式导出的一些常用恒等式，包括log_a b·log_b a=1、log_a b·log_b c·log_c d=log_a d、log_(a^m)b^n=(n/m)log_a b等。",
+      "scope": "用于对数连乘积、幂底数等化简，成立条件与换底公式一致。",
+      "aliases": [
+        "换底公式的推论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:6ea7e9555270bd69",
+      "canonical_name": "条件求值整体代入法",
+      "node_type": "method",
+      "definition": "在给定代数条件下，通过公式变形构造与已知条件相同的结构并整体代入求值的方法。",
+      "scope": "适用于指数、对数、根式等条件求值问题，核心是整体思想和代数式变形。",
+      "aliases": [
+        "整体代入法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:74d0fd6328e2a6b4",
+      "canonical_name": "对数式化简求值",
+      "node_type": "method",
+      "definition": "利用对数运算性质、换底公式和常用恒等式化简或计算对数式的方法。",
+      "scope": "包括同底对数合并与拆分、多重对数由内向外化简、不同底换底；不等同于解对数方程或对数不等式。",
+      "aliases": [
+        "对数的化简与求值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:7951185463b9e578",
+      "canonical_name": "无理数指数幂",
+      "node_type": "concept",
+      "definition": "当a>0且α为无理数时，a^α是一个确定的实数。",
+      "scope": "它使指数幂中指数的范围从有理数扩展到实数，是实数指数幂体系的一部分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:79e0bd237c8a956a",
+      "canonical_name": "对数函数图象与性质",
+      "node_type": "property",
+      "definition": "描述对数函数y=log_a x的定义域、值域、定点、单调性等图象与性质。",
+      "scope": "要求a>0且a≠1，需分0<a<1和a>1讨论；图象过定点(1,0)。",
+      "aliases": [
+        "对数函数的性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:数学:7ab0974428840854",
+      "canonical_name": "已知零点个数求参",
+      "node_type": "method",
+      "definition": "已知函数零点个数反求参数取值或取值范围的方法。",
+      "scope": "可通过构建不等式组、分离参数转化为值域问题或利用图象交点求参数范围；区别于正向判断零点个数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:数学:7af53f23a88f2b49",
+      "canonical_name": "对数型函数奇偶性",
+      "node_type": "method",
+      "definition": "判断含对数的函数奇偶性的方法。",
+      "scope": "先验证定义域是否关于原点对称，再比较f(-x)与f(x)或f(-x)与-f(x)，常借助对数运算性质变形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:7eb37a5674f0d391",
+      "canonical_name": "常见函数模型",
+      "node_type": "model",
+      "definition": "数学建模中常用的一次函数、反比例函数、二次函数、指数函数、对数函数、幂函数、对勾函数和分段函数等模型的总称。",
+      "scope": "用于实际问题的函数拟合、预测和分析，选择模型需依据数据变化趋势和实际意义。",
+      "aliases": [
+        "基本函数模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:82f2c778e4992e98",
+      "canonical_name": "指数函数图象识辨",
+      "node_type": "method",
+      "definition": "根据解析式识别指数函数图象或由图象确定解析式和参数的方法。",
+      "scope": "主要考察定义域、值域、单调性、奇偶性和特殊点，适用于指数型函数图象题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

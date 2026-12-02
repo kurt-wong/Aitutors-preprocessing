@@ -1,0 +1,436 @@
+{
+  "subject": "物理",
+  "batch": 21,
+  "request_ids": [
+    "kfch2:物理:11363003e78bc2fa",
+    "kfch2:物理:170914fdd324f057",
+    "kfch2:物理:1b4abcf2e811fabe",
+    "kfch2:物理:1c33c60e4517b220",
+    "kfch2:物理:1ded56f1ff0d4e29",
+    "kfch2:物理:1f3f59d97b9c731e",
+    "kfch2:物理:2331638575d0ff97",
+    "kfch2:物理:394dd568a8fa8255",
+    "kfch2:物理:4b3b537a1f73d729",
+    "kfch2:物理:52c587e904b443ad",
+    "kfch2:物理:5384e183dffb7a0c",
+    "kfch2:物理:5506025f3de336d0",
+    "kfch2:物理:585d849747592240",
+    "kfch2:物理:5b30f4b239a52fbc",
+    "kfch2:物理:5b8ef29963cb47ae",
+    "kfch2:物理:6028fd3b9c213f2e",
+    "kfch2:物理:686fb53058415145",
+    "kfch2:物理:6888deacc16ae137",
+    "kfch2:物理:6b8435881c4a1332",
+    "kfch2:物理:6dddc941b81c89ba",
+    "kfch2:物理:6fcf1cf098c1fc3c",
+    "kfch2:物理:718f5756c95a1ad7",
+    "kfch2:物理:7440432fb410af9c",
+    "kfch2:物理:78fdef172e72034f",
+    "kfch2:物理:807c339be4ea9bb3",
+    "kfch2:物理:828f9c0b046fcaaa",
+    "kfch2:物理:8becfebd9ba1a7a4",
+    "kfch2:物理:95afa1e58dcd39ae",
+    "kfch2:物理:a98394ddea7f59d7",
+    "kfch2:物理:bf4d7d22dfb17c35"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:11363003e78bc2fa",
+      "canonical_name": "调幅",
+      "node_type": "concept",
+      "definition": "调幅是使高频载波的振幅随待传送信号强弱而变化的调制方式。",
+      "scope": "属于调制技术，与调频以载波频率变化相区别，常用于把音频等低频信号加载到高频载波上。",
+      "aliases": [
+        "振幅调制",
+        "AM"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:170914fdd324f057",
+      "canonical_name": "LC振荡电路",
+      "node_type": "model",
+      "definition": "LC振荡电路是由电感线圈L和电容器C构成、能产生电磁振荡的最简单振荡电路。",
+      "scope": "理想LC回路无电阻时振幅不变；实际回路存在电阻和辐射损耗，表现为阻尼振荡。",
+      "aliases": [
+        "LC回路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:1b4abcf2e811fabe",
+      "canonical_name": "X射线",
+      "node_type": "concept",
+      "definition": "X射线是波长比紫外线更短、穿透能力较强的电磁波。",
+      "scope": "位于紫外线和γ射线之间的电磁波频段，可用于医学成像和金属构件探伤。",
+      "aliases": [
+        "伦琴射线",
+        "X光"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:1c33c60e4517b220",
+      "canonical_name": "电磁振荡中的能量转化",
+      "node_type": "property",
+      "definition": "电磁振荡中电场能和磁场能发生周期性相互转化，理想无损耗情况下总能量守恒。",
+      "scope": "放电时电场能转化为磁场能，充电时磁场能转化为电场能；实际回路因损耗会把部分能量转化为内能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:1ded56f1ff0d4e29",
+      "canonical_name": "调频",
+      "node_type": "concept",
+      "definition": "调频是使高频载波的频率随待传送信号强弱而变化的调制方式。",
+      "scope": "属于调制技术，与调幅以载波振幅变化相区别，常用于调频广播和通信。",
+      "aliases": [
+        "频率调制",
+        "FM"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:1f3f59d97b9c731e",
+      "canonical_name": "电磁波传播不需要介质",
+      "node_type": "property",
+      "definition": "电磁波可以在真空中传播，其传播不需要介质。",
+      "scope": "在真空中传播速度最大为c；进入介质后速度一般减小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:2331638575d0ff97",
+      "canonical_name": "LC振荡周期公式",
+      "node_type": "formula",
+      "definition": "理想LC振荡电路的固有周期由T=2π√(LC)给出，其中L为电感，C为电容。",
+      "scope": "适用于无阻尼理想LC回路；周期随L和C增大而增大。",
+      "aliases": [
+        "T=2π√(LC)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:394dd568a8fa8255",
+      "canonical_name": "声控—光控开关",
+      "node_type": "application",
+      "definition": "声控—光控开关是只有在环境亮度低于设定值且声音强度高于设定值时才接通的自动开关。",
+      "scope": "由声敏和光敏传感器共同判断两个条件，区别于单一光控或单一声音控制的开关。",
+      "aliases": [
+        "声光控开关"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:4b3b537a1f73d729",
+      "canonical_name": "无线电波的发射",
+      "node_type": "process",
+      "definition": "无线电波的发射是用高频振荡电路产生高频电流，并通过开放电路把电磁波辐射到空间的过程。",
+      "scope": "要求振荡频率足够高并使用开放电路，属于无线电通信发射端环节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:52c587e904b443ad",
+      "canonical_name": "调制",
+      "node_type": "process",
+      "definition": "调制是在电磁波发射中使高频载波随待传送信号而改变的技术。",
+      "scope": "包括调幅、调频等方式；与接收端还原信号的解调方向相反。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:5384e183dffb7a0c",
+      "canonical_name": "振荡电流",
+      "node_type": "concept",
+      "definition": "振荡电流是大小和方向都随时间做周期性迅速变化的电流。",
+      "scope": "存在于振荡电路中，与恒定电流和单向脉动电流相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:5506025f3de336d0",
+      "canonical_name": "电容式传感器",
+      "node_type": "concept",
+      "definition": "电容式传感器是利用电容变化把位移、角度、液面高度或压力等待测量转换为电信号的传感器。",
+      "scope": "基于电容C=ε_r S/(4πkd)，通过改变极板正对面积、极板间距或电介质来改变电容。",
+      "aliases": [
+        "电容传感器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:585d849747592240",
+      "canonical_name": "可见光",
+      "node_type": "concept",
+      "definition": "可见光是人眼能产生视觉效应的电磁波，波长约为400至760 nm。",
+      "scope": "位于红外线和紫外线之间的电磁波频段，不同波长对应不同颜色。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:5b30f4b239a52fbc",
+      "canonical_name": "光控开关电路",
+      "node_type": "application",
+      "definition": "光控开关电路是用光敏电阻检测光照强弱，经三极管放大并控制电路通断、驱动发光二极管或灯泡的自动控制电路。",
+      "scope": "属于光控应用电路，与声光双控开关的检测条件不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:5b8ef29963cb47ae",
+      "canonical_name": "霍尔电压公式",
+      "node_type": "formula",
+      "definition": "霍尔电压公式为U=IB/(bne)，描述霍尔电压与电流、磁感应强度和载流子浓度等的关系。",
+      "scope": "适用于通有电流I并处于磁感应强度B中的导体或半导体薄片，b为厚度，n为载流子数密度，e为元电荷。",
+      "aliases": [
+        "U=IB/(bne)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:6028fd3b9c213f2e",
+      "canonical_name": "金属热电阻",
+      "node_type": "concept",
+      "definition": "金属热电阻是利用金属电阻率随温度升高而增大的特性制成的温度敏感元件。",
+      "scope": "常作温度传感器，与电阻率随温度升高而减小的热敏电阻相区别。",
+      "aliases": [
+        "热电阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:686fb53058415145",
+      "canonical_name": "电磁波真空传播速度",
+      "node_type": "formula",
+      "definition": "电磁波在真空中的传播速度为c=3.0×10^8 m/s。",
+      "scope": "该速度是电磁波在真空中的最大传播速度，通常也等于真空中的光速。",
+      "aliases": [
+        "c",
+        "真空光速"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:6888deacc16ae137",
+      "canonical_name": "阻尼振荡",
+      "node_type": "concept",
+      "definition": "阻尼振荡是由于能量逐渐损耗，振荡电流振幅逐渐减小直至停止的电磁振荡。",
+      "scope": "与等幅振荡相对；实际LC回路存在电阻和辐射损耗，会表现为阻尼振荡。",
+      "aliases": [
+        "减幅振荡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:6b8435881c4a1332",
+      "canonical_name": "传感器的基本组成",
+      "node_type": "concept",
+      "definition": "传感器通常由敏感元件、转换元件和转换电路等基本部分组成。",
+      "scope": "敏感元件直接感受被测非电学量，转换元件和转换电路把响应变为易测量的电信号；这是组成框架而非具体传感器类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:6dddc941b81c89ba",
+      "canonical_name": "γ射线",
+      "node_type": "concept",
+      "definition": "γ射线是波长比X射线更短的电磁波，具有很高能量和很强穿透能力。",
+      "scope": "属于电磁波谱中波长最短的频段之一；与α射线、β射线等粒子辐射不同。",
+      "aliases": [
+        "伽马射线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:6fcf1cf098c1fc3c",
+      "canonical_name": "开放电路",
+      "node_type": "concept",
+      "definition": "开放电路是能把电场和磁场分散到较大空间、便于向外辐射电磁波的发射电路。",
+      "scope": "与闭合振荡电路相对，常用于无线电波发射。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:718f5756c95a1ad7",
+      "canonical_name": "调谐",
+      "node_type": "process",
+      "definition": "调谐是使接收电路的固有频率与外来电磁波频率相同，从而产生电谐振的过程。",
+      "scope": "用于无线电接收中选择所需频率的信号，与解调不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:7440432fb410af9c",
+      "canonical_name": "无线电波的接收",
+      "node_type": "process",
+      "definition": "无线电波的接收是利用接收天线使电磁波在导体中产生感应电流，再经调谐和解调还原信号的过程。",
+      "scope": "包含接收天线、调谐、解调等环节，与发射过程相对应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:78fdef172e72034f",
+      "canonical_name": "电磁波波速波长频率关系",
+      "node_type": "formula",
+      "definition": "电磁波的波速v、波长λ和频率f满足v=λf。",
+      "scope": "对同一电磁波在给定介质中成立；频率由波源决定，波速和波长随介质改变。",
+      "aliases": [
+        "v=λf"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:807c339be4ea9bb3",
+      "canonical_name": "LC振荡频率公式",
+      "node_type": "formula",
+      "definition": "理想LC振荡电路的固有频率由f=1/(2π√(LC))给出，其中L为电感，C为电容。",
+      "scope": "与周期公式T=2π√(LC)等价，适用于无阻尼理想LC回路。",
+      "aliases": [
+        "f=1/(2π√(LC))"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:828f9c0b046fcaaa",
+      "canonical_name": "LC振荡电路充放电判断方法",
+      "node_type": "method",
+      "definition": "LC振荡电路充放电判断方法依据电流流向或流出带正电极板、以及电荷量和能量变化趋势来判定充电或放电过程。",
+      "scope": "电流流向带正电极板时电荷量增加、磁场能转化为电场能，为充电；电流流出带正电极板时相反，为放电。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8becfebd9ba1a7a4",
+      "canonical_name": "自动门",
+      "node_type": "application",
+      "definition": "自动门是装有红外线传感器、能检测人体辐射的红外线并自动控制门开关的门。",
+      "scope": "属于红外传感器应用，与声控或光控开关的检测量不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:95afa1e58dcd39ae",
+      "canonical_name": "热敏电阻",
+      "node_type": "concept",
+      "definition": "热敏电阻是电阻率随温度升高而减小的温度敏感元件。",
+      "scope": "本对象描述的是负温度系数类型，与电阻随温度升高而增大的金属热电阻相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:a98394ddea7f59d7",
+      "canonical_name": "振荡电路",
+      "node_type": "concept",
+      "definition": "振荡电路是能产生振荡电流的电路。",
+      "scope": "LC振荡电路是最简单的振荡电路；实际振荡电路可含电源和晶体管等。",
+      "aliases": [
+        "振荡回路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:bf4d7d22dfb17c35",
+      "canonical_name": "红外线",
+      "node_type": "concept",
+      "definition": "红外线是波长比可见光红光更长、位于红光外侧的不可见电磁波。",
+      "scope": "所有物体都在辐射红外线，温度越高辐射越强；常用于遥控、热成像和自动门传感器。",
+      "aliases": [
+        "红外辐射"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

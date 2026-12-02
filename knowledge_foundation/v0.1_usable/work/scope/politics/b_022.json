@@ -1,0 +1,436 @@
+{
+  "subject": "思想政治",
+  "batch": 22,
+  "request_ids": [
+    "kfch:思想政治:34b5d4fbe4bbfa27",
+    "kfch:思想政治:35959e439287017c",
+    "kfch:思想政治:3d135be1e52ca984",
+    "kfch:思想政治:421c9adf3c48efbd",
+    "kfch:思想政治:4ced90dca4cdd96e",
+    "kfch:思想政治:4dfe0626f5f4b4b0",
+    "kfch:思想政治:4ebbb8098850768f",
+    "kfch:思想政治:5440305ec95fc4c9",
+    "kfch:思想政治:565aaba42803541d",
+    "kfch:思想政治:5bf06e0a36ea356d",
+    "kfch:思想政治:63a9ff39177b15b5",
+    "kfch:思想政治:6623265159945215",
+    "kfch:思想政治:66bcd1d82ee11472",
+    "kfch:思想政治:67e811e70baa7123",
+    "kfch:思想政治:67ff3173552c8d1e",
+    "kfch:思想政治:6abf540986456989",
+    "kfch:思想政治:6b9fa61c0886f97e",
+    "kfch:思想政治:6d8346a71ed599ca",
+    "kfch:思想政治:6e554d0265525d97",
+    "kfch:思想政治:6e636ac0595b1d8f",
+    "kfch:思想政治:728f58e46b562d25",
+    "kfch:思想政治:74caf19ff615e8a8",
+    "kfch:思想政治:7794817fd149d962",
+    "kfch:思想政治:78ee3c123e263145",
+    "kfch:思想政治:7bd3428493c1076b",
+    "kfch:思想政治:7f8d5cf01e303213",
+    "kfch:思想政治:82f899931370ade0",
+    "kfch:思想政治:85019f6aae61cdf6",
+    "kfch:思想政治:85fc20c5b1862cbd",
+    "kfch:思想政治:8939b3a43c65ecc7"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:34b5d4fbe4bbfa27",
+      "canonical_name": "民事主体",
+      "node_type": "concept",
+      "definition": "参与民事法律关系、依法享有民事权利并承担民事义务的自然人、法人和非法人组织。",
+      "scope": "适用于民法调整的平等主体之间的人身关系和财产关系；区别于行政机关在行政管理关系中的主体身份。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:35959e439287017c",
+      "canonical_name": "合同形式",
+      "node_type": "concept",
+      "definition": "合同当事人达成合意所采用的表现形式，主要包括口头合同和书面合同，数据电文可视为书面形式。",
+      "scope": "用于判断合同意思表示是否有形固定及证据效力；合同形式不直接决定合同是否有效，合同效力另依行为能力、意思表示真实和内容合法等判断。",
+      "aliases": [
+        "合同表现形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:3d135be1e52ca984",
+      "canonical_name": "健康权",
+      "node_type": "concept",
+      "definition": "自然人享有的以身体机能正常、身心健康为内容的人格权。",
+      "scope": "适用于损害身体机能、致人患病等侵害健康利益的情形；与身体权侧重身体完整、生命权侧重生命延续相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:421c9adf3c48efbd",
+      "canonical_name": "合同履行原则",
+      "node_type": "principle",
+      "definition": "合同当事人履行义务时应遵循的基本准则，包括全面履行、诚信履行和协作履行等。",
+      "scope": "适用于合同成立并生效后的履行阶段，用于判断履行是否适当及确定相应责任；不同于合同订立阶段的规则。",
+      "aliases": [
+        "合同履行的原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:4ced90dca4cdd96e",
+      "canonical_name": "合同成立",
+      "node_type": "principle",
+      "definition": "合同当事人就主要条款达成合意并依法具备成立要件的事实状态，通常以签名、盖章、按指印或提交订单成功等时点确认。",
+      "scope": "解决合同是否已经产生的问题，是判断合同效力和违约责任的前提；合同成立不等于合同有效。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:4dfe0626f5f4b4b0",
+      "canonical_name": "民事权利能力",
+      "node_type": "concept",
+      "definition": "法律赋予民事主体从事民事活动、享有民事权利和承担民事义务的资格。",
+      "scope": "自然人从出生时起到死亡时止享有，法人和非法人组织依法享有；区别于具体民事权利和民事行为能力。",
+      "aliases": [
+        "权利能力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4ebbb8098850768f",
+      "canonical_name": "财产关系",
+      "node_type": "concept",
+      "definition": "民事主体之间以财产归属和财产流转为主要内容的权利义务关系。",
+      "scope": "属于民法调整对象之一，与人身关系并列；规范财产归属、利用和流转，不调整纯粹身份关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:5440305ec95fc4c9",
+      "canonical_name": "定金罚则",
+      "node_type": "principle",
+      "definition": "以定金担保合同履行，给付定金一方违约无权请求返还定金，收受定金一方违约应双倍返还定金的规则。",
+      "scope": "适用于当事人约定定金且一方不履行债务或履行不符合约定致合同目的不能实现等情形；与违约金、订金规则相区分。",
+      "aliases": [
+        "定金规则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:565aaba42803541d",
+      "canonical_name": "身体权",
+      "node_type": "concept",
+      "definition": "自然人享有的以身体完整和行动自由为内容的人格权。",
+      "scope": "适用于伤害身体完整性、非法限制身体自由等情形；与健康权侧重身体机能正常、生命权侧重生命延续相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5bf06e0a36ea356d",
+      "canonical_name": "生命权",
+      "node_type": "concept",
+      "definition": "自然人享有的以生命延续和生命安全为内容的最基础人格权。",
+      "scope": "适用于致人死亡、非法剥夺生命等侵害生命利益的情形；与身体权、健康权保护的身体完整和机能正常相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:63a9ff39177b15b5",
+      "canonical_name": "一般侵权责任",
+      "node_type": "concept",
+      "definition": "行为人因过错侵害他人民事权益造成损害，依法应当承担的侵权责任。",
+      "scope": "适用过错责任的一般情形，构成通常需有权益受损、主观过错和因果关系；与过错推定、无过错责任等特殊归责情形相区分。",
+      "aliases": [
+        "过错侵权责任"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6623265159945215",
+      "canonical_name": "民法典",
+      "node_type": "law",
+      "definition": "新中国成立以来第一部以法典命名的法律，系统规范民事主体人身关系和财产关系，被称为社会生活的百科全书。",
+      "scope": "调整平等主体之间的人身关系和财产关系，覆盖民事活动基本规则；与刑法、行政法等部门法相区分。",
+      "aliases": [
+        "中华人民共和国民法典"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:66bcd1d82ee11472",
+      "canonical_name": "民事法律关系客体",
+      "node_type": "concept",
+      "definition": "民事权利和民事义务共同指向的对象。",
+      "scope": "因具体民事法律关系而异，如所有权关系客体为物、债权关系客体为行为、知识产权关系客体为智力成果和商业标记、人身关系客体为人身利益；区别于民事主体和民事法律关系内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:67e811e70baa7123",
+      "canonical_name": "法律规定侵权责任的意义",
+      "node_type": "concept",
+      "definition": "法律设定侵权责任制度所要实现的功能，包括保护民事权益、合理确定行为人与权利人利益、特别保护特定群体、平衡利益、预防损害和促进社会和谐。",
+      "scope": "用于评价侵权责任规则的立法目的和社会功能；不等同于具体侵权责任的构成要件。",
+      "aliases": [
+        "侵权责任制度的意义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:67ff3173552c8d1e",
+      "canonical_name": "商业秘密",
+      "node_type": "concept",
+      "definition": "不为公众所知悉、具有商业价值并经权利人采取相应保密措施的技术信息、经营信息等商业信息。",
+      "scope": "作为知识产权保护方式之一，无需登记即可依靠保密维持保护，但他人独立作出或正当获得后可实施；与专利权在取得程序、期限和排他性上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6abf540986456989",
+      "canonical_name": "相邻关系",
+      "node_type": "concept",
+      "definition": "相互毗邻的不动产权利人之间在用水、排水、通行、通风、采光、日照、有害物质排放等方面形成的权利义务关系。",
+      "scope": "适用于相邻不动产的利用，是对不动产权利的限制或延伸；不同于地役权等约定物权关系。",
+      "aliases": [
+        "不动产相邻关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:6b9fa61c0886f97e",
+      "canonical_name": "财产制度",
+      "node_type": "concept",
+      "definition": "规范各类民事主体财产关系、确认和保护财产归属与流转的法律制度。",
+      "scope": "是社会稳定与发展的基础性制度，涵盖物权、债权等财产规则；与人身权制度相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:6d8346a71ed599ca",
+      "canonical_name": "诉讼时效",
+      "node_type": "concept",
+      "definition": "权利人向人民法院请求保护民事权利的法定期间，一般期间为三年，法律另有规定的除外。",
+      "scope": "通常自权利人知道或者应当知道权利受到损害以及义务人之日起计算；用于督促及时行使权利，不同于除斥期间。",
+      "aliases": [
+        "民事诉讼时效"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6e554d0265525d97",
+      "canonical_name": "自然人",
+      "node_type": "concept",
+      "definition": "基于自然出生而取得民事主体资格的人，从出生时起到死亡时止具有民事权利能力。",
+      "scope": "依年龄和智力状态分为完全、限制和无民事行为能力人；与法人、非法人组织等组织体相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6e636ac0595b1d8f",
+      "canonical_name": "自愿原则",
+      "node_type": "principle",
+      "definition": "民事主体有权按照自己的意思设立、变更、终止民事法律关系的民法基本原则。",
+      "scope": "贯穿民事活动，是民法的核心原则；但受公序良俗、法律强制性规定等限制。",
+      "aliases": [
+        "意思自治原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:728f58e46b562d25",
+      "canonical_name": "著作权",
+      "node_type": "concept",
+      "definition": "权利人针对特定作品依法享有的支配和获取利益的权利，包括著作人身权和著作财产权。",
+      "scope": "保护文学、艺术和科学领域内具有独创性的作品；与专利权、商标权等工业产权在保护对象和取得方式上不同。",
+      "aliases": [
+        "版权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:74caf19ff615e8a8",
+      "canonical_name": "肖像权",
+      "node_type": "concept",
+      "definition": "自然人依法制作、使用、公开或者许可他人使用自己肖像的人格权。",
+      "scope": "禁止以丑化、污损或利用信息技术手段伪造等方式侵害；不以营利为目的并非构成肖像侵权的必备要件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7794817fd149d962",
+      "canonical_name": "违约责任",
+      "node_type": "concept",
+      "definition": "合同当事人不履行合同义务或者履行合同义务不符合约定时，依法应当承担的民事责任。",
+      "scope": "以合同成立并有效为前提，除法定或约定免责事由外适用；与侵权责任在责任基础和构成上相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:78ee3c123e263145",
+      "canonical_name": "公序良俗原则",
+      "node_type": "principle",
+      "definition": "民事活动不得违反公共秩序和善良习俗的民法基本原则。",
+      "scope": "对自愿原则形成限制，并可弥补具体法律规定的不足；用于判断民事法律行为是否有效。",
+      "aliases": [
+        "公共秩序和善良风俗原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7bd3428493c1076b",
+      "canonical_name": "违约责任承担类试题的解题方法",
+      "node_type": "method",
+      "definition": "分析和判断合同当事人是否承担违约责任并选择承担方式的五步方法。",
+      "scope": "依次理清合同关系或合同是否成立、合同是否有效、是否构成违约、有无法定或约定免责事由、选择违约责任承担方式；适用于违约责任类案例分析，不替代具体法律规则。",
+      "aliases": [
+        "违约责任分析五步法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:7f8d5cf01e303213",
+      "canonical_name": "合同效力",
+      "node_type": "principle",
+      "definition": "合同能否产生当事人预期法律约束力的法律状态，分为有效、无效以及可撤销等情形。",
+      "scope": "以合同成立为前提，判断因素包括行为人具有相应民事行为能力、意思表示真实、内容合法及不违背公序良俗；不同于合同成立。",
+      "aliases": [
+        "合同的法律效力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:82f899931370ade0",
+      "canonical_name": "人身权",
+      "node_type": "concept",
+      "definition": "民事主体依法享有的以人身自由和人格尊严为核心内容的权利，包括人格权和身份权。",
+      "scope": "自然人享有生命权、身体权、健康权、姓名权、肖像权、名誉权、荣誉权、隐私权等及身份权；法人和非法人组织享有名称权、名誉权、荣誉权等。",
+      "aliases": [
+        "人身权利"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:85019f6aae61cdf6",
+      "canonical_name": "专利权",
+      "node_type": "concept",
+      "definition": "权利人就特定发明创造依法在规定期限内享有的专有权。",
+      "scope": "需向国家知识产权局申请并经审查授权，具有期限性和排他性；与以保密方式保护的商业秘密相区分。",
+      "aliases": [
+        "专利"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:85fc20c5b1862cbd",
+      "canonical_name": "无过错侵权责任",
+      "node_type": "concept",
+      "definition": "依法律规定，行为人只要损害他人民事权益，不论有无过错均应承担的侵权责任。",
+      "scope": "适用于法律明确规定的特殊情形，如监护人责任、用人单位责任、环境污染、高度危险、饲养动物致害等；与一般过错侵权责任相区分。",
+      "aliases": [
+        "无过错责任"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8939b3a43c65ecc7",
+      "canonical_name": "不可抗力",
+      "node_type": "concept",
+      "definition": "不能预见、不能避免并不能克服的客观情况。",
+      "scope": "构成合同免责事由须同时具备不能预见、不能避免、不能克服三个条件，如地震、洪水、战争等；不同于一般商业风险。",
+      "aliases": [
+        "不可抗力事件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

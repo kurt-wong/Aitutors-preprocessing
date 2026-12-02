@@ -1,0 +1,426 @@
+{
+  "subject": "地理",
+  "batch": 22,
+  "request_ids": [
+    "kfch:地理:53253b145d546bc4",
+    "kfch:地理:581643d0400c1ed8",
+    "kfch:地理:5a94a5501c69acec",
+    "kfch:地理:629bda016ded6f82",
+    "kfch:地理:65ac62bb92d5b7ad",
+    "kfch:地理:6db3c7abf8e706ac",
+    "kfch:地理:7abf245dd16ec052",
+    "kfch:地理:80093a9b8a7b1d19",
+    "kfch:地理:89e278756369d8fa",
+    "kfch:地理:8d6fec6ec54c9782",
+    "kfch:地理:9658dc29f01aee9d",
+    "kfch:地理:9c8a50deddf26975",
+    "kfch:地理:9df71dcd9ddcba66",
+    "kfch:地理:9f7246ea94d531fe",
+    "kfch:地理:a4d02428a975b7a0",
+    "kfch:地理:a5eff77221ac842f",
+    "kfch:地理:b86a4017526784e0",
+    "kfch:地理:cb7c21090e8429d2",
+    "kfch:地理:d1246a8fe6e4dd35",
+    "kfch:地理:d39bd32adca84fe9",
+    "kfch:地理:dabf551e2a3ff884",
+    "kfch:地理:db8600e642130fce",
+    "kfch:地理:dcc35cefd95c504d",
+    "kfch:地理:e9760bda17c102ea",
+    "kfch:地理:ebbc0e325986c3c3",
+    "kfch:地理:ecd89977c7429425",
+    "kfch:地理:f00e19c2e394b144",
+    "kfch:地理:f67f9227d9ff9d96",
+    "kfch:地理:08413188b320fd0b",
+    "kfch:地理:0ea2ad35e8e44f77"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:53253b145d546bc4",
+      "canonical_name": "日本",
+      "node_type": "concept",
+      "definition": "日本是东亚太平洋西北部的岛国，领土主体由北海道岛、本州岛、四国岛、九州岛四个大岛及众多小岛组成。",
+      "scope": "研究日本的位置、领土组成、地形、气候、资源与经济等国家地理特征；与东亚区域概念相区别。",
+      "aliases": [
+        "日本国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:581643d0400c1ed8",
+      "canonical_name": "东南亚",
+      "node_type": "concept",
+      "definition": "东南亚是亚洲东南部区域，由中南半岛和马来群岛组成，地处亚洲与大洋洲、太平洋与印度洋之间的十字路口。",
+      "scope": "研究东南亚的位置、范围、地形、气候、居民与经济；与南亚、东亚等相邻区域相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:5a94a5501c69acec",
+      "canonical_name": "北美",
+      "node_type": "concept",
+      "definition": "北美是西半球北部区域，东临大西洋、西临太平洋、北临北冰洋、南临墨西哥湾，以三大地形区和温带大陆性气候为主。",
+      "scope": "研究北美大陆北部及附近岛屿的自然与人文地理特征；注意与拉丁美洲的界线区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:629bda016ded6f82",
+      "canonical_name": "世界著名海峡",
+      "node_type": "concept",
+      "definition": "世界著名海峡是世界范围内沟通海洋或海域、具有重要航运或地理分界意义的狭窄水道。",
+      "scope": "研究重要海峡的位置、连接水域和交通战略意义；不等同于一般海湾或内海。",
+      "aliases": [
+        "世界主要海峡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:65ac62bb92d5b7ad",
+      "canonical_name": "非洲",
+      "node_type": "concept",
+      "definition": "非洲是赤道横贯中部、南北回归线穿过两侧的大洲，东临印度洋、西临大西洋，北隔地中海与欧洲相望。",
+      "scope": "研究非洲的位置、地形、气候、河流、资源与国家；与欧洲、亚洲以地中海、红海等为界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6db3c7abf8e706ac",
+      "canonical_name": "欧洲东部和北亚",
+      "node_type": "concept",
+      "definition": "欧洲东部和北亚是地跨亚欧两洲的区域，包括俄罗斯欧洲部分、乌克兰、白俄罗斯等欧洲东部地区和俄罗斯亚洲部分即北亚。",
+      "scope": "研究该区域的位置、范围、自然条件与人文经济特征；与欧洲西部、东亚等区域相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:7abf245dd16ec052",
+      "canonical_name": "世界地理",
+      "node_type": "chapter",
+      "definition": "世界地理是区域地理中的世界地理总主题，统摄世界海陆、地形、气候、资源、居民和国家以及分洲区域地理。",
+      "scope": "作为章节组织范围使用，不直接等同于某一个具体区域知识点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:80093a9b8a7b1d19",
+      "canonical_name": "四大洋",
+      "node_type": "concept",
+      "definition": "四大洋是全球海洋中心部分的四个大洋，海洋分为洋、海、海峡三部分，洋是海洋的中心部分。",
+      "scope": "研究大洋划分以及洋、海、海峡、内海等相关概念；不涵盖具体国家。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:89e278756369d8fa",
+      "canonical_name": "世界居民和国家",
+      "node_type": "concept",
+      "definition": "世界居民和国家是世界人种、语言、宗教以及发达国家与发展中国家分布等世界人文地理概况。",
+      "scope": "研究世界人口、人种、语言、宗教和国家经济差异；不替代分洲居民与国家的具体内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:8d6fec6ec54c9782",
+      "canonical_name": "大洋洲",
+      "node_type": "concept",
+      "definition": "大洋洲是介于亚洲和南极洲之间、西临印度洋东临太平洋的大洲，包括澳大利亚、新西兰及太平洋岛屿等。",
+      "scope": "研究大洋洲的位置、范围、自然与人文地理；注意与澳大利亚国家概念相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9658dc29f01aee9d",
+      "canonical_name": "七大洲",
+      "node_type": "concept",
+      "definition": "七大洲是按面积由大到小排列为亚洲、非洲、北美洲、南美洲、南极洲、欧洲、大洋洲的全球陆地大洲划分。",
+      "scope": "研究大洲划分、面积排序和洲界；不包含大洋划分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:9c8a50deddf26975",
+      "canonical_name": "海底地形",
+      "node_type": "concept",
+      "definition": "海底地形是海底表面的形态类型，包括大陆架、大陆坡和洋底地形，洋底地形主要由洋盆、海沟、海岭等组成。",
+      "scope": "研究海底形态单元及其分布；与陆地地形类型相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9df71dcd9ddcba66",
+      "canonical_name": "澳大利亚",
+      "node_type": "concept",
+      "definition": "澳大利亚是独占澳大利亚大陆的国家，南回归线穿过中部，东临太平洋、西临印度洋，以三大地形区、半环状气候、混合农业和工矿业为特征。",
+      "scope": "研究澳大利亚的国家地理特征；与作为大洲或大陆的澳大利亚概念相区分。",
+      "aliases": [
+        "澳大利亚联邦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:9f7246ea94d531fe",
+      "canonical_name": "南亚",
+      "node_type": "concept",
+      "definition": "南亚是喜马拉雅山脉与印度洋之间的南亚次大陆及附近岛屿，大部分位于10°N—30°N，热带季风气候显著。",
+      "scope": "研究南亚的位置、范围、气候、河流、农业与人口；与东南亚、西亚相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:a4d02428a975b7a0",
+      "canonical_name": "美国",
+      "node_type": "concept",
+      "definition": "美国是由本土48个州、1个特区以及阿拉斯加和夏威夷两个海外州组成的联邦制国家，农业专业化、工业体系完整。",
+      "scope": "研究美国的位置、领土构成、自然条件与人文经济特征；与北美区域概念相区分。",
+      "aliases": [
+        "美利坚合众国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:a5eff77221ac842f",
+      "canonical_name": "岛屿类型",
+      "node_type": "concept",
+      "definition": "岛屿类型是按成因划分的岛屿类别，包括大陆岛、海洋岛等，各类型具有不同成因和特征。",
+      "scope": "研究岛屿分类以及大陆岛等类型的特点与实例；不研究某一具体岛屿的综合地理。",
+      "aliases": [
+        "岛屿成因类型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:b86a4017526784e0",
+      "canonical_name": "天气与气候",
+      "node_type": "concept",
+      "definition": "天气是一个地区短时间里的风雨、阴晴、冷热等大气状况，气候是一个地区多年的天气平均状况。",
+      "scope": "用于区分短时大气变化与长期大气平均状态；两者不可混同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含天气和气候两个相互关联但独立的概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:cb7c21090e8429d2",
+      "canonical_name": "极地地区",
+      "node_type": "concept",
+      "definition": "极地地区是北极圈以北和南极圈以南的高纬度地区，包括北极地区和南极地区，以酷寒、冰雪、资源和科考价值为特征。",
+      "scope": "研究两极的位置、范围、自然环境与科学考察；不涵盖全部高纬度国家。",
+      "aliases": [
+        "极地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:d1246a8fe6e4dd35",
+      "canonical_name": "印度",
+      "node_type": "concept",
+      "definition": "印度是南亚面积最大、人口最多的国家，世界四大文明古国之一，人口增长较快。",
+      "scope": "研究印度的位置、人口、农业、工业和服务外包等国家地理特征；与南亚区域概念相区分。",
+      "aliases": [
+        "印度共和国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:d39bd32adca84fe9",
+      "canonical_name": "埃及",
+      "node_type": "concept",
+      "definition": "埃及是地跨亚非两洲的国家，绝大部分位于非洲东北部，亚洲的西奈半岛也属于埃及，苏伊士运河沟通地中海与红海。",
+      "scope": "研究埃及的位置、尼罗河与苏伊士运河的意义以及经济特征；与西亚、非洲区域概念相区分。",
+      "aliases": [
+        "阿拉伯埃及共和国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:dabf551e2a3ff884",
+      "canonical_name": "降水类型",
+      "node_type": "concept",
+      "definition": "降水类型是按空气上升原因划分的降水类别，包括对流雨、锋面雨、地形雨和气旋雨。",
+      "scope": "研究各类降水的成因、特征与典型分布；不列举所有天气系统。",
+      "aliases": [
+        "降水成因类型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:db8600e642130fce",
+      "canonical_name": "德国",
+      "node_type": "concept",
+      "definition": "德国是位于欧洲中部、北临波罗的海和北海的国家，陆上和水上交通便利，有欧洲十字路口之称，工业高度发达。",
+      "scope": "研究德国的位置、交通、工业与农业南北差异；与欧洲西部区域概念相区分。",
+      "aliases": [
+        "德意志联邦共和国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:dcc35cefd95c504d",
+      "canonical_name": "西亚",
+      "node_type": "concept",
+      "definition": "西亚是亚洲西南部区域，大致位于20°N—40°N，北回归线横穿南部，是两洋三洲五海之地，石油资源丰富。",
+      "scope": "研究西亚的位置、石油资源、灌溉农业、宗教圣地与地缘热点；与中东概念不完全等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e9760bda17c102ea",
+      "canonical_name": "拉丁美洲",
+      "node_type": "concept",
+      "definition": "拉丁美洲是美国以南的美洲国家和地区，东临大西洋、西临太平洋，以湿热气候、亚马孙河和丰富资源为特征。",
+      "scope": "研究拉丁美洲的位置、范围、自然与人文地理；与北美以美国以南为界。",
+      "aliases": [
+        "拉美"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:ebbc0e325986c3c3",
+      "canonical_name": "陆地地形",
+      "node_type": "concept",
+      "definition": "陆地地形是陆地表面的五种基本地形类型，即平原、高原、盆地、山地、丘陵，依据海拔和起伏特征划分。",
+      "scope": "研究陆地地形类型的海拔与起伏判读；与海底地形相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:ecd89977c7429425",
+      "canonical_name": "亚洲",
+      "node_type": "concept",
+      "definition": "亚洲是世界面积最大的大洲，位于11°S—81°N，地跨热、温、寒三带，北临北冰洋、东临太平洋、南临印度洋。",
+      "scope": "研究亚洲的位置、范围、地形、气候、河流、居民与经济；与欧洲以乌拉尔山脉等为界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:f00e19c2e394b144",
+      "canonical_name": "巴西",
+      "node_type": "concept",
+      "definition": "巴西是拉丁美洲面积最大、人口最多的国家，绝大部分国土位于赤道与南回归线之间，热带面积广大，咖啡、铁矿和水能突出。",
+      "scope": "研究巴西的位置、热带环境、资源与经济特征；与拉丁美洲区域概念相区分。",
+      "aliases": [
+        "巴西联邦共和国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:f67f9227d9ff9d96",
+      "canonical_name": "新加坡",
+      "node_type": "concept",
+      "definition": "新加坡是马六甲海峡咽喉处的城市岛国，由新加坡岛及附近63个小岛组成，交通位置重要而资源匮乏。",
+      "scope": "研究新加坡的位置、领土构成、交通与经济发展；与东南亚区域概念相区分。",
+      "aliases": [
+        "新加坡共和国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:08413188b320fd0b",
+      "canonical_name": "中国旅游资源",
+      "node_type": "concept",
+      "definition": "中国旅游资源是中国境内可供旅游利用的自然风光、古代文化艺术宝藏、革命纪念地和民族风情等资源总称。",
+      "scope": "研究中国旅游资源的类型与著名实例；不等同于旅游业全部内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:0ea2ad35e8e44f77",
+      "canonical_name": "黄河",
+      "node_type": "concept",
+      "definition": "黄河是中国第二长河，发源于青藏高原上的巴颜喀拉山脉，注入渤海，中游流经黄土高原，下游形成“地上河”。",
+      "scope": "研究黄河的源流、上中下游划分、水文特征与治理；与长江等其他河流相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

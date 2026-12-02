@@ -1,0 +1,455 @@
+{
+  "subject": "物理",
+  "batch": 12,
+  "request_ids": [
+    "kfch2:物理:acea04eee613e07d",
+    "kfch2:物理:ad6642ab74dff04c",
+    "kfch2:物理:afd0b8b586601ca4",
+    "kfch2:物理:b4041cfff2057d0b",
+    "kfch2:物理:b80d9365cb983de1",
+    "kfch2:物理:c24c12f5fd44c5f4",
+    "kfch2:物理:c46502ab7343e9c0",
+    "kfch2:物理:c4d4bc7d6a79c047",
+    "kfch2:物理:cca8d4896bb7eed9",
+    "kfch2:物理:d0dd4682b887d622",
+    "kfch2:物理:d65b9c7698e6ac36",
+    "kfch2:物理:d771183a6bded4df",
+    "kfch2:物理:d9d40a8d120013de",
+    "kfch2:物理:df8de8dabea0deec",
+    "kfch2:物理:ee4e57c86a8b7f21",
+    "kfch2:物理:ee58503cfbba030b",
+    "kfch2:物理:efa8f60b9b3e1b11",
+    "kfch2:物理:fb9749c84748cfb8",
+    "kfch2:物理:009e2cd805843986",
+    "kfch2:物理:180531dcdf4e19a7",
+    "kfch2:物理:1c96faf5cca15215",
+    "kfch2:物理:23bcf1a2bb84104d",
+    "kfch2:物理:2df034efeac9c74b",
+    "kfch2:物理:39bd1f99bbd22695",
+    "kfch2:物理:3e8b65d344856043",
+    "kfch2:物理:4d57d9d62f6e9e2d",
+    "kfch2:物理:4e38d73d0e5f6c2e",
+    "kfch2:物理:53a96311c503d8cf",
+    "kfch2:物理:610c035c82387555",
+    "kfch2:物理:6e27d85731e412c3"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:acea04eee613e07d",
+      "canonical_name": "电解液电流计算",
+      "node_type": "method",
+      "definition": "计算电解液中电流时，需把同一时间内正、负离子通过同一横截面电荷量的绝对值相加，再除以时间。",
+      "scope": "适用于导电液体中正负离子同时定向移动形成电流的情形，不适用于只有单一载流子且方向相同的简单导体电流计算。",
+      "aliases": [
+        "电解液中电流计算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:ad6642ab74dff04c",
+      "canonical_name": "安安法测电阻",
+      "node_type": "method",
+      "definition": "用两只电流表测电阻的方法：把内阻已知的电流表改装成电压表，另一只电流表测电流，再由欧姆定律求待测电阻。",
+      "scope": "适用于缺少电压表但有一只内阻已知电流表的电阻测量；要求已知电流表内阻且量程匹配。",
+      "aliases": [
+        "安安法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:afd0b8b586601ca4",
+      "canonical_name": "非线性元件",
+      "node_type": "concept",
+      "definition": "非线性元件是伏安特性曲线不是直线的电学元件，其电流与电压不成正比。",
+      "scope": "用于区分线性电阻与二极管、灯泡等非线性器件；分析时不能直接用恒定电阻值，需按曲线或工作点处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:b4041cfff2057d0b",
+      "canonical_name": "分压式接法",
+      "node_type": "method",
+      "definition": "分压式接法是滑动变阻器的一部分与待测电路并联、其余部分接电源的供电接法，可使输出电压或电流从零开始连续调节。",
+      "scope": "适用于要求电压或电流从零起调、调节范围较大的实验电路；代价是接线较复杂、操作不便且耗能较多。",
+      "aliases": [
+        "分压接法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:b80d9365cb983de1",
+      "canonical_name": "欧姆表原理",
+      "node_type": "principle",
+      "definition": "欧姆表内部含电源，利用闭合电路欧姆定律使通过表头的电流随待测电阻变化，并由电流与电阻的一一对应关系读出电阻。",
+      "scope": "适用于用欧姆表直接测量电阻，测量前需调零，读数对应内部电源和表头参数；不等同于伏安法测电阻。",
+      "aliases": [
+        "欧姆表测电阻原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c24c12f5fd44c5f4",
+      "canonical_name": "复杂电路简化",
+      "node_type": "method",
+      "definition": "复杂电路简化是通过去掉无电流支路、把等势点间电阻短接、将理想电表按短路或断路处理等方法，把原电路改画成等效电路。",
+      "scope": "用于直流电路分析和计算前整理拓扑结构；需保证简化前后各元件连接关系和电学效果不变。",
+      "aliases": [
+        "电路简化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:c46502ab7343e9c0",
+      "canonical_name": "电流表内接法",
+      "node_type": "method",
+      "definition": "电流表内接法是把电流表与待测电阻串联、电压表测量二者总电压的伏安法测量电路。",
+      "scope": "适用于测量大电阻，即待测电阻远大于电流表内阻时；误差主要来自电流表分压，电流表内阻越小误差越小。",
+      "aliases": [
+        "内接法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:c4d4bc7d6a79c047",
+      "canonical_name": "半偏法测电阻",
+      "node_type": "method",
+      "definition": "半偏法测电阻是利用电表指针从满偏到半偏时电路参数关系求电阻的方法，分恒流半偏和恒压半偏两类。",
+      "scope": "测小阻值电阻常用恒流半偏，测大阻值电阻常用恒压半偏；测量存在系统误差，需根据电表内阻与待测电阻大小关系选择。",
+      "aliases": [
+        "半偏法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:cca8d4896bb7eed9",
+      "canonical_name": "并联电路",
+      "node_type": "concept",
+      "definition": "并联电路是把几个导体两端分别连接在同一对节点上再接入电源的电路连接方式，各支路电压相等。",
+      "scope": "用于分析各支路独立导通、总电流等于各支路电流之和的电路；总电阻倒数等于各支路电阻倒数之和。",
+      "aliases": [
+        "并联"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:d0dd4682b887d622",
+      "canonical_name": "多用电表",
+      "node_type": "concept",
+      "definition": "多用电表是一种可测量电流、电压、电阻等多种电学量且同一物理量常设多个量程的仪表。",
+      "scope": "用于直流电路的测量与检测，需根据测量项目和量程选择挡位并正确使用红黑表笔；测电阻时使用内部电源。",
+      "aliases": [
+        "万用表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:d65b9c7698e6ac36",
+      "canonical_name": "多用电表判断电路故障",
+      "node_type": "method",
+      "definition": "用多用电表的电压挡或电阻挡等测量电路各点，根据示数有无及大小判断断路或短路位置的方法。",
+      "scope": "适用于已通电或断电简单直流电路的故障排查；判断断路时常用电压表测各段电压，示数等于电源电压处提示该并联段可能断路。",
+      "aliases": [
+        "电表法判断电路故障"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:d771183a6bded4df",
+      "canonical_name": "电表校准",
+      "node_type": "process",
+      "definition": "电表校准是用标准表校验改装后电流表或电压表示值是否准确，并据此调整或标定的过程。",
+      "scope": "校电流表时把标准电流表与其串联，校电压表时把标准电压表与其并联；通常配合分压式电路以便从零调节。",
+      "aliases": [
+        "电表校验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:d9d40a8d120013de",
+      "canonical_name": "串联电路",
+      "node_type": "concept",
+      "definition": "串联电路是把几个导体依次首尾相连接入电源的电路连接方式，各元件中电流处处相等。",
+      "scope": "用于分析电流相同、总电压等于各部分电压之和的电路；总电阻等于各电阻之和。",
+      "aliases": [
+        "串联"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:df8de8dabea0deec",
+      "canonical_name": "伏伏法测电阻",
+      "node_type": "method",
+      "definition": "伏伏法测电阻是用两只电压表测电阻的方法：将内阻已知的电压表与定值电阻并联改装为电流表使用，再由电压和电流求电阻。",
+      "scope": "适用于缺少电流表但有一只内阻已知电压表的电阻测量；需已知改装用电压表内阻和定值电阻阻值。",
+      "aliases": [
+        "双伏法测电阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:ee4e57c86a8b7f21",
+      "canonical_name": "电阻率",
+      "node_type": "property",
+      "definition": "电阻率是描述材料导电性能优劣的物理量，数值上等于用该材料制成的长1米、横截面积1平方米导体的电阻。",
+      "scope": "由材料种类和温度决定，与导体长度、横截面积等形状因素无关；用于计算电阻R=ρL/S和比较材料导电性。",
+      "aliases": [
+        "ρ"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:ee58503cfbba030b",
+      "canonical_name": "电压表内阻测量",
+      "node_type": "experiment",
+      "definition": "电压表内阻测量是利用电阻箱改变外电路、读取电压表示数，通过电压分配关系求电压表内阻的实验方法。",
+      "scope": "适用于已知电源电动势或可通过两次示数消去电源参数的情形；本对象给出关系Rv=R2-2R1，需按对应电路条件使用。",
+      "aliases": [
+        "测电压表内阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:efa8f60b9b3e1b11",
+      "canonical_name": "欧姆定律",
+      "node_type": "law",
+      "definition": "欧姆定律指出，导体中的电流跟导体两端电压成正比，跟导体电阻成反比，表达式为I=U/R。",
+      "scope": "适用于金属导体和电解液等线性电阻元件，且温度等条件基本不变；对非线性元件不能直接用恒定R描述。",
+      "aliases": [
+        "部分电路欧姆定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:fb9749c84748cfb8",
+      "canonical_name": "等效替代法测电阻",
+      "node_type": "method",
+      "definition": "等效替代法测电阻是用电阻箱替代待测电阻，调节电阻箱使电路中电流或电压示数与替代前相同，从而认为电阻箱阻值等于待测电阻阻值。",
+      "scope": "适用于电表内阻会影响测量但可通过替代消除其影响的电阻测量；要求替代前后电路其他条件保持不变。",
+      "aliases": [
+        "等效替代法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:009e2cd805843986",
+      "canonical_name": "电动机模型",
+      "node_type": "model",
+      "definition": "电动机模型把电动机看成线圈电阻与其他电磁元件的组合；正常工作时电能转化为机械能和内能，卡住不转时可近似视为纯电阻。",
+      "scope": "用于分析含电动机的非纯电阻电路，区分输入功率UI、热功率I^2r和机械输出功率；不适用于发电机或其他能量转换装置。",
+      "aliases": [
+        "电动机的电路模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:180531dcdf4e19a7",
+      "canonical_name": "等效电源法",
+      "node_type": "method",
+      "definition": "等效电源法是把电压表与电源或将电源与电流表组合看作一个新的等效电源，用等效电动势和内阻分析伏安法测E、r的系统误差。",
+      "scope": "适用于分析伏安法测量电源电动势和内阻时电表内阻引起的系统误差；等效参数随组合方式不同而改变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:1c96faf5cca15215",
+      "canonical_name": "直流电路动态分析",
+      "node_type": "method",
+      "definition": "直流电路动态分析是研究电阻变化、开关通断等引起电路中电流、电压和功率重新分配的方法。",
+      "scope": "适用于电源电动势和内阻恒定的闭合直流电路；常按局部到整体再到部分分析，并可结合串反并同或极限法判断。",
+      "aliases": [
+        "电路动态分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:23bcf1a2bb84104d",
+      "canonical_name": "电池容量",
+      "node_type": "concept",
+      "definition": "电池容量是电池放电时能够输出的总电荷量，常用安时或毫安时表示。",
+      "scope": "用于描述电池在给定放电条件下的供电能力；容量不是能量，实际输出电荷量会受放电电流、温度和终止电压影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:2df034efeac9c74b",
+      "canonical_name": "伏伏法",
+      "node_type": "experiment",
+      "definition": "伏伏法是测量电源电动势和内阻的实验方法，用两只电压表配合开关读取不同状态下的电压，再依据闭合电路欧姆定律列方程求E和r。",
+      "scope": "适用于缺少电流表但可测得两组电压的电源参数测量；与本批次伏伏法测电阻不同，本对象目标是测电源E和r。",
+      "aliases": [
+        "双伏法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:39bd1f99bbd22695",
+      "canonical_name": "伏阻法",
+      "node_type": "experiment",
+      "definition": "伏阻法是测量电源电动势和内阻的实验方法，通过改变外电阻并测路端电压，利用E=U+(U/R)r列方程或作1/U-1/R图像求E和r。",
+      "scope": "适用于有电压表和电阻箱的电源参数测量；需至少两组U、R数据，并注意电压表分流造成的系统误差。",
+      "aliases": [
+        "伏阻法测电源电动势和内阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:3e8b65d344856043",
+      "canonical_name": "焦耳定律",
+      "node_type": "law",
+      "definition": "焦耳定律指出，电流通过导体产生的热量跟电流的二次方、导体电阻和通电时间成正比，表达式为Q=I^2Rt。",
+      "scope": "适用于计算电流通过电阻产生的焦耳热，对纯电阻和非纯电阻电路均可用于求热效应；在非纯电阻电路中电功不等于焦耳热。",
+      "aliases": [
+        "Q=I^2Rt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:4d57d9d62f6e9e2d",
+      "canonical_name": "电源内阻",
+      "node_type": "concept",
+      "definition": "电源内阻是电源内部导体等对电流阻碍作用所等效的电阻，电源工作时内阻上会消耗电能并发热。",
+      "scope": "用于闭合电路欧姆定律和路端电压分析；不同电源内阻一般不同，短时间可视为恒定，电池用久后内阻会明显增大。",
+      "aliases": [
+        "内阻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:4e38d73d0e5f6c2e",
+      "canonical_name": "电功",
+      "node_type": "concept",
+      "definition": "电功是电路中电场力对定向移动电荷所做的功，常称电流做功，计算式为W=qU=UIt。",
+      "scope": "用于计算一段电路消耗的电能，适用于任何用电器；在非纯电阻电路中电功大于产生的焦耳热。",
+      "aliases": [
+        "电流做功"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:53a96311c503d8cf",
+      "canonical_name": "电源U-I图像",
+      "node_type": "model",
+      "definition": "电源U-I图像是路端电压U随电流I变化的图像，其函数关系为U=E-Ir。",
+      "scope": "用于由图像读取电源电动势、短路电流和内阻；纵截距为E，横截距为E/r，斜率绝对值为r，仅适用于内阻恒定的电源模型。",
+      "aliases": [
+        "电源的U-I图线",
+        "路端电压随电流变化图像"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:610c035c82387555",
+      "canonical_name": "电源内部消耗功率",
+      "node_type": "concept",
+      "definition": "电源内部消耗功率是电流通过电源内阻时发热所消耗的功率，计算式为P内=I^2r，也等于总功率减去输出功率。",
+      "scope": "用于电源能量分配和效率分析；只描述内阻上的热功率，不等同于外电路用电器消耗的功率。",
+      "aliases": [
+        "电源内部热功率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6e27d85731e412c3",
+      "canonical_name": "热功率",
+      "node_type": "concept",
+      "definition": "热功率是导体发热的功率，即单位时间内产生的焦耳热，由焦耳定律得P=Q/t=I^2R。",
+      "scope": "适用于计算电阻发热的功率，对纯电阻电路等于电功率；在非纯电阻电路中只表示热效应部分，不等于总电功率。",
+      "aliases": [
+        "发热功率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

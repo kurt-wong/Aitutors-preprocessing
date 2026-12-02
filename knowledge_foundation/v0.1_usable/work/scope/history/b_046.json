@@ -1,0 +1,390 @@
+{
+  "subject": "历史",
+  "batch": 46,
+  "request_ids": [
+    "kfch:历史:258d46813b88f568",
+    "kfch:历史:30c9301d042b8dff",
+    "kfch:历史:44bd20ba7d96cb16",
+    "kfch:历史:44d98ea757bb488e",
+    "kfch:历史:44e7449f60e471e3",
+    "kfch:历史:53fd6a53b50fa798",
+    "kfch:历史:5e975fc67c6b189d",
+    "kfch:历史:63a15db029877ec2",
+    "kfch:历史:7770ca1d53b09aab",
+    "kfch:历史:7b5e8b9efb2cd85e",
+    "kfch:历史:7cedc63dce9d80e8",
+    "kfch:历史:925396ab73b84e07",
+    "kfch:历史:a560e838b07abca8",
+    "kfch:历史:acc75e1a7f6fb362",
+    "kfch:历史:ada6986a5ab65b96",
+    "kfch:历史:d724b85fe984bf80",
+    "kfch:历史:da0301253828e16a",
+    "kfch:历史:ef0a5f8d2621f2a2",
+    "kfch:历史:f9005312dc9b0d43",
+    "kfch:历史:f9d711496537d244",
+    "kfch:历史:5e6ad92712a52efc",
+    "kfch:历史:7341a3885abf156a",
+    "kfch:历史:86018300c1391222",
+    "kfch:历史:92ee03c6456dea08",
+    "kfch:历史:b008bec38a65d106",
+    "kfch:历史:c5ca6b6d2d80a974",
+    "kfch:历史:fffeea33140370b1"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:258d46813b88f568",
+      "canonical_name": "拉丁美洲文化",
+      "node_type": "concept",
+      "definition": "拉丁美洲在西班牙、葡萄牙殖民统治背景下形成的多元文化体系，以天主教、拉丁舞、混血社会和独立后的考迪罗独裁政治文化等为特征。",
+      "scope": "对象为拉美地区文化整体，涵盖殖民时期至独立后的文化特征；与“美国文化”“欧洲殖民者的文化侵略”等区域或过程概念相区别。",
+      "aliases": [
+        "拉美文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:30c9301d042b8dff",
+      "canonical_name": "第一次世界大战与民族民主意识觉醒",
+      "node_type": "concept",
+      "definition": "第一次世界大战期间及战后，自由、民主、民族独立思想在殖民地半殖民地传播，推动民族民主意识觉醒并形成20世纪第一次民族民主运动高潮的历史进程。",
+      "scope": "聚焦一战对欧洲、西亚、北非及殖民地民族民主运动的影响；不等同于民族自决原则本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:44bd20ba7d96cb16",
+      "canonical_name": "地中海文化圈",
+      "node_type": "concept",
+      "definition": "公元前1世纪罗马征服整个地中海沿岸后，将原本独立的各个文明纳入同一政权统治下而形成的文化圈；希腊化时代的东西方文化交流交融推动其形成。",
+      "scope": "范围围绕地中海沿岸诸文明在罗马统治下的文化整合；与“希腊化世界”在时间、空间和形成机制上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:44d98ea757bb488e",
+      "canonical_name": "十二月党人起义",
+      "node_type": "concept",
+      "definition": "1825年12月俄国贵族青年军官受启蒙思想影响发动的起义，试图推翻沙皇专制和农奴制，失败但成为俄国革命运动开端。",
+      "scope": "对象为俄国特定起义事件，属于拿破仑战争后欧洲政治文化重构的表现；与波兰民族独立起义等事件并列而非同一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:44e7449f60e471e3",
+      "canonical_name": "民族自决原则",
+      "node_type": "concept",
+      "definition": "处于外国奴役和殖民统治下的被压迫民族有权决定自身命运、摆脱殖民统治并建立独立国家的国际政治原则。",
+      "scope": "适用于殖民地半殖民地民族独立诉求；一战后成为世界政治口号，二战后逐步确立为国际法基本原则，不等同于一战后民族民主运动高潮。",
+      "aliases": [
+        "民族自决"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:53fd6a53b50fa798",
+      "canonical_name": "《马可·波罗行纪》",
+      "node_type": "concept",
+      "definition": "意大利旅行家马可·波罗所著、展示富庶神奇东方世界的著作，对以后几个世纪欧洲航海和探险活动产生很大影响。",
+      "scope": "研究对象为该书及其欧洲影响；不涵盖马可·波罗本人全部经历。",
+      "aliases": [
+        "《马可波罗行纪》",
+        "《马可·波罗游记》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5e975fc67c6b189d",
+      "canonical_name": "亚历山大远征",
+      "node_type": "concept",
+      "definition": "公元前334年起马其顿国王亚历山大率军入侵波斯，历经约10年灭亡波斯帝国并征服从小亚细亚到印度河流域广大地区的军事远征。",
+      "scope": "事件范围包括征战及对被征服地区的破坏；其文化后果是开启希腊化时代，但不等同于希腊化时代。",
+      "aliases": [
+        "亚历山大东征"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:63a15db029877ec2",
+      "canonical_name": "希腊化时代",
+      "node_type": "concept",
+      "definition": "从亚历山大远征到罗马最终征服托勒密埃及之间大约300年的历史时期，以希腊文化为主导并融合埃及和西亚文化为特征。",
+      "scope": "时间范围明确为约公元前334年至公元前30年；与“希腊化世界”侧重政治区域、“希腊化文化”侧重文化成果相区别。",
+      "aliases": [
+        "希腊化时期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7770ca1d53b09aab",
+      "canonical_name": "希腊化文化",
+      "node_type": "concept",
+      "definition": "希腊化时代逐渐形成的文化，以希腊文化为主导融合埃及和西亚文化，希腊人与马其顿人逐渐融合，被征服地区上层人士也不同程度接受希腊文化。",
+      "scope": "研究对象为希腊化时代的文化成果与融合现象；不等同于希腊化时代或希腊化世界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:7b5e8b9efb2cd85e",
+      "canonical_name": "欧洲殖民者的文化侵略",
+      "node_type": "concept",
+      "definition": "殖民国家向被殖民地区输出民主、自由、人权等价值观及基督教，以改造甚至消灭当地文化、淡化民族意识来达到殖民目的的行为。",
+      "scope": "适用于近代殖民扩张中的文化输出与改造；结果使被侵略地区文化呈现新的多样性，但与“二战后新兴民族国家的文化发展”属于不同阶段。",
+      "aliases": [
+        "殖民文化侵略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7cedc63dce9d80e8",
+      "canonical_name": "二战后新兴民族国家的文化发展",
+      "node_type": "concept",
+      "definition": "二战后新兴民族国家在本地民族文化与西方文化结合基础上形成新文化的发展进程，典型如印度、新加坡、韩国、埃及。",
+      "scope": "聚焦二战后取得独立的新兴民族国家的文化特征；不涵盖殖民时期的文化侵略。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:925396ab73b84e07",
+      "canonical_name": "拿破仑战争",
+      "node_type": "concept",
+      "definition": "拿破仑执政和称帝期间通过一系列战争传播法国资产阶级革命成果、启蒙思想和《拿破仑法典》，同时压迫掠夺被征服地区并引发反抗的战争。",
+      "scope": "事件范围包括对外战争及其革命与压迫双重影响；与“拿破仑战争后欧洲文化重构”侧重战后政治文化变迁不同。",
+      "aliases": [
+        "拿破仑对外战争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:a560e838b07abca8",
+      "canonical_name": "拿破仑战争后欧洲文化重构",
+      "node_type": "concept",
+      "definition": "拿破仑战争后欧洲政治文化发生重构，封建专制成为众矢之的，民主、独立、自由、法治等日益成为普遍诉求的历史现象。",
+      "scope": "聚焦战后欧洲政治文化观念变化及其表现，如十二月党人起义、波兰民族独立起义、德意志革命；不等同于拿破仑战争本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:acc75e1a7f6fb362",
+      "canonical_name": "考迪罗独裁",
+      "node_type": "concept",
+      "definition": "拉丁美洲各国军事独裁者依靠暴力夺取并维持政权的统治形式，独立战争后成为拉美政治文化特征之一。",
+      "scope": "对象为拉美军事独裁统治及其政治文化影响；属于“拉丁美洲文化”的子特征，不与之合并。",
+      "aliases": [
+        "考迪罗主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ada6986a5ab65b96",
+      "canonical_name": "列班·扫马",
+      "node_type": "concept",
+      "definition": "畏兀儿人列班·扫马是经由耶路撒冷到欧洲访问并见到教皇和英、法国王的旅行者。",
+      "scope": "人物对象，涉及蒙古时代东西方交通与宗教外交；不涵盖其全部生平。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d724b85fe984bf80",
+      "canonical_name": "希腊化世界",
+      "node_type": "concept",
+      "definition": "公元前323年亚历山大去世后帝国逐渐分裂为托勒密埃及、塞琉古王国和马其顿王国三个主要国家，这些区域统称为希腊化世界。",
+      "scope": "指上述三个主要国家所在区域，侧重于政治地理范围；与“希腊化时代”时间概念、“希腊化文化”文化概念相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:da0301253828e16a",
+      "canonical_name": "色目人",
+      "node_type": "concept",
+      "definition": "蒙古西征由西向东迁徙进入中国中原地区的大批移民被称为色目人，大部分后来融入汉族和蒙古族；元朝四等人制中位列蒙古人之后、汉人之前。",
+      "scope": "用于指称元代特定移民群体；不等同于蒙古西征引发的全部民族迁徙。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ef0a5f8d2621f2a2",
+      "canonical_name": "蒙古西征引发的民族迁徙",
+      "node_type": "concept",
+      "definition": "蒙古西征造成较大规模民族迁徙，由东向西主要是西征的蒙古军队，14世纪后逐渐与当地居民融合；由西向东主要是大批移民进入中国中原地区，被称为色目人并后来融入汉族和蒙古族。",
+      "scope": "研究对象为蒙古西征引发的迁徙及其民族分布、文化面貌变化；色目人是其中由西向东迁徙群体的一部分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f9005312dc9b0d43",
+      "canonical_name": "美国文化",
+      "node_type": "concept",
+      "definition": "北美殖民地多元文化融合基础上形成、独立战争后以联邦宪法和权力制衡等为政治文化组成部分的美国文化，具有多元特征但存在种植园奴隶制和种族歧视局限。",
+      "scope": "聚焦美国区域文化及其历史形成；与“拉丁美洲文化”区域不同。",
+      "aliases": [
+        "美利坚文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:f9d711496537d244",
+      "canonical_name": "第二次世界大战与世界殖民体系瓦解",
+      "node_type": "concept",
+      "definition": "第二次世界大战对殖民主义造成致命打击，反法西斯联盟确立民族自决原则与废除殖民主义的正义性，战后殖民主义急速衰落并最终使世界殖民体系瓦解的历史进程。",
+      "scope": "聚焦二战及战后世界殖民体系瓦解；与“第一次世界大战与民族民主意识觉醒”阶段和结果不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5e6ad92712a52efc",
+      "canonical_name": "印刷书",
+      "node_type": "concept",
+      "definition": "以印刷技术复制文本并装订成书的书籍形态，从雕版印刷、活字印刷到谷登堡金属活字印刷逐步发展，促进文化大众化与各民族发展。",
+      "scope": "研究对象为印刷书籍及其技术演变；不等同于一般书籍或造纸术。",
+      "aliases": [
+        "印刷书籍"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:7341a3885abf156a",
+      "canonical_name": "博物馆",
+      "node_type": "concept",
+      "definition": "征集、收藏、展示和研究自然与人类文化遗产并进行国民教育的公共文化机构。",
+      "scope": "包括古代亚历山大博物馆、近代阿什莫林博物馆及中国南通博物苑、故宫博物院等；与图书馆的文献保存职能相区别。",
+      "aliases": [
+        "博物院"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:86018300c1391222",
+      "canonical_name": "图书馆",
+      "node_type": "concept",
+      "definition": "保存古籍和文化遗产并逐渐发展出服务公众职能的文献收藏与利用机构。",
+      "scope": "涵盖世界早期亚述巴尼拔王图书馆、修道院和大学图书馆、近代公共图书馆及中国京师图书馆至国家图书馆的发展；与博物馆的实物展示职能不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:92ee03c6456dea08",
+      "canonical_name": "非物质文化遗产保护",
+      "node_type": "concept",
+      "definition": "1998年联合国教科文组织提出人类口头和非物质文化遗产概念，2003年通过《保护非物质文化遗产公约》后形成的保护实践与制度。",
+      "scope": "对象为非遗保护的国际公约、中国加入公约及国家级名录等；与物质文化遗产保护相区别。",
+      "aliases": [
+        "非遗保护"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b008bec38a65d106",
+      "canonical_name": "文化遗产保护与利用",
+      "node_type": "concept",
+      "definition": "将文化遗产视为全人类共同财富，通过收藏、立法、普查、名录和文物保护单位等方式进行保护并合理利用的实践与制度。",
+      "scope": "涵盖古代文物收藏到近现代国际与中国文物保护法律体系；与非物质文化遗产保护并列而非同一。",
+      "aliases": [
+        "文化遗产保护"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:c5ca6b6d2d80a974",
+      "canonical_name": "《保护世界文化和自然遗产公约》",
+      "node_type": "concept",
+      "definition": "1972年联合国教科文组织通过的保护世界文化和自然遗产公约，宗旨是集各国之力对日益遭到损毁的文化和自然遗产实施有效保护。",
+      "scope": "确立文化遗产、自然遗产、文化与自然双重遗产三种类型及《世界遗产名录》；与《保护非物质文化遗产公约》不同。",
+      "aliases": [
+        "《世界遗产公约》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:fffeea33140370b1",
+      "canonical_name": "学校教育",
+      "node_type": "concept",
+      "definition": "通过各级各类学校开展的有组织教育活动，在文化传承、科学研究、人才培养等方面发挥重要作用。",
+      "scope": "包括中国古代官学与私学、中国近代大学、新中国教育体系及西方大学教育发展；不等同于家庭教育或社会教育。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "27/27"
+}

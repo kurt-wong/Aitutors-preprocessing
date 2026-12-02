@@ -1,0 +1,445 @@
+{
+  "subject": "化学",
+  "batch": 17,
+  "request_ids": [
+    "kfch2:化学:80db5dd09b9b8832",
+    "kfch2:化学:81e0e6ba9d33609c",
+    "kfch2:化学:8d70c22448ddbc6b",
+    "kfch2:化学:8f8181aa0e73d1c5",
+    "kfch2:化学:93935ed101943515",
+    "kfch2:化学:99dd6937c370a319",
+    "kfch2:化学:9b749398bc22d89e",
+    "kfch2:化学:9c5f9935d1ff72b8",
+    "kfch2:化学:9df035754560f01f",
+    "kfch2:化学:9e401e72aeb166b4",
+    "kfch2:化学:b02d2f15565aab65",
+    "kfch2:化学:b11e4996efaed38a",
+    "kfch2:化学:b2828b966b84300f",
+    "kfch2:化学:b52f5e65911f1aaf",
+    "kfch2:化学:b991df5fd2b5dbc9",
+    "kfch2:化学:b9b7456d65c68109",
+    "kfch2:化学:c0632fbe9c6847bd",
+    "kfch2:化学:c11bea0ae8b1c40b",
+    "kfch2:化学:c33be623c9fe77f9",
+    "kfch2:化学:c804b84485dc5dfc",
+    "kfch2:化学:c934efecbb75753c",
+    "kfch2:化学:d2b2a328090a34fa",
+    "kfch2:化学:d5bfc56f0b484bf1",
+    "kfch2:化学:dcd91a41c0acbf65",
+    "kfch2:化学:e27d861e51daee29",
+    "kfch2:化学:e69683863cf4eb56",
+    "kfch2:化学:ec7bee83b4378435",
+    "kfch2:化学:f33f7c0ac9be1091",
+    "kfch2:化学:f3a236c2a4e18797",
+    "kfch:化学:006b268da89779f6"
+  ],
+  "items": [
+    {
+      "id": "kfch2:化学:80db5dd09b9b8832",
+      "canonical_name": "面心立方晶胞",
+      "node_type": "model",
+      "definition": "一种立方晶胞模型，除平行六面体的8个顶角各有1个粒子外，6个面心各有1个粒子。",
+      "scope": "用于描述面心立方堆积的晶胞组成与粒子数计算，常与均摊法配合；不包含体心或简单立方晶胞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:81e0e6ba9d33609c",
+      "canonical_name": "非晶体",
+      "node_type": "concept",
+      "definition": "原子排列相对无序的固体。",
+      "scope": "与晶体相对，指无自范性、无固定熔点、无各向异性的固体；不适用于准晶体等中间状态。",
+      "aliases": [
+        "无定形体",
+        "无定形固体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:8d70c22448ddbc6b",
+      "canonical_name": "冰",
+      "node_type": "concept",
+      "definition": "水分子通过氢键形成的晶体，每个水分子与4个水分子紧邻，平均形成2个氢键。",
+      "scope": "讨论水分子间氢键及冰的空隙结构；不同于液态水或水蒸气等聚集状态。",
+      "aliases": [
+        "冰晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:8f8181aa0e73d1c5",
+      "canonical_name": "金刚石",
+      "node_type": "concept",
+      "definition": "碳原子以sp3杂化并通过共价键连接成三维骨架的共价晶体，每个碳与4个碳相连。",
+      "scope": "用于说明共价晶体结构及碳原子数与C—C键数关系；与石墨等碳单质的层状结构相区别。",
+      "aliases": [
+        "金刚石晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:93935ed101943515",
+      "canonical_name": "螯合物",
+      "node_type": "concept",
+      "definition": "由多齿配体与同一中心离子或原子形成环状结构的配合物。",
+      "scope": "强调配体至少两个配位原子与同一中心形成螯合环；不同于仅含单齿配体的普通配合物。",
+      "aliases": [
+        "螯合配合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:99dd6937c370a319",
+      "canonical_name": "分子晶体熔沸点比较规律",
+      "node_type": "law",
+      "definition": "比较分子晶体熔沸点时，氢键、相对分子质量、极性和支链等因素影响其高低。",
+      "scope": "适用于组成和结构可比较的分子晶体；非分子晶体或存在强离子、共价网络作用者不直接套用。",
+      "aliases": [
+        "分子晶体熔沸点规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:9b749398bc22d89e",
+      "canonical_name": "离子液体",
+      "node_type": "concept",
+      "definition": "熔点不高、仅由离子组成且在室温或接近室温时呈液态的盐类。",
+      "scope": "指离子型液态物质；与高温熔融盐和普通分子液体相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:9c5f9935d1ff72b8",
+      "canonical_name": "晶胞密度计算",
+      "node_type": "formula",
+      "definition": "用ρ等于N乘M除以N_A乘V计算晶体密度的公式，其中N为晶胞中相关粒子数，M为摩尔质量，V为晶胞体积。",
+      "scope": "适用于已知晶胞组成和体积的晶体密度计算；使用前需用均摊法确定N并统一单位。",
+      "aliases": [
+        "晶体密度计算公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:9df035754560f01f",
+      "canonical_name": "NaCl晶体结构",
+      "node_type": "model",
+      "definition": "NaCl晶胞中Na+和Cl-配位数均为6，每个晶胞含4个Na+和4个Cl-。",
+      "scope": "用于说明NaCl型离子晶体的配位关系与晶胞组成；不同于CsCl型或ZnS型结构。",
+      "aliases": [
+        "氯化钠晶体结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:9e401e72aeb166b4",
+      "canonical_name": "正六棱柱晶体结构",
+      "node_type": "model",
+      "definition": "以正六棱柱为晶胞描述粒子在顶角、侧棱、底面棱、面上和内部位置的模型。",
+      "scope": "用于正六棱柱晶胞的均摊计数；需按位置区分分摊比例，不适用于立方晶胞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:b02d2f15565aab65",
+      "canonical_name": "晶体获得途径",
+      "node_type": "process",
+      "definition": "得到晶体的三条途径是熔融态物质凝固、气态物质凝华和溶质从溶液中析出。",
+      "scope": "描述晶体制备或析出的常见方式；不涉及晶体内部结构分类。",
+      "aliases": [
+        "晶体的形成途径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:b11e4996efaed38a",
+      "canonical_name": "简单立方晶胞",
+      "node_type": "model",
+      "definition": "仅在平行六面体8个顶角各有1个粒子的立方晶胞模型。",
+      "scope": "用于说明简单立方堆积及均摊计数；与体心立方、面心立方晶胞相区别。",
+      "aliases": [
+        "简单立方晶胞模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:b2828b966b84300f",
+      "canonical_name": "均摊法",
+      "node_type": "method",
+      "definition": "按粒子被相邻晶胞共用的情况计算一个晶胞中粒子数目的方法。",
+      "scope": "适用于晶体晶胞组成的计数，立方晶胞中顶角、棱、面、内部通常分别按八分之一、四分之一、二分之一、一计入；非立方晶胞需按实际共用关系调整。",
+      "aliases": [
+        "晶胞粒子均摊法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:b52f5e65911f1aaf",
+      "canonical_name": "物质的聚集状态",
+      "node_type": "concept",
+      "definition": "物质可呈固态、液态、气态，并有等离子体、液晶等特殊聚集状态。",
+      "scope": "描述物质宏观聚集形态；与晶体、非晶体等固体结构分类不同层次。",
+      "aliases": [
+        "聚集状态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:b991df5fd2b5dbc9",
+      "canonical_name": "晶体",
+      "node_type": "concept",
+      "definition": "原子呈周期性有序排列的固体，具有自范性、固定熔点和各向异性等特征。",
+      "scope": "与原子排列相对无序的非晶体相区别；准晶体具有有序性但无周期性重复排列，不宜简单归入晶体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:b9b7456d65c68109",
+      "canonical_name": "二氧化硅晶体",
+      "node_type": "concept",
+      "definition": "以硅氧四面体为骨架的共价晶体，Si与O个数比为1比2，1 mol SiO2含4 mol Si—O键。",
+      "scope": "用于说明SiO2的空间网状结构及键数关系；不同于分子晶体SiO2分子或硅酸盐结构。",
+      "aliases": [
+        "SiO2晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:c0632fbe9c6847bd",
+      "canonical_name": "电子气理论",
+      "node_type": "model",
+      "definition": "把金属键描述为金属原子脱落的价电子形成遍布整块晶体的电子气并被所有原子共用的理论。",
+      "scope": "用于解释金属键的本质和金属的通性；不等同于金属键本身，也不适用于离子键或共价键。",
+      "aliases": [
+        "电子海模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:c11bea0ae8b1c40b",
+      "canonical_name": "空间利用率",
+      "node_type": "formula",
+      "definition": "晶胞中粒子总体积占晶胞体积的百分数，用于比较堆积的紧密程度。",
+      "scope": "适用于同一或可比较的晶胞堆积方式；计算需明确粒子半径和晶胞体积，简单立方约52%、体心立方约68%、面心立方最密堆积约74%。",
+      "aliases": [
+        "空间占有率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:c33be623c9fe77f9",
+      "canonical_name": "超分子",
+      "node_type": "concept",
+      "definition": "由两种或两种以上分子通过分子间相互作用形成的分子聚集体。",
+      "scope": "强调非共价键作用、分子识别和自组装；与通过共价键连接的大分子不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:c804b84485dc5dfc",
+      "canonical_name": "配位数",
+      "node_type": "concept",
+      "definition": "在离子晶体中指一个离子周围最邻近的异电性离子数目，在配合物中指与中心原子直接形成配位键的配位原子个数。",
+      "scope": "需结合语境区分离子晶体配位数和配合物配位数；不能与晶胞中粒子总数或配体数简单等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖离子晶体中的配位数和配合物中的配位数两种语境，宜分别界定。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:化学:c934efecbb75753c",
+      "canonical_name": "截距法确定原子分数坐标",
+      "node_type": "method",
+      "definition": "通过目标原子作三个平行于坐标轴的平面，读取截距占晶胞边长的分数以确定原子分数坐标的方法。",
+      "scope": "适用于以晶胞参数为单位长度的坐标系；需先明确坐标原点、坐标轴和晶胞边长。",
+      "aliases": [
+        "截距法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:d2b2a328090a34fa",
+      "canonical_name": "石墨晶体",
+      "node_type": "concept",
+      "definition": "层状混合型晶体，层内碳原子sp2杂化形成平面六元并环结构和大π键，层间靠范德华力。",
+      "scope": "用于说明石墨的导电、导热和润滑性；与金刚石的三维共价骨架结构相区别。",
+      "aliases": [
+        "石墨"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:d5bfc56f0b484bf1",
+      "canonical_name": "自范性",
+      "node_type": "property",
+      "definition": "晶体能自发呈现多面体外形的性质。",
+      "scope": "是晶体的特征之一，其实现需晶体生长速率适当；不能据此把所有固体都判为晶体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:dcd91a41c0acbf65",
+      "canonical_name": "原子分数坐标",
+      "node_type": "concept",
+      "definition": "以晶胞参数为单位长度建立坐标系，用原子在三条坐标轴上的截距分数表示其位置。",
+      "scope": "用于描述晶胞内原子的相对位置；坐标值通常以晶胞边长为1，需明确原点和坐标轴。",
+      "aliases": [
+        "分数坐标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:e27d861e51daee29",
+      "canonical_name": "ZnS晶体结构",
+      "node_type": "model",
+      "definition": "ZnS晶胞中Zn2+和S2-配位数均为4，每个晶胞含4个Zn2+和4个S2-。",
+      "scope": "用于说明ZnS型离子晶体的配位关系与晶胞组成；不同于NaCl型和CsCl型结构。",
+      "aliases": [
+        "硫化锌晶体结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:e69683863cf4eb56",
+      "canonical_name": "准晶体",
+      "node_type": "concept",
+      "definition": "介于晶体和非晶体之间的固体，具有原子排列有序性但不具备周期性重复排列。",
+      "scope": "与晶体和非晶体相区别；不能简单归为晶体或非晶体。",
+      "aliases": [
+        "准晶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:ec7bee83b4378435",
+      "canonical_name": "超原子",
+      "node_type": "concept",
+      "definition": "具有与某种原子相似性质的金属原子簇。",
+      "scope": "用于描述金属簇合物的特殊性质；不是单个原子，也不等同于普通原子簇。",
+      "aliases": [
+        "金属超原子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:f33f7c0ac9be1091",
+      "canonical_name": "CsCl晶体结构",
+      "node_type": "model",
+      "definition": "CsCl晶胞中Cs+和Cl-配位数均为8，每个晶胞含1个Cs+和1个Cl-。",
+      "scope": "用于说明CsCl型离子晶体的配位关系与晶胞组成；不同于NaCl型和ZnS型结构。",
+      "aliases": [
+        "氯化铯晶体结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:f3a236c2a4e18797",
+      "canonical_name": "金属键",
+      "node_type": "concept",
+      "definition": "金属阳离子与自由电子间的静电作用，无方向性和饱和性。",
+      "scope": "存在于金属晶体中，用于解释金属的通性；与离子键、共价键的成键粒子及方向性不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:006b268da89779f6",
+      "canonical_name": "有机化合物的分类方法",
+      "node_type": "concept",
+      "definition": "从碳骨架和官能团两个角度对有机化合物进行分类，并据此认识烃及烃的衍生物类别。",
+      "scope": "适用于有机化合物类别划分；分类依据不同可得到不同类别体系。",
+      "aliases": [
+        "有机化合物分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

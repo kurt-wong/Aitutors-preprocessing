@@ -1,0 +1,436 @@
+{
+  "subject": "语文",
+  "batch": 11,
+  "request_ids": [
+    "kfch:语文:8cb629342e2e7e71",
+    "kfch:语文:9bea135cc05f9066",
+    "kfch:语文:9c2b81bec9dab4b3",
+    "kfch:语文:ad125156fbc5eedc",
+    "kfch:语文:b526222c35796013",
+    "kfch:语文:ca4e15336cdeb8e5",
+    "kfch:语文:ceca28361cc14362",
+    "kfch:语文:d2deaa2e32939536",
+    "kfch:语文:d4c96db7b16bdb0c",
+    "kfch:语文:d813cad7c3bebada",
+    "kfch:语文:ed6629f92749d6e5",
+    "kfch:语文:f1ae01e729b682db",
+    "kfch:语文:0de139fc8ad92cab",
+    "kfch:语文:0f2a0a45b83576a9",
+    "kfch:语文:15560db4fad1c7cf",
+    "kfch:语文:168b273c96d23691",
+    "kfch:语文:1d2ab41702ea0725",
+    "kfch:语文:21f084aba3607377",
+    "kfch:语文:26e69dba12e18269",
+    "kfch:语文:348c1849993d10b5",
+    "kfch:语文:37f5034b51d0f227",
+    "kfch:语文:434788cc6e681706",
+    "kfch:语文:43bb8a7ca859eb58",
+    "kfch:语文:45caee620357821a",
+    "kfch:语文:4afe1f8b20c62917",
+    "kfch:语文:5076ce066585f231",
+    "kfch:语文:51dc4c1bac120702",
+    "kfch:语文:543ca2234ef55068",
+    "kfch:语文:5865b419eb0baabb",
+    "kfch:语文:5a541f1962c7b970"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:8cb629342e2e7e71",
+      "canonical_name": "文内信息、观点推理判断题",
+      "node_type": "skill",
+      "definition": "一种信息类文本阅读客观题，要求依据原文内容判断推断或评价是否成立，常涉及假设、因果、目的、条件等推断。",
+      "scope": "适用于论述类、实用类等信息类文本的客观题；与文外信息印证分析题不同，其选项信息主要来自文本内部。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:9bea135cc05f9066",
+      "canonical_name": "论证方法、论证思路与说明方法分析题",
+      "node_type": "skill",
+      "definition": "一种分析信息类文本论证或说明方法的客观题，要求判断论点、论证方法、论证思路或说明方法是否与原文相符。",
+      "scope": "用于论述类与说明性信息类文本；侧重方法、思路和结构辨析，不等同于对观点态度作主观评价。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称实际涵盖论证方法、论证思路和说明方法三类分析，宜在教学中分别训练。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:9c2b81bec9dab4b3",
+      "canonical_name": "观点态度评价分析题",
+      "node_type": "skill",
+      "definition": "信息类文本阅读中要求评价分析作者或材料观点态度、意义启示、词句作用等的主观简答题。",
+      "scope": "以文本内观点态度为主要对象，作答需按读题干、析文本、整合答案展开；与归纳概括内容要点题侧重概括不同，更强调评价分析。",
+      "aliases": [
+        "观点态度分析题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:ad125156fbc5eedc",
+      "canonical_name": "论述类文本",
+      "node_type": "text_type",
+      "definition": "以议论为主要表达方式、由论点论据论证构成的信息类文本，按论证方式分立论与驳论，按内容可分政论文、学术论文、书评等。",
+      "scope": "阅读与考试中用于区别于说明性、叙事性文本；其下位类型包括政论文、学术论文等，不等同于所有议论文写作概念。",
+      "aliases": [
+        "议论性文本"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:b526222c35796013",
+      "canonical_name": "论据",
+      "node_type": "concept",
+      "definition": "用来证明论点的材料，回答用什么来证明的问题，包括事实论据和道理论据。",
+      "scope": "属于论证三要素之一；与论点、论证相区别，事实论据须可靠典型，道理论据须公认可信。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:ca4e15336cdeb8e5",
+      "canonical_name": "政论文",
+      "node_type": "text_type",
+      "definition": "从政治角度阐述评论当前重大事件和社会问题的议论性文章，包括社论、政治评论、思想评论、国际时事评论等。",
+      "scope": "是论述类文本按内容划分的下位类型；与学术论文相比更关注现实政治与社会问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:ceca28361cc14362",
+      "canonical_name": "论证结构思路",
+      "node_type": "method",
+      "definition": "论述类文本组织论点论据、展开论证的总体框架与推进路径，包括整体思路、基本结构和本论部分安排。",
+      "scope": "用于分析论述类文本的谋篇布局；与论证方法不同，前者关注结构推进，后者关注证明方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:d2deaa2e32939536",
+      "canonical_name": "传记",
+      "node_type": "text_type",
+      "definition": "遵循真实性原则、用形象化方法记述人物生活经历和精神风貌的叙事性文体，具有真实性、艺术性、概括性、通俗性。",
+      "scope": "包括自传、评传、回忆录等；阅读中与小说区别在于纪实性，与新闻区别在于文学性与人物刻画。",
+      "aliases": [
+        "人物传记"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:d4c96db7b16bdb0c",
+      "canonical_name": "信息类文本阅读主观题",
+      "node_type": "skill",
+      "definition": "信息类文本阅读中除客观选择外的简答题总称，包括归纳概括、比较材料异同、观点态度评价、观点迁移运用等。",
+      "scope": "覆盖信息类文本主观作答；与具体题型如归纳概括内容要点题是上位与下位关系，不是同一对象。",
+      "aliases": [
+        "信息类文本主观题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:d813cad7c3bebada",
+      "canonical_name": "学术论文",
+      "node_type": "text_type",
+      "definition": "用系统专门知识讨论研究某一问题或课题的学理性文章，具有专业性、学术性、原创性、真实性和科学性。",
+      "scope": "是论述类文本的下位类型；以议论和说明为主要表达方式并进行严密逻辑推导，区别于政论文的现实评论性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:ed6629f92749d6e5",
+      "canonical_name": "文外信息印证分析题",
+      "node_type": "skill",
+      "definition": "要求判断文外选项能否作为论据支撑文本观点或是否属于材料论述内容的客观题。",
+      "scope": "适用于信息类文本客观题；与文内信息推理判断题的区别在于选项信息主要来自文本之外，需与原文观点互补配对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:f1ae01e729b682db",
+      "canonical_name": "归纳概括内容要点题",
+      "node_type": "skill",
+      "definition": "要求筛选整合文本信息并概括原因、标准、思路、方法、影响因素等内容要点的主观题。",
+      "scope": "属于信息类文本阅读主观题；强调基于原文筛选整合，不等同于观点态度评价分析。",
+      "aliases": [
+        "归纳概括题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:0de139fc8ad92cab",
+      "canonical_name": "小说环境鉴赏",
+      "node_type": "skill",
+      "definition": "对小说中自然环境和社会环境进行鉴赏的阅读技能，包括概括环境特点、分析环境描写作用和分析环境描写手法。",
+      "scope": "适用于小说文本阅读；与单纯记忆社会环境描写作用相比，还包含特点概括和手法分析。",
+      "aliases": [
+        "小说环境描写鉴赏"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:0f2a0a45b83576a9",
+      "canonical_name": "戏剧分类",
+      "node_type": "concept",
+      "definition": "按不同标准对戏剧所作的类别划分，如按内容性质分悲剧、喜剧、正剧，按艺术形式分话剧、歌剧、舞剧等。",
+      "scope": "用于戏剧常识与文本阅读中的文体判断；分类标准不同，同一作品可归入多个类别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:15560db4fad1c7cf",
+      "canonical_name": "现代诗歌流派",
+      "node_type": "concept",
+      "definition": "现代诗歌发展过程中形成的具有共同主张和艺术风格的诗人群体及创作派别，如新月派、九叶诗派、朦胧派等。",
+      "scope": "用于现代诗歌常识与鉴赏；与诗歌类型按表达方式或格律划分不同，流派侧重创作主张和群体风格。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:168b273c96d23691",
+      "canonical_name": "文学类文本阅读",
+      "node_type": "concept",
+      "definition": "高中语文阅读中针对小说、散文、现代诗歌、戏剧等文学文本的阅读与鉴赏领域。",
+      "scope": "覆盖文学类文本的常识、方法、鉴赏要点与答题方法；作为章节主题是上位范畴，不是单一知识点。",
+      "aliases": [
+        "文学文本阅读"
+      ],
+      "duplicate_of": null,
+      "split_note": "本章主题涵盖小说、散文、现代诗歌和戏剧四类文本，不是单一知识对象。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.91
+    },
+    {
+      "id": "kfch:语文:1d2ab41702ea0725",
+      "canonical_name": "小说三要素",
+      "node_type": "concept",
+      "definition": "小说构成中的人物、情节、环境三个基本要素，其中环境包括自然环境和社会环境。",
+      "scope": "用于分析小说文体特征和阅读要素；三要素相互关联，不等同于小说全部艺术特征。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:21f084aba3607377",
+      "canonical_name": "小说",
+      "node_type": "concept",
+      "definition": "以刻画人物形象为中心、通过完整故事情节和环境描写反映社会生活的叙事性文学体裁。",
+      "scope": "与散文、诗歌、戏剧并列的文学体裁；阅读中常从人物、情节、环境及叙述技巧等角度分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:26e69dba12e18269",
+      "canonical_name": "社会环境描写作用",
+      "node_type": "method",
+      "definition": "小说中社会环境描写对交代时代背景、渲染气氛、烘托人物、推动情节和深化主题等所起的作用。",
+      "scope": "属于小说环境描写作用的一部分；与自然环境描写作用有交叉，但更侧重社会关系、时代背景和人物命运。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:348c1849993d10b5",
+      "canonical_name": "小说叙述人称",
+      "node_type": "method",
+      "definition": "小说叙述时采用的第一人称、第二人称、第三人称及人称交叉等叙述方式。",
+      "scope": "关注叙述者与人物、读者之间的人称关系；与叙述视角不同，人称是语法称谓层面，视角是观察限制层面。",
+      "aliases": [
+        "叙述人称"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:37f5034b51d0f227",
+      "canonical_name": "现代诗歌艺术手法",
+      "node_type": "skill",
+      "definition": "现代诗歌中用于表情达意和结构组织的艺术手段，包括人称视角、象征、比喻拟人、通感、章法结构等。",
+      "scope": "用于现代诗歌鉴赏；与小说、散文手法有交集，但需结合诗歌的意象、抒情和语言特点分析。",
+      "aliases": [
+        "现代诗歌表现手法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:434788cc6e681706",
+      "canonical_name": "现代诗歌类型",
+      "node_type": "concept",
+      "definition": "按表达方式或音韵格律结构对现代诗歌所作的类别划分，如叙事诗、抒情诗、格律诗、自由诗、散文诗、韵脚诗。",
+      "scope": "用于现代诗歌文体判断；与诗歌流派不同，类型依据表达方式或形式特征而非创作主张。",
+      "aliases": [
+        "现代诗歌分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:43bb8a7ca859eb58",
+      "canonical_name": "扁平人物",
+      "node_type": "concept",
+      "definition": "性格比较单一、突出、鲜明的小说人物类型，也称类型人物或漫画人物，常产生喜剧或讽刺效果。",
+      "scope": "与圆形人物相对；用于人物形象分析，但不能仅凭性格单一就否定其艺术功能。",
+      "aliases": [
+        "类型人物",
+        "漫画人物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:45caee620357821a",
+      "canonical_name": "现代诗歌阅读答题方法",
+      "node_type": "method",
+      "definition": "现代诗歌阅读简答题的作答方法，包括分析意象意境、体会独特情感、赏析表现手法。",
+      "scope": "适用于现代诗歌鉴赏题；与古代诗歌答题方法有相通处，但更关注现代诗歌的意象、形式和现代情感表达。",
+      "aliases": [
+        "现代诗歌答题方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:4afe1f8b20c62917",
+      "canonical_name": "散文语言特色",
+      "node_type": "skill",
+      "definition": "散文语言在用词、句式音韵、修辞、描写和语言风格等方面呈现的特点。",
+      "scope": "用于散文语言鉴赏；可从豪放柔婉、直白含蓄、质朴华丽、庄重诙谐、简洁细腻等风格角度分析。",
+      "aliases": [
+        "散文语言鉴赏"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:5076ce066585f231",
+      "canonical_name": "戏剧阅读答题方法",
+      "node_type": "method",
+      "definition": "戏剧文本阅读简答题的作答方法，包括把握戏剧冲突、品味戏剧语言、分析戏剧形象。",
+      "scope": "适用于戏剧文学阅读；与小说阅读答题有相通处，但更依赖冲突、台词和舞台性。",
+      "aliases": [
+        "戏剧答题方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:51dc4c1bac120702",
+      "canonical_name": "现代诗歌意象意境",
+      "node_type": "skill",
+      "definition": "现代诗歌鉴赏中有关意象分类和意境分析的知识技能，意象可分比喻性、象征性、描述性，意境是生活图景与思想感情融合形成的艺术境界。",
+      "scope": "用于现代诗歌意象意境类鉴赏；与一般艺术手法分析相邻，但聚焦意象选择和意境营造。",
+      "aliases": [
+        "现代诗歌意象与意境"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称兼含意象与意境两个相关知识点，宜分别说明其内涵和鉴赏路径。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:543ca2234ef55068",
+      "canonical_name": "戏剧结构",
+      "node_type": "concept",
+      "definition": "戏剧作品的组织构造，外部结构分幕、场、景，内部结构即情节结构，通常包括开端、发展、高潮、结局。",
+      "scope": "用于戏剧文本结构分析；与戏剧冲突相关但不同，结构关注组织安排，冲突关注矛盾斗争。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:5865b419eb0baabb",
+      "canonical_name": "戏剧冲突",
+      "node_type": "concept",
+      "definition": "戏剧中矛盾斗争的表现形式，应比生活矛盾更强烈、更典型、更集中、更富有戏剧性，类型有单一型、主次型、多样型。",
+      "scope": "是戏剧文学的核心要素之一；与戏剧结构不同，冲突关注矛盾对抗，结构关注情节组织。",
+      "aliases": [
+        "戏剧矛盾冲突"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:5a541f1962c7b970",
+      "canonical_name": "小说叙述视角",
+      "node_type": "method",
+      "definition": "小说叙述者观察和讲述故事的立足点与限制，包括全知视角、内视角、外视角。",
+      "scope": "关注叙述者知道得比人物多、同人物一样多还是少；与叙述人称不同，视角是观察限制层面，人称是称谓层面。",
+      "aliases": [
+        "叙述视角",
+        "叙事视角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,450 @@
+{
+  "subject": "地理",
+  "batch": 0,
+  "request_ids": [
+    "kfch:地理:0864f8d0c053d06b",
+    "kfch:地理:09fe57d1ab6086ac",
+    "kfch:地理:1394310f0cc7748c",
+    "kfch:地理:1fd119c8c80b875b",
+    "kfch:地理:2c7a75c9d3fec792",
+    "kfch:地理:2ce67f2887375ca8",
+    "kfch:地理:312faf081ae071a3",
+    "kfch:地理:3a72c97dbee667a6",
+    "kfch:地理:3a8362e9db709b19",
+    "kfch:地理:4038ee0b905e7904",
+    "kfch:地理:60690d9b2e53aa96",
+    "kfch:地理:61dbc588d44654a5",
+    "kfch:地理:6f423356c2181674",
+    "kfch:地理:71c835be7a4c9ce1",
+    "kfch:地理:763babb6ffd97fef",
+    "kfch:地理:7647c026e626c179",
+    "kfch:地理:795be9ecebcdaa38",
+    "kfch:地理:8216c4178710bd58",
+    "kfch:地理:8848ff6cabe42c52",
+    "kfch:地理:88e652ff9e6bd5a3",
+    "kfch:地理:9a5c0842702381cc",
+    "kfch:地理:9b1681e95cecd402",
+    "kfch:地理:9c741a1954bd24af",
+    "kfch:地理:a325114de5bc25df",
+    "kfch:地理:beda11f1761098bb",
+    "kfch:地理:c25ae3f7dd732486",
+    "kfch:地理:c951c9c044c8e4d6",
+    "kfch:地理:ccfdd70cdc2d5549",
+    "kfch:地理:d1e6b3c9af0dd7a0",
+    "kfch:地理:e609113d3358bd2e"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:0864f8d0c053d06b",
+      "canonical_name": "地图三要素",
+      "node_type": "concept",
+      "definition": "地图三要素指地图上用于表达空间信息的基本要素，通常包括比例尺、方向和图例。",
+      "scope": "适用于地图阅读与绘制的基础认知；本批次正文仅展开比例尺和方向，图例部分未在本页正文展开。",
+      "aliases": [
+        "地图的三要素"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称包含比例尺、方向和图例三个并列要素，本页正文仅展开比例尺和方向。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:09fe57d1ab6086ac",
+      "canonical_name": "范围大小比较",
+      "node_type": "method",
+      "definition": "范围大小比较是依据经纬网跨经纬度数和纬度高低，结合图幅与比例尺判断图示区域实际面积大小的方法。",
+      "scope": "适用于经纬网地图上两幅或多幅区域图的面积比较；比较时需区分图幅大小与比例尺。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:1394310f0cc7748c",
+      "canonical_name": "经线圈",
+      "node_type": "concept",
+      "definition": "经线圈是两条对应的经线共同构成的圆圈，可绕地球一周。",
+      "scope": "同一经线圈上两条经线度数和为180°并分处东西经，0°与180°经线除外；用于判断经度对应关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:1fd119c8c80b875b",
+      "canonical_name": "等值线图一般判读方法",
+      "node_type": "method",
+      "definition": "等值线图一般判读方法是通过观察等值线走向与递变、疏密、弯曲、闭合和特殊部位来判断地理要素数值与分布规律的方法。",
+      "scope": "适用于等高线、等压线、等温线等等值线图的共性判读；具体地形部位或气象现象需结合相应专题。",
+      "aliases": [
+        "等值线判读方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:2c7a75c9d3fec792",
+      "canonical_name": "经纬网定向法",
+      "node_type": "method",
+      "definition": "经纬网定向法是在经纬网图上依据经线指示南北、纬线指示东西以及离南北极远近判断方向的方法。",
+      "scope": "适用于有经纬网的地图；南北方向绝对，东西方向需结合经度关系判断。",
+      "aliases": [
+        "经纬网定向"
+      ],
+      "duplicate_of": "kfch:地理:61dbc588d44654a5",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch:地理:2ce67f2887375ca8",
+      "canonical_name": "地球形状",
+      "node_type": "concept",
+      "definition": "地球形状是指地球整体呈现赤道略鼓、两极稍扁的不规则椭球体。",
+      "scope": "描述地球整体几何形态；与地球仪按比例缩小的模型不同。",
+      "aliases": [
+        "地球的形态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:312faf081ae071a3",
+      "canonical_name": "相对高度",
+      "node_type": "concept",
+      "definition": "相对高度是某个地点高出另一个地点的垂直距离。",
+      "scope": "用于表示两点间高差；与海拔以海平面为基准不同。",
+      "aliases": [
+        "高差"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:3a72c97dbee667a6",
+      "canonical_name": "赤道",
+      "node_type": "concept",
+      "definition": "赤道是地球仪上同南北两极距离相等的大圆圈，也是南北半球的分界线。",
+      "scope": "作为纬度0°基准；与一般纬线不同，是最长的纬线。",
+      "aliases": [
+        "0°纬线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:3a8362e9db709b19",
+      "canonical_name": "经纬网距离估算",
+      "node_type": "method",
+      "definition": "经纬网距离估算利用纬度差1°经线长约111 km、经度差1°纬线长约111×cosΦ km来估算两点间距离。",
+      "scope": "适用于同一经线或同一纬线上的距离估算；不在同一经线或纬线上的两点可分别计算后按勾股定理近似合成。",
+      "aliases": [
+        "经纬网距离计算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:4038ee0b905e7904",
+      "canonical_name": "地形剖面图",
+      "node_type": "concept",
+      "definition": "地形剖面图是以等高线地形图为基础转绘、沿某条直线下切显示的地形垂直剖面图。",
+      "scope": "可直观表示沿某方向地势起伏和坡度陡缓，并用于剖面判读与工程土石方量估算；绘制需转绘交点和高程并按趋势连线。",
+      "aliases": [
+        "地形剖面"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:60690d9b2e53aa96",
+      "canonical_name": "地球仪",
+      "node_type": "concept",
+      "definition": "地球仪是人们仿照地球形状并按一定比例缩小制作的地球模型。",
+      "scope": "用于展示地球整体形态、经纬网和海陆分布；与真实地球尺度不同。",
+      "aliases": [
+        "地球模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:61dbc588d44654a5",
+      "canonical_name": "经纬网定向",
+      "node_type": "method",
+      "definition": "经纬网定向是在经纬网图上用经度关系确定东西方向、用纬度关系确定南北方向的方法。",
+      "scope": "适用于经纬网地图；东西方向相对并按劣弧判断，南北方向绝对，弧线式或不同经纬网图需特殊处理。",
+      "aliases": [
+        "经纬网定向法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:6f423356c2181674",
+      "canonical_name": "比例尺",
+      "node_type": "concept",
+      "definition": "比例尺是地图上图上距离与实地距离之比，公式为比例尺等于图上距离除以实地距离。",
+      "scope": "用于地图量测与距离换算；有文字式、数字式和线段式三种表示，比例尺大小影响内容详略。",
+      "aliases": [
+        "缩尺"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:71c835be7a4c9ce1",
+      "canonical_name": "等高线地形图在生产实践中的应用",
+      "node_type": "application",
+      "definition": "等高线地形图在生产实践中的应用是利用等高线信息进行选点、选线和选面等选址布局的方法。",
+      "scope": "涵盖水库坝址、港口、宿营地、疗养院、交通线、引水线路和管道等工程与规划选址；需结合坡度、等高线疏密和水陆条件。",
+      "aliases": [
+        "等高线地形图应用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:地理:763babb6ffd97fef",
+      "canonical_name": "特殊地貌等高线地形图",
+      "node_type": "concept",
+      "definition": "特殊地貌等高线地形图是用等高线形态表现新月形沙丘、火山地貌、梯田、冲积扇等特殊地貌特征的地形图。",
+      "scope": "用于识别特殊地貌的等高线组合与数值变化；与常见地形部位判读相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.91
+    },
+    {
+      "id": "kfch:地理:7647c026e626c179",
+      "canonical_name": "方向",
+      "node_type": "concept",
+      "definition": "方向是地图上辨别空间位置关系的方位概念，常用一般定向法、指向标定向法和经纬网定向法确定。",
+      "scope": "针对地图阅读中的方位判断；不同定向法适用于无指向标、有指向标或有经纬网的地图。",
+      "aliases": [
+        "方位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:795be9ecebcdaa38",
+      "canonical_name": "等高线地形图",
+      "node_type": "concept",
+      "definition": "等高线地形图是以等高线表示地面起伏和高度状况的地形图。",
+      "scope": "本章介绍其概念特点、判读、计算与应用；与地形剖面图、等值线图一般判读方法相关但不等同。",
+      "aliases": [
+        "等高线图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:8216c4178710bd58",
+      "canonical_name": "经线",
+      "node_type": "concept",
+      "definition": "经线是地球仪上连接南北两极并垂直于纬线的线，形状为半圆。",
+      "scope": "所有经线长度相等并指示南北方向，相交于南北两极；每相差一个纬度，经线长度约111 km。",
+      "aliases": [
+        "子午线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:8848ff6cabe42c52",
+      "canonical_name": "比例尺的应用",
+      "node_type": "method",
+      "definition": "比例尺的应用是利用比例尺计算实地距离、面积并在等高线地形图上换算水平距离的方法。",
+      "scope": "适用于地图量测和面积估算；等高线图上比例尺换算的是水平距离，不考虑两点间地势高低。",
+      "aliases": [
+        "比例尺计算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:88e652ff9e6bd5a3",
+      "canonical_name": "常见地形部位等高线特征",
+      "node_type": "method",
+      "definition": "常见地形部位等高线特征是用等高线形态和数值变化识别山顶、盆地、山脊、山谷、鞍部、陡崖等部位的方法。",
+      "scope": "适用于等高线地形图的地形部位判读；需结合闭合方向、凸出方向和等高线重叠情况。",
+      "aliases": [
+        "地形部位判读"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:9a5c0842702381cc",
+      "canonical_name": "海拔",
+      "node_type": "concept",
+      "definition": "海拔是地面某个地点高出海平面的垂直距离，又称绝对高度。",
+      "scope": "以海平面为基准，我国以青岛黄海海面为海拔零点；与相对高度以另一点为基准不同。",
+      "aliases": [
+        "绝对高度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9b1681e95cecd402",
+      "canonical_name": "一般定向法",
+      "node_type": "method",
+      "definition": "一般定向法是面对地图按上北下南、左西右东确定方向的方法。",
+      "scope": "适用于没有指向标和经纬网的地图；可进一步分出东北、东南、西南、西北。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:9c741a1954bd24af",
+      "canonical_name": "比例尺缩放",
+      "node_type": "method",
+      "definition": "比例尺缩放是计算比例尺放大或缩小后新比例尺及图幅面积变化的方法。",
+      "scope": "适用于地图比例尺变换；放大到n倍与放大n倍含义不同，图幅面积按比例尺变化倍数的平方变化。",
+      "aliases": [
+        "比例尺的缩放"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:a325114de5bc25df",
+      "canonical_name": "等高线地形图判读",
+      "node_type": "method",
+      "definition": "等高线地形图判读是利用等高线判断坡度、地形类型、水系水文特征和气候差异的方法。",
+      "scope": "适用于等高线地形图的综合判读；坡度判断需同时考虑等高线疏密、等高距和比例尺。",
+      "aliases": [
+        "等高线判读"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:beda11f1761098bb",
+      "canonical_name": "对跖点",
+      "node_type": "concept",
+      "definition": "对跖点是地球表面上关于地心对称的两点。",
+      "scope": "两点经度之和为180°，纬度值相等但南北半球相反；用于判断地表对称位置。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c25ae3f7dd732486",
+      "canonical_name": "经纬网",
+      "node_type": "concept",
+      "definition": "经纬网是由经线和纬线交织构成的网络，用于确定位置、判断方向、估算距离、确定最短航线和比较范围大小。",
+      "scope": "适用于地球表面定位与空间关系分析；与单一经线或纬线不同，强调经纬线组合。",
+      "aliases": [
+        "经纬线网"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:c951c9c044c8e4d6",
+      "canonical_name": "纬线",
+      "node_type": "concept",
+      "definition": "纬线是地球仪上同赤道平行的圆圈。",
+      "scope": "长度从赤道向两极逐渐变短，指示东西方向，所有纬线相互平行；每相差一个经度，纬线长度约为111×cosΦ km。",
+      "aliases": [
+        "平行圈"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:ccfdd70cdc2d5549",
+      "canonical_name": "纬度",
+      "node_type": "concept",
+      "definition": "纬度是某点与赤道之间的南北方向角距离，从赤道向南、向北各划分90°。",
+      "scope": "北纬度数向北增大，南纬度数向南增大，北纬用N、南纬用S表示；用于划分南北半球及中低高纬度。",
+      "aliases": [
+        "纬度数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d1e6b3c9af0dd7a0",
+      "canonical_name": "指向标定向法",
+      "node_type": "method",
+      "definition": "指向标定向法是以指向标箭头所指方向为北方来确定地图方向的方法。",
+      "scope": "适用于带有指向标的地图；可旋转地图使箭头向上，再按上北下南、左西右东确定其他方向。",
+      "aliases": [
+        "指向标法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e609113d3358bd2e",
+      "canonical_name": "经纬网定位",
+      "node_type": "method",
+      "definition": "经纬网定位是在经纬网图上先判断经纬线，再根据度数确定地点经纬度的方法。",
+      "scope": "适用于经纬网地图定位；也可根据经纬度确定半球、地形区、气候区、自然带、大洲和大洋等区域位置。",
+      "aliases": [
+        "经纬度定位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

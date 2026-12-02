@@ -1,0 +1,418 @@
+{
+  "subject": "思想政治",
+  "batch": 30,
+  "request_ids": [
+    "kfch:思想政治:361fc976119fb2af",
+    "kfch:思想政治:37082bb48285295e",
+    "kfch:思想政治:398019304e5548ab",
+    "kfch:思想政治:3ac44ec2c28ed3aa",
+    "kfch:思想政治:415a591075cfb2ed",
+    "kfch:思想政治:42357be6fd04a20f",
+    "kfch:思想政治:443e890d02024389",
+    "kfch:思想政治:4bbf47ca11deec0b",
+    "kfch:思想政治:4d623f1e07f96730",
+    "kfch:思想政治:4dc094335e41aca7",
+    "kfch:思想政治:4e9cac79f9b1a6c3",
+    "kfch:思想政治:4ea38ab0680a5ca1",
+    "kfch:思想政治:502f2cd517e734f8",
+    "kfch:思想政治:520b03c4818124a7",
+    "kfch:思想政治:58e5961a3c3c5947",
+    "kfch:思想政治:6428267d1ab63206",
+    "kfch:思想政治:6a951210e1d4e653",
+    "kfch:思想政治:6fe6ca831efe89ea",
+    "kfch:思想政治:726f9a77ff3e420f",
+    "kfch:思想政治:7279469d5f529f22",
+    "kfch:思想政治:72c3beef62bea633",
+    "kfch:思想政治:7486240c4c3a90b7",
+    "kfch:思想政治:77c50972f1203aff",
+    "kfch:思想政治:77ffd36aecf73600",
+    "kfch:思想政治:7ee74ef338c628ac",
+    "kfch:思想政治:81d115e01d279f24",
+    "kfch:思想政治:872025cf8b205a2a",
+    "kfch:思想政治:8e080214c26a6a0d",
+    "kfch:思想政治:932fdd15cb77be45",
+    "kfch:思想政治:935046cd051d6666"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:361fc976119fb2af",
+      "canonical_name": "类比推理",
+      "node_type": "concept",
+      "definition": "类比推理是根据两个或两类对象在一些属性上相同或相似，推出它们在其他属性上也相同或相似的推理。它属于或然推理，结论不必然为真。",
+      "scope": "用于由已知相似性启发新认识或提出假说；应与必然性推理及简单比较相区别。",
+      "aliases": [
+        "类比法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:37082bb48285295e",
+      "canonical_name": "判断真假的检验标准",
+      "node_type": "principle",
+      "definition": "判断的真假最终要由社会实践检验，符合实际的判断为真，不符合实际的判断为假。",
+      "scope": "说明判断真假的客观标准，不等同于判断的形式结构规则；实践检验是最终标准。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:398019304e5548ab",
+      "canonical_name": "判断",
+      "node_type": "concept",
+      "definition": "判断是对认识对象有所断定的思维形式，有真假之分。",
+      "scope": "判断通过语句表达，但并非所有语句都表达判断；来源于社会实践的判断也未必为真。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:3ac44ec2c28ed3aa",
+      "canonical_name": "复合判断",
+      "node_type": "concept",
+      "definition": "复合判断是本身包含其他判断的判断，由联结词和支判断构成。",
+      "scope": "按支判断间关系分为联言判断、选言判断和假言判断等；与简单判断相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:415a591075cfb2ed",
+      "canonical_name": "不科学思维",
+      "node_type": "concept",
+      "definition": "不科学思维是主观臆想、不合逻辑、片面僵化的思维。",
+      "scope": "与科学思维相对，用于描述违背客观性和逻辑性的思维方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:42357be6fd04a20f",
+      "canonical_name": "性质判断换质推理",
+      "node_type": "concept",
+      "definition": "性质判断换质推理又称换质法，是通过改变已知性质判断的质而得出新判断的推理。",
+      "scope": "只改变联项和谓项，谓项换成原谓项的矛盾概念，不改变主项和量项；与换位推理相区别。",
+      "aliases": [
+        "换质法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:443e890d02024389",
+      "canonical_name": "性质判断换质位推理",
+      "node_type": "concept",
+      "definition": "性质判断换质位推理是把换质法和换位法结合运用的推理，可表现为换质位推理或换位质推理。",
+      "scope": "用于变换语句形式或语气、调整或强调认识重点；运用时需分别遵守换质和换位规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:4bbf47ca11deec0b",
+      "canonical_name": "矛盾关系",
+      "node_type": "concept",
+      "definition": "矛盾关系指两个具有全异关系的概念包含于同一属概念，且二者外延之和等于该属概念外延的关系。",
+      "scope": "属于概念外延间关系，与反对关系相区别；要求二者外延互不相容且穷尽属概念。",
+      "aliases": [
+        "概念间的矛盾关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:4d623f1e07f96730",
+      "canonical_name": "概念的外延",
+      "node_type": "concept",
+      "definition": "概念的外延是具有概念所反映的本质属性的事物的范围。",
+      "scope": "回答概念所反映的事物有哪些，与回答事物是什么的概念内涵相区别。",
+      "aliases": [
+        "外延"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:4dc094335e41aca7",
+      "canonical_name": "假言推理",
+      "node_type": "concept",
+      "definition": "假言推理是依据假言判断的逻辑性质进行的推理。",
+      "scope": "分为充分条件、必要条件和充分必要条件假言推理；其有效性取决于条件关系及相应推理规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:4e9cac79f9b1a6c3",
+      "canonical_name": "划分",
+      "node_type": "concept",
+      "definition": "划分是从外延方面明确概念的逻辑方法，依据一定标准把一个属概念的外延分为若干种概念。",
+      "scope": "通过小类与大类之间的种属关系明确外延；需遵守相应划分规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:4ea38ab0680a5ca1",
+      "canonical_name": "相容选言推理",
+      "node_type": "concept",
+      "definition": "相容选言推理是依据相容选言判断逻辑性质进行的推理。",
+      "scope": "有效式为否定肯定式；肯定一部分选言支不能必然否定其余选言支。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:502f2cd517e734f8",
+      "canonical_name": "定义的逻辑规则",
+      "node_type": "concept",
+      "definition": "定义的逻辑规则是下定义时必须遵循的逻辑要求，包括定义项与被定义项外延全同、定义项不能直接或间接包含被定义项、一般不用否定形式、不能用比喻等。",
+      "scope": "用于检验定义是否明确恰当，区别于定义的方法、定义的结构和划分规则。",
+      "aliases": [
+        "下定义的规则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:520b03c4818124a7",
+      "canonical_name": "必要条件假言推理",
+      "node_type": "concept",
+      "definition": "必要条件假言推理是依据必要条件假言判断逻辑性质进行的推理。",
+      "scope": "有效式为否定前件式和肯定后件式；肯定前件不能必然肯定后件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:58e5961a3c3c5947",
+      "canonical_name": "充分条件假言推理",
+      "node_type": "concept",
+      "definition": "充分条件假言推理是依据充分条件假言判断逻辑性质进行的推理。",
+      "scope": "有效式为肯定前件式和否定后件式；肯定后件不能必然肯定前件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:6428267d1ab63206",
+      "canonical_name": "判断与语句",
+      "node_type": "concept",
+      "definition": "判断与语句是思想内容与语言形式的关系：判断通过语句表达，语句是判断的语言形式。",
+      "scope": "并非所有语句都表达判断；同一判断可用不同语句表达，同一语句也可表达不同判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6a951210e1d4e653",
+      "canonical_name": "科学思维方法",
+      "node_type": "concept",
+      "definition": "科学思维方法是人们思考问题、认识问题的方法，属于科学方法的一部分。",
+      "scope": "包括辩证思维方法、逻辑思维方法、创新思维方法等；不能等同于科学方法或仅等同于辩证思维方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6fe6ca831efe89ea",
+      "canonical_name": "性质判断",
+      "node_type": "concept",
+      "definition": "性质判断是断定认识对象具有或不具有某种性质的简单判断，又称直言判断。",
+      "scope": "一般由量项、主项、联项和谓项构成；与关系判断、复合判断相区别。",
+      "aliases": [
+        "直言判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:726f9a77ff3e420f",
+      "canonical_name": "定义",
+      "node_type": "concept",
+      "definition": "定义是从内涵方面明确概念的逻辑方法，用简明语句揭示概念所反映的客观事物的本质属性。",
+      "scope": "主要回答概念是什么，与从外延方面明确概念的划分相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:7279469d5f529f22",
+      "canonical_name": "科学精神",
+      "node_type": "concept",
+      "definition": "科学精神是人们在认识世界和改造世界中表现出来的精神取向；所倡导的科学精神是以事实为依据、以实践为检验认识真理性标准的求真务实精神。",
+      "scope": "属于思想政治学科核心素养的重要内容，与科学思维、科学方法等概念相区别又相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:72c3beef62bea633",
+      "canonical_name": "三段论的一般规则",
+      "node_type": "principle",
+      "definition": "三段论的一般规则是保证三段论推理结构正确的四条一般性规则。",
+      "scope": "包括项的数量与分布、前提和结论的肯定否定关系等要求；用于识别四概念、中项不周延等错误。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7486240c4c3a90b7",
+      "canonical_name": "划分的逻辑规则",
+      "node_type": "concept",
+      "definition": "划分的逻辑规则是正确划分概念外延应遵循的规则，包括子项外延之和等于母项外延、同一次划分只用同一标准、逐级划分不能越级等。",
+      "scope": "用于避免划分不全、多出子项、划分标准不一和越级划分等逻辑错误；与定义规则相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:77c50972f1203aff",
+      "canonical_name": "假言判断",
+      "node_type": "concept",
+      "definition": "假言判断又称条件判断，是断定事物某情况的存在或不存在是另一情况存在或不存在的条件的判断。",
+      "scope": "由前件、后件和联结项构成，分为充分条件、必要条件和充分必要条件假言判断；与选言判断、联言判断相区别。",
+      "aliases": [
+        "条件判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:77ffd36aecf73600",
+      "canonical_name": "本质属性",
+      "node_type": "concept",
+      "definition": "本质属性是一事物成为自身并使该事物同其他事物区别开来的内部规定性。",
+      "scope": "是概念内涵所反映的对象，与事物的非本质属性相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7ee74ef338c628ac",
+      "canonical_name": "科学方法",
+      "node_type": "concept",
+      "definition": "科学方法是人们在认识世界和改造世界过程中所采用的方法，既包括具体实践活动的方法，也包括科学思维方法。",
+      "scope": "外延大于科学思维方法，科学方法包括科学思维方法；不能把二者等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:81d115e01d279f24",
+      "canonical_name": "科学思维的特征",
+      "node_type": "concept",
+      "definition": "科学思维具有追求认识的客观性、结果具有预见性和结果具有可检验性等基本特征。",
+      "scope": "这些特征用于判定思维是否科学，与科学精神、科学方法等概念相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:872025cf8b205a2a",
+      "canonical_name": "种属关系与属种关系",
+      "node_type": "concept",
+      "definition": "种属关系与属种关系指一个概念的全部外延是另一个概念外延的一部分，外延小者为种概念，外延大者为属概念；按表述方向不同分别称为种属关系或属种关系。",
+      "scope": "属于概念外延间的包含关系，与全同关系、全异关系相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8e080214c26a6a0d",
+      "canonical_name": "轻率概括",
+      "node_type": "concept",
+      "definition": "轻率概括是只根据一两件事实材料就简单得出一般性结论并认为结论一定可靠的逻辑错误。",
+      "scope": "常见于不完全归纳推理，与完全归纳推理和科学归纳推理的要求相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:932fdd15cb77be45",
+      "canonical_name": "推理结构",
+      "node_type": "concept",
+      "definition": "推理结构是前提和结论之间的逻辑联系方式。",
+      "scope": "是形式逻辑的研究对象，用于判定推理形式是否正确；与推理内容的具体真假相区别。",
+      "aliases": [
+        "推理形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:935046cd051d6666",
+      "canonical_name": "归纳推理",
+      "node_type": "concept",
+      "definition": "归纳推理是从个别性前提推出一般性结论的推理。",
+      "scope": "除完全归纳推理外，归纳推理属于或然推理；与演绎推理相区别。",
+      "aliases": [
+        "归纳法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,2105 @@
+[
+  {
+    "structure_id": "cs01:物理:dd17377719f8",
+    "subject": "物理",
+    "name": "必修第一册",
+    "canonical_name": "必修第一册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "教材模块，目录从第一章运动的描述开始。",
+    "source_refs": [
+      {
+        "page": 18,
+        "evidence_quote": "目录：必修第一册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 2,
+    "ocr_page": 18,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:49f0c83db760",
+    "subject": "物理",
+    "name": "必修第二册",
+    "canonical_name": "必修第二册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "教材模块，目录含曲线运动、圆周运动、万有引力与机械能守恒等内容。",
+    "source_refs": [
+      {
+        "page": 76,
+        "evidence_quote": "目录：必修第二册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 60,
+    "ocr_page": 76,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:f3f36cfed028",
+    "subject": "物理",
+    "name": "必修第三册",
+    "canonical_name": "必修第三册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "教材模块，目录含静电场、电路、电能与电磁感应初步。",
+    "source_refs": [
+      {
+        "page": 139,
+        "evidence_quote": "目录：必修第三册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 123,
+    "ocr_page": 139,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:ba9cf893e02c",
+    "subject": "物理",
+    "name": "选择性必修第一册",
+    "canonical_name": "选择性必修第一册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "教材模块，目录含动量守恒、机械振动与机械波、光。",
+    "source_refs": [
+      {
+        "page": 210,
+        "evidence_quote": "目录：选择性必修第一册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 194,
+    "ocr_page": 210,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:829b1163abb0",
+    "subject": "物理",
+    "name": "选择性必修第二册",
+    "canonical_name": "选择性必修第二册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "教材模块，目录含安培力与洛伦兹力、电磁感应、交变电流、电磁振荡与传感器。",
+    "source_refs": [
+      {
+        "page": 267,
+        "evidence_quote": "目录：选择性必修第二册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 251,
+    "ocr_page": 267,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:28729862bc41",
+    "subject": "物理",
+    "name": "选择性必修第三册",
+    "canonical_name": "选择性必修第三册",
+    "parent_id": null,
+    "structure_type": "module",
+    "description": "教材模块，目录含分子动理论、气体固体液体、热力学定律、原子结构与原子核。",
+    "source_refs": [
+      {
+        "page": 334,
+        "evidence_quote": "目录：选择性必修第三册"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_module",
+    "printed_page": 318,
+    "ocr_page": 334,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:06defdaaef44",
+    "subject": "物理",
+    "name": "第一章 运动的描述",
+    "canonical_name": "第一章 运动的描述",
+    "parent_id": "cs01:物理:dd17377719f8",
+    "structure_type": "chapter",
+    "description": "必修第一册第一章。",
+    "source_refs": [
+      {
+        "page": 18,
+        "printed_page": 2,
+        "evidence_quote": "目录：第一章 运动的描述"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 2,
+    "ocr_page_start": 18,
+    "ocr_page_end": 28,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:cc6fd5c27b45",
+    "subject": "物理",
+    "name": "第二章 匀变速直线运动的研究",
+    "canonical_name": "第二章 匀变速直线运动的研究",
+    "parent_id": "cs01:物理:dd17377719f8",
+    "structure_type": "chapter",
+    "description": "必修第一册第二章。",
+    "source_refs": [
+      {
+        "page": 29,
+        "printed_page": 13,
+        "evidence_quote": "目录：第二章 匀变速直线运动的研究"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 13,
+    "ocr_page_start": 29,
+    "ocr_page_end": 40,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:5113485cc906",
+    "subject": "物理",
+    "name": "第三章 相互作用——力",
+    "canonical_name": "第三章 相互作用——力",
+    "parent_id": "cs01:物理:dd17377719f8",
+    "structure_type": "chapter",
+    "description": "必修第一册第三章。",
+    "source_refs": [
+      {
+        "page": 41,
+        "printed_page": 25,
+        "evidence_quote": "目录：第三章 相互作用——力"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 25,
+    "ocr_page_start": 41,
+    "ocr_page_end": 60,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:f5f5cbd8b6ab",
+    "subject": "物理",
+    "name": "第四章 运动和力的关系",
+    "canonical_name": "第四章 运动和力的关系",
+    "parent_id": "cs01:物理:dd17377719f8",
+    "structure_type": "chapter",
+    "description": "必修第一册第四章。",
+    "source_refs": [
+      {
+        "page": 61,
+        "printed_page": 45,
+        "evidence_quote": "目录：第四章 运动和力的关系"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 45,
+    "ocr_page_start": 61,
+    "ocr_page_end": 75,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:c:e95b1aadd1bd41ee",
+    "subject": "物理",
+    "name": "第五章 抛体运动",
+    "canonical_name": "第五章 抛体运动",
+    "parent_id": "cs01:物理:49f0c83db760",
+    "structure_type": "chapter",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 76,
+        "printed_page": 60,
+        "evidence_quote": "目录：第五章 抛体运动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 60,
+    "ocr_page_start": 76,
+    "ocr_page_end": 90,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:3b871050db0d",
+    "subject": "物理",
+    "name": "第六章 圆周运动",
+    "canonical_name": "第六章 圆周运动",
+    "parent_id": "cs01:物理:49f0c83db760",
+    "structure_type": "chapter",
+    "description": "必修第二册第六章。",
+    "source_refs": [
+      {
+        "page": 91,
+        "printed_page": 75,
+        "evidence_quote": "目录：第六章 圆周运动"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 75,
+    "ocr_page_start": 91,
+    "ocr_page_end": 104,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:190a695c9324",
+    "subject": "物理",
+    "name": "第七章 万有引力与宇宙航行",
+    "canonical_name": "第七章 万有引力与宇宙航行",
+    "parent_id": "cs01:物理:49f0c83db760",
+    "structure_type": "chapter",
+    "description": "必修第二册第七章。",
+    "source_refs": [
+      {
+        "page": 105,
+        "printed_page": 89,
+        "evidence_quote": "目录：第七章 万有引力与宇宙航行"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 89,
+    "ocr_page_start": 105,
+    "ocr_page_end": 119,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:726645651e72",
+    "subject": "物理",
+    "name": "第八章 机械能守恒定律",
+    "canonical_name": "第八章 机械能守恒定律",
+    "parent_id": "cs01:物理:49f0c83db760",
+    "structure_type": "chapter",
+    "description": "必修第二册第八章。",
+    "source_refs": [
+      {
+        "page": 120,
+        "printed_page": 104,
+        "evidence_quote": "目录：第八章 机械能守恒定律"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 104,
+    "ocr_page_start": 120,
+    "ocr_page_end": 138,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:21c0a324b90a",
+    "subject": "物理",
+    "name": "第九章 静电场及其应用",
+    "canonical_name": "第九章 静电场及其应用",
+    "parent_id": "cs01:物理:f3f36cfed028",
+    "structure_type": "chapter",
+    "description": "必修第三册第九章。",
+    "source_refs": [
+      {
+        "page": 139,
+        "printed_page": 123,
+        "evidence_quote": "目录：第九章 静电场及其应用"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 123,
+    "ocr_page_start": 139,
+    "ocr_page_end": 153,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:7e8974c78ef4",
+    "subject": "物理",
+    "name": "第十章 静电场中的能量",
+    "canonical_name": "第十章 静电场中的能量",
+    "parent_id": "cs01:物理:f3f36cfed028",
+    "structure_type": "chapter",
+    "description": "必修第三册第十章。",
+    "source_refs": [
+      {
+        "page": 154,
+        "printed_page": 138,
+        "evidence_quote": "目录：第十章 静电场中的能量"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 138,
+    "ocr_page_start": 154,
+    "ocr_page_end": 169,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b36a196d2258",
+    "subject": "物理",
+    "name": "第十一章 电路及其应用",
+    "canonical_name": "第十一章 电路及其应用",
+    "parent_id": "cs01:物理:f3f36cfed028",
+    "structure_type": "chapter",
+    "description": "必修第三册第十一章。",
+    "source_refs": [
+      {
+        "page": 170,
+        "printed_page": 154,
+        "evidence_quote": "目录：第十一章 电路及其应用"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 154,
+    "ocr_page_start": 170,
+    "ocr_page_end": 185,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:fd0a5e95bc76",
+    "subject": "物理",
+    "name": "第十二章 电能 能量守恒定律",
+    "canonical_name": "第十二章 电能 能量守恒定律",
+    "parent_id": "cs01:物理:f3f36cfed028",
+    "structure_type": "chapter",
+    "description": "必修第三册第十二章。",
+    "source_refs": [
+      {
+        "page": 186,
+        "printed_page": 170,
+        "evidence_quote": "目录：第十二章 电能 能量守恒定律"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 170,
+    "ocr_page_start": 186,
+    "ocr_page_end": 204,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:9cb96d0cf12a",
+    "subject": "物理",
+    "name": "第十三章 电磁感应与电磁波初步",
+    "canonical_name": "第十三章 电磁感应与电磁波初步",
+    "parent_id": "cs01:物理:f3f36cfed028",
+    "structure_type": "chapter",
+    "description": "必修第三册第十三章。",
+    "source_refs": [
+      {
+        "page": 205,
+        "printed_page": 189,
+        "evidence_quote": "目录：第十三章 电磁感应与电磁波初步"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 189,
+    "ocr_page_start": 205,
+    "ocr_page_end": 209,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:9bf68a8282a7",
+    "subject": "物理",
+    "name": "第一章 动量守恒定律",
+    "canonical_name": "第一章 动量守恒定律",
+    "parent_id": "cs01:物理:ba9cf893e02c",
+    "structure_type": "chapter",
+    "description": "选择性必修第一册第一章。",
+    "source_refs": [
+      {
+        "page": 210,
+        "printed_page": 194,
+        "evidence_quote": "目录：第一章 动量守恒定律"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 194,
+    "ocr_page_start": 210,
+    "ocr_page_end": 226,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:7d0598e37ace",
+    "subject": "物理",
+    "name": "第二章 机械振动与机械波",
+    "canonical_name": "第二章 机械振动与机械波",
+    "parent_id": "cs01:物理:ba9cf893e02c",
+    "structure_type": "chapter",
+    "description": "选择性必修第一册第二章。",
+    "source_refs": [
+      {
+        "page": 227,
+        "printed_page": 211,
+        "evidence_quote": "目录：第二章 机械振动与机械波"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 211,
+    "ocr_page_start": 227,
+    "ocr_page_end": 248,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:abe69f92396b",
+    "subject": "物理",
+    "name": "第三章 光",
+    "canonical_name": "第三章 光",
+    "parent_id": "cs01:物理:ba9cf893e02c",
+    "structure_type": "chapter",
+    "description": "选择性必修第一册第三章。",
+    "source_refs": [
+      {
+        "page": 249,
+        "printed_page": 233,
+        "evidence_quote": "目录：第三章 光"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 233,
+    "ocr_page_start": 249,
+    "ocr_page_end": 266,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:42a19ff6706f",
+    "subject": "物理",
+    "name": "第一章 安培力与洛伦兹力",
+    "canonical_name": "第一章 安培力与洛伦兹力",
+    "parent_id": "cs01:物理:829b1163abb0",
+    "structure_type": "chapter",
+    "description": "选择性必修第二册第一章。",
+    "source_refs": [
+      {
+        "page": 267,
+        "printed_page": 251,
+        "evidence_quote": "目录：第一章 安培力与洛伦兹力"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 251,
+    "ocr_page_start": 267,
+    "ocr_page_end": 287,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:00a3b579c987",
+    "subject": "物理",
+    "name": "第二章 电磁感应",
+    "canonical_name": "第二章 电磁感应",
+    "parent_id": "cs01:物理:829b1163abb0",
+    "structure_type": "chapter",
+    "description": "选择性必修第二册第二章。",
+    "source_refs": [
+      {
+        "page": 288,
+        "printed_page": 272,
+        "evidence_quote": "目录：第二章 电磁感应"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 272,
+    "ocr_page_start": 288,
+    "ocr_page_end": 306,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:d1d7c6dd4348",
+    "subject": "物理",
+    "name": "第三章 交变电流",
+    "canonical_name": "第三章 交变电流",
+    "parent_id": "cs01:物理:829b1163abb0",
+    "structure_type": "chapter",
+    "description": "选择性必修第二册第三章。",
+    "source_refs": [
+      {
+        "page": 307,
+        "printed_page": 291,
+        "evidence_quote": "目录：第三章 交变电流"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 291,
+    "ocr_page_start": 307,
+    "ocr_page_end": 320,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:db975739f29e",
+    "subject": "物理",
+    "name": "第四章 电磁振荡与电磁波 传感器",
+    "canonical_name": "第四章 电磁振荡与电磁波 传感器",
+    "parent_id": "cs01:物理:829b1163abb0",
+    "structure_type": "chapter",
+    "description": "选择性必修第二册第四章。",
+    "source_refs": [
+      {
+        "page": 321,
+        "printed_page": 305,
+        "evidence_quote": "目录：第四章 电磁振荡与电磁波 传感器"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 305,
+    "ocr_page_start": 321,
+    "ocr_page_end": 333,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b505e01eb9a5",
+    "subject": "物理",
+    "name": "第一章 分子动理论",
+    "canonical_name": "第一章 分子动理论",
+    "parent_id": "cs01:物理:28729862bc41",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第一章。",
+    "source_refs": [
+      {
+        "page": 334,
+        "printed_page": 318,
+        "evidence_quote": "目录：第一章 分子动理论"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 318,
+    "ocr_page_start": 334,
+    "ocr_page_end": 344,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b5355a2aa018",
+    "subject": "物理",
+    "name": "第二章 气体、固体和液体",
+    "canonical_name": "第二章 气体、固体和液体",
+    "parent_id": "cs01:物理:28729862bc41",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第二章。",
+    "source_refs": [
+      {
+        "page": 345,
+        "printed_page": 329,
+        "evidence_quote": "目录：第二章 气体、固体和液体"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 329,
+    "ocr_page_start": 345,
+    "ocr_page_end": 359,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:e273b2b70ad7",
+    "subject": "物理",
+    "name": "第三章 热力学定律",
+    "canonical_name": "第三章 热力学定律",
+    "parent_id": "cs01:物理:28729862bc41",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第三章。",
+    "source_refs": [
+      {
+        "page": 360,
+        "printed_page": 344,
+        "evidence_quote": "目录：第三章 热力学定律"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 344,
+    "ocr_page_start": 360,
+    "ocr_page_end": 367,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:1e5e75d6cb8a",
+    "subject": "物理",
+    "name": "第四章 原子结构和波粒二象性",
+    "canonical_name": "第四章 原子结构和波粒二象性",
+    "parent_id": "cs01:物理:28729862bc41",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第四章。",
+    "source_refs": [
+      {
+        "page": 368,
+        "printed_page": 352,
+        "evidence_quote": "目录：第四章 原子结构和波粒二象性"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 352,
+    "ocr_page_start": 368,
+    "ocr_page_end": 380,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:18e3ad08ddab",
+    "subject": "物理",
+    "name": "第五章 原子核",
+    "canonical_name": "第五章 原子核",
+    "parent_id": "cs01:物理:28729862bc41",
+    "structure_type": "chapter",
+    "description": "选择性必修第三册第五章。",
+    "source_refs": [
+      {
+        "page": 381,
+        "printed_page": 365,
+        "evidence_quote": "目录：第五章 原子核"
+      }
+    ],
+    "status": "verified",
+    "confidence": 0.95,
+    "parent_source": "toc_chapter",
+    "printed_page": 365,
+    "ocr_page_start": 381,
+    "ocr_page_end": 403,
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:4bd99f32f04f",
+    "subject": "物理",
+    "name": "第1节 质点 参考系 时间 位移",
+    "canonical_name": "第1节 质点 参考系 时间 位移",
+    "parent_id": "cs01:物理:06defdaaef44",
+    "structure_type": "section",
+    "description": "必修第一册第一章第1节，本段正文开始处。",
+    "source_refs": [
+      {
+        "page": 19,
+        "evidence_quote": "## 第1节 质点 参考系 时间 位移"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b62f7a24c318",
+    "subject": "物理",
+    "name": "实验：练习使用打点计时器",
+    "canonical_name": "实验：练习使用打点计时器",
+    "parent_id": "cs01:物理:06defdaaef44",
+    "structure_type": "topic",
+    "description": "本段显式编号实验标题，归入运动的描述相关实验；其上级章标题未在本段完整出现。",
+    "source_refs": [
+      {
+        "page": 22,
+        "evidence_quote": "## 8 实验: 练习使用打点计时器"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:915823de4a1a",
+    "subject": "物理",
+    "name": "第2节 速度、加速度",
+    "canonical_name": "第2节 速度、加速度",
+    "parent_id": "cs01:物理:06defdaaef44",
+    "structure_type": "section",
+    "description": "本段显式节标题；所属章标题在本段未出现，故不强行建立章级父对象。",
+    "source_refs": [
+      {
+        "page": 24,
+        "evidence_quote": "# 第2节 速度、加速度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:8b0f8bbc542c",
+    "subject": "物理",
+    "name": "第1节 匀变速直线运动规律",
+    "canonical_name": "第1节 匀变速直线运动规律",
+    "parent_id": "cs01:物理:cc6fd5c27b45",
+    "structure_type": "section",
+    "description": "本段显式节标题，包含探究小车速度随时间变化规律、匀变速直线运动公式与推论、刹车类问题等。",
+    "source_refs": [
+      {
+        "page": 30,
+        "evidence_quote": "# 第1节 匀变速直线运动规律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:2885438dd29d",
+    "subject": "物理",
+    "name": "第2节 自由落体与竖直上抛 追及、相遇问题",
+    "canonical_name": "第2节 自由落体与竖直上抛 追及、相遇问题",
+    "parent_id": "cs01:物理:cc6fd5c27b45",
+    "structure_type": "section",
+    "description": "本段显式节标题，包含伽利略研究、自由落体、竖直上抛、追及相遇问题。",
+    "source_refs": [
+      {
+        "page": 35,
+        "evidence_quote": "# 第2节 自由落体与竖直上抛 追及、相遇问题"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:7f7f14cb2694",
+    "subject": "物理",
+    "name": "必修第一册 第三章 相互作用——力",
+    "canonical_name": "必修第一册 第三章 相互作用——力",
+    "parent_id": "cs01:物理:5113485cc906",
+    "structure_type": "topic",
+    "description": "本章围绕力的概念、常见力、力的合成与分解以及共点力平衡展开。",
+    "source_refs": [
+      {
+        "page": 41,
+        "evidence_quote": "## 必修第一册 第三章 相互作用——力"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:5e35da1f2d15",
+    "subject": "物理",
+    "name": "第1节 重力与弹力",
+    "canonical_name": "第1节 重力与弹力",
+    "parent_id": "cs01:物理:5113485cc906",
+    "structure_type": "section",
+    "description": "包含重力、重心、形变、弹力、胡克定律及弹簧模型。",
+    "source_refs": [
+      {
+        "page": 42,
+        "evidence_quote": "# 第1节 重力与弹力"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:8d7d5f237b1e",
+    "subject": "物理",
+    "name": "第2节 摩擦力 牛顿第三定律",
+    "canonical_name": "第2节 摩擦力 牛顿第三定律",
+    "parent_id": "cs01:物理:5113485cc906",
+    "structure_type": "section",
+    "description": "包含摩擦力、静摩擦力、滑动摩擦力、牛顿第三定律及受力分析。",
+    "source_refs": [
+      {
+        "page": 46,
+        "evidence_quote": "## 第2节 摩擦力 牛顿第三定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:3a78ee5c8583",
+    "subject": "物理",
+    "name": "第3节 力的合成和分解",
+    "canonical_name": "第3节 力的合成和分解",
+    "parent_id": "cs01:物理:5113485cc906",
+    "structure_type": "section",
+    "description": "包含共点力、合力与分力、力的合成与分解、平行四边形定则和正交分解。",
+    "source_refs": [
+      {
+        "page": 51,
+        "evidence_quote": "## 第3节 力的合成和分解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:768a9e48d762",
+    "subject": "物理",
+    "name": "第4节 共点力平衡",
+    "canonical_name": "第4节 共点力平衡",
+    "parent_id": "cs01:物理:5113485cc906",
+    "structure_type": "section",
+    "description": "包含平衡状态、共点力平衡条件、三力平衡及动态平衡方法。",
+    "source_refs": [
+      {
+        "page": 56,
+        "evidence_quote": "## 第4节 共点力平衡"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:f4b1bd46c440",
+    "subject": "物理",
+    "name": "第1节 牛顿第一定律、牛顿第二定律、力学单位制",
+    "canonical_name": "第1节 牛顿第一定律、牛顿第二定律、力学单位制",
+    "parent_id": "cs01:物理:f5f5cbd8b6ab",
+    "structure_type": "section",
+    "description": "包含理想实验、牛顿第一定律、惯性、探究加速度与力、质量的关系实验、牛顿第二定律、力学单位制等内容。",
+    "source_refs": [
+      {
+        "page": 62,
+        "evidence_quote": "# 第1节 牛顿第一定律、牛顿第二定律、力学单位制"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:261f13209977",
+    "subject": "物理",
+    "name": "第2节 牛顿运动定律的应用",
+    "canonical_name": "第2节 牛顿运动定律的应用",
+    "parent_id": "cs01:物理:f5f5cbd8b6ab",
+    "structure_type": "section",
+    "description": "包含动力学两类问题、正交分解法、连接体问题、临界或极值问题及滑块—木板、传送带、整体隔离法、光滑斜面模型等。",
+    "source_refs": [
+      {
+        "page": 68,
+        "evidence_quote": "## 第2节 牛顿运动定律的应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:3cf82892c649",
+    "subject": "物理",
+    "name": "第3节 超重和失重",
+    "canonical_name": "第3节 超重和失重",
+    "parent_id": "cs01:物理:f5f5cbd8b6ab",
+    "structure_type": "section",
+    "description": "包含超重、失重、完全失重、实重和视重、判断方法及系统中的超重失重等。",
+    "source_refs": [
+      {
+        "page": 73,
+        "evidence_quote": "## 第3节 超重和失重"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:4117d65d5e92",
+    "subject": "物理",
+    "name": "第1节 曲线运动 运动的合成与分解",
+    "canonical_name": "第1节 曲线运动 运动的合成与分解",
+    "parent_id": "csf:物理:c:e95b1aadd1bd41ee",
+    "structure_type": "section",
+    "description": "原文页码77起独立出现的一节，讲述曲线运动、运动的合成与分解及小船渡河问题；原文未在此处给出所属章标题。",
+    "source_refs": [
+      {
+        "page": 77,
+        "evidence_quote": "# 第1节 曲线运动 运动的合成与分解"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:2244f7c0b806",
+    "subject": "物理",
+    "name": "第2节 抛体运动",
+    "canonical_name": "第2节 抛体运动",
+    "parent_id": "csf:物理:c:e95b1aadd1bd41ee",
+    "structure_type": "section",
+    "description": "本段包含抛体运动相关知识：实验探究平抛运动特点、平抛运动、斜抛运动，以及有界面约束、类平抛、临界极值等拓展。",
+    "source_refs": [
+      {
+        "page": 83,
+        "evidence_quote": "# 第2节 抛体运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:c64a862b630f",
+    "subject": "物理",
+    "name": "第1节 向心力 向心加速度",
+    "canonical_name": "第1节 向心力 向心加速度",
+    "parent_id": "cs01:物理:3b871050db0d",
+    "structure_type": "section",
+    "description": "圆周运动第1节，涵盖圆周运动描述量、匀速圆周运动、传动装置、实验探究向心力、向心力与向心加速度等。",
+    "source_refs": [
+      {
+        "page": 92,
+        "evidence_quote": "# 第1节 向心力 向心加速度"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:7d081b363a64",
+    "subject": "物理",
+    "name": "第2节 生活中的圆周运动",
+    "canonical_name": "第2节 生活中的圆周运动",
+    "parent_id": "cs01:物理:3b871050db0d",
+    "structure_type": "section",
+    "description": "圆周运动第2节，涵盖火车转弯、汽车过拱形桥、航天器中的失重现象和离心运动。",
+    "source_refs": [
+      {
+        "page": 99,
+        "evidence_quote": "# 第2节 生活中的圆周运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:d8bdb342f04e",
+    "subject": "物理",
+    "name": "圆周运动临界与连接体问题",
+    "canonical_name": "圆周运动临界与连接体问题",
+    "parent_id": "cs01:物理:3b871050db0d",
+    "structure_type": "topic",
+    "description": "第101-104页围绕离心运动、连接体、水平面/竖直面/斜面圆周运动临界问题展开；原文未给出其所属章标题，故只作为主题对象，不强行归入未出现的章。",
+    "source_refs": [
+      {
+        "page": 101,
+        "evidence_quote": "1 游乐场中的圆周运动（规律方法）"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:5e61fac6740a",
+    "subject": "物理",
+    "name": "第1节 行星的运动 万有引力定律",
+    "canonical_name": "第1节 行星的运动 万有引力定律",
+    "parent_id": "cs01:物理:190a695c9324",
+    "structure_type": "section",
+    "description": "原文明确标出的节标题。",
+    "source_refs": [
+      {
+        "page": 106,
+        "evidence_quote": "# 第1节 行星的运动 万有引力定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:e299b5ad1d57",
+    "subject": "物理",
+    "name": "第2节 宇宙航行 相对论时空观",
+    "canonical_name": "第2节 宇宙航行 相对论时空观",
+    "parent_id": "cs01:物理:190a695c9324",
+    "structure_type": "section",
+    "description": "原文明确标出的节标题。",
+    "source_refs": [
+      {
+        "page": 114,
+        "evidence_quote": "## 第2节 宇宙航行 相对论时空观"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:10a48da42ddb",
+    "subject": "物理",
+    "name": "第1节 功和功率 势能",
+    "canonical_name": "第1节 功和功率 势能",
+    "parent_id": "cs01:物理:726645651e72",
+    "structure_type": "section",
+    "description": "原文第一个节级课程组织单元，包含功、功率、势能及变力做功、机车启动等知识。",
+    "source_refs": [
+      {
+        "page": 121,
+        "evidence_quote": "## 第1节 功和功率 势能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:c86c7a2a8777",
+    "subject": "物理",
+    "name": "第2节 动能定理 机械能守恒",
+    "canonical_name": "第2节 动能定理 机械能守恒",
+    "parent_id": "cs01:物理:726645651e72",
+    "structure_type": "section",
+    "description": "原文第二个节级课程组织单元，包含动能、动能定理、机械能、机械能守恒定律及验证实验、功能关系。",
+    "source_refs": [
+      {
+        "page": 131,
+        "evidence_quote": "## 第2节 动能定理 机械能守恒"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:dc13312c6780",
+    "subject": "物理",
+    "name": "第1节 电荷 库仑定律",
+    "canonical_name": "第1节 电荷 库仑定律",
+    "parent_id": "cs01:物理:21c0a324b90a",
+    "structure_type": "section",
+    "description": "第九章下的节级单元，原文展开电荷、电荷量、元电荷、静电感应与库仑定律。",
+    "source_refs": [
+      {
+        "page": 140,
+        "evidence_quote": "## 第1节 电荷 库仑定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:f6f61037547d",
+    "subject": "物理",
+    "name": "第2节 电场强度 静电的防止与应用",
+    "canonical_name": "第2节 电场强度 静电的防止与应用",
+    "parent_id": "cs01:物理:21c0a324b90a",
+    "structure_type": "section",
+    "description": "第九章中的一节，涵盖电场、电场强度、电场线、静电平衡、尖端放电、静电屏蔽和静电吸附等。",
+    "source_refs": [
+      {
+        "page": 146,
+        "evidence_quote": "第2节 电场强度 静电的防止与应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:2fb3ede297e8",
+    "subject": "物理",
+    "name": "第1节 电势能和电势 电势差 电势差与电场强度的关系",
+    "canonical_name": "第1节 电势能和电势 电势差 电势差与电场强度的关系",
+    "parent_id": "cs01:物理:7e8974c78ef4",
+    "structure_type": "section",
+    "description": "第十章第1节，讲解电场力做功与电势能、电势与等势面、场强与电势差关系。",
+    "source_refs": [
+      {
+        "page": 155,
+        "evidence_quote": "第1节 电势能和电势 电势差 电势差与电场强度的关系"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:8fdb673e9381",
+    "subject": "物理",
+    "name": "电场中的图像问题与带电粒子运动轨迹问题（专题）",
+    "canonical_name": "电场中的图像问题与带电粒子运动轨迹问题（专题）",
+    "parent_id": "cs01:物理:7e8974c78ef4",
+    "structure_type": "topic",
+    "description": "本段开头承接静电场中图像类问题和带电粒子运动轨迹类问题的解题方法专题。",
+    "source_refs": [
+      {
+        "page": 161,
+        "evidence_quote": "### 4. E-x 图像"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:11fff0a7e167",
+    "subject": "物理",
+    "name": "第2节 电容器的电容 带电粒子在电场中的运动",
+    "canonical_name": "第2节 电容器的电容 带电粒子在电场中的运动",
+    "parent_id": "cs01:物理:7e8974c78ef4",
+    "structure_type": "section",
+    "description": "节标题，涵盖电容器、电容、平行板电容器动态变化、带电粒子在电场中的直线运动、偏转、示波管、交变电场和等效法等内容。",
+    "source_refs": [
+      {
+        "page": 163,
+        "evidence_quote": "# 第2节 电容器的电容 带电粒子在电场中的运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:235d1ad46a9b",
+    "subject": "物理",
+    "name": "必修第三册 第十一章 电路及其应用",
+    "canonical_name": "必修第三册 第十一章 电路及其应用",
+    "parent_id": "cs01:物理:b36a196d2258",
+    "structure_type": "topic",
+    "description": "章标题，涵盖电流、电阻、电阻率测量、串并联电路、多用电表、电表改装等内容。",
+    "source_refs": [
+      {
+        "page": 170,
+        "evidence_quote": "# 必修第三册 第十一章 电路及其应用"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:4ef632bc6b1586a2",
+    "subject": "物理",
+    "name": "第1节 电流 电阻 导体电阻率的测量 …",
+    "canonical_name": "第1节 电流 电阻 导体电阻率的测量 …",
+    "parent_id": "cs01:物理:b36a196d2258",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 170,
+        "printed_page": 154,
+        "evidence_quote": "目录：第1节 电流 电阻 导体电阻率的测量 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:6b9793cef5b9",
+    "subject": "物理",
+    "name": "第1节 电流 电阻 导体电阻率的测量",
+    "canonical_name": "第1节 电流 电阻 导体电阻率的测量",
+    "parent_id": "cs01:物理:b36a196d2258",
+    "structure_type": "section",
+    "description": "节标题，涵盖电源、电流、电阻与电阻定律、伏安特性曲线、游标卡尺与螺旋测微器读数、金属丝电阻率测量及测电阻的其他方法。",
+    "source_refs": [
+      {
+        "page": 171,
+        "evidence_quote": "# 第1节 电流 电阻 导体电阻率的测量"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:9251cbe2eff7",
+    "subject": "物理",
+    "name": "第2节 串、并联电路 练习使用多用电表",
+    "canonical_name": "第2节 串、并联电路 练习使用多用电表",
+    "parent_id": "cs01:物理:b36a196d2258",
+    "structure_type": "section",
+    "description": "节标题，涵盖串并联电路、电表的改装与校准、多用电表使用。",
+    "source_refs": [
+      {
+        "page": 179,
+        "evidence_quote": "# 第2节 串、并联电路 练习使用多用电表"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:06717132df57",
+    "subject": "物理",
+    "name": "多用电表及其应用",
+    "canonical_name": "多用电表及其应用",
+    "parent_id": "cs01:物理:b36a196d2258",
+    "structure_type": "topic",
+    "description": "本段开头围绕多用电表的认识、读数、测电压/电流/电阻、欧姆表原理、故障判断及相关实验方法展开；原文未出现其所属章标题，故作为专题结构处理。",
+    "source_refs": [
+      {
+        "page": 181,
+        "evidence_quote": "## 3 多用电表的认识与读数"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:881cc9565b84",
+    "subject": "物理",
+    "name": "第1节 电路中的能量转化 闭合电路欧姆定律",
+    "canonical_name": "第1节 电路中的能量转化 闭合电路欧姆定律",
+    "parent_id": "cs01:物理:fd0a5e95bc76",
+    "structure_type": "section",
+    "description": "包含电功、电功率、焦耳定律、纯电阻与非纯电阻电路、电动机、电源、闭合电路欧姆定律、电源U-I图像、功率与效率及电路动态分析等内容。",
+    "source_refs": [
+      {
+        "page": 187,
+        "evidence_quote": "# 第1节 电路中的能量转化 闭合电路欧姆定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:bbcd0d84cf27",
+    "subject": "物理",
+    "name": "第2节 测电源的电动势和内阻 能源与可持续发展",
+    "canonical_name": "第2节 测电源的电动势和内阻 能源与可持续发展",
+    "parent_id": "cs01:物理:fd0a5e95bc76",
+    "structure_type": "section",
+    "description": "包含伏安法测电源电动势和内阻、其他测量方法、系统误差分析，以及能量守恒定律、能量耗散和能源与可持续发展。",
+    "source_refs": [
+      {
+        "page": 196,
+        "evidence_quote": "# 第2节 测电源的电动势和内阻 能源与可持续发展"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:dfc4d7fe016b",
+    "subject": "物理",
+    "name": "第1节 磁场 磁感线 磁感应强度 磁通量",
+    "canonical_name": "第1节 磁场 磁感线 磁感应强度 磁通量",
+    "parent_id": "cs01:物理:fd0a5e95bc76",
+    "structure_type": "section",
+    "description": "围绕磁场、磁感线、地磁场、电流的磁场、安培分子电流假说、磁感应强度、匀强磁场和磁通量展开的节级内容。",
+    "source_refs": [
+      {
+        "page": 201,
+        "evidence_quote": "# 第1节 磁场 磁感线 磁感应强度 磁通量"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:725b4b850b18cff9",
+    "subject": "物理",
+    "name": "第2节 电磁感应 电磁波 能量量子化 …",
+    "canonical_name": "第2节 电磁感应 电磁波 能量量子化 …",
+    "parent_id": "cs01:物理:9cb96d0cf12a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 205,
+        "printed_page": 189,
+        "evidence_quote": "目录：第2节 电磁感应 电磁波 能量量子化 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:4ecc79af10a9",
+    "subject": "物理",
+    "name": "第2节 电磁感应 电磁波 能量量子化",
+    "canonical_name": "第2节 电磁感应 电磁波 能量量子化",
+    "parent_id": "cs01:物理:9cb96d0cf12a",
+    "structure_type": "section",
+    "description": "围绕电磁感应探索、感应电流产生条件、麦克斯韦电磁场理论、电磁波、电磁波谱、热辐射、黑体、能量子和能级展开的节级内容。",
+    "source_refs": [
+      {
+        "page": 206,
+        "evidence_quote": "# 第2节 电磁感应 电磁波 能量量子化"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:a48cda524dba",
+    "subject": "物理",
+    "name": "选择性必修第一册 第一章 动量守恒定律",
+    "canonical_name": "选择性必修第一册 第一章 动量守恒定律",
+    "parent_id": "cs01:物理:9bf68a8282a7",
+    "structure_type": "topic",
+    "description": "包含动量定理、动量守恒定律、碰撞、爆炸与反冲等内容的章级组织对象。",
+    "source_refs": [
+      {
+        "page": 210,
+        "evidence_quote": "选择性必修第一册 第一章 动量守恒定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:6f08dba644b4",
+    "subject": "物理",
+    "name": "第1节 动量定理",
+    "canonical_name": "第1节 动量定理",
+    "parent_id": "cs01:物理:9bf68a8282a7",
+    "structure_type": "section",
+    "description": "围绕动量、动量变化量、冲量和动量定理展开的节级内容。",
+    "source_refs": [
+      {
+        "page": 211,
+        "evidence_quote": "# 第1节 动量定理"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:ffeb9101680c",
+    "subject": "物理",
+    "name": "第2节 动量守恒定律",
+    "canonical_name": "第2节 动量守恒定律",
+    "parent_id": "cs01:物理:9bf68a8282a7",
+    "structure_type": "section",
+    "description": "围绕动量守恒定律、验证动量守恒定律、碰撞、爆炸与反冲展开的节级内容。",
+    "source_refs": [
+      {
+        "page": 215,
+        "evidence_quote": "# 第2节 动量守恒定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:ddc3dc501876",
+    "subject": "物理",
+    "name": "第1节 机械振动",
+    "canonical_name": "第1节 机械振动",
+    "parent_id": "cs01:物理:7d0598e37ace",
+    "structure_type": "section",
+    "description": "包含简谐运动、描述简谐运动的物理量、回复力和能量、单摆、用单摆测重力加速度、受迫振动与共振等。",
+    "source_refs": [
+      {
+        "page": 228,
+        "evidence_quote": "# 第1节 机械振动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:5b12bd04b0e9",
+    "subject": "物理",
+    "name": "第2节 机械波",
+    "canonical_name": "第2节 机械波",
+    "parent_id": "cs01:物理:7d0598e37ace",
+    "structure_type": "section",
+    "description": "包含机械波、波的图像、描述简谐波的物理量、波的反射与折射等开头内容。",
+    "source_refs": [
+      {
+        "page": 238,
+        "evidence_quote": "## 第2节 机械波"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:553285876276ce33",
+    "subject": "物理",
+    "name": "第1节 几何光学",
+    "canonical_name": "第1节 几何光学",
+    "parent_id": "cs01:物理:abe69f92396b",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 249,
+        "printed_page": 233,
+        "evidence_quote": "目录：第1节 几何光学"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:9460fe11b3c6cdea",
+    "subject": "物理",
+    "name": "第2节 物理光学",
+    "canonical_name": "第2节 物理光学",
+    "parent_id": "cs01:物理:abe69f92396b",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 257,
+        "printed_page": 241,
+        "evidence_quote": "目录：第2节 物理光学"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b7655677e6f4",
+    "subject": "物理",
+    "name": "光的衍射",
+    "canonical_name": "光的衍射",
+    "parent_id": "cs01:物理:abe69f92396b",
+    "structure_type": "topic",
+    "description": "原文以“4 光的衍射”标出，包含单缝、圆孔、圆盘衍射和衍射光栅。",
+    "source_refs": [
+      {
+        "page": 261,
+        "evidence_quote": "## 4 光的衍射"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:36fea8e694e3",
+    "subject": "物理",
+    "name": "光的偏振 激光",
+    "canonical_name": "光的偏振 激光",
+    "parent_id": "cs01:物理:abe69f92396b",
+    "structure_type": "topic",
+    "description": "原文以“5 光的偏振 激光”标出，包含偏振、自然光、偏振光、激光。",
+    "source_refs": [
+      {
+        "page": 262,
+        "evidence_quote": "## 5 光的偏振 激光"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:498f8350fc15",
+    "subject": "物理",
+    "name": "选择性必修第二册 第一章 安培力与洛伦兹力",
+    "canonical_name": "选择性必修第二册 第一章 安培力与洛伦兹力",
+    "parent_id": "cs01:物理:42a19ff6706f",
+    "structure_type": "topic",
+    "description": "原文明确标注的章标题。",
+    "source_refs": [
+      {
+        "page": 267,
+        "evidence_quote": "选择性必修第二册 第一章 安培力与洛伦兹力"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:332bca060fc4",
+    "subject": "物理",
+    "name": "第1节 磁场对通电导线和运动电荷的作用力",
+    "canonical_name": "第1节 磁场对通电导线和运动电荷的作用力",
+    "parent_id": "cs01:物理:42a19ff6706f",
+    "structure_type": "section",
+    "description": "原文明确标注的节标题，讲安培力、洛伦兹力及相关应用。",
+    "source_refs": [
+      {
+        "page": 268,
+        "evidence_quote": "第1节 磁场对通电导线和运动电荷的作用力"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b451b3d5d1d5",
+    "subject": "物理",
+    "name": "第2节 带电粒子在磁场中的运动",
+    "canonical_name": "第2节 带电粒子在磁场中的运动",
+    "parent_id": "cs01:物理:42a19ff6706f",
+    "structure_type": "section",
+    "description": "原文明确标注的节标题，讲带电粒子在磁场中的匀速圆周运动。",
+    "source_refs": [
+      {
+        "page": 274,
+        "evidence_quote": "第2节 带电粒子在磁场中的运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:4a645f94dc86",
+    "subject": "物理",
+    "name": "第3节 质谱仪、回旋加速器 粒子在组合场、复合场中的运动",
+    "canonical_name": "第3节 质谱仪、回旋加速器 粒子在组合场、复合场中的运动",
+    "parent_id": "cs01:物理:42a19ff6706f",
+    "structure_type": "section",
+    "description": "原文节标题；所属章未在本段明确给出。内容覆盖磁聚焦/磁发散、质谱仪、回旋加速器、组合场与复合场等。",
+    "source_refs": [
+      {
+        "page": 281,
+        "evidence_quote": "## 第3节 质谱仪、回旋加速器 粒子在组合场、复合场中的运动"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:8f282ee852b1",
+    "subject": "物理",
+    "name": "电磁感应",
+    "canonical_name": "电磁感应",
+    "parent_id": "cs01:物理:00a3b579c987",
+    "structure_type": "topic",
+    "description": "选择性必修第二册第二章，涵盖楞次定律、法拉第电磁感应定律及相关模型方法。",
+    "source_refs": [
+      {
+        "page": 288,
+        "evidence_quote": "选择性必修第二册 第二章 电磁感应"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:86989e9fb01a7ca3",
+    "subject": "物理",
+    "name": "第1节 楞次定律与法拉第电磁感应定律 …",
+    "canonical_name": "第1节 楞次定律与法拉第电磁感应定律 …",
+    "parent_id": "cs01:物理:00a3b579c987",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 288,
+        "printed_page": 272,
+        "evidence_quote": "目录：第1节 楞次定律与法拉第电磁感应定律 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:d91fcef6459b",
+    "subject": "物理",
+    "name": "第1节 楞次定律与法拉第电磁感应定律",
+    "canonical_name": "第1节 楞次定律与法拉第电磁感应定律",
+    "parent_id": "cs01:物理:00a3b579c987",
+    "structure_type": "section",
+    "description": "电磁感应章下的节，包含楞次定律、右手定则、感应电动势、法拉第电磁感应定律及动生电动势等。",
+    "source_refs": [
+      {
+        "page": 289,
+        "evidence_quote": "## 第1节 楞次定律与法拉第电磁感应定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:7b6ef624d931",
+    "subject": "物理",
+    "name": "第2节 涡流、电磁阻尼和电磁驱动 互感和自感",
+    "canonical_name": "第2节 涡流、电磁阻尼和电磁驱动 互感和自感",
+    "parent_id": "cs01:物理:00a3b579c987",
+    "structure_type": "section",
+    "description": "原文第301页标题，内容覆盖涡流、电磁阻尼、电磁驱动、互感现象与自感现象；本段未给出其所属章名。",
+    "source_refs": [
+      {
+        "page": 301,
+        "evidence_quote": "# 第2节 涡流、电磁阻尼和电磁驱动 互感和自感"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:8cf0adbceed5",
+    "subject": "物理",
+    "name": "第1节 交变电流的产生及其描述",
+    "canonical_name": "第1节 交变电流的产生及其描述",
+    "parent_id": "cs01:物理:d1d7c6dd4348",
+    "structure_type": "section",
+    "description": "交变电流章第1节，内容包括交变电流、正弦式交变电流的产生、变化规律及描述交变电流的物理量。",
+    "source_refs": [
+      {
+        "page": 308,
+        "evidence_quote": "# 第1节 交变电流的产生及其描述"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:0b4e073fa467",
+    "subject": "物理",
+    "name": "第2节 变压器与电能的输送",
+    "canonical_name": "第2节 变压器与电能的输送",
+    "parent_id": "cs01:物理:d1d7c6dd4348",
+    "structure_type": "section",
+    "description": "交变电流章第2节，内容包括变压器、理想变压器、常见变压器、电能的输送与远距离输电。",
+    "source_refs": [
+      {
+        "page": 313,
+        "evidence_quote": "# 第2节 变压器与电能的输送"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:444092230813",
+    "subject": "物理",
+    "name": "第1节 电磁振荡与电磁波",
+    "canonical_name": "第1节 电磁振荡与电磁波",
+    "parent_id": "cs01:物理:db975739f29e",
+    "structure_type": "section",
+    "description": "涵盖电磁振荡、麦克斯韦电磁场理论、电磁波、无线电波发射接收、电磁波谱与特性。",
+    "source_refs": [
+      {
+        "page": 322,
+        "evidence_quote": "第1节 电磁振荡与电磁波"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b1443834a5fb",
+    "subject": "物理",
+    "name": "第2节 传感器",
+    "canonical_name": "第2节 传感器",
+    "parent_id": "cs01:物理:db975739f29e",
+    "structure_type": "section",
+    "description": "涵盖传感器概念、种类、组成、常见敏感元件与自动控制实验。",
+    "source_refs": [
+      {
+        "page": 328,
+        "evidence_quote": "第2节 传感器"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:45e382fa67ec",
+    "subject": "物理",
+    "name": "第1节 分子动理论",
+    "canonical_name": "第1节 分子动理论",
+    "parent_id": "cs01:物理:b505e01eb9a5",
+    "structure_type": "section",
+    "description": "原文页码范围内出现；所属章标题未在给定文本中明确给出。",
+    "source_refs": [
+      {
+        "page": 335,
+        "evidence_quote": "第1节 分子动理论"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:a133e88d03d5",
+    "subject": "物理",
+    "name": "第2节 物体的内能",
+    "canonical_name": "第2节 物体的内能",
+    "parent_id": "cs01:物理:b505e01eb9a5",
+    "structure_type": "section",
+    "description": "原文页码范围内出现；所属章标题未在给定文本中明确给出。",
+    "source_refs": [
+      {
+        "page": 340,
+        "evidence_quote": "第2节 物体的内能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:2fe3abe6dc6f",
+    "subject": "物理",
+    "name": "选择性必修第三册 第二章 气体、固体和液体",
+    "canonical_name": "选择性必修第三册 第二章 气体、固体和液体",
+    "parent_id": "cs01:物理:b5355a2aa018",
+    "structure_type": "topic",
+    "description": "原文明确标出的章级组织对象，统摄气体、固体和液体内容。",
+    "source_refs": [
+      {
+        "page": 345,
+        "evidence_quote": "选择性必修第三册 第二章 气体、固体和液体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:cc12d2392a4f",
+    "subject": "物理",
+    "name": "第1节 气体",
+    "canonical_name": "第1节 气体",
+    "parent_id": "cs01:物理:b5355a2aa018",
+    "structure_type": "section",
+    "description": "第二章下的节级组织对象，包含气体状态参量、气体实验定律、理想气体等内容。",
+    "source_refs": [
+      {
+        "page": 346,
+        "evidence_quote": "# 第1节 气体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:b26e7c76039a",
+    "subject": "物理",
+    "name": "第2节 固体和液体",
+    "canonical_name": "第2节 固体和液体",
+    "parent_id": "cs01:物理:b5355a2aa018",
+    "structure_type": "section",
+    "description": "第二章下的节级组织对象，包含晶体与非晶体、液体表面张力、浸润、毛细现象、液晶等。",
+    "source_refs": [
+      {
+        "page": 356,
+        "evidence_quote": "## 第2节 固体和液体"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:a56b73f13b23",
+    "subject": "物理",
+    "name": "选择性必修第三册 第三章 热力学定律",
+    "canonical_name": "选择性必修第三册 第三章 热力学定律",
+    "parent_id": "cs01:物理:e273b2b70ad7",
+    "structure_type": "topic",
+    "description": "原文第360页出现章标题及知识图谱，但正文未给出，不能据此提取具体知识内容。",
+    "source_refs": [
+      {
+        "page": 360,
+        "evidence_quote": "选择性必修第三册 第三章 热力学定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:bde25b2d9ff6",
+    "subject": "物理",
+    "name": "第1节 热力学第一定律",
+    "canonical_name": "第1节 热力学第一定律",
+    "parent_id": "cs01:物理:e273b2b70ad7",
+    "structure_type": "section",
+    "description": "热力学第一定律及功、热、内能改变。原文未给出其上级章名。",
+    "source_refs": [
+      {
+        "page": 361,
+        "evidence_quote": "# 第1节 热力学第一定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:6e57603f52446d37",
+    "subject": "物理",
+    "name": "第2节 能量守恒定律 热力学第二定律 …",
+    "canonical_name": "第2节 能量守恒定律 热力学第二定律 …",
+    "parent_id": "cs01:物理:e273b2b70ad7",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 363,
+        "printed_page": 347,
+        "evidence_quote": "目录：第2节 能量守恒定律 热力学第二定律 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:72240ace6d57",
+    "subject": "物理",
+    "name": "第2节 能量守恒定律 热力学第二定律",
+    "canonical_name": "第2节 能量守恒定律 热力学第二定律",
+    "parent_id": "cs01:物理:e273b2b70ad7",
+    "structure_type": "section",
+    "description": "能量守恒定律、热力学第二定律、能源与熵。原文未给出其上级章名。",
+    "source_refs": [
+      {
+        "page": 364,
+        "evidence_quote": "第2节 能量守恒定律 热力学第二定律"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "csf:物理:s:80fb92852a7b8c07",
+    "subject": "物理",
+    "name": "第1节 普朗克黑体辐射理论 光电效应 …",
+    "canonical_name": "第1节 普朗克黑体辐射理论 光电效应 …",
+    "parent_id": "cs01:物理:1e5e75d6cb8a",
+    "structure_type": "section",
+    "description": "",
+    "source_refs": [
+      {
+        "page": 368,
+        "printed_page": 352,
+        "evidence_quote": "目录：第1节 普朗克黑体辐射理论 光电效应 …"
+      }
+    ],
+    "status": "candidate",
+    "confidence": 0.8,
+    "parent_source": "toc_section",
+    "created_version": "V0.1-F",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:59cbc58c705e",
+    "subject": "物理",
+    "name": "第1节 普朗克黑体辐射理论 光电效应",
+    "canonical_name": "第1节 普朗克黑体辐射理论 光电效应",
+    "parent_id": "cs01:物理:1e5e75d6cb8a",
+    "structure_type": "section",
+    "description": "黑体辐射、能量子、光电效应、康普顿效应和波粒二象性。",
+    "source_refs": [
+      {
+        "page": 369,
+        "evidence_quote": "# 第1节 普朗克黑体辐射理论 光电效应"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:cd224ebb7b0c",
+    "subject": "物理",
+    "name": "第2节 原子物理初步",
+    "canonical_name": "第2节 原子物理初步",
+    "parent_id": "cs01:物理:1e5e75d6cb8a",
+    "structure_type": "section",
+    "description": "电子的发现、原子核式结构、光谱、玻尔理论、物质波和量子力学。",
+    "source_refs": [
+      {
+        "page": 374,
+        "evidence_quote": "第2节 原子物理初步"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:d8c77238a5b6",
+    "subject": "物理",
+    "name": "选择性必修第三册 第五章 原子核",
+    "canonical_name": "选择性必修第三册 第五章 原子核",
+    "parent_id": "cs01:物理:18e3ad08ddab",
+    "structure_type": "topic",
+    "description": "本段所属章节，统领原子核相关知识。",
+    "source_refs": [
+      {
+        "page": 381,
+        "evidence_quote": "## 选择性必修第三册 第五章 原子核"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:8750a0c2292b",
+    "subject": "物理",
+    "name": "第1节 原子核与结合能",
+    "canonical_name": "第1节 原子核与结合能",
+    "parent_id": "cs01:物理:18e3ad08ddab",
+    "structure_type": "section",
+    "description": "包含天然放射现象、原子核组成、衰变、半衰期、核反应、放射性同位素、核力与结合能等内容。",
+    "source_refs": [
+      {
+        "page": 382,
+        "evidence_quote": "## 第1节 原子核与结合能"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:862aa7ab0d14",
+    "subject": "物理",
+    "name": "第2节 核裂变与核聚变 “基本”粒子",
+    "canonical_name": "第2节 核裂变与核聚变 “基本”粒子",
+    "parent_id": "cs01:物理:18e3ad08ddab",
+    "structure_type": "section",
+    "description": "包含核裂变、反应堆与核电站、核聚变、新粒子与粒子分类及宇宙演化等内容；标题OCR有误，按原文可辨内容归纳。",
+    "source_refs": [
+      {
+        "page": 388,
+        "evidence_quote": "# 弟∠フ 核裂变与核聚变 “基本”粒子"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:fb224e6d766b",
+    "subject": "物理",
+    "name": "附录",
+    "canonical_name": "附录",
+    "parent_id": "cs01:物理:18e3ad08ddab",
+    "structure_type": "section",
+    "description": "包含常用物理量及单位、重要模型归纳、常见科学方法、实验设计方法和实验数据处理方法。",
+    "source_refs": [
+      {
+        "page": 392,
+        "evidence_quote": "## 附录"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  },
+  {
+    "structure_id": "cs01:物理:efd8d6df6968",
+    "subject": "物理",
+    "name": "附录6 实验误差",
+    "canonical_name": "附录6 实验误差",
+    "parent_id": "cs01:物理:18e3ad08ddab",
+    "structure_type": "topic",
+    "description": "原文以“附录6 实验误差”为题，按来源划分为系统误差和偶然误差，按数据分析划分为绝对误差和相对误差。",
+    "source_refs": [
+      {
+        "page": 401,
+        "evidence_quote": "## 附录6 实验误差"
+      }
+    ],
+    "status": "candidate",
+    "parent_source": "chapter_page_range",
+    "updated_version": "V0.1-F"
+  }
+]

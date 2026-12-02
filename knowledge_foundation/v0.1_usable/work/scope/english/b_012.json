@@ -1,0 +1,430 @@
+{
+  "subject": "英语",
+  "batch": 12,
+  "request_ids": [
+    "kfch:英语:06b3e338df1fb32f",
+    "kfch:英语:078a5e40b3335275",
+    "kfch:英语:07c9809e01831bbb",
+    "kfch:英语:083605d4ed2c90d1",
+    "kfch:英语:095c8514e4399341",
+    "kfch:英语:0ba2543eb1627d79",
+    "kfch:英语:0f9bc3e8920d6c38",
+    "kfch:英语:109e70007d62a79b",
+    "kfch:英语:1146a285b3e87570",
+    "kfch:英语:131eba5b8e785f74",
+    "kfch:英语:1634b81619630dcb",
+    "kfch:英语:1f65faf95192c141",
+    "kfch:英语:223f7eec695bab72",
+    "kfch:英语:24228c396095d047",
+    "kfch:英语:2439e627969fa3c7",
+    "kfch:英语:28c060f68d7778ce",
+    "kfch:英语:302db675394eb96a",
+    "kfch:英语:30a36911fb0cdb4c",
+    "kfch:英语:34dcc80e7625ebbe",
+    "kfch:英语:385a6bdf315b7f45",
+    "kfch:英语:399a7a1e7f54348b",
+    "kfch:英语:3df8f69005be2b1e",
+    "kfch:英语:429b12fe706d73e9",
+    "kfch:英语:444c1a8b48692139",
+    "kfch:英语:44cc15520f7dc281",
+    "kfch:英语:4520468be108cc8e",
+    "kfch:英语:45b30485962ecbc8",
+    "kfch:英语:470a8c55ed1cde5f",
+    "kfch:英语:4a5f1adcd9c9086a",
+    "kfch:英语:4c1333c8c3059441"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:06b3e338df1fb32f",
+      "canonical_name": "词汇搭配与句型",
+      "node_type": "concept",
+      "definition": "词汇搭配与句型指由动词、名词、形容词等与固定介词、副词或句法结构组合形成的惯用表达，如 have access to、accuse sb. of sth.、advocate doing sth.。",
+      "scope": "适用于词汇学习中记忆固定搭配和常用句式，不涵盖单词基本词义或完整语法体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称概括多个独立搭配和句型，本对象作为集合条目。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:078a5e40b3335275",
+      "canonical_name": "turn on/off",
+      "node_type": "concept",
+      "definition": "turn on 表示打开电器或接通设备，turn off 表示关闭或断开设备。",
+      "scope": "用于电器、设备、水源等开关动作；两个短语方向相反，不表示抽象关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含 turn on 和 turn off 两个方向相反的短语动词。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:07c9809e01831bbb",
+      "canonical_name": "regard sb./sth. as...",
+      "node_type": "concept",
+      "definition": "regard sb./sth. as... 表示把某人或某物看作或视为某种身份、性质。",
+      "scope": "regard 后接宾语，as 后接名词或形容词性成分；与 consider 等近义结构不完全等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:083605d4ed2c90d1",
+      "canonical_name": "英语字母",
+      "node_type": "concept",
+      "definition": "英语字母是英语书写系统的最小字母单位，共26个，分元音字母和辅音字母。",
+      "scope": "用于拼写和字母名称读音；不涉及音素分类本身。",
+      "aliases": [
+        "英文字母"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:095c8514e4399341",
+      "canonical_name": "thanks to",
+      "node_type": "concept",
+      "definition": "thanks to 是介词短语，表示由于或归因于某人某物，多用于说明原因。",
+      "scope": "后接名词或名词短语，通常引出积极或中性原因；与 because of 近义但语体色彩略不同。",
+      "aliases": [
+        "owing to"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:0ba2543eb1627d79",
+      "canonical_name": "音节",
+      "node_type": "concept",
+      "definition": "音节是语音结构中的发音单位，通常由一个元音或一个元音与若干辅音组成。",
+      "scope": "用于划分词内发音单位；英语中 /m/、/n/、/l/、/ŋ/ 在词尾可与前面辅音构成成音节，但辅音一般不单独成音节。",
+      "aliases": [
+        "syllable"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:0f9bc3e8920d6c38",
+      "canonical_name": "a variety of",
+      "node_type": "concept",
+      "definition": "a variety of 是量词性短语，表示多种或各种各样的某类事物。",
+      "scope": "后接可数名词复数或不可数名词，谓语通常与所修饰名词一致；不等同于 the variety of 表示特定种类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:109e70007d62a79b",
+      "canonical_name": "元音音素",
+      "node_type": "concept",
+      "definition": "元音音素是发音时声带振动且气流在口腔通道中不受发音器官明显阻碍的音素。",
+      "scope": "英语元音音素分为单元音和双元音；与辅音音素相对，不包含字母 a、e、i、o、u 的书写分类。",
+      "aliases": [
+        "元音"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1146a285b3e87570",
+      "canonical_name": "in ruins",
+      "node_type": "concept",
+      "definition": "in ruins 是介词短语，表示建筑物或地区被毁坏、严重受损或破败不堪。",
+      "scope": "多作表语或补语描述状态；不表示正在进行的毁坏动作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:131eba5b8e785f74",
+      "canonical_name": "regardless of",
+      "node_type": "concept",
+      "definition": "regardless of 是复合介词，表示不顾、不加理会某因素。",
+      "scope": "后接名词、代词或名词性短语，引出被忽略的条件；与 despite 近义但结构不同。",
+      "aliases": [
+        "in spite of"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1634b81619630dcb",
+      "canonical_name": "transform ... into ...",
+      "node_type": "concept",
+      "definition": "transform A into B 表示把 A 转变成 B，强调形态、性质或功能的改变。",
+      "scope": "常用于及物结构，转换对象置于 transform 后；与 change into 近义但更正式。",
+      "aliases": [
+        "change ... into ..."
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1f65faf95192c141",
+      "canonical_name": "in reality",
+      "node_type": "concept",
+      "definition": "in reality 是介词短语，表示在实际或真实情况中，用来对比表面现象。",
+      "scope": "多作状语，常位于句首或句末；与 in fact 近义。",
+      "aliases": [
+        "in fact"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:223f7eec695bab72",
+      "canonical_name": "re音节",
+      "node_type": "concept",
+      "definition": "re音节是由元音字母与 re 结合构成的英语读音单位，如 care、here、store 中的相应部分。",
+      "scope": "用于自然拼读和重读规则分析，属于 r 音节的一类；不等同于以 re 开头的任意单词。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:24228c396095d047",
+      "canonical_name": "not ... until ...",
+      "node_type": "concept",
+      "definition": "not ... until ... 是否定加时间状语结构，表示直到某时某动作才发生。",
+      "scope": "主句通常用否定形式，until 后接时间点或从句；与 not before 近义但结构固定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:2439e627969fa3c7",
+      "canonical_name": "AAB型不规则动词",
+      "node_type": "concept",
+      "definition": "AAB型不规则动词指原形和过去式同形、过去分词不同形的不规则动词类型，典型例为 beat-beat-beaten。",
+      "scope": "用于归纳不规则动词变化模式；与 ABA、ABB、ABC 型按三态是否同形区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:28c060f68d7778ce",
+      "canonical_name": "result from",
+      "node_type": "concept",
+      "definition": "result from 是动词短语，表示某事由某原因引起，后接原因。",
+      "scope": "主语是结果，from 后是原因；与 result in 方向相反，result in 后接结果。",
+      "aliases": [
+        "be caused by"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:302db675394eb96a",
+      "canonical_name": "be similar to",
+      "node_type": "concept",
+      "definition": "be similar to 是形容词短语，表示某人或某物与另一人或物相似。",
+      "scope": "主语和 to 后对象进行比较，similar 前可用 very、quite 等修饰；不表示完全相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:30a36911fb0cdb4c",
+      "canonical_name": "be worthwhile doing/to do sth.",
+      "node_type": "concept",
+      "definition": "be worthwhile doing/to do sth. 表示做某事是值得的，常用 it is worthwhile doing 或 to do 结构。",
+      "scope": "多用于评价行为价值；与 be worth doing 结构相近但 worth 后不接 to do。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:34dcc80e7625ebbe",
+      "canonical_name": "rely on/upon",
+      "node_type": "concept",
+      "definition": "rely on/upon 是动词短语，表示依赖、依靠某人或某物。",
+      "scope": "on 与 upon 可互换，upon 更正式；后接名词、代词或动名词，不直接接 that 从句。",
+      "aliases": [
+        "depend on"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:385a6bdf315b7f45",
+      "canonical_name": "take responsibility for",
+      "node_type": "concept",
+      "definition": "take responsibility for 表示对某事承担起责任。",
+      "scope": "for 后接责任所涉及的行为、任务或结果；强调主动承担，不表示被追究责任。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:399a7a1e7f54348b",
+      "canonical_name": "be unique to",
+      "node_type": "concept",
+      "definition": "be unique to 表示某特征或事物是某地、某类或某人独有的。",
+      "scope": "to 后接所属对象；unique 本身含唯一性，通常不再用 very 修饰。",
+      "aliases": [
+        "be peculiar to"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:3df8f69005be2b1e",
+      "canonical_name": "at random",
+      "node_type": "concept",
+      "definition": "at random 是介词短语，表示随机地、无规律地或胡乱地。",
+      "scope": "多作状语修饰选择、排列、抽样等动作；不表示按计划或按顺序。",
+      "aliases": [
+        "randomly"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:429b12fe706d73e9",
+      "canonical_name": "ABC型不规则动词",
+      "node_type": "concept",
+      "definition": "ABC型不规则动词指原形、过去式和过去分词三者都不同形的不规则动词类型。",
+      "scope": "可按元音变化或词尾变化再分小类；与 AAB、ABA、ABB 型按三态同形关系区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:444c1a8b48692139",
+      "canonical_name": "sooner or later",
+      "node_type": "concept",
+      "definition": "sooner or later 是固定短语，表示迟早、终将发生。",
+      "scope": "多作状语，用于对未来事件的推断；不表示具体时间先后顺序。",
+      "aliases": [
+        "eventually"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:44cc15520f7dc281",
+      "canonical_name": "stare at",
+      "node_type": "concept",
+      "definition": "stare at 是动词短语，表示长时间凝视某人或某物。",
+      "scope": "at 后接凝视对象；强调目不转睛，与 look at 的普通看不同。",
+      "aliases": [
+        "gaze at"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4520468be108cc8e",
+      "canonical_name": "高频短语动词与介词短语",
+      "node_type": "concept",
+      "definition": "高频短语动词与介词短语指由动词加副词或介词、或由介词加名词等构成的高频固定组合，如 carry out、carry on、call for。",
+      "scope": "用于词汇积累和短语辨析，涵盖短语动词和介词短语；不涵盖单个词的基本词义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称概括多个独立短语，本对象作为集合条目。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:45b30485962ecbc8",
+      "canonical_name": "under stress",
+      "node_type": "concept",
+      "definition": "under stress 是介词短语，表示处于压力之下或承受压力。",
+      "scope": "多作表语或状语描述状态；不表示施加压力于他人的动作。",
+      "aliases": [
+        "under pressure"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:470a8c55ed1cde5f",
+      "canonical_name": "survive on",
+      "node_type": "concept",
+      "definition": "survive on 是动词短语，表示靠某物维持生存。",
+      "scope": "on 后接食物、收入等生存依靠；与 survive from 表示从灾难中幸存不同。",
+      "aliases": [
+        "live on"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4a5f1adcd9c9086a",
+      "canonical_name": "used to",
+      "node_type": "concept",
+      "definition": "used to 是情态性结构，表示过去曾经有某种习惯或状态而现在已经不再如此。",
+      "scope": "后接动词原形；与 be used to doing 表示习惯于不同，也与 be used to do 表示被用来不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:4c1333c8c3059441",
+      "canonical_name": "suffer from",
+      "node_type": "concept",
+      "definition": "suffer from 是动词短语，表示因某事物受苦或患某种疾病。",
+      "scope": "from 后接疾病、困难、不良条件等；不用于表示遭受具体物理打击。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,426 @@
+{
+  "subject": "地理",
+  "batch": 23,
+  "request_ids": [
+    "kfch:地理:0f95c1a0dcdf3830",
+    "kfch:地理:147600810b750f2c",
+    "kfch:地理:1c9ca88396a228f3",
+    "kfch:地理:1f8d39a850b126a8",
+    "kfch:地理:21230c23c8c623ce",
+    "kfch:地理:2877c7d8d2381c85",
+    "kfch:地理:296b5ab6f94f51e2",
+    "kfch:地理:2ab35e24c31bc71a",
+    "kfch:地理:2afaf8a0503661dc",
+    "kfch:地理:438467930f73aa63",
+    "kfch:地理:47311d6acf95fa61",
+    "kfch:地理:4f5debbaa40b6ebf",
+    "kfch:地理:552f879a78d09119",
+    "kfch:地理:576a68b2c54a26e4",
+    "kfch:地理:5bc14b170bd2a89f",
+    "kfch:地理:6df3a20501d21fa1",
+    "kfch:地理:73dee3cfd4d7024f",
+    "kfch:地理:75fd46cb6800a3f4",
+    "kfch:地理:87fdad7769979ff5",
+    "kfch:地理:9a3b2689cc4bf4ce",
+    "kfch:地理:a3bfe91d1b80f59e",
+    "kfch:地理:ab3ea90d3d1dd98f",
+    "kfch:地理:ae417989c64ede8d",
+    "kfch:地理:ae875b7e9477e2ed",
+    "kfch:地理:b235419f5f61f82c",
+    "kfch:地理:b9907cf4e64ba181",
+    "kfch:地理:c16f3e46fe2fc4ca",
+    "kfch:地理:d2bcf258f1ddfcaf",
+    "kfch:地理:d341774b300c0d0f",
+    "kfch:地理:d8aecdf2b1ff19b0"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:0f95c1a0dcdf3830",
+      "canonical_name": "黄土高原",
+      "node_type": "concept",
+      "definition": "黄土高原是位于黄河中上游、太行山以西、乌鞘岭以东、秦岭以北、长城以南的黄土堆积区，是世界上最大的黄土堆积区。",
+      "scope": "研究对象包括黄土塬、黄土墚、黄土峁等地貌及水土流失治理，不包括华北平原等相邻地形区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:147600810b750f2c",
+      "canonical_name": "中国四大地理区域",
+      "node_type": "concept",
+      "definition": "中国四大地理区域指依据地理位置、自然和人文地理特点把中国划分为北方地区、南方地区、西北地区和青藏地区。",
+      "scope": "用于宏观区域地理分区，界线包括秦岭—淮河一线、400毫米年等降水量线北段和地势第一二级阶梯分界线等。",
+      "aliases": [
+        "四大地理区域"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:1c9ca88396a228f3",
+      "canonical_name": "三大丘陵",
+      "node_type": "concept",
+      "definition": "中国三大丘陵指辽东丘陵、山东丘陵和东南丘陵，是中国主要丘陵地形区。",
+      "scope": "与四大高原、四大盆地并列描述中国地形；东南丘陵包括低山丘陵及黄山、庐山、武夷山、桂林山水等。",
+      "aliases": [
+        "中国三大丘陵"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:1f8d39a850b126a8",
+      "canonical_name": "北方地区",
+      "node_type": "concept",
+      "definition": "北方地区是中国四大地理区域之一，大致位于秦岭—淮河以北、大兴安岭以东，以温带季风气候和平原高原为主。",
+      "scope": "包括东北平原、华北平原和黄土高原等；与西北地区以400毫米年等降水量线北段为界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:21230c23c8c623ce",
+      "canonical_name": "中国气候特征及成因",
+      "node_type": "concept",
+      "definition": "中国气候特征及成因指中国气候具有季风气候大陆性显著、雨热同期和气候复杂多样等特征及其形成原因。",
+      "scope": "研究对象为中国宏观气候特征与成因，不逐一列举气候类型分布；成因涉及海陆位置、纬度、距海远近和地形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2877c7d8d2381c85",
+      "canonical_name": "四大高原",
+      "node_type": "concept",
+      "definition": "中国四大高原指青藏高原、内蒙古高原、黄土高原和云贵高原，是中国主要高原地形区。",
+      "scope": "与三大丘陵、四大盆地并列描述中国地形；各高原海拔、地表形态和农业利用不同。",
+      "aliases": [
+        "中国四大高原"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:296b5ab6f94f51e2",
+      "canonical_name": "青藏地区",
+      "node_type": "concept",
+      "definition": "青藏地区是中国四大地理区域之一，位于横断山脉以西、喜马拉雅山以北、昆仑山和祁连山以南，以高寒为典型特征。",
+      "scope": "以高原山地气候为主，农业包括高寒牧业和雅鲁藏布江、湟水谷地河谷农业；与西北地区、北方地区等相邻区域以地形界线区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:2ab35e24c31bc71a",
+      "canonical_name": "长江",
+      "node_type": "concept",
+      "definition": "长江是中国第一长河，发源于唐古拉山脉，干流流经11个省级行政区注入东海。",
+      "scope": "研究内容包括上中下游划分、水运、防洪和流域治理；上游宜昌以上、中游宜昌至湖口、下游湖口至入海口。",
+      "aliases": [
+        "扬子江"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:2afaf8a0503661dc",
+      "canonical_name": "中国干湿区",
+      "node_type": "concept",
+      "definition": "中国干湿区指根据降水量与蒸发量对比关系划分的湿润区、半湿润区、半干旱区和干旱区。",
+      "scope": "以年降水量指标大致区分：湿润区大于800毫米、半湿润区400至800毫米、半干旱区200至400毫米、干旱区小于200毫米。",
+      "aliases": [
+        "干湿地区",
+        "中国干湿地区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:438467930f73aa63",
+      "canonical_name": "中国商业中心",
+      "node_type": "concept",
+      "definition": "中国商业中心指商品来源区与销售区稳定、交通便利且经济人口条件较好的商业活动集聚城市。",
+      "scope": "讨论中国商业中心分布和等级，上海为全国最大商业中心、北京次之；不等同于工业基地。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:47311d6acf95fa61",
+      "canonical_name": "西双版纳",
+      "node_type": "concept",
+      "definition": "西双版纳位于云南省南部，与老挝、缅甸接壤，属热带季风气候，是中国原始热带雨林保存较完整的地方。",
+      "scope": "研究内容包括热带雨林、旅游业和边境位置；旅游业为支柱产业。",
+      "aliases": [
+        "西双版纳傣族自治州"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:4f5debbaa40b6ebf",
+      "canonical_name": "中国交通运输",
+      "node_type": "concept",
+      "definition": "中国交通运输指中国公路、铁路、内河航运、海洋运输、航空和管道等运输方式构成的综合运输体系。",
+      "scope": "重点包括铁路干线纵线和横线网络及交通布局；不等同于单一运输方式。",
+      "aliases": [
+        "中国交通"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:552f879a78d09119",
+      "canonical_name": "水能资源",
+      "node_type": "concept",
+      "definition": "水能资源指河流等水体因落差和流量而具有的发电潜能。",
+      "scope": "中国水能资源蕴藏量大但开发程度不高，主要集中于西南三省一市和西藏自治区；与水资源总量概念不同。",
+      "aliases": [
+        "水力资源"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:576a68b2c54a26e4",
+      "canonical_name": "中国人口分布",
+      "node_type": "concept",
+      "definition": "中国人口分布指中国人口在空间上的疏密格局，以黑河—腾冲一线为界，东南部稠密、西北部稀疏。",
+      "scope": "研究对象为人口空间分布格局及界线，不涉及人口迁移过程；黑河—腾冲线常称胡焕庸线。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:5bc14b170bd2a89f",
+      "canonical_name": "台湾",
+      "node_type": "concept",
+      "definition": "台湾是中国神圣领土，包括台湾岛及澎湖列岛、兰屿、钓鱼岛、赤尾屿等岛屿。",
+      "scope": "北回归线穿过南部，东临太平洋，西隔台湾海峡与福建省相望；地形以山地为主，经济以进口加工出口型为主。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6df3a20501d21fa1",
+      "canonical_name": "中国四大工业基地",
+      "node_type": "concept",
+      "definition": "中国四大工业基地指辽中南、京津唐、沪宁杭和珠江三角洲工业基地。",
+      "scope": "分别以重工业、北方综合性、规模最大综合性、以轻工业为主的综合性为特点；讨论其区位、问题和方向。",
+      "aliases": [
+        "四大工业基地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:73dee3cfd4d7024f",
+      "canonical_name": "水资源",
+      "node_type": "concept",
+      "definition": "水资源指可供人类利用的淡水资源，中国水资源总量丰富但时空分布不均。",
+      "scope": "空间上南多北少、东多西少，时间上夏秋多冬春少；对策包括开源节流，不等同于水能资源。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:75fd46cb6800a3f4",
+      "canonical_name": "中国民族",
+      "node_type": "concept",
+      "definition": "中国民族指中国56个民族构成的民族总体，汉族人口约占91%，其他55个为少数民族。",
+      "scope": "民族分布具有大杂居、小聚居、交错杂居特点；少数民族主要分布在西南、西北和东北。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:87fdad7769979ff5",
+      "canonical_name": "西北地区",
+      "node_type": "concept",
+      "definition": "西北地区是中国四大地理区域之一，大致位于大兴安岭以西、长城和昆仑山—阿尔金山以北，以干旱为主要自然特征。",
+      "scope": "以温带大陆性气候为主，降水自东向西减少，植被由草原过渡为荒漠草原和荒漠；农业以畜牧业和灌溉农业为主。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:9a3b2689cc4bf4ce",
+      "canonical_name": "中国气候类型",
+      "node_type": "concept",
+      "definition": "中国气候类型包括温带大陆性气候、温带季风气候、亚热带季风气候、热带季风气候和高原山地气候。",
+      "scope": "温带季风气候主要分布于秦岭—淮河以北，亚热带季风气候主要分布于秦岭—淮河以南；与气候特征及成因条目区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:a3bfe91d1b80f59e",
+      "canonical_name": "珠江",
+      "node_type": "concept",
+      "definition": "珠江是发源于云贵高原乌蒙山区、注入南海的中国南方大河，年径流量仅次于长江。",
+      "scope": "珠江水系包括西江、东江、北江，西江为主流；研究内容包括水系组成和水文特征。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:ab3ea90d3d1dd98f",
+      "canonical_name": "中国地形特征",
+      "node_type": "concept",
+      "definition": "中国地形特征指中国地形复杂多样、山区面积广大这一总体特点及其对生产生活的影响。",
+      "scope": "讨论地形对农业、交通、资源开发和地质灾害的影响；不等同于具体地形区分类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ae417989c64ede8d",
+      "canonical_name": "土地资源",
+      "node_type": "concept",
+      "definition": "土地资源指可用于农林牧业和城乡建设等的人类可利用土地，中国土地资源丰富、类型多样但结构不尽合理。",
+      "scope": "包括耕地、林地、草地等利用类型及土地利用问题；基本国策为十分珍惜、合理利用土地和切实保护耕地。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ae875b7e9477e2ed",
+      "canonical_name": "中国农业",
+      "node_type": "concept",
+      "definition": "中国农业指中国种植业、畜牧业、林业和渔业等部门构成的生产体系，地域差异明显。",
+      "scope": "西部以畜牧业为主并在有水源处发展种植业，东部为种植业、林业、渔业主要分布区；种植业分水田、旱地、灌溉和河谷农业区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:b235419f5f61f82c",
+      "canonical_name": "四大盆地",
+      "node_type": "concept",
+      "definition": "中国四大盆地指塔里木盆地、准噶尔盆地、柴达木盆地和四川盆地。",
+      "scope": "与四大高原、三大丘陵并列描述中国地形；塔里木盆地面积最大且油气丰富，柴达木盆地地势最高，四川盆地紫色土广布。",
+      "aliases": [
+        "中国四大盆地"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:b9907cf4e64ba181",
+      "canonical_name": "中国湖泊",
+      "node_type": "concept",
+      "definition": "中国湖泊指中国境内天然湖盆积水形成的湖泊总体，可分为青藏高原湖区和东部平原湖区等。",
+      "scope": "青藏高原湖区主要是咸水湖，青海湖为中国最大湖泊；东部平原湖区有鄱阳湖、洞庭湖、太湖、洪泽湖、巢湖等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c16f3e46fe2fc4ca",
+      "canonical_name": "锋面雨带与西太平洋副热带高压",
+      "node_type": "concept",
+      "definition": "锋面雨带与西太平洋副热带高压指中国东部夏季降水受锋面雨带活动影响、而锋面雨带进退又受西太平洋副热带高压强弱制约的机制。",
+      "scope": "副高偏强时雨带北移快，易南旱北涝；偏弱时北移慢，易南涝北旱。",
+      "aliases": [
+        "锋面雨带与西太平洋副高"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d2bcf258f1ddfcaf",
+      "canonical_name": "京杭运河",
+      "node_type": "concept",
+      "definition": "京杭运河北起北京、南至杭州，全长约1800千米，沟通海河、黄河、淮河、长江、钱塘江五大水系。",
+      "scope": "流经京、津、冀、鲁、苏、浙6个省级行政区，是世界上最长的运河；研究内容包括线路和水系沟通。",
+      "aliases": [
+        "京杭大运河",
+        "大运河"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:d341774b300c0d0f",
+      "canonical_name": "矿产资源",
+      "node_type": "concept",
+      "definition": "矿产资源指地壳中可被人类利用的矿物原料，中国矿产资源总量大、种类多，煤炭产量居世界首位。",
+      "scope": "分布广泛而相对集中，北方多煤铁石油、南方多有色金属；特点包括伴生矿多、贫矿多富矿少、人均少和浪费严重。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:d8aecdf2b1ff19b0",
+      "canonical_name": "北京",
+      "node_type": "concept",
+      "definition": "北京是中国首都，位于太行山、燕山和华北平原接合部，是全国政治中心、文化中心、国际交往中心和科技创新中心。",
+      "scope": "地形以平原和山地为主，地势西北高东南低，气候为温带季风气候；研究内容包括城市战略定位和自然地理特征。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

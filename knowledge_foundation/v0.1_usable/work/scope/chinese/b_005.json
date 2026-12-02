@@ -1,0 +1,477 @@
+{
+  "subject": "语文",
+  "batch": 5,
+  "request_ids": [
+    "kfch:语文:3956a27c6dfad307",
+    "kfch:语文:40e8c1f6dd459e0b",
+    "kfch:语文:4bf306414df34b71",
+    "kfch:语文:4ce07ff6b7aedc0f",
+    "kfch:语文:517fa08d0425f6ae",
+    "kfch:语文:53937044324cf9a8",
+    "kfch:语文:719963e3e2b5844e",
+    "kfch:语文:80fbf14c0959d6f9",
+    "kfch:语文:a1f45b6e48b598be",
+    "kfch:语文:a54307533d9e3061",
+    "kfch:语文:b26d87637edf113e",
+    "kfch:语文:b9437936069bb3d0",
+    "kfch:语文:ba9341e232a15647",
+    "kfch:语文:c381362f75b52cd4",
+    "kfch:语文:d71d6b872f9defd4",
+    "kfch:语文:dbcade27498ca7b8",
+    "kfch:语文:e7b1c4b667335e39",
+    "kfch:语文:f399e30b549cb275",
+    "kfch:语文:f3a6c6c9c33d8d85",
+    "kfch:语文:faf681926663d045",
+    "kfch:语文:ff72d1834440c481",
+    "kfch:语文:05fa07f35966b063",
+    "kfch:语文:0ddc288e482286c3",
+    "kfch:语文:146d654a05372fbb",
+    "kfch:语文:28524e003bcc9142",
+    "kfch:语文:3ac850a0da1cb910",
+    "kfch:语文:62b9f0d994009f5e",
+    "kfch:语文:63e3e643ace90c1e",
+    "kfch:语文:67dc2ac4b95422ae",
+    "kfch:语文:6de05317b1e16cad"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:3956a27c6dfad307",
+      "canonical_name": "文言特殊句式",
+      "node_type": "concept",
+      "definition": "文言文中不同于现代汉语常规语序或结构的一类句式，主要包括判断句、被动句、省略句和倒装句。倒装句又分主谓倒装、动宾倒装、介宾倒装、定语后置和状语后置。",
+      "scope": "用于文言文阅读中的句式识别与翻译，判断某句是否属于特殊句式及其具体类型；与词类活用、固定句式等属于不同层面的语言现象。",
+      "aliases": [
+        "特殊句式",
+        "文言句式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:40e8c1f6dd459e0b",
+      "canonical_name": "文言虚词",
+      "node_type": "concept",
+      "definition": "文言文中意义较虚、主要起语法作用的常见词类知识，通常归纳为而、何、乎、乃、其、且、若、虽、所、为、焉、也、以、因、于、与、则、者、之等约20个。",
+      "scope": "用于辨析虚词在具体语境中的义项与语法功能；与文言实词相对，不含名词、动词等主要表义的词。",
+      "aliases": [
+        "常见文言虚词",
+        "文言虚词20例"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:4bf306414df34b71",
+      "canonical_name": "归纳要点概括中心的方法",
+      "node_type": "method",
+      "definition": "阅读文言文时归纳内容要点、概括中心意思并分析评价作者观点态度的一类操作方法。主要包括依据文体特点抓重点、抓中心句与关键句、比对原文判断细节，以及运用历史唯物主义观点实事求是地评价。",
+      "scope": "适用于文言文阅读中内容归纳与观点评价类试题；不用于词义、句式的理解层面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:4ce07ff6b7aedc0f",
+      "canonical_name": "文言固定句式",
+      "node_type": "concept",
+      "definition": "文言文中结构固定、意义固定的习惯句式，按功能可分为表疑问、反问、感叹、假设、选择、强调、比较、推测揣度商榷、指代、认定等类。",
+      "scope": "用于识记和翻译具有固定结构标志的文言句子；与一般特殊句式、虚词用法的区别在于其结构成块、意义约定俗成。",
+      "aliases": [
+        "固定句式",
+        "文言固定结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:517fa08d0425f6ae",
+      "canonical_name": "由音推义",
+      "node_type": "method",
+      "definition": "利用通假字与本字语音相同或相近的关系，依据本字的含义推知所通之字在句中意义的实词释义方法。",
+      "scope": "适用于辨识通假现象的实词推断，如“倍”通“背”、“反”通“返”；对非通假的音近词不适用。",
+      "aliases": [
+        "因声求义",
+        "音同义近推断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:53937044324cf9a8",
+      "canonical_name": "对称句式互解",
+      "node_type": "method",
+      "definition": "利用文言文句式整齐、讲求对仗与互文的特点，由前后对应位置词语意义相同、相近或相反、相对来推断词义的实词释义方法。",
+      "scope": "适用于结构对称、对仗工整的骈句或排比句中的实词推断；对散句、语序不对称的句子不适用。",
+      "aliases": [
+        "对称互解法",
+        "对文推义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:719963e3e2b5844e",
+      "canonical_name": "联系成语推义",
+      "node_type": "method",
+      "definition": "借助包含同一语素的现代成语来推断文言实词意义的方法。使用时须注意成语中该词的含义与文中往往只是相关而非完全一致。",
+      "scope": "适用于古今相承、仍活跃于成语中的文言实词；对成语中意义已明显转移或仅存假借义的词需谨慎。",
+      "aliases": [
+        "成语推断法",
+        "以成语证义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:80fbf14c0959d6f9",
+      "canonical_name": "根据语法结构推义",
+      "node_type": "method",
+      "definition": "通过分析实词在句中所处的语法位置和搭配关系（如动宾、偏正等结构）来推断其词义的方法。",
+      "scope": "适用于词性不明或一词多义的实词辨析，如“信张仪”为动宾结构可定“信”为相信；须以句法分析准确为前提。",
+      "aliases": [
+        "语法推断法",
+        "结构分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:a1f45b6e48b598be",
+      "canonical_name": "联想课文迁移运用",
+      "node_type": "method",
+      "definition": "根据课文中学过的同一实词的用法和意义，举一反三、相互比照以解决课外文段词义问题的方法。",
+      "scope": "适用于考查词语在课内出现过而课外文段复现的情形；对课内未出现的生僻词不适用。",
+      "aliases": [
+        "课文迁移法",
+        "知识迁移法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:a54307533d9e3061",
+      "canonical_name": "词类活用",
+      "node_type": "concept",
+      "definition": "文言文中某些词在特定语境中临时改变原有词性、充当另一类词并产生新义的语言现象。主要类型有名词活用为动词、形容词活用为动词、动词形容词活用为名词、名词作状语、使动用法、意动用法、为动用法和数词活用等。",
+      "scope": "用于判定和解释文言实词在句中临时改变功能与意义的现象；与古今异义、一词多义不同，其核心是词性功能的临时转换。",
+      "aliases": [
+        "活用",
+        "实词活用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:b26d87637edf113e",
+      "canonical_name": "信息筛选题解题方法",
+      "node_type": "method",
+      "definition": "解答文言文信息筛选与整合题时运用排除法，对选项从直接与间接、对象是否为题干人物、性质是否为题干事件三方面逐一审查的方法。",
+      "scope": "适用于文言文阅读中筛选文中信息、判断选项表述是否合乎题干要求的题目；不适用于概括分析题的整体评价。",
+      "aliases": [
+        "信息筛选排除法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:语文:b9437936069bb3d0",
+      "canonical_name": "文言虚词辨析方法",
+      "node_type": "method",
+      "definition": "辨析文言虚词意义和用法的一组方法，共五种：语境推断法、代入检验法、对称分析法、语法分析法和句位分析法。",
+      "scope": "适用于文言虚词选择题与翻译中的虚词判定，是各具体辨析方法的统摄性条目；与文言实词辨析方法分属不同对象。",
+      "aliases": [
+        "虚词辨析五法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:ba9341e232a15647",
+      "canonical_name": "文言实词辨析方法",
+      "node_type": "method",
+      "definition": "推断和辨析文言实词意义的一组方法，共八种：以形断义、由音推义、根据语法结构推义、根据语境推义、对称句式互解、双音节词互解、联想课文迁移运用和联系成语推义。",
+      "scope": "适用于文言实词词义推断类试题，是各具体实词释义方法的统摄性条目；与文言虚词辨析方法分属不同对象。",
+      "aliases": [
+        "实词辨析八法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:c381362f75b52cd4",
+      "canonical_name": "偏义复词",
+      "node_type": "concept",
+      "definition": "由两个意义相关或相反的语素构成、在具体语境中只取其中一个语素意义、另一个语素仅作陪衬的合成词。如“陟罚臧否，不宜异同”中的“异同”偏指“异”。",
+      "scope": "用于辨识和解释文言双音节合成词中意义偏落一侧的现象；与同义复词、单纯双音词不同，须结合语境判定偏义所在。",
+      "aliases": [
+        "偏义复词现象",
+        "偏义合成词"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:d71d6b872f9defd4",
+      "canonical_name": "语境推断法",
+      "node_type": "method",
+      "definition": "依据上下文语境和整体文意来确定文言虚词或实词具体意义与用法的方法。",
+      "scope": "适用于一词多义、多功能的虚词或实词辨析，在语境信息充分时最有效；与语法分析法不同，其依据是文意而非句法成分。",
+      "aliases": [
+        "文意推断法",
+        "上下文推断法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:dbcade27498ca7b8",
+      "canonical_name": "语法分析法",
+      "node_type": "method",
+      "definition": "根据文言虚词在句子中所充当的成分来推断其意义和用法的方法，如“其”不作句子成分而表反问语气，可译为“难道”。",
+      "scope": "适用于虚词功能辨析，须先准确划分句子成分；与语境推断法的区别在于依据句法结构而非文意。",
+      "aliases": [
+        "成分分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:e7b1c4b667335e39",
+      "canonical_name": "双音节词互解",
+      "node_type": "method",
+      "definition": "通过给文言单音节词添加同义或近义语素构成现代双音节合成词，据以推断该实词意义的方法。",
+      "scope": "适用于由单音词演变为双音合成词的常见实词，如“悟”可组为“醒悟”“领悟”；对已改变词义的单音词需结合语境验证。",
+      "aliases": [
+        "组词推断法",
+        "双音互解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:f399e30b549cb275",
+      "canonical_name": "文言文翻译的基本要求",
+      "node_type": "concept",
+      "definition": "文言文翻译应达到的三项标准：信，即准确译出原文、忠实不曲解、不任意增删；达，即译文通顺流畅；雅，即译文尽量生动形象、描写性语句传神。",
+      "scope": "用于衡量和指导文言句子翻译的质量；属于翻译标准层面，与断句方法、句式识别等具体操作相区别。",
+      "aliases": [
+        "信达雅",
+        "翻译三字标准"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:f3a6c6c9c33d8d85",
+      "name": "通假字",
+      "node_type": "concept",
+      "definition": "古代文献中借用音同或音近的字代替本字的现象，被借用的字即通假字，须按其本字的意义理解。",
+      "scope": "用于辨识和解释文言文中的借字表义现象；与古今字、异体字、假借造字不同，通假以语音相同或相近为必要条件。",
+      "aliases": [
+        "通假",
+        "通假现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:faf681926663d045",
+      "canonical_name": "文言文断句方法",
+      "node_type": "method",
+      "definition": "为无标点文言文划分句读的一组方法，共七种：看名词代词作主语宾语、察动词特别是表示说话的动词、找虚词、依总分、据修辞、辨句式、依关联词。",
+      "scope": "适用于文言文断句类试题和古文诵读；与翻译标准的区别在于其目标是确定句读界限而非表达质量。",
+      "aliases": [
+        "断句七法",
+        "文言断句"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:ff72d1834440c481",
+      "canonical_name": "以形断义",
+      "node_type": "method",
+      "definition": "依据汉字表意特点，通过分析字形结构（尤其是形旁）来推断文言实词意义的方法，如由“赇”的“贝”旁推知与贿赂有关。",
+      "scope": "适用于形声字、会意字等字形可分析的实词推断；对形旁已无表义作用或字形讹变的字不适用。",
+      "aliases": [
+        "据形推义",
+        "形训"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:05fa07f35966b063",
+      "canonical_name": "科举相关教育内容",
+      "node_type": "concept",
+      "definition": "古代文化常识中与科举考试及官学教育相关的名物术语知识，包括童生试、庠序、鼎甲、国学、太学、诸生、学使等。",
+      "scope": "用于识记和解释古代科举程序、学校称谓、殿试名次与学官名称；与官职常识、选官制度常识在内容上相邻但侧重不同。",
+      "aliases": [
+        "科举与教育常识"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:0ddc288e482286c3",
+      "canonical_name": "谦称敬称平称贱称",
+      "node_type": "concept",
+      "definition": "古代交际中按说话人对他人的态度区分的称谓类别：谦称用于自称以示谦下，敬称用于称对方以示尊敬，平称指一般的对称代词，贱称含轻蔑意味。",
+      "scope": "用于理解和翻译文言对话中的称谓含义与人际关系；与年龄称谓、官职称谓的角度不同，侧重交际态度。",
+      "aliases": [
+        "古代称谓分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称实际包含谦称、敬称、平称、贱称四个相对独立的称谓类别，可分别成条。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:146d654a05372fbb",
+      "canonical_name": "地区名",
+      "node_type": "concept",
+      "definition": "古代文化常识中以山川方位或历史区域命名的地理称谓，如江表、江东、江左、关中、山东、河北、河南、中国、河内、河东等。",
+      "scope": "用于理解文言文中地名所指的大致方位和区域；与政区名、官职名不同，通常不作正式行政区划使用。",
+      "aliases": [
+        "古代地区称谓"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:28524e003bcc9142",
+      "canonical_name": "年龄称谓",
+      "node_type": "concept",
+      "definition": "古代对不同年龄阶段或人生礼仪节点的特定称法，如襁褓、始龀、弱冠、而立、不惑、知命、花甲、古稀、耄耋、期颐等。",
+      "scope": "用于解读文言诗文中的年龄表述并换算为大致年龄；与谦称敬称等交际称谓分属不同类别。",
+      "aliases": [
+        "古代年龄称谓"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:3ac850a0da1cb910",
+      "canonical_name": "服饰器物常识",
+      "node_type": "concept",
+      "definition": "古代文化常识中关于衣着佩饰与日用器物的知识总称，涵盖头衣、体衣、官员服饰、佩饰及食器、酒器、水器、兵器、乐器、衡器等。",
+      "scope": "用于识记和解释文言中涉及的服饰名物与器物名称；是涵盖服饰类与器物类常识的统称条目。",
+      "aliases": [
+        "古代服饰器物常识"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含服饰类常识与器物类常识两个可独立成条的对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.82
+    },
+    {
+      "id": "kfch:语文:62b9f0d994009f5e",
+      "canonical_name": "礼俗常识",
+      "node_type": "concept",
+      "definition": "古代文化常识中关于礼仪制度与风俗习惯的知识总称，包括五礼、冠礼、合卺、觐、盟、牺牲、封禅、斋戒、社稷、跪拜之礼、忌讳与避讳等。",
+      "scope": "用于理解文言文中涉及的礼仪程式、祭祀盟誓与避讳习俗；与称谓、官职等常识在内容上相邻而不重合。",
+      "aliases": [
+        "古代礼俗常识"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称内容涵盖礼仪、祭祀、坐跪拜礼与避讳等多个可独立成条的对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:63e3e643ace90c1e",
+      "canonical_name": "征辟制与察举制",
+      "node_type": "concept",
+      "definition": "汉代两种选拔官吏的制度：征辟制是自上而下的征召与辟除，包括皇帝征聘和府、州郡辟除；察举制是地方长官在辖区内考察选取人才推荐给上级或中央，经试用考核后任命官职。",
+      "scope": "用于理解汉代选官制度及相关词语；与隋唐以后的科举制分属不同历史阶段的选官方式。",
+      "aliases": [
+        "征辟制",
+        "察举制",
+        "汉代选官制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称实际包含征辟制与察举制两个相互独立的制度对象，宜分别成条。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:67dc2ac4b95422ae",
+      "canonical_name": "官职常识",
+      "node_type": "concept",
+      "definition": "古代文化常识中关于职官的知识，包括中央与地方官职的设置、常见官名的职责以及表示官职授予、调动、贬谪、罢免等变动的词语。",
+      "scope": "用于识记和解释文言文中出现的官职名称与任免用语；与科举教育常识、地区名等分属不同类别。",
+      "aliases": [
+        "古代官职常识",
+        "职官常识"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含官职名号与官职变动词语两个可独立成条的对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:6de05317b1e16cad",
+      "canonical_name": "器物类常识",
+      "node_type": "concept",
+      "definition": "古代文化常识中关于器物的知识，按用途分为食器、酒器、水器、兵器、乐器和衡器等，如鼎、案、豆、爵、觚、盘、匜、戈、矛及八音、度量衡等。",
+      "scope": "用于识记和解释文言文中器物名称及其用途；与服饰类常识并列，同属服饰器物常识的下位内容。",
+      "aliases": [
+        "古代器物常识"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

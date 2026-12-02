@@ -1,0 +1,433 @@
+{
+  "subject": "地理",
+  "batch": 11,
+  "request_ids": [
+    "kfch:地理:373c7bd69cdb2788",
+    "kfch:地理:39a484a591d5e8aa",
+    "kfch:地理:3e92d47dfa69b5dd",
+    "kfch:地理:455a8ec7977c8a6e",
+    "kfch:地理:4cf9121e3ec0d8f1",
+    "kfch:地理:4dfee653564ad2dd",
+    "kfch:地理:5f4cac1945fdc9cd",
+    "kfch:地理:6fa88cf09e2e3250",
+    "kfch:地理:8f070b62dd5ae317",
+    "kfch:地理:9c5a3535fa2020ae",
+    "kfch:地理:9f3dbeddb88bafd6",
+    "kfch:地理:a9d4a8badb95ca9c",
+    "kfch:地理:abeed3862d4f2fed",
+    "kfch:地理:ae70ae3b18b2d552",
+    "kfch:地理:d72b529a86807be5",
+    "kfch:地理:df061a8d2e0ffc09",
+    "kfch:地理:e23d49fd8a3e95d9",
+    "kfch:地理:e2529d19b71db5a1",
+    "kfch:地理:e38d5ae46eb420da",
+    "kfch:地理:f77b3e76ad7e7099",
+    "kfch:地理:05a65bbd6a5a695b",
+    "kfch:地理:16a85e1024ef4e11",
+    "kfch:地理:1e1ef099702bb5aa",
+    "kfch:地理:22fe6e5110545d4e",
+    "kfch:地理:2ea348b48f580672",
+    "kfch:地理:40c7691654ad2fa4",
+    "kfch:地理:5078e9483642da88",
+    "kfch:地理:52afceb896918e69",
+    "kfch:地理:5ac2cbaee9029b67",
+    "kfch:地理:7b21c498bd22738b"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:373c7bd69cdb2788",
+      "canonical_name": "昼夜长短变化",
+      "node_type": "concept",
+      "definition": "昼夜长短变化是指因太阳直射点移动，各地昼长和夜长随季节发生规律性变化的现象。",
+      "scope": "适用于分析不同纬度、不同日期的昼夜长短差异；直射半球昼长夜短，纬度越高变化幅度越大。",
+      "aliases": [
+        "昼夜长短变化规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:39a484a591d5e8aa",
+      "canonical_name": "太阳直射点回归运动",
+      "node_type": "concept",
+      "definition": "太阳直射点回归运动是指太阳直射点在南北回归线之间往返移动的现象，其周期为一个回归年。",
+      "scope": "用于解释季节变化、昼夜长短和正午太阳高度年变化；直射点移动范围受黄赤交角制约。",
+      "aliases": [
+        "直射点回归运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:3e92d47dfa69b5dd",
+      "canonical_name": "二十四节气与地球运动规律",
+      "node_type": "concept",
+      "definition": "二十四节气与地球运动规律是把节气日期与地球公转引起的太阳直射点、昼夜长短和正午太阳高度变化相联系的分析方法。",
+      "scope": "适用于依据春分、夏至、秋分、冬至等已知节气就近推断日期及地理现象；每个节气约15天。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:455a8ec7977c8a6e",
+      "canonical_name": "黄赤交角",
+      "node_type": "concept",
+      "definition": "黄赤交角是赤道平面与黄道平面之间的夹角，目前约为23°26′。",
+      "scope": "它决定南北回归线和极圈的度数，并制约太阳直射点移动范围；地轴与黄道平面夹角66°34′与其互余。",
+      "aliases": [
+        "黄道与赤道交角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:4cf9121e3ec0d8f1",
+      "canonical_name": "回归年",
+      "node_type": "concept",
+      "definition": "回归年是太阳直射点回归运动的周期，长度为365日5时48分46秒。",
+      "scope": "用于度量季节更替和太阳直射点年变化；区别于地球公转的恒星年。",
+      "aliases": [
+        "太阳年"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:4dfee653564ad2dd",
+      "canonical_name": "地球自转",
+      "node_type": "concept",
+      "definition": "地球自转是地球绕地轴自西向东旋转的运动。",
+      "scope": "其周期有恒星日和太阳日之分，产生昼夜交替、地方时差和地转偏向等现象；侧视方向为自西向东。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:5f4cac1945fdc9cd",
+      "canonical_name": "国际日界线",
+      "node_type": "concept",
+      "definition": "国际日界线是原则上以180°经线为界的日期分界线，用于避免全球日期紊乱。",
+      "scope": "向东越过日界线日期减一天，向西越过日期加一天；实际界线在部分区域有弯曲，不完全与180°经线重合。",
+      "aliases": [
+        "日界线",
+        "国际日期变更线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6fa88cf09e2e3250",
+      "canonical_name": "区时",
+      "node_type": "concept",
+      "definition": "区时是各时区以本时区中央经线的地方时作为统一使用的时刻。",
+      "scope": "相邻时区区时相差1小时；区时用于同一时区内统一计时，与时区划分和中央经线相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:8f070b62dd5ae317",
+      "canonical_name": "恒星年",
+      "node_type": "concept",
+      "definition": "恒星年是以恒星为参照的地球公转真正周期，长度为365日6时9分10秒。",
+      "scope": "用于描述地球绕太阳公转360°所需时间；与回归年长度不同，回归年用于太阳直射点回归周期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:9c5a3535fa2020ae",
+      "canonical_name": "近日点与远日点",
+      "node_type": "concept",
+      "definition": "近日点和远日点是地球公转轨道上距太阳最近和最远的位置，分别约在1月初和7月初到达。",
+      "scope": "用于分析地球公转速度变化；近日点附近公转速度较快，远日点附近较慢。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含近日点和远日点两个位置概念，但通常作为公转轨道特征成对教学。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9f3dbeddb88bafd6",
+      "canonical_name": "昼夜交替",
+      "node_type": "concept",
+      "definition": "昼夜交替是地球自转导致昼半球与夜半球不断转换的现象。",
+      "scope": "其周期为1个太阳日，即24小时；区别于公转引起的昼夜长短季节变化。",
+      "aliases": [
+        "昼夜更替"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:a9d4a8badb95ca9c",
+      "canonical_name": "五带划分",
+      "node_type": "concept",
+      "definition": "五带划分是依据太阳辐射从低纬向高纬递减的规律，将地球表面划分为热带、温带和寒带。",
+      "scope": "热带是有太阳直射的地区，寒带是有极昼极夜现象的地区，温带介于两者之间；划分界线与回归线、极圈相关。",
+      "aliases": [
+        "五带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:abeed3862d4f2fed",
+      "canonical_name": "四季更替",
+      "node_type": "concept",
+      "definition": "四季更替是由昼夜长短和正午太阳高度的时空变化引起太阳辐射年变化，从而形成季节更替的现象。",
+      "scope": "天文意义上的夏季是白昼最长、正午太阳高度最高的季节；四季更替不同于五带划分。",
+      "aliases": [
+        "四季变化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:ae70ae3b18b2d552",
+      "canonical_name": "地球公转",
+      "node_type": "concept",
+      "definition": "地球公转是地球绕太阳自西向东运动的现象，轨道近似椭圆。",
+      "scope": "其周期为一个恒星年，产生太阳直射点回归、昼夜长短和正午太阳高度年变化；公转速度在近日点和远日点不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:d72b529a86807be5",
+      "canonical_name": "正午太阳高度",
+      "node_type": "concept",
+      "definition": "正午太阳高度是一天中太阳高度的最大值，即正午时太阳光线与地平面的交角。",
+      "scope": "它由太阳直射点所在纬线向南北两侧递减，可用H=90°减纬度差计算；反映当地太阳辐射强弱。",
+      "aliases": [
+        "正午太阳高度角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:df061a8d2e0ffc09",
+      "canonical_name": "恒星日",
+      "node_type": "concept",
+      "definition": "恒星日是以太阳以外的恒星为参照，地球自转360°所需的时间，为23时56分4秒。",
+      "scope": "恒星日是地球自转的真正周期；太阳日则考虑地球公转影响，长度为24小时。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:e23d49fd8a3e95d9",
+      "canonical_name": "航天发射基地选址",
+      "node_type": "concept",
+      "definition": "航天发射基地选址是综合气象、纬度、地势、海陆位置、交通和安全等条件选择火箭发射场地的分析。",
+      "scope": "低纬度可增大自转线速度、节省燃料，向东发射可利用地球自转；晴天多、风速小、湿度低和运输便利也是重要条件。",
+      "aliases": [
+        "航天发射场选址"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e2529d19b71db5a1",
+      "canonical_name": "时区",
+      "node_type": "concept",
+      "definition": "时区是把全球按经度划分为24个区域，每个时区跨经度15°。",
+      "scope": "时区以中央经线的地方时作为区时；时区划分用于统一计时，不同于具体某地的区时。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:e38d5ae46eb420da",
+      "canonical_name": "地方时",
+      "node_type": "concept",
+      "definition": "地方时是因经度不同而出现的不同时刻，同一瞬间不同经度的地方时不同。",
+      "scope": "经度每隔15°地方时相差1小时，每隔1°相差4分钟；地方时与区时、时区相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:f77b3e76ad7e7099",
+      "canonical_name": "地轴",
+      "node_type": "concept",
+      "definition": "地轴是地球自转轴，其北端始终指向北极星附近。",
+      "scope": "地轴与赤道平面垂直，与黄道平面夹角约66°34′；北半球北极星仰角约等于当地地理纬度。",
+      "aliases": [
+        "地球自转轴"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:05a65bbd6a5a695b",
+      "canonical_name": "岩浆岩",
+      "node_type": "concept",
+      "definition": "岩浆岩是由岩浆冷却凝固形成的岩石，分为喷出岩和侵入岩。",
+      "scope": "喷出岩常具气孔或流纹构造，如玄武岩；侵入岩矿物结晶明显，如花岗岩；区别于变质岩和沉积岩。",
+      "aliases": [
+        "火成岩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:16a85e1024ef4e11",
+      "canonical_name": "变质岩",
+      "node_type": "concept",
+      "definition": "变质岩是岩石在高温、高压条件下成分和性质发生改变而形成的岩石。",
+      "scope": "变质岩常具片理构造和重结晶作用；其原岩可以是岩浆岩、沉积岩或变质岩。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:1e1ef099702bb5aa",
+      "canonical_name": "内力作用",
+      "node_type": "process",
+      "definition": "内力作用是能量主要来自地球内部热能、改变地表形态的地质作用，表现形式包括地壳运动、岩浆活动和变质作用。",
+      "scope": "内力作用奠定地表形态基本格局，总趋势使地表高低不平；与外力的削低填平作用相对。",
+      "aliases": [
+        "内营力作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:22fe6e5110545d4e",
+      "canonical_name": "背斜",
+      "node_type": "concept",
+      "definition": "背斜是岩层一般向上拱起的地质构造，中心部分岩层较老、两翼较新。",
+      "scope": "背斜地貌一般发育为山岭，但顶部受侵蚀后常成谷地；判断背斜应依据岩层新老关系而非仅看地表形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:2ea348b48f580672",
+      "canonical_name": "板块运动与地貌",
+      "node_type": "process",
+      "definition": "板块运动与地貌是研究板块相向或相离运动所形成宏观地表形态的知识点。",
+      "scope": "板块相向运动可形成巨大山系、海沟、岛弧，相离运动可形成裂谷、海洋和海岭；用于解释宏观地貌格局。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:40c7691654ad2fa4",
+      "canonical_name": "河流堆积地貌",
+      "node_type": "concept",
+      "definition": "河流堆积地貌是被河流搬运的物质沉积下来形成的各种地貌。",
+      "scope": "包括冲积扇、河漫滩、三角洲等，并进一步形成冲积平原；与河流侵蚀地貌相区别。",
+      "aliases": [
+        "河流沉积地貌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:5078e9483642da88",
+      "canonical_name": "火山活动与地表形态",
+      "node_type": "process",
+      "definition": "火山活动与地表形态是研究岩浆喷出地表形成火山及火山地貌的过程和结果。",
+      "scope": "火山喷发是地球内部能量强烈的释放形式；火山由火山口、火山锥和火山通道组成，可形成火山地貌。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:52afceb896918e69",
+      "canonical_name": "地质构造",
+      "node_type": "concept",
+      "definition": "地质构造是地壳运动引起岩层变形和变位后形成的构造形态，常见类型有褶皱和断层。",
+      "scope": "地质构造不等同于地貌；地貌是地表高低起伏形态，地质构造是岩层形态，可埋藏于地下或出露地表。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:地理:5ac2cbaee9029b67",
+      "canonical_name": "堆积作用",
+      "node_type": "process",
+      "definition": "堆积作用是外力强度减弱或冰川融化等条件下，被搬运物质逐渐沉积下来的外力作用过程。",
+      "scope": "堆积作用形成堆积地貌；与搬运作用、侵蚀作用相区别，是外力作用链条中的沉积环节。",
+      "aliases": [
+        "沉积作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:7b21c498bd22738b",
+      "canonical_name": "板块构造学说",
+      "node_type": "principle",
+      "definition": "板块构造学说是认为地球岩石圈破碎为多个刚性板块并上覆于软流层之上缓慢运动的学说。",
+      "scope": "板块内部相对稳定，板块交界处地壳活跃，多火山地震；用于解释海陆分布、山系和裂谷等宏观地貌。",
+      "aliases": [
+        "板块学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,417 @@
+{
+  "subject": "历史",
+  "batch": 8,
+  "request_ids": [
+    "kfch:历史:99550d8e5b8ad79a",
+    "kfch:历史:9ceba4074a255945",
+    "kfch:历史:9cf0dfb262bf4502",
+    "kfch:历史:9cf3d3bf4ec57573",
+    "kfch:历史:9d4eed1ca2389b48",
+    "kfch:历史:a1576e651902a6ad",
+    "kfch:历史:a51a9d227091078a",
+    "kfch:历史:a70cd5b63a7d9605",
+    "kfch:历史:a7ada040939edb66",
+    "kfch:历史:adda622e6dd9c467",
+    "kfch:历史:b2b4589030983141",
+    "kfch:历史:b726b4e18078aa39",
+    "kfch:历史:b8c9a1b7efe5cda6",
+    "kfch:历史:b91b823ce6e34fdb",
+    "kfch:历史:be7390b1df800d9e",
+    "kfch:历史:c27731cfeb0841aa",
+    "kfch:历史:c76ccb46713c7c58",
+    "kfch:历史:c80f4ea034459749",
+    "kfch:历史:c9d704c8e64717f2",
+    "kfch:历史:ce92a243b7acd48e",
+    "kfch:历史:d5712e1ae5b32598",
+    "kfch:历史:dc99c927ebb4cc3c",
+    "kfch:历史:dd665c54d2867ae3",
+    "kfch:历史:e25e4d1bd0970276",
+    "kfch:历史:e2a365c0efa84719",
+    "kfch:历史:e4e39892fa78d2cf",
+    "kfch:历史:e622e03ad1e002c2",
+    "kfch:历史:e887f275a8a626ad",
+    "kfch:历史:e9756cfd52363da4",
+    "kfch:历史:ebbde8acc516ac3d"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:99550d8e5b8ad79a",
+      "canonical_name": "改土归流",
+      "node_type": "institution",
+      "definition": "改土归流是清朝雍正时起在西南大规模推行的制度变革，逐步取消土司世袭，改派有任期、可调动的流官进行管理。",
+      "scope": "适用于明清时期中央王朝治理西南少数民族地区的制度调整，核心在废土司、设流官并清查户口、土地与赋税。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:9ceba4074a255945",
+      "canonical_name": "明清科技总结性著作",
+      "node_type": "concept",
+      "definition": "明清科技总结性著作指李时珍《本草纲目》、徐光启《农政全书》、宋应星《天工开物》及徐弘祖《徐霞客游记》等对传统科技进行系统总结的著作。",
+      "scope": "用于概括明清时期传统科技著作的总结性特征，不等同于所有明清科技成就或近代科学。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:9cf0dfb262bf4502",
+      "canonical_name": "明朝治边政策",
+      "node_type": "institution",
+      "definition": "明朝治边政策是明朝以守备为本、刚柔并济、恩威并用、以夷治夷为特点的边疆治理政策总称。",
+      "scope": "涵盖卫所屯田、羁縻等具体措施，主要针对明朝边疆民族地区，与清朝因地制宜的民族政策相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:9cf3d3bf4ec57573",
+      "canonical_name": "驻藏大臣",
+      "node_type": "institution",
+      "definition": "驻藏大臣是清朝从1727年起派遣、代表朝廷与达赖和班禅共同治理西藏的官员。",
+      "scope": "属于清朝中央对西藏行使管理权的重要制度安排，不等同于一般边疆将军辖区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:9d4eed1ca2389b48",
+      "canonical_name": "郑和下西洋与欧洲远洋航行比较",
+      "node_type": "concept",
+      "definition": "该对象比较郑和下西洋与欧洲远洋航行在目的、性质和影响上的差异，前者以朝贡贸易彰显国力，后者主要为获取黄金财富和寻找市场原料。",
+      "scope": "用于对两类远洋航行进行对比分析，不替代郑和下西洋或欧洲远洋航行各自的史实条目。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:a1576e651902a6ad",
+      "canonical_name": "清朝民族政策",
+      "node_type": "institution",
+      "definition": "清朝民族政策是清政府对边疆地区因地制宜、尊重各民族社会习俗和宗教信仰、优待各族上层分子以稳定局势的政策。",
+      "scope": "适用于清朝边疆治理与民族关系，包括册封、设机构等具体措施，与明朝治边政策有继承也有差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:a51a9d227091078a",
+      "canonical_name": "陆王心学",
+      "node_type": "concept",
+      "definition": "陆王心学是南宋陆九渊和明代王守仁发展起来的心学体系，主张致良知，强调内心天理和主观能动性。",
+      "scope": "属于宋明理学内部与程朱理学相对的流派，强调以内心为准则，不等同于全部明清进步思想。",
+      "aliases": [
+        "心学",
+        "陆王学派"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:a70cd5b63a7d9605",
+      "canonical_name": "宦官专权",
+      "node_type": "concept",
+      "definition": "宦官专权是明朝宦官比内阁更多得到皇帝信任、司礼监获得协助甚至代理批红并提督东厂、控制锦衣卫而形成权力膨胀的局面。",
+      "scope": "用于说明明朝君主专制强化下宦官干政的现象，不等同于内阁制度本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:a7ada040939edb66",
+      "canonical_name": "明朝灭亡",
+      "node_type": "event",
+      "definition": "明朝灭亡指1644年李自成率领农民军攻占北京、明思宗自缢，明朝统治终结的事件。",
+      "scope": "强调推翻明朝的是李自成农民起义军而非清朝，清军入关发生在明朝灭亡之后。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:adda622e6dd9c467",
+      "canonical_name": "闭关自守",
+      "node_type": "concept",
+      "definition": "闭关自守是清朝仅保留广州一处通商口岸、由十三行代管对外贸易、严格约束外商并严禁民间船只出海的政策。",
+      "scope": "主要适用于清朝对外贸易与对外交往政策，不等同于完全断绝一切对外联系。",
+      "aliases": [
+        "闭关锁国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:b2b4589030983141",
+      "canonical_name": "明清之际进步思想特点与评价",
+      "node_type": "concept",
+      "definition": "该对象概括明清之际进步思想反传统、反专制、提倡经世致用和反映商品经济发展要求等特点，并评价其未形成完整体系、未动摇封建统治理论基础。",
+      "scope": "用于分析黄宗羲等明清之际思想家的总体特征与局限，不等同于某一思想家的具体主张。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:b726b4e18078aa39",
+      "canonical_name": "文字狱",
+      "node_type": "concept",
+      "definition": "文字狱是清朝统治者严密控制思想文化、从文字作品中罗织罪名迫害士人的案件与做法。",
+      "scope": "属于清朝思想文化专制措施，常与君主专制强化和思想禁锢相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b8c9a1b7efe5cda6",
+      "canonical_name": "倭寇之患",
+      "node_type": "concept",
+      "definition": "倭寇之患指元朝末年起日本海盗骚扰中国东部沿海，明朝前期海禁下东南沿海海盗、奸商与倭寇勾结走私劫掠的问题。",
+      "scope": "主要描述明代东南沿海的外来骚扰与走私问题，不等同于全部明代海防政策。",
+      "aliases": [
+        "倭患"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:b91b823ce6e34fdb",
+      "canonical_name": "女真崛起",
+      "node_type": "process",
+      "definition": "女真崛起指16、17世纪之交努尔哈赤统一女真各部，1616年称汗建大金，皇太极改族名为满洲并于1636年称帝改国号为大清的过程。",
+      "scope": "涵盖后金建立到改国号大清的关键进程，不等同于清朝入关和统一全国。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:be7390b1df800d9e",
+      "canonical_name": "明清商品经济发展新现象及影响",
+      "node_type": "concept",
+      "definition": "该对象概括明清时期白银使用扩大、农产品商品化、工商业市镇兴起、地域商帮形成等商品经济新现象及其对商人地位、思想观念和文艺世俗化的影响。",
+      "scope": "用于分析明清商品经济变化及其社会文化影响，不表示当时已实现社会转型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c27731cfeb0841aa",
+      "canonical_name": "清朝疆域奠定",
+      "node_type": "concept",
+      "definition": "清朝疆域奠定指康乾盛世时期清朝在前代王朝基础上通过开拓和巩固边疆，最终形成辽阔版图的历史过程与结果。",
+      "scope": "涵盖东南台湾、东北尼布楚、西北蒙古与新疆、西南西藏及改土归流等方面，不等同于清朝疆域管理制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c76ccb46713c7c58",
+      "canonical_name": "平定准噶尔部",
+      "node_type": "concept",
+      "definition": "平定准噶尔部指1757年清军彻底击败漠西蒙古准噶尔部的军事行动。",
+      "scope": "属于清朝经略西北、巩固新疆地区的重要事件，不等同于平定大小和卓叛乱。",
+      "aliases": [
+        "平定准噶尔"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c80f4ea034459749",
+      "canonical_name": "明至清中叶社会经济的发展与局限",
+      "node_type": "concept",
+      "definition": "该名称是概括明至清中叶农业、手工业、商业发展及局限性的课程主题。",
+      "scope": "作为一课主题涵盖多个独立知识点，不能替代具体农业、手工业、商业或社会局限条目。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称是课程主题，涵盖农业、手工业、商业和局限性等多个独立知识点。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.8
+    },
+    {
+      "id": "kfch:历史:c9d704c8e64717f2",
+      "canonical_name": "欧洲远洋航行",
+      "node_type": "event",
+      "definition": "欧洲远洋航行指15世纪末至16世纪欧洲国家以获取黄金财富、寻找商品市场和原料产地为主要动因的海外航行活动。",
+      "scope": "用于与郑和下西洋作目的和性质比较，不等同于整个新航路开辟的全部影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:ce92a243b7acd48e",
+      "canonical_name": "清朝统治危机",
+      "node_type": "concept",
+      "definition": "清朝统治危机指康乾盛世后期清朝由盛转衰，嘉庆、道光时内部政治腐败、贫富矛盾积累和农民起义频发，外部面临西方列强活动与闭关自守困局。",
+      "scope": "主要适用于清朝中后期由盛转衰的总体形势，不等同于鸦片战争后的半殖民地危机。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:d5712e1ae5b32598",
+      "canonical_name": "明朝建立",
+      "node_type": "event",
+      "definition": "明朝建立指1368年朱元璋称帝、定都应天府、国号大明。",
+      "scope": "标志明朝统治开始，不等同于明朝统一全国或攻占元大都等后续过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dc99c927ebb4cc3c",
+      "canonical_name": "平定大、小和卓叛乱",
+      "node_type": "concept",
+      "definition": "平定大、小和卓叛乱指乾隆皇帝时期清军平定新疆回部大、小和卓发动的叛乱。",
+      "scope": "属于清朝巩固西北边疆的事件，不等同于平定准噶尔部。",
+      "aliases": [
+        "平定大小和卓叛乱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dd665c54d2867ae3",
+      "canonical_name": "高产粮食作物推广",
+      "node_type": "concept",
+      "definition": "高产粮食作物推广指明后期新航路开辟后玉米、甘薯等高产作物传入中国并推广种植，从而提高粮食总产量。",
+      "scope": "属于明清农业发展的表现之一，不等同于全部新农作物传入或经济作物商品化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e25e4d1bd0970276",
+      "canonical_name": "清军入关",
+      "node_type": "event",
+      "definition": "清军入关指清朝摄政王多尔衮统军进入山海关、打败李自成并进占北京、随后迁都北京的事件。",
+      "scope": "发生在明朝灭亡后，属于清朝建立全国统治的关键步骤，不等同于明朝灭亡本身。",
+      "aliases": [
+        "清兵入关"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e2a365c0efa84719",
+      "canonical_name": "明清君主专制的影响",
+      "node_type": "concept",
+      "definition": "该对象评价明清君主专制强化的双重影响，包括维护国家统一、社会稳定和经济发展等积极作用，以及束缚生产力、政治僵化腐败、思想文化专制等消极影响。",
+      "scope": "用于总体评价明清君主专制制度，不等同于军机处、奏折制度等具体制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:e4e39892fa78d2cf",
+      "canonical_name": "奏折制度",
+      "node_type": "concept",
+      "definition": "奏折制度是清朝官员以机密奏折向皇帝直接奏事、皇帝直接批阅的制度，具有迅速、机密的特点。",
+      "scope": "作用在于使皇帝更直接广泛获取信息、提高决策效率并强化对官僚机构控制，不等同于内阁票拟。",
+      "aliases": [
+        "密折制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:e622e03ad1e002c2",
+      "canonical_name": "票拟",
+      "node_type": "concept",
+      "definition": "票拟是明朝大学士替皇帝浏览百官奏章并草拟处理意见的机制。",
+      "scope": "属于内阁运行环节，与皇帝批红相对应，不等同于奏折制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e887f275a8a626ad",
+      "canonical_name": "军机处",
+      "node_type": "institution",
+      "definition": "军机处是雍正时设立的辅助皇帝处理政务的中枢秘书机构，军机大臣由朝臣兼职，日夜轮值商议军情、起草或处理机要文书。",
+      "scope": "其特点是简、速、密并完全听命于皇帝，不等同于内阁或奏折制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e9756cfd52363da4",
+      "canonical_name": "郑和下西洋",
+      "node_type": "event",
+      "definition": "郑和下西洋指15世纪前期郑和先后七次率船队出海，访问亚非30多个国家和地区，最远到达非洲东海岸和红海沿岸的远洋航行。",
+      "scope": "主要目的是耀兵异域、示中国富强，政治目的大于经济目的，以和平交往为主，不等同于欧洲远洋航行。",
+      "aliases": [
+        "郑和七下西洋"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ebbde8acc516ac3d",
+      "canonical_name": "清朝疆域与管理",
+      "node_type": "concept",
+      "definition": "清朝疆域与管理指清朝在内地分立18省设巡抚、总督治理，在东北、北部和西部边疆分设将军辖区和办事大臣辖区进行管理的制度安排。",
+      "scope": "侧重清朝疆域内的行政区划与治理方式，不等同于清朝疆域奠定过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

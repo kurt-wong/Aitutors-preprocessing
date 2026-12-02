@@ -1,0 +1,426 @@
+{
+  "subject": "历史",
+  "batch": 14,
+  "request_ids": [
+    "kfch2:历史:17c3a5221f6c4de2",
+    "kfch2:历史:222f8e3f23fdc217",
+    "kfch2:历史:263807fccbe03d31",
+    "kfch2:历史:2dd1335de539ed3b",
+    "kfch2:历史:380ef86c848ef94f",
+    "kfch2:历史:3c49949974ddfc7d",
+    "kfch2:历史:3c6aa18268d9e063",
+    "kfch2:历史:3cfe810c73842d14",
+    "kfch2:历史:430702e041b9b951",
+    "kfch2:历史:5ac1b314b93a5123",
+    "kfch2:历史:615802dd38e1683b",
+    "kfch2:历史:64c49cd36113831e",
+    "kfch2:历史:6529577cb1291b53",
+    "kfch2:历史:6baf544373c33d62",
+    "kfch2:历史:86ee906f6497b81e",
+    "kfch2:历史:965c8fa7c50866ee",
+    "kfch2:历史:ae4673a668d4bd11",
+    "kfch2:历史:af687b51eed114c3",
+    "kfch2:历史:bbb93a06892e869b",
+    "kfch2:历史:bfaa352797d21b94",
+    "kfch2:历史:c1f74e3ab682e035",
+    "kfch2:历史:ce9757e80cbeb3ed",
+    "kfch2:历史:dbcd6ca03c2de112",
+    "kfch:历史:020cd4bfe1308c94",
+    "kfch:历史:0731100ce1cb6a6d",
+    "kfch:历史:187423448a67f4f9",
+    "kfch:历史:19964331ba51cf91",
+    "kfch:历史:2059fbdab4eb4afb",
+    "kfch:历史:2f6bd31e7aa3668d",
+    "kfch:历史:3bcbee6da2736abc"
+  ],
+  "items": [
+    {
+      "id": "kfch2:历史:17c3a5221f6c4de2",
+      "canonical_name": "社会主义市场经济体制",
+      "node_type": "concept",
+      "definition": "中共十四大明确我国经济体制改革的目标是建立社会主义市场经济体制。",
+      "scope": "属于经济体制改革目标层面，区别于具体经济制度或计划经济体制；主要适用于改革开放新时期的经济体制转型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:222f8e3f23fdc217",
+      "canonical_name": "三步走发展战略",
+      "node_type": "concept",
+      "definition": "中共十三大制定的社会主义现代化建设分三步推进的发展战略，目标到21世纪中叶基本实现现代化。",
+      "scope": "覆盖20世纪80年代末至21世纪中叶的现代化建设阶段目标，不等同于“两个一百年”目标或后来的新“两步走”战略。",
+      "aliases": [
+        "三步走战略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:263807fccbe03d31",
+      "canonical_name": "《反分裂国家法》",
+      "node_type": "institution",
+      "definition": "2005年3月14日十届全国人大三次会议通过的法律，旨在反对和遏制分裂国家活动、维护国家主权和领土完整。",
+      "scope": "适用于反分裂和维护国家统一领域，属于国家法律而非一般政策文件；与《告台湾同胞书》等文件性质不同。",
+      "aliases": [
+        "反分裂国家法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:2dd1335de539ed3b",
+      "canonical_name": "中国特色社会主义理论体系",
+      "node_type": "concept",
+      "definition": "中国共产党在领导改革开放和社会主义现代化建设的伟大实践中逐渐形成的科学理论体系，中共十七大首次概括提出，包括邓小平理论、“三个代表”重要思想、科学发展观等重大战略思想。",
+      "scope": "是党的指导思想体系，区别于中国特色社会主义道路和中国特色社会主义制度；各理论成果有各自形成阶段但同属该体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:380ef86c848ef94f",
+      "canonical_name": "邓小平理论",
+      "node_type": "concept",
+      "definition": "以邓小平同志为主要代表的中国共产党人创立，阐明在中国建设社会主义、巩固和发展社会主义的基本问题；1997年中共十五大上被写入党章并确立为党的指导思想。",
+      "scope": "属于中国特色社会主义理论体系的开创性成果，区别于毛泽东思想；主要适用于改革开放和社会主义现代化建设阶段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:3c49949974ddfc7d",
+      "canonical_name": "综合国力提升",
+      "node_type": "concept",
+      "definition": "改革开放全面展开后，1984年至1988年我国经济加速发展，国家经济实力和综合国力迈上新台阶。",
+      "scope": "描述改革开放初期经济建设的阶段性成效，不等同于综合国力概念本身或某一具体经济指标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.78
+    },
+    {
+      "id": "kfch2:历史:3c6aa18268d9e063",
+      "canonical_name": "“一国两制”",
+      "node_type": "concept",
+      "definition": "在一个中国前提下，国家主体坚持社会主义制度，香港、澳门、台湾保持原有资本主义制度长期不变。",
+      "scope": "是解决港澳台问题的基本方针，适用于国家统一领域；一个中国是前提，国际上代表中国的只能是中华人民共和国。",
+      "aliases": [
+        "一国两制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:3cfe810c73842d14",
+      "canonical_name": "港澳回归",
+      "node_type": "event",
+      "definition": "香港于1997年7月1日、澳门于1999年12月20日回归祖国，中国恢复对香港、澳门行使主权。",
+      "scope": "指港澳主权回归这一历史进程，标志祖国统一大业向前迈出重要一步；不包括台湾问题的解决。",
+      "aliases": [
+        "香港、澳门回归"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称涵盖香港回归和澳门回归两个独立事件，可分别拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:430702e041b9b951",
+      "canonical_name": "九二共识",
+      "node_type": "concept",
+      "definition": "1992年11月大陆海峡两岸关系协会与台湾海峡交流基金会达成的“海峡两岸同属一个中国，共同努力谋求国家统一”的共识。",
+      "scope": "是两岸事务性商谈中表述坚持一个中国原则的共识，构成两岸关系和平发展的政治基础；区别于汪辜会谈。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:5ac1b314b93a5123",
+      "canonical_name": "经济特区",
+      "node_type": "concept",
+      "definition": "1980年党和国家在深圳、珠海、汕头、厦门设立、实行特殊经济政策和经济管理体制的区域。",
+      "scope": "是我国对外开放格局中的先行区域，区别于经济技术开发区、自由贸易试验区等后来开放形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:615802dd38e1683b",
+      "canonical_name": "真理标准问题讨论",
+      "node_type": "event",
+      "definition": "1978年5月开展的关于真理标准问题的大讨论，否定“两个凡是”，重新确立实事求是的马克思主义思想路线。",
+      "scope": "属于思想解放运动，为中共十一届三中全会作了理论准备；不等同于十一届三中全会本身。",
+      "aliases": [
+        "真理标准大讨论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:64c49cd36113831e",
+      "canonical_name": "中共十一届六中全会",
+      "node_type": "event",
+      "definition": "1981年召开的中共十一届六中全会，审议和通过《关于建国以来党的若干历史问题的决议》。",
+      "scope": "是党的中央全会和重要历史会议，重点在科学总结新中国成立以来社会主义革命和建设的历史经验；区别于十一届三中全会。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:6529577cb1291b53",
+      "canonical_name": "“三个代表”重要思想",
+      "node_type": "concept",
+      "definition": "以江泽民同志为主要代表的中国共产党人形成的理论，加深了对什么是社会主义、怎样建设社会主义和建设什么样的党、怎样建设党的认识；2002年中共十六大上被写入党章并确立为党的指导思想。",
+      "scope": "属于中国特色社会主义理论体系的重要组成部分，主要回答新时期党的建设问题；不等同于党的建设全部内容。",
+      "aliases": [
+        "三个代表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:6baf544373c33d62",
+      "canonical_name": "家庭联产承包责任制",
+      "node_type": "concept",
+      "definition": "农村经济体制改革的主要形式，以家庭承包经营为基础、统分结合，在全国推广后农业总产值和农民收入明显增加。",
+      "scope": "适用于农村集体经济经营方式改革，区别于城市经济体制改革和土地私有化。",
+      "aliases": [
+        "家庭承包责任制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:86ee906f6497b81e",
+      "canonical_name": "上海浦东开发开放",
+      "node_type": "event",
+      "definition": "1990年4月中共中央、国务院作出开发开放上海浦东地区的决策，浦东开发开放成为中国进一步对外开放的重要标志。",
+      "scope": "是20世纪90年代对外开放的重大步骤，聚焦浦东地区开发开放；不等同于整个对外开放格局。",
+      "aliases": [
+        "浦东开发开放"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:965c8fa7c50866ee",
+      "canonical_name": "加入世界贸易组织",
+      "node_type": "event",
+      "definition": "2001年中国加入世界贸易组织，使中国更深层次地参与经济全球化进程。",
+      "scope": "指中国成为世界贸易组织成员这一事件，适用于对外开放和经济全球化议题；不等同于世界贸易组织本身。",
+      "aliases": [
+        "中国入世"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:ae4673a668d4bd11",
+      "canonical_name": "新型国际关系",
+      "node_type": "concept",
+      "definition": "中国在对外工作中推动构建的国际关系，以周边和大国为重点、以发展中国家为基础、以多边外交为舞台、以全球伙伴关系网络为主要路径。",
+      "scope": "属于外交理念与布局，区别于传统军事结盟关系；不等同于“一带一路”倡议本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.82
+    },
+    {
+      "id": "kfch2:历史:af687b51eed114c3",
+      "canonical_name": "城市经济体制改革",
+      "node_type": "process",
+      "definition": "以扩大企业自主权为主要内容进行试点，1984年城市改革全面展开，国营企业广泛推行承包经营责任制，个体经济、私营经济和外商投资企业也发展起来。",
+      "scope": "是经济体制改革的城市部分，与农村家庭联产承包责任制相区别；覆盖国营企业改革和多种所有制经济发展。",
+      "aliases": [
+        "城市经济改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:历史:bbb93a06892e869b",
+      "canonical_name": "科学发展观",
+      "node_type": "concept",
+      "definition": "以胡锦涛同志为主要代表的中国共产党人形成，以人为本、全面协调可持续的发展观，回答新形势下实现什么样的发展、怎样发展等重大问题。",
+      "scope": "属于中国特色社会主义理论体系的重要成果，主要针对发展问题；区别于邓小平理论和“三个代表”重要思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:bfaa352797d21b94",
+      "canonical_name": "金砖国家领导人会晤机制",
+      "node_type": "institution",
+      "definition": "从2009年开始，中国和其他金砖国家领导人建立定期会晤机制。",
+      "scope": "是金砖国家合作的重要平台，属于多边外交机制；不等同于金砖国家本身。",
+      "aliases": [
+        "金砖会晤机制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:c1f74e3ab682e035",
+      "canonical_name": "对外开放格局",
+      "node_type": "concept",
+      "definition": "新时期我国对外开放形成的全方位、多层次、宽领域格局，覆盖全国范围。",
+      "scope": "描述对外开放的空间和领域特征，不等同于经济特区等具体开放措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:ce9757e80cbeb3ed",
+      "canonical_name": "汪辜会谈",
+      "node_type": "event",
+      "definition": "1993年4月在新加坡举行的海峡两岸关系协会与台湾海峡交流基金会领导人会谈，标志着两岸关系发展迈出重要一步。",
+      "scope": "是两岸受权民间机构领导人会谈，区别于两岸领导人会面；以坚持一个中国原则为基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:dbcd6ca03c2de112",
+      "canonical_name": "中共十四大",
+      "node_type": "event",
+      "definition": "1992年召开的中国共产党第十四次全国代表大会，明确我国经济体制改革的目标是建立社会主义市场经济体制。",
+      "scope": "是党的全国代表大会，重点在确立社会主义市场经济体制改革目标；不等同于社会主义市场经济体制本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:020cd4bfe1308c94",
+      "canonical_name": "“两个一百年”目标",
+      "node_type": "concept",
+      "definition": "中共十八大提出的奋斗目标，即在中国共产党成立100年时全面建成小康社会，在新中国成立100年时建成富强民主文明和谐的社会主义现代化国家。",
+      "scope": "是党和国家阶段性奋斗目标，两个时间节点分别对应建党百年和建国百年；区别于“三步走”发展战略。",
+      "aliases": [
+        "两个一百年奋斗目标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:0731100ce1cb6a6d",
+      "canonical_name": "科技自立自强",
+      "node_type": "concept",
+      "definition": "新时代我国科技发展取向，表现为研发经费和研发人员规模居世界前列、基础研究和原始创新加强、关键核心技术突破、进入创新型国家行列。",
+      "scope": "描述新时代科技创新能力和战略目标，不等同于某一具体科技计划；适用于科技发展政策领域。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:187423448a67f4f9",
+      "canonical_name": "香港“修例风波”",
+      "node_type": "event",
+      "definition": "2019年6月香港爆发的“修例风波”，暴露出香港在维护国家安全方面存在的制度漏洞。",
+      "scope": "是香港社会事件，关联国家安全制度漏洞；不等同于香港回归或“一国两制”方针本身。",
+      "aliases": [
+        "修例风波"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:19964331ba51cf91",
+      "canonical_name": "中共十九届六中全会",
+      "node_type": "event",
+      "definition": "2021年11月召开的中共十九届六中全会，通过《中共中央关于党的百年奋斗重大成就和历史经验的决议》。",
+      "scope": "是党的中央全会，重点总结党的百年奋斗重大成就和历史经验；不等同于中共十九大。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:2059fbdab4eb4afb",
+      "canonical_name": "中共十八大",
+      "node_type": "event",
+      "definition": "2012年11月召开的中国共产党第十八次全国代表大会，我国进入全面建成小康社会决定性阶段，会议主线是坚持和发展中国特色社会主义，提出“两个一百年”目标等。",
+      "scope": "是党的全国代表大会，处于全面建成小康社会决定性阶段；不等同于十八大以后新时代的全部进程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:2f6bd31e7aa3668d",
+      "canonical_name": "新时代社会主要矛盾",
+      "node_type": "concept",
+      "definition": "2017年中共十九大指出，我国社会主要矛盾已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。",
+      "scope": "是新时代社会主要矛盾的判断，区别于1956年中共八大和1981年十一届六中全会关于主要矛盾的表述；用于分析新时代发展任务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:3bcbee6da2736abc",
+      "canonical_name": "台湾问题",
+      "node_type": "concept",
+      "definition": "解决台湾问题、实现祖国完全统一是实现中华民族伟大复兴的必然要求；中共二十大重申新时代党解决台湾问题的总体方略，强调解决台湾问题是中国人自己的事。",
+      "scope": "属于国家统一和两岸关系领域，坚持一个中国原则；区别于港澳回归后的特别行政区治理问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

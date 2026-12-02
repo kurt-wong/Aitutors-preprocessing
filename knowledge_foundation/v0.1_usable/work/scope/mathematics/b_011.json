@@ -1,0 +1,420 @@
+{
+  "subject": "数学",
+  "batch": 11,
+  "request_ids": [
+    "kfch2:数学:e522c74dcf32cf0b",
+    "kfch2:数学:f16e4a4c38b95a98",
+    "kfch2:数学:f8f642b8c1299dd5",
+    "kfch2:数学:fd56e55e24ac0bc2",
+    "kfch2:数学:fd59a1e21e19fc21",
+    "kfch2:数学:fed9d92ebecfd0b0",
+    "kfch2:数学:00f777ff820c2468",
+    "kfch2:数学:0be4b3da2457ab90",
+    "kfch2:数学:0d5c63dbaabc51cb",
+    "kfch2:数学:13a1a06126f838ff",
+    "kfch2:数学:16cc7e507dfe323d",
+    "kfch2:数学:183dce93ee09dfbd",
+    "kfch2:数学:1a1cc6b203beeebc",
+    "kfch2:数学:24793e091b56477e",
+    "kfch2:数学:28864267b7dbea79",
+    "kfch2:数学:29c03954b136c9b2",
+    "kfch2:数学:3070684bf075cd80",
+    "kfch2:数学:31c63fb482eeaf87",
+    "kfch2:数学:351e1ec569b63d15",
+    "kfch2:数学:3aed09a0038d1716",
+    "kfch2:数学:41e09177a5b7f11e",
+    "kfch2:数学:428326e48aa923df",
+    "kfch2:数学:472e03463cbe33c6",
+    "kfch2:数学:4781ea714ae87950",
+    "kfch2:数学:4f37462927b89249",
+    "kfch2:数学:4fefe768fb91d349",
+    "kfch2:数学:59f34a2d3ed2e736",
+    "kfch2:数学:5a30ce02ba1ae65f",
+    "kfch2:数学:5dab3cc35b72f125",
+    "kfch2:数学:5e4bbb00ac443d69"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:e522c74dcf32cf0b",
+      "canonical_name": "圆锥",
+      "node_type": "concept",
+      "definition": "以直角三角形的一条直角边所在直线为旋转轴，其余两边旋转一周形成的面所围成的旋转体。",
+      "scope": "属于旋转体，旋转轴为轴，底面是圆，顶点在轴上；与圆柱、圆台相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:f16e4a4c38b95a98",
+      "canonical_name": "对棱相等模型",
+      "node_type": "model",
+      "definition": "对棱相等的三棱锥可补入长方体或正方体，借助其外接球求原三棱锥外接球的模型。",
+      "scope": "适用于三棱锥三组对棱分别相等的情形；补形后外接球与所补长方体或正方体的外接球相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:f8f642b8c1299dd5",
+      "canonical_name": "点线距离的求法",
+      "node_type": "method",
+      "definition": "求点到直线距离的方法，包括直接由点向直线作垂线后在三角形中用等面积法求，以及先作面的垂线再向直线引垂线构造距离。",
+      "scope": "用于立体几何中求点线距离；直接法需能构造三角形，间接法需借助过点垂直于已知平面的垂线。",
+      "aliases": [
+        "点到直线的距离的求法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:数学:fd56e55e24ac0bc2",
+      "canonical_name": "斜棱柱",
+      "node_type": "concept",
+      "definition": "侧棱不垂直于底面的棱柱。",
+      "scope": "与直棱柱相对；侧棱长不一定等于棱柱的高。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:fd59a1e21e19fc21",
+      "canonical_name": "线面平行判定定理",
+      "node_type": "theorem",
+      "definition": "如果平面外一条直线与此平面内的一条直线平行，那么该直线与此平面平行。",
+      "scope": "用于由线线平行推出线面平行；条件中的直线必须在平面外，且平面内直线与它平行。",
+      "aliases": [
+        "线面平行判定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:fed9d92ebecfd0b0",
+      "canonical_name": "线面垂直判定定理",
+      "node_type": "theorem",
+      "definition": "如果一条直线与一个平面内的两条相交直线都垂直，那么该直线与此平面垂直。",
+      "scope": "用于由线线垂直推出线面垂直；两条平面内直线必须相交。",
+      "aliases": [
+        "线面垂直判定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:00f777ff820c2468",
+      "canonical_name": "扇形图",
+      "node_type": "concept",
+      "definition": "用整个圆表示总体，用扇形表示各部分数据所占比例的统计图。",
+      "scope": "适合展示各部分占总体的比例；各扇形圆心角和弧长与对应数据量成正比。",
+      "aliases": [
+        "扇形统计图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:0be4b3da2457ab90",
+      "canonical_name": "样本",
+      "node_type": "concept",
+      "definition": "从总体中抽取的那部分个体组成的集合。",
+      "scope": "是总体的子集，用于估计和推断总体；样本中的个体数称为样本容量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:0d5c63dbaabc51cb",
+      "canonical_name": "个体",
+      "node_type": "concept",
+      "definition": "组成总体的每一个调查对象。",
+      "scope": "是总体的基本单位；总体由全部个体组成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:13a1a06126f838ff",
+      "canonical_name": "平均数、中位数、众数的特征",
+      "node_type": "property",
+      "definition": "描述一组数据中心位置的三个统计量的特征：平均数和中位数唯一，众数可能不唯一或不存在。",
+      "scope": "用于比较集中趋势；众数必为原数据中的数，平均数和中位数不一定是原数据中的数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:16cc7e507dfe323d",
+      "canonical_name": "样本容量",
+      "node_type": "concept",
+      "definition": "样本中包含的个体数。",
+      "scope": "决定样本规模，通常用 n 表示；与样本中数据的个数相同。",
+      "aliases": [
+        "样本量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:183dce93ee09dfbd",
+      "canonical_name": "样本方差",
+      "node_type": "concept",
+      "definition": "样本中各个体变量值与其样本平均数离差平方的平均数，通常记作 s²。",
+      "scope": "刻画样本数据相对样本平均数的离散程度；分母通常为样本容量 n。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:1a1cc6b203beeebc",
+      "canonical_name": "随机数法",
+      "node_type": "method",
+      "definition": "利用随机数表或随机数生成器产生随机号码，从而抽取样本的简单随机抽样方法。",
+      "scope": "适用于总体容量较小且个体已编号的情形；编号位数应相同，读数时跳过重复号码和范围外号码。",
+      "aliases": [
+        "随机数表法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:24793e091b56477e",
+      "canonical_name": "简单随机抽样的特点",
+      "node_type": "property",
+      "definition": "简单随机抽样具有总体个体数有限、逐个抽取、不放回和等可能等特征。",
+      "scope": "用于判断一种抽样方法是否为简单随机抽样；与分层随机抽样等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:28864267b7dbea79",
+      "canonical_name": "制作频率分布表与频率分布直方图的步骤",
+      "node_type": "method",
+      "definition": "依次求极差、决定组距与组数、将数据分组、列频率分布表、画频率分布直方图的过程。",
+      "scope": "用于整理样本数据并展示分布；组距和组数无固定标准，通常取等长组距。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:29c03954b136c9b2",
+      "canonical_name": "不放回简单随机抽样",
+      "node_type": "concept",
+      "definition": "抽取不放回，且每次抽取时总体内未进入样本的各个个体被抽到的概率都相等的抽样方法。",
+      "scope": "属于简单随机抽样的一种实现；要求总体有限且逐个抽取。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:3070684bf075cd80",
+      "canonical_name": "平均数、方差和标准差的相关性质",
+      "node_type": "law",
+      "definition": "若一组数据经线性变换 y 等于 a 乘 x 加 b 得到新数据，则新数据的平均数为原平均数乘 a 再加 b，方差变为原方差的 a 平方倍，标准差变为原标准差的 a 的绝对值倍。",
+      "scope": "用于已知原数据统计量求线性变换后数据的统计量；a 与 b 为常数。",
+      "aliases": [
+        "平均数和方差、标准差的相关性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:31c63fb482eeaf87",
+      "canonical_name": "比例分配",
+      "node_type": "concept",
+      "definition": "分层随机抽样中每层样本量都与该层大小成比例的样本量分配方式。",
+      "scope": "用于分层抽样设计；按比例分配时各层抽样比相同。",
+      "aliases": [
+        "按比例分配"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:351e1ec569b63d15",
+      "canonical_name": "组数",
+      "node_type": "concept",
+      "definition": "把数据分组时所分的组数，由极差与组距决定。",
+      "scope": "样本量不超过100时常分成5至12组；组数需与组距配合选择。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:3aed09a0038d1716",
+      "canonical_name": "组距",
+      "node_type": "concept",
+      "definition": "分组时每个组的区间长度。",
+      "scope": "一般取等长组距并力求取整；组距与组数共同决定分组方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:41e09177a5b7f11e",
+      "canonical_name": "条形图",
+      "node_type": "concept",
+      "definition": "用等宽长方形表示各类数据数量、个数或比例的统计图。",
+      "scope": "适合比较不同类别数据；长方形宽度相等，高度或长度对应数量、个数或比例。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:428326e48aa923df",
+      "canonical_name": "标准差",
+      "node_type": "concept",
+      "definition": "方差的算术平方根，用于刻画一组数据或随机变量取值的离散程度。",
+      "scope": "统计中数据标准差通常记作 s，概率中随机变量标准差记作 σ(X)；与原始数据同量纲。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:472e03463cbe33c6",
+      "canonical_name": "获取数据途径",
+      "node_type": "process",
+      "definition": "获取数据一般可通过调查、试验、观察、查询等途径。",
+      "scope": "用于说明数据来源；不同途径适用于不同研究目的和对象。",
+      "aliases": [
+        "数据获取途径"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:4781ea714ae87950",
+      "canonical_name": "频率分布直方图中统计参数的估计方法",
+      "node_type": "method",
+      "definition": "利用频率分布直方图估计众数、中位数、平均数和方差的方法。",
+      "scope": "适用于由分组数据近似估计统计量；所得结果是近似值而非原始数据的精确值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4f37462927b89249",
+      "canonical_name": "方差",
+      "node_type": "concept",
+      "definition": "一组数据与平均数离差平方的平均数，用于刻画数据的离散程度。",
+      "scope": "值非负，单位是原数据单位的平方；与标准差同用于描述离散程度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:4fefe768fb91d349",
+      "canonical_name": "抽样调查",
+      "node_type": "concept",
+      "definition": "从总体中抽取一部分个体进行调查，并据此估计和推断总体情况的调查方法。",
+      "scope": "适用于总体容量较大或全面调查成本较高的情形；样本应具有代表性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:59f34a2d3ed2e736",
+      "canonical_name": "频率分布直方图",
+      "node_type": "concept",
+      "definition": "以分组数据为横轴、以频率除以组距为纵轴，用小长方形面积表示各组频率的统计图。",
+      "scope": "用于展示连续数据的分布；各小长方形面积之和为1，高度为频率除以组距。",
+      "aliases": [
+        "频率直方图"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:5a30ce02ba1ae65f",
+      "canonical_name": "中位数",
+      "node_type": "concept",
+      "definition": "将一组数据按大小顺序排列后，处在最中间的一个数据或最中间两个数据的平均数。",
+      "scope": "用于描述数据集中趋势；数据个数为奇数时取中间数，为偶数时取中间两数的平均数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:5dab3cc35b72f125",
+      "canonical_name": "众数",
+      "node_type": "concept",
+      "definition": "一组数据中出现次数最多的数据。",
+      "scope": "用于描述数据集中趋势；可能不唯一，也可能不存在。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:数学:5e4bbb00ac443d69",
+      "canonical_name": "分层随机抽样的方差计算",
+      "node_type": "formula",
+      "definition": "由各层样本量、各层平均数和方差以及总样本平均数计算分层随机抽样样本方差的公式。",
+      "scope": "适用于分层随机抽样且已知各层统计量的情形；计算时需综合层间差异与层内差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.8
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,438 @@
+{
+  "subject": "思想政治",
+  "batch": 5,
+  "request_ids": [
+    "kfch:思想政治:b9a2f98abb14c1bd",
+    "kfch:思想政治:cf519996db79d4d5",
+    "kfch:思想政治:d98e094af69707a7",
+    "kfch:思想政治:e70849cb358c1dab",
+    "kfch:思想政治:eddd330fe2e190c7",
+    "kfch:思想政治:efe450b4a73b00d6",
+    "kfch:思想政治:f05b0d6cd103b232",
+    "kfch:思想政治:f11d45b03557de04",
+    "kfch:思想政治:f4598352f332b70f",
+    "kfch:思想政治:fb37e5e5634763c5",
+    "kfch:思想政治:fe7d331eb5e97e6f",
+    "kfch:思想政治:10b19995fc817a41",
+    "kfch:思想政治:2185dd56f92d8978",
+    "kfch:思想政治:2207703bd71bf281",
+    "kfch:思想政治:2cf36de2861f51cc",
+    "kfch:思想政治:369ebe6d71d39512",
+    "kfch:思想政治:46b17d244209ef56",
+    "kfch:思想政治:4710b8ad6ba3f0be",
+    "kfch:思想政治:48edc11c6e091d68",
+    "kfch:思想政治:4e9cba0373e6351f",
+    "kfch:思想政治:502c84d079a1c93d",
+    "kfch:思想政治:5165bd7d4b4a5d62",
+    "kfch:思想政治:517073680b41fab1",
+    "kfch:思想政治:58c44649be3d8808",
+    "kfch:思想政治:6a3b5625959be994",
+    "kfch:思想政治:6b11f4a2c846fde4",
+    "kfch:思想政治:6e0237deeaa0bec4",
+    "kfch:思想政治:7175e3ceac2d410f",
+    "kfch:思想政治:896b3951d0abf53e",
+    "kfch:思想政治:8c2e69df464347aa"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:b9a2f98abb14c1bd",
+      "canonical_name": "绿色发展",
+      "node_type": "concept",
+      "definition": "绿色发展是以人与自然和谐共生为价值取向、以可持续发展为基本要求的发展理念。它强调绿色是永续发展的必要条件和人民对美好生活追求的重要体现。",
+      "scope": "适用于分析经济发展与生态环境保护关系，区别于共享发展、协调发展、开放发展、创新发展的侧重点。",
+      "aliases": [
+        "绿色发展理念"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:cf519996db79d4d5",
+      "canonical_name": "居民收入来源",
+      "node_type": "concept",
+      "definition": "居民收入来源是从个人获取收入途径对居民收入所作的分类，主要包括劳动性收入和财产性收入，也包括经营性收入和转移性收入。",
+      "scope": "用于分析居民收入构成与分配方式，不等同于转移性收入这一具体来源。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d98e094af69707a7",
+      "canonical_name": "我国个人收入分配制度",
+      "node_type": "concept",
+      "definition": "我国个人收入分配制度是按劳分配为主体、多种分配方式并存的分配制度。它由我国社会主义初级阶段基本经济制度特别是所有制结构决定。",
+      "scope": "适用于说明我国现阶段的分配关系，不等于某一种具体分配方式。",
+      "aliases": [
+        "按劳分配为主体、多种分配方式并存的分配制度",
+        "我国分配制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:e70849cb358c1dab",
+      "canonical_name": "社会优抚",
+      "node_type": "concept",
+      "definition": "社会优抚是国家和社会对军人、军属、烈属等特定对象给予优待、抚恤和褒扬的特殊社会保障制度。它具有褒扬性、补偿性、优待性和综合性。",
+      "scope": "属于社会保障体系中的特殊保障，区别于社会保险、社会救助和社会福利。",
+      "aliases": [
+        "社会优抚制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:eddd330fe2e190c7",
+      "canonical_name": "转移性收入",
+      "node_type": "concept",
+      "definition": "转移性收入是国家、单位、社会团体对住户的各种经常性转移支付以及住户之间经常性收入转移形成的收入。包括养老金、社会救济和补助、政策性生产补贴、政策性生活补贴、救灾款等。",
+      "scope": "是居民收入来源中的一种具体来源，区别于劳动性收入和财产性收入。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:efe450b4a73b00d6",
+      "canonical_name": "供给侧结构性改革",
+      "node_type": "institution",
+      "definition": "供给侧结构性改革是用改革的办法推进结构调整，减少无效和低端供给，扩大有效和中高端供给。重点是解放和发展社会生产力，提高供给体系质量和效率。",
+      "scope": "从供给侧劳动力、土地、资本、创新、制度等要素入手，与需求侧消费、投资、出口管理相区别。",
+      "aliases": [
+        "供给侧改革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:f05b0d6cd103b232",
+      "canonical_name": "商业保险",
+      "node_type": "concept",
+      "definition": "商业保险是投保人根据合同约定向保险人支付保险费，保险人按约定对合同约定事故造成的财产损失承担赔偿保险金责任，或在被保险人死亡、伤残、疾病或达到约定年龄限制时给付保险金的行为。它是自愿的市场行为。",
+      "scope": "属于商业保障机制，可满足较高层次保险需求，区别于社会保险的强制性和基本保障性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:f11d45b03557de04",
+      "canonical_name": "多种分配方式",
+      "node_type": "concept",
+      "definition": "多种分配方式是指与多种所有制经济共同发展相适应、在按劳分配之外存在的各种分配方式。它是我国按劳分配为主体、多种分配方式并存分配制度的重要方面。",
+      "scope": "与按劳分配相对应并列，具体包括按要素分配等形式，不等同于整个个人收入分配制度。",
+      "aliases": [
+        "多种分配方式并存"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:f4598352f332b70f",
+      "canonical_name": "按要素分配",
+      "node_type": "concept",
+      "definition": "按要素分配是让劳动、资本、土地、知识、技术、管理、数据等生产要素参与收入分配的方式。它有利于激发要素活力、推动资源优化配置和促进经济发展。",
+      "scope": "是多种分配方式中的一种，区别于按劳分配；强调生产要素所有权或贡献参与分配。",
+      "aliases": [
+        "按生产要素分配"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:fb37e5e5634763c5",
+      "canonical_name": "新发展格局",
+      "node_type": "institution",
+      "definition": "新发展格局是以国内大循环为主体、国内国际双循环相互促进的发展格局。它是高质量发展的战略选择。",
+      "scope": "不是封闭的国内循环，而是开放的国内国际双循环，区别于单纯扩大内需或出口导向。",
+      "aliases": [
+        "双循环新发展格局"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:fe7d331eb5e97e6f",
+      "canonical_name": "区域协调发展",
+      "node_type": "concept",
+      "definition": "区域协调发展是深入实施区域协调发展战略、区域重大战略、主体功能区战略、新型城镇化战略，优化重大生产力布局，构建优势互补、高质量发展的区域经济布局和国土空间体系的发展要求。",
+      "scope": "着眼于不同区域之间优势互补和协调发展，区别于城乡协调发展、产业协调发展等具体维度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:10b19995fc817a41",
+      "canonical_name": "党领导一切≠包揽一切",
+      "node_type": "concept",
+      "definition": "这一命题强调党的领导主要是大政方针的领导，不是具体事务上的大包大揽。党要把方向、谋大局、定政策、促改革、保落实，总揽全局、协调各方，而非取代国家和政府职能。",
+      "scope": "用于辨析党的全面领导与直接包办具体事务的界限，适用于理解党的领导方式和执政方式。",
+      "aliases": [
+        "党的领导不是包揽一切"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:2185dd56f92d8978",
+      "canonical_name": "党的根本宗旨",
+      "node_type": "principle",
+      "definition": "党的根本宗旨是全心全意为人民服务。党的性质和宗旨决定党除了工人阶级和最广大人民的根本利益，没有自己特殊的利益。",
+      "scope": "用以说明党同人民群众的关系；区别于党的执政理念立党为公、执政为民，但二者密切联系。",
+      "aliases": [
+        "全心全意为人民服务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:2207703bd71bf281",
+      "canonical_name": "近代中国主要矛盾",
+      "node_type": "concept",
+      "definition": "近代中国主要矛盾是帝国主义和中华民族的矛盾、封建主义和人民大众的矛盾。半殖民地半封建社会的基本国情决定近代中国有多重矛盾并相互交织。",
+      "scope": "两对主要矛盾随形势变化有主次地位变化；用于分析近代中国革命任务和道路，不等同于新时代我国社会主要矛盾。",
+      "aliases": [
+        "近代中国社会主要矛盾"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:2cf36de2861f51cc",
+      "canonical_name": "解放思想、实事求是、与时俱进、求真务实",
+      "node_type": "method",
+      "definition": "这是中国共产党始终走在时代前列、永葆生机活力的法宝，四者紧密联系、有机统一。其中实事求是是马克思主义的根本观点，是中国共产党人认识世界、改造世界的根本要求。",
+      "scope": "属于党的思想方法和思想武器，用于说明党保持先进性；不等同于党的执政方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:369ebe6d71d39512",
+      "canonical_name": "判断我国发展的历史方位的方法",
+      "node_type": "method",
+      "definition": "这是从历史维度纵向比较、国际维度横向比较和发展水平维度综合判断我国发展历史方位的方法。发展水平维度主要考察社会生产力水平、主要任务和突出矛盾。",
+      "scope": "用于定位我国发展阶段和时代坐标，不等同于对某一具体发展目标的判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:46b17d244209ef56",
+      "canonical_name": "中国共产党初心使命",
+      "node_type": "concept",
+      "definition": "中国共产党初心使命是为中国人民谋幸福、为中华民族谋复兴。它体现党的根本立场和奋斗目标。",
+      "scope": "用于说明党的奋斗目标和根本立场，与党的性质、宗旨密切联系但不等同。",
+      "aliases": [
+        "党的初心使命",
+        "党的初心和使命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:4710b8ad6ba3f0be",
+      "canonical_name": "新时代坚持和加强党的全面领导",
+      "node_type": "concept",
+      "definition": "这是新时代坚持和加强党的全面领导的路径要求，首要的是坚持党中央权威和集中统一领导这一党的领导的最高原则。同时要深刻领悟两个确立的决定性意义，增强四个意识，并用习近平新时代中国特色社会主义思想武装头脑、指导实践、推动工作。",
+      "scope": "侧重于新时代落实党的全面领导的原则和举措，区别于党的全面领导本身的内涵和覆盖范围。",
+      "aliases": [
+        "新时代加强党的全面领导"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:48edc11c6e091d68",
+      "canonical_name": "党的全面领导",
+      "node_type": "concept",
+      "definition": "党的全面领导是指党的领导是全面的、系统的、整体的，必须全面、系统、整体加以落实。它覆盖人大、政府、政协、监察委员会、法院、检察院、军队、各民主党派和无党派人士、各企事业单位、群团组织等领导对象。",
+      "scope": "覆盖社会主义市场经济、民主政治、先进文化、和谐社会、生态文明以及改革发展稳定、内政外交国防、治党治国治军等各领域各方面各环节；不等同于党包揽具体事务。",
+      "aliases": [
+        "党对一切工作的领导"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:4e9cba0373e6351f",
+      "canonical_name": "党的知识汇总",
+      "node_type": "concept",
+      "definition": "这是对党的地位、性质、根本立场、根本宗旨、执政理念、奋斗目标、指导思想、走在时代前列的法宝、党员先锋模范作用和全面从严治党等知识的汇总索引，不是单一知识点。",
+      "scope": "用于复习整合，不宜作为独立概念与其他党的具体知识点并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称下汇集党的地位、性质、宗旨、执政理念、领导与全面从严治党等多项独立知识，应拆分。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:思想政治:502c84d079a1c93d",
+      "canonical_name": "新时代党的建设总要求",
+      "node_type": "concept",
+      "definition": "新时代党的建设总要求是新时代推进党的建设新的伟大工程的总体规范，可概括为两个坚持、一条主线、一个统领、一个根基、一个着力点、六项建设、一个目标。它以加强党的长期执政能力建设、先进性和纯洁性建设为主线，以党的政治建设为统领。",
+      "scope": "用于统领党的建设各项工作，不等同于全面从严治党某一具体举措。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:5165bd7d4b4a5d62",
+      "canonical_name": "党的全面领导认识误区",
+      "node_type": "concept",
+      "definition": "这是对坚持和加强党的全面领导若干常见认识误区及其更正的归纳，涉及党的最高政治领导力量、党与国家职能、全面从严治党、依法执政等判断。",
+      "scope": "用于辨析易混易错观点，不是单一概念定义，包含多个独立判断点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "内容包含多个相互独立的误区与更正，宜按知识点逐条拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:517073680b41fab1",
+      "canonical_name": "依法执政",
+      "node_type": "concept",
+      "definition": "依法执政是党坚持依法治国、建设社会主义法治国家，领导立法、保证执法、支持司法、带头守法，以法治理念、法治体制、法治程序保证党领导人民有效治国理政的执政方式。依法执政是中国共产党执政的基本方式，党必须在宪法和法律范围内活动。",
+      "scope": "与科学执政、民主执政并列构成党的执政方式，不等同于党直接行使国家权力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:58c44649be3d8808",
+      "canonical_name": "中国共产党不是国家机关",
+      "node_type": "concept",
+      "definition": "这一命题指中国共产党是我国的执政党，但不是国家机关，不能直接行使国家权力或履行国家职能。各民主党派、人民政协、村委会、居委会、社会组织也不是国家机关，都不能履行国家职能。",
+      "scope": "用于区分党的领导与国家政权机关职能，防止把党的领导和国家机关职权混同。",
+      "aliases": [
+        "党不是国家机关"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:6a3b5625959be994",
+      "canonical_name": "中国共产党的发展历程",
+      "node_type": "process",
+      "definition": "中国共产党的发展历程是党成立以来团结带领中国人民为实现中华民族伟大复兴而奋斗、牺牲和创造，不断取得革命、建设和改革新胜利的历程。新时代决胜全面建成小康社会，迈上全面建设社会主义现代化国家、全面推进中华民族伟大复兴新征程。",
+      "scope": "用于从历史进程中说明党的领导是历史的选择、人民的选择、正确的选择，不等同于党的性质或宗旨本身。",
+      "aliases": [
+        "党的奋斗历程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6b11f4a2c846fde4",
+      "canonical_name": "党的执政方式",
+      "node_type": "concept",
+      "definition": "党的执政方式是党治国理政所采取的方式，主要包括科学执政、民主执政、依法执政。三者有机统一，科学执政是基本前提，民主执政是本质所在，依法执政是基本途径。",
+      "scope": "用于说明改进党的领导方式和执政方式、提高党的执政能力；与党的领导方式有联系但不完全等同。",
+      "aliases": [
+        "中国共产党执政方式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:6e0237deeaa0bec4",
+      "canonical_name": "不忘初心、牢记使命",
+      "node_type": "concept",
+      "definition": "不忘初心、牢记使命是指中国共产党始终为中国人民谋幸福、为中华民族谋复兴。它要求党永葆先进性和纯洁性，不断增强政治领导力、思想引领力、群众组织力、社会号召力。",
+      "scope": "作为新时代党的建设的政治宣言和重要要求，与党的初心使命是同一主题的不同表述；用于说明党的根本宗旨和奋斗目标。",
+      "aliases": [],
+      "duplicate_of": "kfch:思想政治:46b17d244209ef56",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:7175e3ceac2d410f",
+      "canonical_name": "民主执政",
+      "node_type": "concept",
+      "definition": "民主执政是党坚持为了人民执政、依靠人民执政的执政方式。它强调人民群众的历史主体地位，要求发展中国特色社会主义民主政治，以民主的制度、形式和手段保证人民当家作主。",
+      "scope": "与科学执政、依法执政并列构成党的执政方式，重点在执政的人民性和民主形式，不等同于依法执政。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:896b3951d0abf53e",
+      "canonical_name": "三种建国方案",
+      "node_type": "concept",
+      "definition": "三种建国方案是20世纪上半叶中国出现的三种建国主张：北洋军阀和国民党统治集团主张继续走半殖民地半封建道路，中间派或中间人士主张建立资产阶级共和国，中国共产党主张建立人民共和国并经新民主主义走向社会主义。第三种方案最终赢得最广大人民群众拥护。",
+      "scope": "用于说明近代中国历史和人民选择中国共产党、选择社会主义道路；不等同于一般政党制度比较。",
+      "aliases": [
+        "近代中国三种建国方案"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:8c2e69df464347aa",
+      "canonical_name": "党的性质",
+      "node_type": "concept",
+      "definition": "党的性质是中国共产党的阶级性和群众性的集中体现：中国共产党是中国工人阶级的先锋队，同时是中国人民和中华民族的先锋队。前者表明党鲜明的阶级性，后者进一步强调党广泛的群众性。",
+      "scope": "用于说明党与其他政党的本质区别及党的先进性，不等同于党的宗旨或执政理念。",
+      "aliases": [
+        "中国共产党的性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

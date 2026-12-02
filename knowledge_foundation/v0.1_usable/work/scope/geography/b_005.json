@@ -1,0 +1,447 @@
+{
+  "subject": "地理",
+  "batch": 5,
+  "request_ids": [
+    "kfch:地理:4f7a5dda73aa59bf",
+    "kfch:地理:5c22c8c0a6aaf92f",
+    "kfch:地理:68409e4b98a166ba",
+    "kfch:地理:6ecaeed667c449ad",
+    "kfch:地理:77f82616a815aaa0",
+    "kfch:地理:8133e206ac7972b1",
+    "kfch:地理:863b1c24265580cd",
+    "kfch:地理:903a5d7e7a7275f6",
+    "kfch:地理:96bb1c53d69ebcb0",
+    "kfch:地理:9a068091919c9908",
+    "kfch:地理:9aeea4208b6c44fe",
+    "kfch:地理:9d6807427c6b0ef8",
+    "kfch:地理:9eb48310889c2090",
+    "kfch:地理:a0d738e06a4b886d",
+    "kfch:地理:abd4855cd13476fa",
+    "kfch:地理:afa580c52841961a",
+    "kfch:地理:bc5a1621850f0683",
+    "kfch:地理:bd02357042769cca",
+    "kfch:地理:bdc4cb3235e127a1",
+    "kfch:地理:c56498994f9cb82d",
+    "kfch:地理:c88312ffd3d1d118",
+    "kfch:地理:cdfb12b361719be4",
+    "kfch:地理:d8fc636ef6be0054",
+    "kfch:地理:e3781e277835eee4",
+    "kfch:地理:e590a6762829712d",
+    "kfch:地理:e8de6cdca48312f2",
+    "kfch:地理:f7cbfabe80feb528",
+    "kfch:地理:fcc6dd2af0e9d931",
+    "kfch:地理:ffec628dba5c8e2b",
+    "kfch:地理:04613ca2de933013"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:4f7a5dda73aa59bf",
+      "canonical_name": "森林植被",
+      "node_type": "concept",
+      "definition": "森林植被是以乔木为主体、覆盖密度较高的一类植被，包括热带雨林及多种温带森林。",
+      "scope": "主要分布于热带和温带湿润、半湿润地区，需有足以支撑乔木生长的水分和热量条件；与草原、荒漠植被相区别。",
+      "aliases": [
+        "森林"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:5c22c8c0a6aaf92f",
+      "canonical_name": "地貌因素（土壤形成）",
+      "node_type": "concept",
+      "definition": "地貌因素指通过高度、坡度、坡向等影响光照、热量、水分和物质迁移，从而影响土壤发育的成土因素。",
+      "scope": "用于解释不同地形部位土壤厚度、水分状况和发育程度的差异；不同于气候、生物等成土因素。",
+      "aliases": [
+        "地貌（土壤形成因素）",
+        "地形因素（土壤形成）"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:68409e4b98a166ba",
+      "canonical_name": "气候因素（土壤形成）",
+      "node_type": "concept",
+      "definition": "气候因素指通过温度和降水量影响岩石风化强度、速度以及有机质分解与积累，进而影响土壤形成和分布的成土因素。",
+      "scope": "用于解释土壤地带性分布和风化壳特征；与地貌、母质、生物等共同作用，不等于具体气候类型。",
+      "aliases": [
+        "气候（土壤形成因素）"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:6ecaeed667c449ad",
+      "canonical_name": "亚寒带针叶林",
+      "node_type": "concept",
+      "definition": "亚寒带针叶林是分布于亚欧大陆和北美大陆亚寒带的森林植被，以松、杉类针叶树为主。",
+      "scope": "适应寒冷、干旱等条件，树叶多缩小为针状以抗寒抗旱；属于森林植被的一种。",
+      "aliases": [
+        "泰加林"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:77f82616a815aaa0",
+      "canonical_name": "土壤有机质",
+      "node_type": "concept",
+      "definition": "土壤有机质是土壤中来源于植物、动物、微生物残体和有机肥等的含碳有机物质，是影响土壤肥力的重要因子。",
+      "scope": "主要包括腐殖质和非腐殖质物质，参与养分供应、团聚体形成和保水保肥；区别于土壤矿物质。",
+      "aliases": [
+        "有机质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:8133e206ac7972b1",
+      "canonical_name": "土壤有机质含量分析方法",
+      "node_type": "method",
+      "definition": "土壤有机质含量分析方法是从植被、微生物分解、外力侵蚀和人类活动等角度分析土壤有机质来源与损失的方法。",
+      "scope": "用于解释不同区域或地块土壤有机质含量高低及变化趋势；侧重因素分析，不等同于实验室化学测定方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:863b1c24265580cd",
+      "canonical_name": "生物因素（土壤形成）",
+      "node_type": "concept",
+      "definition": "生物因素指通过植物、动物和微生物的生命活动提供有机质、富集营养元素并加快风化和土壤形成的成土因素。",
+      "scope": "是土壤发育最基本、最活跃的因素，影响土壤有机质和养分状况；与成土母质、气候等因素共同作用。",
+      "aliases": [
+        "生物（土壤形成因素）"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:903a5d7e7a7275f6",
+      "canonical_name": "常绿阔叶林",
+      "node_type": "concept",
+      "definition": "常绿阔叶林是分布于亚热带季风气候区和亚热带湿润气候区的森林植被，森林常绿，乔木多革质或草质叶片。",
+      "scope": "夏季炎热多雨、冬季温和且无明显干季，垂直结构较热带雨林简单；区别于落叶阔叶林和热带雨林。",
+      "aliases": [
+        "亚热带常绿阔叶林"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:96bb1c53d69ebcb0",
+      "canonical_name": "黑土",
+      "node_type": "concept",
+      "definition": "黑土是我国东北地区广泛分布的土壤，土层深厚、结构良好、腐殖质含量较高，肥力高。",
+      "scope": "形成于雨热同期、冬季冷湿的气候条件下，有机质积累多而分解慢；与红壤等低肥力土壤相区别。",
+      "aliases": [
+        "东北黑土"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:9a068091919c9908",
+      "canonical_name": "植被与环境的关系",
+      "node_type": "concept",
+      "definition": "植被与环境的关系是指环境为植被提供阳光、空气、水分、养料和适宜温度，植被生长又反过来影响土壤、水土和气候等环境。",
+      "scope": "用于分析天然植被对特定环境的适应及其改造作用；不等同于植被对自然地理环境的指示作用。",
+      "aliases": [
+        "植被与地理环境的关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:9aeea4208b6c44fe",
+      "canonical_name": "土壤改良措施",
+      "node_type": "method",
+      "definition": "土壤改良措施是为改善土壤质地、肥力、盐碱状况或减少病害等而采取的人为措施，包括轮作换茬、土壤消毒、改良质地、以水排盐、科学施肥、种植绿肥和耐盐碱作物等。",
+      "scope": "适用于农业生产和退化土壤治理；与土壤养护侧重种养结合和持续肥力维护有所区别。",
+      "aliases": [
+        "土壤改良方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:9d6807427c6b0ef8",
+      "canonical_name": "砂土",
+      "node_type": "concept",
+      "definition": "砂土是砂粒占优势的土壤质地类型，通气透水性强，保水蓄水保肥性能弱，易于耕作。",
+      "scope": "属于按粒级比例划分的土壤质地类型之一；与壤土、黏土在保水保肥和耕作性能上不同。",
+      "aliases": [
+        "砂质土"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9eb48310889c2090",
+      "canonical_name": "人类活动因素（土壤形成）",
+      "node_type": "concept",
+      "definition": "人类活动因素指人类耕作、培育、施肥及不合理利用等对土壤形成和演变产生影响的因素。",
+      "scope": "合理活动可形成耕作土壤并改善土壤，不合理活动可导致肥力下降、水土流失、盐渍化、荒漠化和污染等退化；与自然成土因素相区别。",
+      "aliases": [
+        "人类活动（土壤形成因素）"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:a0d738e06a4b886d",
+      "canonical_name": "壤土",
+      "node_type": "concept",
+      "definition": "壤土是各粒级颗粒比例适中的土壤质地类型，通气透水良好，蓄水保肥性能强，是农业生产的理想土壤质地。",
+      "scope": "属于砂土、壤土和黏土三类质地之一；其耕作和保水保肥性能介于砂土与黏土之间。",
+      "aliases": [
+        "壤质土"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:abd4855cd13476fa",
+      "canonical_name": "红壤",
+      "node_type": "concept",
+      "definition": "红壤是我国南方低山丘陵地区分布的土壤，有机质分解快、流失多，腐殖质少，土质黏重，肥力较低且呈酸性。",
+      "scope": "形成于湿热气候条件下，与东北黑土在腐殖质含量、酸碱性和肥力上差异明显；属于地带性土壤。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:afa580c52841961a",
+      "canonical_name": "土壤质地",
+      "node_type": "concept",
+      "definition": "土壤质地是按不同粒级矿物质在土壤中所占相对比例划分的土壤类型，一般分为砂土、壤土和黏土。",
+      "scope": "反映土壤颗粒组成对通气、透水、保水保肥和耕作性能的影响；不等同于土壤结构。",
+      "aliases": [
+        "土壤机械组成"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:bc5a1621850f0683",
+      "canonical_name": "荒漠植被",
+      "node_type": "concept",
+      "definition": "荒漠植被是分布于气候干旱、降水稀少地区的植被，以旱生灌木为主。",
+      "scope": "植物具有耐长期干旱的形态和结构，也可见非旱生短生命植物；与草原植被相比水分条件更差。",
+      "aliases": [
+        "荒漠植物群落"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:bd02357042769cca",
+      "canonical_name": "植被对自然地理环境的指示作用",
+      "node_type": "method",
+      "definition": "植被对自然地理环境的指示作用是指通过植被类型和特征推断气候条件、土壤特征、地表水和地下水特征、岩性及特殊矿物等环境状况的方法。",
+      "scope": "用于野外环境判断和地理调查；与植被和环境相互关系不同，侧重植被作为环境指示标志。",
+      "aliases": [
+        "植被的指示作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:bdc4cb3235e127a1",
+      "canonical_name": "落叶阔叶林",
+      "node_type": "concept",
+      "definition": "落叶阔叶林是分布于温带季风气候区和温带海洋性气候区的森林植被，乔木叶片宽阔，春季发叶，秋冬季落叶。",
+      "scope": "具有明显季相变化，适应温带四季分明的水热条件；区别于常绿阔叶林和亚寒带针叶林。",
+      "aliases": [
+        "温带落叶阔叶林"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:c56498994f9cb82d",
+      "canonical_name": "植被",
+      "node_type": "concept",
+      "definition": "植被是自然界成群生长的各种植物的整体，可分为天然植被和人工植被。",
+      "scope": "覆盖一定地段并形成相对稳定的植物组合；包括森林、草原、荒漠等类型，不等同于单个植物或植物种。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:c88312ffd3d1d118",
+      "canonical_name": "土壤养护",
+      "node_type": "method",
+      "definition": "土壤养护是为保持优良土壤持续提供高效肥力而注重种养结合的措施，如休耕、作物轮作、种植绿肥、广施农家肥等。",
+      "scope": "侧重优良土壤的持续肥力维护；与针对障碍因素的土壤改良措施有所区别。",
+      "aliases": [
+        "土壤保养"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:地理:cdfb12b361719be4",
+      "canonical_name": "土壤剖面",
+      "node_type": "concept",
+      "definition": "土壤剖面是从地面垂直向下的土壤纵剖面，由大致水平展布的土层构成。",
+      "scope": "反映土壤形成中物质转化、迁移和积累的结果及环境因素影响；森林土壤剖面是其中一种具体类型。",
+      "aliases": [
+        "土壤纵剖面"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d8fc636ef6be0054",
+      "canonical_name": "植被垂直结构",
+      "node_type": "property",
+      "definition": "植被垂直结构是稳定植被在垂直方向上形成的分层明显的结构。",
+      "scope": "主要由植物争夺阳光引起，并受气温和降水影响；气温越高、降水越多，植被高度、种数和垂直结构丰富度通常越大。",
+      "aliases": [
+        "植被垂直分层"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e3781e277835eee4",
+      "canonical_name": "热带雨林",
+      "node_type": "concept",
+      "definition": "热带雨林是分布于热带雨林气候区和热带季风气候区的森林植被，植物种类丰富、垂直结构复杂，常见茎花、板根。",
+      "scope": "终年高温、降水丰沛，植物全年旺盛生长；与常绿阔叶林相比垂直结构更复杂。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:e590a6762829712d",
+      "canonical_name": "成土母质",
+      "node_type": "concept",
+      "definition": "成土母质是岩石的风化产物，是土壤发育的物质基础。",
+      "scope": "决定土壤矿物质成分和养分状况并影响质地；与土壤有机质来源不同，不等同于母岩。",
+      "aliases": [
+        "母质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e8de6cdca48312f2",
+      "canonical_name": "土壤",
+      "node_type": "concept",
+      "definition": "土壤是陆地表层具有一定肥力、能够生长植物的疏松表层。",
+      "scope": "由矿物质、有机质、水分和空气组成，是自然地理环境各要素综合作用的产物；区别于岩石风化物和成土母质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:f7cbfabe80feb528",
+      "canonical_name": "森林土壤剖面",
+      "node_type": "concept",
+      "definition": "森林土壤剖面是森林条件下形成的土壤纵剖面，自上而下包括有机层、腐殖质层、淋溶层、淀积层、母质层和母岩层。",
+      "scope": "各层在有机质含量、颜色、质地和物质迁移特征上不同；属于土壤剖面的一种具体类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:fcc6dd2af0e9d931",
+      "canonical_name": "草原植被",
+      "node_type": "concept",
+      "definition": "草原植被是在热带和温带水分条件不能满足森林生长时出现的以草本植物为主的植被。",
+      "scope": "分布于半湿润到半干旱地区，与森林和荒漠植被在水分条件和植物生活型上相区别。",
+      "aliases": [
+        "草原"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ffec628dba5c8e2b",
+      "canonical_name": "人工植被",
+      "node_type": "concept",
+      "definition": "人工植被是人工栽培和经营管理的植被，如经济林、人工草场等。",
+      "scope": "与天然植被相对，其种类组成、分布和演替受人类生产活动强烈影响。",
+      "aliases": [
+        "栽培植被"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:04613ca2de933013",
+      "canonical_name": "地质灾害",
+      "node_type": "concept",
+      "definition": "地质灾害是由地质作用引起、对人类生命财产和生存环境造成危害的灾害，包括地震、滑坡、泥石流等。",
+      "scope": "属于自然灾害的一类，强调地质营力和致灾后果；与气象灾害、水文灾害等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,442 @@
+{
+  "subject": "思想政治",
+  "batch": 2,
+  "request_ids": [
+    "kfch:思想政治:e78c5cc1c81a3b15",
+    "kfch:思想政治:00b0d3de2c8cdf03",
+    "kfch:思想政治:010d1cdcf26e53a2",
+    "kfch:思想政治:1448a54c8614af2d",
+    "kfch:思想政治:1e43b2b1d3a76adf",
+    "kfch:思想政治:313225d6ec83514f",
+    "kfch:思想政治:4bdedfde13c64bc4",
+    "kfch:思想政治:89fb76df7b5fc9af",
+    "kfch:思想政治:90217f16d8502f04",
+    "kfch:思想政治:9bd29b1f9a9496ae",
+    "kfch:思想政治:a789756d575ba0ac",
+    "kfch:思想政治:b212ed37d058e20b",
+    "kfch:思想政治:bc131f1120e17c2e",
+    "kfch:思想政治:bfb44c9e488d39f2",
+    "kfch:思想政治:c2c0b1b2304e3ee5",
+    "kfch:思想政治:ca4fd9a8a545e8f8",
+    "kfch:思想政治:d657966befec5859",
+    "kfch:思想政治:e9130863baa11492",
+    "kfch:思想政治:03c924ca13b5409e",
+    "kfch:思想政治:060af151be266bb5",
+    "kfch:思想政治:07523348f10ba631",
+    "kfch:思想政治:08d007bb2e303e34",
+    "kfch:思想政治:13e2950e0716f694",
+    "kfch:思想政治:1aa727f70c6cbf2d",
+    "kfch:思想政治:1d4fcbe050094425",
+    "kfch:思想政治:22c3ac556553cecf",
+    "kfch:思想政治:23a5091076c178ac",
+    "kfch:思想政治:28f2ef2d5b450c1c",
+    "kfch:思想政治:28fdfe21c2889e61",
+    "kfch:思想政治:2935413c1e59ef24"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:e78c5cc1c81a3b15",
+      "canonical_name": "邓小平理论",
+      "node_type": "principle",
+      "definition": "邓小平理论是以邓小平同志为主要代表的中国共产党人在党的十一届三中全会以后创立的，系统回答什么是社会主义、怎样建设社会主义的科学理论。",
+      "scope": "属于中国特色社会主义理论体系的开创性成果，指导改革开放和社会主义现代化建设；与毛泽东思想以及其他中国特色社会主义理论成果相区别。",
+      "aliases": [
+        "建设有中国特色社会主义理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:00b0d3de2c8cdf03",
+      "canonical_name": "新时代的科学内涵",
+      "node_type": "concept",
+      "definition": "新时代的科学内涵是以五个“是”概括中国特色社会主义新时代的历史脉络、国家发展、人民共富、民族复兴和国际地位。",
+      "scope": "用于界定党的十八大以来中国特色社会主义进入新时代的判断标准与内涵，不等同于新时代社会主要矛盾或中国梦。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:010d1cdcf26e53a2",
+      "canonical_name": "六个必须坚持",
+      "node_type": "concept",
+      "definition": "“六个必须坚持”是习近平新时代中国特色社会主义思想的世界观和方法论，包括人民至上、自信自立、守正创新、问题导向、系统观念、胸怀天下。",
+      "scope": "属于习近平新时代中国特色社会主义思想立场观点方法的集中概括，区别于“十个明确”“十四个坚持”和“十三个方面成就”。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:1448a54c8614af2d",
+      "canonical_name": "中国共产党人的初心和使命",
+      "node_type": "concept",
+      "definition": "中国共产党人的初心和使命是为中国人民谋幸福、为中华民族谋复兴。",
+      "scope": "是党的性质宗旨和奋斗目标的集中体现，区别于党的中心任务和伟大梦想的具体表述。",
+      "aliases": [
+        "党的初心和使命",
+        "初心使命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:1e43b2b1d3a76adf",
+      "canonical_name": "实现中华民族伟大复兴的中国梦",
+      "node_type": "concept",
+      "definition": "中国梦是中华民族伟大复兴的形象表达，本质是国家富强、民族振兴、人民幸福。",
+      "scope": "它把国家追求、民族向往和人民期盼融为一体，归根到底是人民的梦；区别于中国式现代化和党的中心任务。",
+      "aliases": [
+        "中国梦",
+        "中华民族伟大复兴的中国梦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:313225d6ec83514f",
+      "canonical_name": "十三个方面成就",
+      "node_type": "concept",
+      "definition": "“十三个方面成就”是党的十八大以来以习近平同志为核心的党中央在治国理政各领域取得的历史性成就、发生的历史性变革的集中概括。",
+      "scope": "涵盖坚持党的全面领导、全面从严治党、经济建设、全面深化改革开放、政治建设、全面依法治国、文化建设、社会建设、生态文明建设、国防和军队建设、维护国家安全、坚持“一国两制”和推进祖国统一、外交工作等十三个方面；区别于“十个明确”“十四个坚持”。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:4bdedfde13c64bc4",
+      "canonical_name": "中国特色社会主义新时代",
+      "node_type": "concept",
+      "definition": "中国特色社会主义新时代是党的十八大以来我国发展新的历史方位，意味着中华民族迎来从站起来、富起来到强起来的伟大飞跃。",
+      "scope": "用于标识当前我国所处的历史阶段，与“新时代的科学内涵”“新时代社会主要矛盾”相互联系但不等同。",
+      "aliases": [
+        "新时代"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:89fb76df7b5fc9af",
+      "canonical_name": "十个明确",
+      "node_type": "concept",
+      "definition": "“十个明确”是习近平新时代中国特色社会主义思想最为核心关键的组成部分，从领导、任务、社会主要矛盾、总体布局、改革、法治、发展、强军、外交、党建等方面作出明确概括。",
+      "scope": "属于思想层面的核心内容，是支撑习近平新时代中国特色社会主义思想的“四梁八柱”，区别于实践层面的“十四个坚持”。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:90217f16d8502f04",
+      "canonical_name": "实现伟大梦想的三个必须",
+      "node_type": "method",
+      "definition": "实现伟大梦想的“三个必须”是指必须进行伟大斗争、必须深入推进党的建设新的伟大工程、必须推进中国特色社会主义伟大事业。",
+      "scope": "回答实现中华民族伟大复兴的实践路径，与“四个伟大”的相互关系相互联系但不等同。",
+      "aliases": [
+        "三个必须"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:9bd29b1f9a9496ae",
+      "canonical_name": "新时代青年的要求",
+      "node_type": "concept",
+      "definition": "新时代青年的要求是坚定理想信念、志存高远、脚踏实地，把人生理想融入国家和民族的伟大梦想，并做到树立远大理想、热爱伟大祖国、担当时代责任、勇于砥砺奋斗、练就过硬本领、锤炼品德修为。",
+      "scope": "面向新时代中国青年成长发展提出行为要求，区别于党的初心使命和青年运动方向的一般表述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:a789756d575ba0ac",
+      "canonical_name": "新时代我国社会主要矛盾",
+      "node_type": "concept",
+      "definition": "新时代我国社会主要矛盾是人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。",
+      "scope": "这一判断以社会生产力总体显著提高、温饱问题稳定解决为前提，说明发展不平衡不充分成为主要制约因素；不等同于基本路线或中心任务。",
+      "aliases": [
+        "新时代社会主要矛盾",
+        "我国社会主要矛盾"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b212ed37d058e20b",
+      "canonical_name": "中国式现代化",
+      "node_type": "concept",
+      "definition": "中国式现代化是中国共产党领导的社会主义现代化，具有人口规模巨大、全体人民共同富裕、物质文明和精神文明相协调、人与自然和谐共生、走和平发展道路等中国特色。",
+      "scope": "它拓展了发展中国家走向现代化的路径选择，是强国建设、民族复兴的唯一正确道路；区别于西方式现代化和一般现代化概念。",
+      "aliases": [
+        "中国式现代化道路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:bc131f1120e17c2e",
+      "canonical_name": "一以贯之坚持和发展中国特色社会主义",
+      "node_type": "concept",
+      "definition": "一以贯之坚持和发展中国特色社会主义，是指新时代必须坚持好、发展好中国特色社会主义，并一以贯之推进党的建设新的伟大工程、增强忧患意识、防范风险挑战。",
+      "scope": "强调坚持和发展中国特色社会主义的连续性和接续奋斗要求，区别于“四个伟大”中对伟大事业和伟大工程的相互关系表述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:bfb44c9e488d39f2",
+      "canonical_name": "分两步走建成社会主义现代化强国",
+      "node_type": "concept",
+      "definition": "分两步走建成社会主义现代化强国是全面建成社会主义现代化强国的总体战略安排，即到2035年基本实现社会主义现代化，到本世纪中叶把我国建成富强民主文明和谐美丽的社会主义现代化强国。",
+      "scope": "与“两个一百年”奋斗目标、中国式现代化和新时代党的中心任务相联系，但侧重战略步骤安排；区别于社会主义初级阶段基本路线。",
+      "aliases": [
+        "两步走战略安排"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:c2c0b1b2304e3ee5",
+      "canonical_name": "四个伟大",
+      "node_type": "concept",
+      "definition": "“四个伟大”是伟大斗争、伟大工程、伟大事业、伟大梦想的统称，四者紧密联系、相互贯通、相互作用。",
+      "scope": "其中起决定性作用的是党的建设新的伟大工程；区别于“三个必须”的具体路径表述。",
+      "aliases": [
+        "伟大斗争、伟大工程、伟大事业、伟大梦想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ca4fd9a8a545e8f8",
+      "canonical_name": "新时代新征程中国共产党的中心任务",
+      "node_type": "concept",
+      "definition": "新时代新征程中国共产党的中心任务是团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。",
+      "scope": "它规定新时代新征程党的总任务和奋斗目标，区别于党的初心使命和“两步走”战略安排。",
+      "aliases": [
+        "新时代新征程党的中心任务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:d657966befec5859",
+      "canonical_name": "社会主义初级阶段基本路线",
+      "node_type": "concept",
+      "definition": "社会主义初级阶段基本路线是领导和团结全国各族人民，以经济建设为中心，坚持四项基本原则，坚持改革开放，自力更生，艰苦创业，为把我国建设成为富强民主文明和谐美丽的社会主义现代化强国而奋斗。",
+      "scope": "适用于整个社会主义初级阶段，核心是“一个中心、两个基本点”；区别于新时代党的中心任务。",
+      "aliases": [
+        "党在社会主义初级阶段的基本路线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:e9130863baa11492",
+      "canonical_name": "十四个坚持",
+      "node_type": "concept",
+      "definition": "“十四个坚持”是新时代坚持和发展中国特色社会主义的基本方略，涵盖党的领导、以人民为中心、全面深化改革、新发展理念、人民当家作主、全面依法治国、社会主义核心价值体系、保障和改善民生、人与自然和谐共生、总体国家安全观、党对人民军队的绝对领导、“一国两制”和推进祖国统一、人类命运共同体、全面从严治党。",
+      "scope": "属于实践层面的基本方略，是实现“两个一百年”奋斗目标、实现中华民族伟大复兴中国梦的路线图和方法论；区别于“十个明确”的思想层面内容。",
+      "aliases": [
+        "新时代坚持和发展中国特色社会主义的基本方略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:03c924ca13b5409e",
+      "canonical_name": "国有企业混合所有制改革",
+      "node_type": "concept",
+      "definition": "国有企业混合所有制改革是通过引入非国有资本等途径完善现代企业制度和法人治理结构，提高国有资本配置运行效率，增强国有经济竞争力、创新力、控制力、影响力和抗风险能力的改革举措。",
+      "scope": "改革目的是促进国有企业转换经营机制、放大国有资本功能、推动国有资产保值增值，实现各种所有制资本取长补短、相互促进、共同发展；不是私有化。",
+      "aliases": [
+        "国企混合所有制改革",
+        "国企混改"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:060af151be266bb5",
+      "canonical_name": "农业社会化服务",
+      "node_type": "concept",
+      "definition": "农业社会化服务是为农业生产经营主体提供各种服务而形成的网络体系，目的是满足农业生产需要。",
+      "scope": "主要由供应服务、销售服务、加工服务、信息服务等构成，其完善程度是衡量一国农业现代化程度的重要指标；区别于农业合作社等组织形式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:07523348f10ba631",
+      "canonical_name": "我国的生产资料所有制",
+      "node_type": "institution",
+      "definition": "我国的生产资料所有制是公有制为主体、多种所有制经济共同发展的所有制结构。",
+      "scope": "由生产力状况决定，是我国社会主义初级阶段的基本经济制度之一，是中国特色社会主义制度的重要支柱；区别于分配制度和经济体制。",
+      "aliases": [
+        "社会主义初级阶段生产资料所有制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:08d007bb2e303e34",
+      "canonical_name": "生产资料所有制认识误区",
+      "node_type": "concept",
+      "definition": "生产资料所有制认识误区是本单元中关于公有制主体地位、国有经济主导作用、非公有制经济地位、混合所有制改革等常见易混易错观点的集合。",
+      "scope": "用于辨析和纠正把公有制经济与国有经济、公有资产与国有资产、社会主义经济与社会主义市场经济等混同的错误认识；不是独立制度概念。",
+      "aliases": [
+        "生产资料所有制易错点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:13e2950e0716f694",
+      "canonical_name": "鼓励、支持、引导非公有制经济发展",
+      "node_type": "concept",
+      "definition": "鼓励、支持、引导非公有制经济发展，是指从发展环境、经营制度和企业家制度等方面支持非公有制经济高质量发展，保护民营企业产权和企业家权益，弘扬企业家精神。",
+      "scope": "属于坚持“两个毫不动摇”的政策要求，区别于非公有制经济本身的构成和地位。",
+      "aliases": [
+        "鼓励支持引导非公有制经济发展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:1aa727f70c6cbf2d",
+      "canonical_name": "有效市场和有为政府",
+      "node_type": "concept",
+      "definition": "有效市场和有为政府是指社会主义市场经济运行中使市场在资源配置中起决定性作用、更好发挥政府作用，并将二者有机结合。",
+      "scope": "通过简政放权、放管服改革等构建市场机制有效、微观主体有活力、宏观调控有度的经济体制；区别于计划经济体制和单纯政府干预。",
+      "aliases": [
+        "有效市场与有为政府"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:1d4fcbe050094425",
+      "canonical_name": "货币政策",
+      "node_type": "institution",
+      "definition": "货币政策是中央银行为实现特定宏观经济目标而对货币供应量和信贷量进行调节和控制所采取的政策。",
+      "scope": "主要包括存贷款利率及存款准备金率调整、公开市场业务、中央银行贷款等，是宏观调控最常用的经济手段之一；区别于财政政策。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:22c3ac556553cecf",
+      "canonical_name": "公有资产与国有资产",
+      "node_type": "concept",
+      "definition": "公有资产与国有资产是既联系又区别的两个概念，公有资产不仅包括国有资产，还包括集体资产等。",
+      "scope": "用于辨析公有制主体地位中的“公有资产占优势”不能简单等同于“国有资产占优势”；区别于国有经济主导作用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:23a5091076c178ac",
+      "canonical_name": "社会主义经济与社会主义市场经济",
+      "node_type": "concept",
+      "definition": "社会主义经济与社会主义市场经济是范围不同的两个概念：在我国，社会主义经济即公有制经济，社会主义市场经济则包括公有制经济与非公有制经济。",
+      "scope": "用于辨析二者不能等同，避免把非公有制经济排除在社会主义市场经济之外；区别于基本经济制度中的所有制结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:28f2ef2d5b450c1c",
+      "canonical_name": "非公有制经济",
+      "node_type": "concept",
+      "definition": "非公有制经济是我国现阶段个体经济、私营经济、港澳台投资经济、外商投资经济以及混合所有制经济中的非国有成分和非集体成分的统称。",
+      "scope": "是社会主义市场经济的重要组成部分，与公有制经济共同发展；区别于社会主义经济即公有制经济。",
+      "aliases": [
+        "非公经济"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:28fdfe21c2889e61",
+      "canonical_name": "计划经济体制与市场经济体制",
+      "node_type": "concept",
+      "definition": "计划经济体制与市场经济体制是按资源配置中起决定性作用的手段区分的两种经济体制：计划起决定性作用的是计划经济体制，市场起决定性作用的是市场经济体制。",
+      "scope": "用于说明我国从计划经济体制向社会主义市场经济体制转变的体制差异；区别于基本经济制度和社会制度性质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:2935413c1e59ef24",
+      "canonical_name": "科学的宏观调控",
+      "node_type": "institution",
+      "definition": "科学的宏观调控是政府主要经济职能之一，指国家综合运用各种手段对经济总量进行调节和控制，主要目标是促进经济增长、增加就业、稳定物价、保持国际收支平衡。",
+      "scope": "最常用的经济手段是财政政策和货币政策，强调宏观调控有度并更好发挥政府作用；区别于市场在资源配置中起决定性作用。",
+      "aliases": [
+        "宏观调控"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

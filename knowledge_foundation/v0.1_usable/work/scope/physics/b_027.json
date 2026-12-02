@@ -1,0 +1,435 @@
+{
+  "subject": "物理",
+  "batch": 27,
+  "request_ids": [
+    "kfch2:物理:5d12c202b03aa841",
+    "kfch2:物理:5d9b6bea54389451",
+    "kfch2:物理:617d66532a0a730a",
+    "kfch2:物理:652be8135f43543d",
+    "kfch2:物理:655a26f846131f02",
+    "kfch2:物理:6c2dda6cf4d47062",
+    "kfch2:物理:6ff52676f819a4ab",
+    "kfch2:物理:7376e3fcc9f8b25e",
+    "kfch2:物理:76206778f0426f50",
+    "kfch2:物理:76df3582baa92cac",
+    "kfch2:物理:860403087458f783",
+    "kfch2:物理:888b4dcd0db5c9f9",
+    "kfch2:物理:90344218699d0a2d",
+    "kfch2:物理:96550d46b5861965",
+    "kfch2:物理:9bf3bb5cb125c630",
+    "kfch2:物理:a6127ea9b7ad47f6",
+    "kfch2:物理:a66af9f76fc10408",
+    "kfch2:物理:aa43e78e19ab9503",
+    "kfch2:物理:b6561da75d45208a",
+    "kfch2:物理:c92b1a5a42020c7f",
+    "kfch2:物理:cac431e03f86d1e6",
+    "kfch2:物理:cc241ab120160446",
+    "kfch2:物理:ce0438f4fccb8568",
+    "kfch2:物理:d96e82d0ea80ff5c",
+    "kfch2:物理:da54357334fe4cf3",
+    "kfch2:物理:db401e5da8e35a8c",
+    "kfch2:物理:dc1a734262d9ffdf",
+    "kfch2:物理:ddaf918c7b065b5a",
+    "kfch2:物理:e29e80a39a5c61f0",
+    "kfch2:物理:e94f864edcfa57f6"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:5d12c202b03aa841",
+      "canonical_name": "中子",
+      "node_type": "concept",
+      "definition": "中子是不带电的核子，符号为n，是原子核的组成成分之一。1932年查德威克用α粒子轰击铍原子核证实了中子的存在。",
+      "scope": "存在于原子核中，也可作为自由中子存在；与质子质量相近但不带电，β衰变等过程中会涉及。",
+      "aliases": [
+        "n"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:5d9b6bea54389451",
+      "canonical_name": "半衰期",
+      "node_type": "concept",
+      "definition": "半衰期是放射性元素的原子核有半数发生衰变所需的时间，用来表示衰变快慢。",
+      "scope": "由核内部因素决定，与化学状态和外部条件无关；是统计规律，对单个或少量原子核无意义。",
+      "aliases": [
+        "T",
+        "t1/2"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:617d66532a0a730a",
+      "canonical_name": "放射性",
+      "node_type": "concept",
+      "definition": "放射性是物质发出射线的性质，放射性元素能自发发出射线。",
+      "scope": "放射性强度与元素以单质还是化合物形式存在无关，也不受温度、外界压强等外部条件影响；不同于人工转变。",
+      "aliases": [
+        "放射性现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:652be8135f43543d",
+      "canonical_name": "恒星演化",
+      "node_type": "process",
+      "definition": "恒星演化是恒星从形成、稳定燃烧到晚期演化的整个生命过程；本条目原文以图示呈现，具体阶段名称与顺序以教材图示为准。",
+      "scope": "研究对象是单个恒星的一生，不涉及宇宙整体演化；与宇宙演化条目相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.75
+    },
+    {
+      "id": "kfch2:物理:655a26f846131f02",
+      "canonical_name": "规范玻色子",
+      "node_type": "concept",
+      "definition": "规范玻色子是传递基本相互作用的粒子，例如光子、W和Z玻色子、胶子。",
+      "scope": "用于描述粒子间的相互作用传递，不是组成物质的费米子；不等同于强子或轻子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6c2dda6cf4d47062",
+      "canonical_name": "原子核的组成",
+      "node_type": "concept",
+      "definition": "原子核由质子和中子组成，质子和中子统称核子。",
+      "scope": "描述原子核的核子构成；原子核符号中电荷数Z等于质子数，质量数A等于核子数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:6ff52676f819a4ab",
+      "canonical_name": "核聚变",
+      "node_type": "process",
+      "definition": "核聚变是两个轻核结合成质量较大的核的核反应，例如氘氚聚变可释放17.6 MeV能量。",
+      "scope": "发生在轻核之间，需要极高温度等条件；与重核裂变相区分。",
+      "aliases": [
+        "聚变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:7376e3fcc9f8b25e",
+      "canonical_name": "宇宙演化",
+      "node_type": "process",
+      "definition": "宇宙演化是宇宙整体随时间发展变化的过程；本条目原文以图示呈现，具体阶段名称与顺序以教材图示为准。",
+      "scope": "研究对象是宇宙整体，不涉及单个恒星的演化；与恒星演化条目相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.75
+    },
+    {
+      "id": "kfch2:物理:76206778f0426f50",
+      "canonical_name": "反粒子",
+      "node_type": "concept",
+      "definition": "反粒子是质量、寿命、自旋等性质与已知粒子相同，而电荷等其他性质相反的粒子。",
+      "scope": "每种粒子有对应的反粒子；反粒子与相应正粒子相遇时会发生湮灭并转化成其他粒子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:76df3582baa92cac",
+      "canonical_name": "核子",
+      "node_type": "concept",
+      "definition": "核子是质子和中子的统称，是原子核的组成成分。",
+      "scope": "包括质子和中子两类；与轻子、规范玻色子等基本粒子类别相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:860403087458f783",
+      "canonical_name": "半衰期公式",
+      "node_type": "formula",
+      "definition": "半衰期公式给出剩余原子核数或质量与初始量、经过时间和半衰期的关系：N余=N原(1/2)^(t/T)，m余=m原(1/2)^(t/T)。",
+      "scope": "适用于大量放射性原子核的统计衰变计算，不适用于单个或少量原子核。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:888b4dcd0db5c9f9",
+      "canonical_name": "轻子",
+      "node_type": "concept",
+      "definition": "轻子是不参与强相互作用的粒子，例如电子、电子中微子、μ子、τ子等。",
+      "scope": "每种轻子有对应的反粒子，尚未发现内部结构；与参与强相互作用的强子相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:90344218699d0a2d",
+      "canonical_name": "原子核符号",
+      "node_type": "concept",
+      "definition": "原子核符号常用Z^A X表示，其中Z为电荷数即质子数，A为质量数即核子数。",
+      "scope": "用于表示特定原子核的质子数和中子数构成；与元素符号只表示元素种类相区分。",
+      "aliases": [
+        "核符号"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:96550d46b5861965",
+      "canonical_name": "核能计算",
+      "node_type": "method",
+      "definition": "核能计算是利用质量亏损结合ΔE=Δmc²或ΔE=Δm×931.5 MeV求核能，也可利用能量守恒、动量守恒或比结合能计算核能变化的方法。",
+      "scope": "适用于核反应中释放或吸收核能的定量计算；需先确定质量亏损或相关守恒关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:9bf3bb5cb125c630",
+      "canonical_name": "核裂变",
+      "node_type": "process",
+      "definition": "核裂变是把重核分裂成中等质量的原子核并释放核能的核反应；铀核裂变产物不唯一。",
+      "scope": "发生在重核分裂过程中，可形成链式反应；与轻核聚变相区分。",
+      "aliases": [
+        "裂变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:a6127ea9b7ad47f6",
+      "canonical_name": "弱相互作用",
+      "node_type": "concept",
+      "definition": "弱相互作用是引起原子核β衰变的基本相互作用，是短程力。",
+      "scope": "作用范围比强相互作用更短，约10^-18 m；与强相互作用、电磁相互作用和引力相互作用并列。",
+      "aliases": [
+        "弱力",
+        "弱相互作用力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:a66af9f76fc10408",
+      "canonical_name": "辐射与安全",
+      "node_type": "application",
+      "definition": "辐射与安全指人类处于放射性环境中时，过量射线会破坏人体组织，应防止放射性物质污染并远离放射源。",
+      "scope": "涉及放射性射线的防护与安全应用，不讨论具体衰变规律或核反应机制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:aa43e78e19ab9503",
+      "canonical_name": "衰变次数判断",
+      "node_type": "method",
+      "definition": "衰变次数判断是设经过n次α衰变和m次β衰变，由质量数守恒和电荷数守恒列式求n、m的方法，常用n=(A-A')/4，m=(A-A')/2+Z'-Z。",
+      "scope": "适用于已知衰变前后原子核质量数和电荷数、求α和β衰变次数的计算；不用于判断衰变先后顺序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b6561da75d45208a",
+      "canonical_name": "强子",
+      "node_type": "concept",
+      "definition": "强子是参与强相互作用的粒子，例如质子、中子。",
+      "scope": "包括重子和介子等类别；与不参与强相互作用的轻子相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:c92b1a5a42020c7f",
+      "canonical_name": "核反应堆",
+      "node_type": "application",
+      "definition": "核反应堆是人工控制链式反应的装置，主要由核燃料、慢化剂、控制棒、冷却剂和水泥防护层等组成。",
+      "scope": "用于可控释放核裂变能；与不可控的核爆炸装置相区分。",
+      "aliases": [
+        "反应堆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:cac431e03f86d1e6",
+      "canonical_name": "原子核衰变",
+      "node_type": "process",
+      "definition": "原子核衰变是原子核自发放出α粒子或β粒子而变成另一种原子核的过程。",
+      "scope": "衰变不可逆，遵循电荷数守恒和质量数守恒，与核外电子无关；与人工转变相区分。",
+      "aliases": [
+        "核衰变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:cc241ab120160446",
+      "canonical_name": "同位素",
+      "node_type": "concept",
+      "definition": "同位素是具有相同质子数而中子数不同的原子核组成的元素，在元素周期表中处于同一位置。",
+      "scope": "描述同一元素的不同核素之间的关系；与同量异位素等概念相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:ce0438f4fccb8568",
+      "canonical_name": "原子质量单位",
+      "node_type": "concept",
+      "definition": "原子质量单位u以碳12原子质量的1/12作为标准，1u=1.6605×10^-27 kg，对应931.5 MeV能量。",
+      "scope": "用于原子核和粒子物理中表示质量与能量当量；不是国际单位制基本单位。",
+      "aliases": [
+        "u"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:d96e82d0ea80ff5c",
+      "canonical_name": "比结合能",
+      "node_type": "concept",
+      "definition": "比结合能是原子核的结合能与核子数之比。",
+      "scope": "比结合能越大，原子核越难拆开、越稳定；中等大小的核比结合能较大，与结合能总量相区分。",
+      "aliases": [
+        "平均结合能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:da54357334fe4cf3",
+      "canonical_name": "人工转变",
+      "node_type": "process",
+      "definition": "人工转变是用粒子轰击原子核产生新核的人工核反应过程。",
+      "scope": "典型实例包括卢瑟福发现质子、查德威克发现中子、约里奥-居里夫妇发现人工放射性同位素和正电子；与自发衰变相区分。",
+      "aliases": [
+        "人工核反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:db401e5da8e35a8c",
+      "canonical_name": "质量亏损",
+      "node_type": "concept",
+      "definition": "质量亏损是原子核的质量小于组成它的核子质量之和的现象；减少的质量以能量形式辐射出去。",
+      "scope": "用于解释核反应和核结合中的能量释放，与质量守恒在相对论质能关系下统一理解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:dc1a734262d9ffdf",
+      "canonical_name": "结合能",
+      "node_type": "concept",
+      "definition": "结合能是孤立核子结合成原子核时放出的能量，或原子核分解成孤立核子时吸收的能量。",
+      "scope": "描述整个原子核被拆散所需或形成时释放的总能量；与比结合能相区分。",
+      "aliases": [
+        "核结合能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:ddaf918c7b065b5a",
+      "canonical_name": "四种基本相互作用",
+      "node_type": "concept",
+      "definition": "四种基本相互作用是引力相互作用、电磁相互作用、强相互作用和弱相互作用。",
+      "scope": "用于描述自然界已知的基本相互作用类型；强、弱相互作用是短程力，引力和电磁力是长程力。",
+      "aliases": [
+        "基本相互作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:e29e80a39a5c61f0",
+      "canonical_name": "氢弹",
+      "node_type": "application",
+      "definition": "氢弹是利用原子弹爆炸产生的高温高压引发热核爆炸的核武器，是人工热核反应的应用。",
+      "scope": "属于不可控核聚变应用；与受控核反应堆相区分。",
+      "aliases": [
+        "热核武器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:e94f864edcfa57f6",
+      "canonical_name": "强相互作用",
+      "node_type": "concept",
+      "definition": "强相互作用是原子核中核子之间存在很强核力、使核子紧密结合成稳定原子核的基本相互作用。",
+      "scope": "作用范围约10^-15 m，是短程力；与弱相互作用、电磁相互作用和引力相互作用并列。",
+      "aliases": [
+        "强力",
+        "强相互作用力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

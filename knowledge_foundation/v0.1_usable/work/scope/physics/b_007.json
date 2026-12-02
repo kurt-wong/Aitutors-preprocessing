@@ -1,0 +1,422 @@
+{
+  "subject": "物理",
+  "batch": 7,
+  "request_ids": [
+    "kfch2:物理:bd6d9ab31ab60548",
+    "kfch2:物理:beca673eca194d31",
+    "kfch2:物理:c1f9d8e0de4213cd",
+    "kfch2:物理:c260cae11f8ea3cc",
+    "kfch2:物理:c2757254c1d9b428",
+    "kfch2:物理:c3f7ff59f1a71b05",
+    "kfch2:物理:c63025c40e9fae05",
+    "kfch2:物理:cf307b886f257b6b",
+    "kfch2:物理:d10dbd1e624de92f",
+    "kfch2:物理:dc080a7d7eac284c",
+    "kfch2:物理:ddc37a9e64887dca",
+    "kfch2:物理:0e68e918bb7ef792",
+    "kfch2:物理:1390bc5aae5adc43",
+    "kfch2:物理:2c001e811496a1ea",
+    "kfch2:物理:378626dd0d3b0570",
+    "kfch2:物理:3a1ffbfaff664509",
+    "kfch2:物理:4ad9f068c9201f6d",
+    "kfch2:物理:53733d585e08f778",
+    "kfch2:物理:5f3f1c395d0b41a9",
+    "kfch2:物理:604742e1c5b6ab4b",
+    "kfch2:物理:625fbfe14fa8e206",
+    "kfch2:物理:642aa81dfd496fd6",
+    "kfch2:物理:64d6e027a2879776",
+    "kfch2:物理:7a539f60a6970da4",
+    "kfch2:物理:8078cf8ef2080be7",
+    "kfch2:物理:86359dd49154c0d4",
+    "kfch2:物理:99e717f2b0f3bfdb",
+    "kfch2:物理:a3b73796565c482f",
+    "kfch2:物理:b0376ae103905407",
+    "kfch2:物理:b422e78ab2015cad"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:bd6d9ab31ab60548",
+      "canonical_name": "向心加速度",
+      "node_type": "concept",
+      "definition": "向心加速度是做圆周运动的物体指向圆心的加速度，大小等于线速度方向变化率；在匀速圆周运动中方向始终指向圆心。",
+      "scope": "适用于描述圆周运动速度方向改变快慢，不等同于向心力公式；对非匀速圆周运动，向心加速度仍指向圆心但速度大小也变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:beca673eca194d31",
+      "canonical_name": "线速度",
+      "node_type": "concept",
+      "definition": "线速度是描述物体沿圆周运动快慢的矢量，方向沿圆周轨迹切线，大小等于弧长对时间的变化率。",
+      "scope": "用于圆周运动运动学描述；与角速度通过 v=ωr 联系，方向与半径垂直。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:c1f9d8e0de4213cd",
+      "canonical_name": "圆周运动",
+      "node_type": "concept",
+      "definition": "圆周运动是运动轨迹为圆周或一段圆弧的机械运动。",
+      "scope": "研究物体沿圆轨道运动的位置、速度、加速度及受力；匀速圆周运动是其特例。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:c260cae11f8ea3cc",
+      "canonical_name": "摩擦传动",
+      "node_type": "model",
+      "definition": "摩擦传动是指两轮边缘靠摩擦接触且不打滑的传动方式，两轮边缘各点的线速度大小相等。",
+      "scope": "适用于无滑动摩擦传动或皮带不打滑模型；角速度与半径成反比。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c2757254c1d9b428",
+      "canonical_name": "离心运动",
+      "node_type": "concept",
+      "definition": "离心运动是做圆周运动的物体在向心力消失或不足时，沿切线方向飞出或逐渐远离圆心的运动。",
+      "scope": "条件是合外力不足以提供所需向心力或向心力突然消失；不是受到背离圆心的离心力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:c3f7ff59f1a71b05",
+      "canonical_name": "圆周运动多解问题",
+      "node_type": "method",
+      "definition": "圆周运动多解问题是利用匀速圆周运动的周期性，在转过角度上增加 2πn 来求解可能重复出现的运动状态的方法。",
+      "scope": "适用于具有周期性的圆周运动追及、相遇或重复位置问题；需先分析一个周期内的情形再扩展。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:c63025c40e9fae05",
+      "canonical_name": "向心力公式",
+      "node_type": "formula",
+      "definition": "向心力公式给出向心力大小与质量、线速度、角速度、半径或周期的关系，即 Fn=mv²/r=mω²r=mωv=m(4π²/T²)r。",
+      "scope": "用于计算做圆周运动物体所需向心力；向心力是效果力，由实际合力或分力提供。",
+      "aliases": [
+        "向心力表达式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:cf307b886f257b6b",
+      "canonical_name": "离心运动的应用和防止",
+      "node_type": "application",
+      "definition": "离心运动的应用和防止是指利用离心现象设计离心干燥器、脱水筒等装置，以及通过限速、限制转速等措施防止其危害。",
+      "scope": "属于离心运动在生产和生活中的应用与防护；判断依据是所需向心力与可供合力的关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:d10dbd1e624de92f",
+      "canonical_name": "向心加速度公式",
+      "node_type": "formula",
+      "definition": "向心加速度公式给出向心加速度与线速度、角速度、半径或周期的关系，即 an=v²/r=ω²r=(2π/T)²r=(2πf)²r。",
+      "scope": "用于计算圆周运动指向圆心的加速度；方向指向圆心，大小随 v、ω、r、T 变化。",
+      "aliases": [
+        "向心加速度表达式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:dc080a7d7eac284c",
+      "canonical_name": "火车转弯规定速度",
+      "node_type": "formula",
+      "definition": "火车转弯规定速度是使火车以规定速度通过弯道时，内外轨间无侧向挤压的速度，v规=√(Rgh/L)。",
+      "scope": "由转弯半径 R、轨距 L 和内外轨高度差 h 决定；L、h、R 确定时该速度唯一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:ddc37a9e64887dca",
+      "canonical_name": "竖直面内圆周运动临界问题",
+      "node_type": "method",
+      "definition": "竖直面内圆周运动临界问题是分析物体在竖直圆轨道最高点、最低点等位置能否完成圆周运动的临界条件的方法，需先区分轻绳模型和轻杆模型。",
+      "scope": "适用于竖直平面内圆周运动；轻绳模型最高点通常有最小速度，轻杆模型最高点速度可为零。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0e68e918bb7ef792",
+      "canonical_name": "万有引力的特性",
+      "node_type": "property",
+      "definition": "万有引力的特性包括普遍性、相互性、宏观性和特殊性，指任何有质量物体间都存在引力，两物体间引力互为作用力与反作用力，地面物体间引力通常很小，且引力只与质量和距离有关。",
+      "scope": "用于理解万有引力定律的适用范围和性质；与空间性质及周围其他物体无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:1390bc5aae5adc43",
+      "canonical_name": "第三宇宙速度",
+      "node_type": "formula",
+      "definition": "第三宇宙速度是使飞行器挣脱太阳引力束缚所需的最小地面发射速度，v3=16.7 km/s。",
+      "scope": "适用于从地球表面发射并脱离太阳系的情形；与第二宇宙速度的逃逸目标不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:2c001e811496a1ea",
+      "canonical_name": "第二宇宙速度",
+      "node_type": "formula",
+      "definition": "第二宇宙速度是使飞行器挣脱地球引力束缚所需的最小地面发射速度，v2=11.2 km/s。",
+      "scope": "适用于从地球表面发射并脱离地球引力但未脱离太阳系的情形；小于第三宇宙速度。",
+      "aliases": [
+        "逃逸速度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:378626dd0d3b0570",
+      "canonical_name": "开普勒第二定律",
+      "node_type": "law",
+      "definition": "开普勒第二定律又称面积定律，指对任意一个行星，它与太阳的连线在相等时间内扫过的面积相等。",
+      "scope": "描述同一行星绕太阳运动快慢的变化；行星在近日点速度较大，在远日点速度较小。",
+      "aliases": [
+        "面积定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:3a1ffbfaff664509",
+      "canonical_name": "长度收缩效应",
+      "node_type": "law",
+      "definition": "长度收缩效应是指沿杆方向以速度 v 相对杆运动的人测得杆长 l 与杆静止长度 l0 满足 l=l0√(1-(v/c)²)，总有 l<l0 的现象。",
+      "scope": "只发生在相对运动方向上，垂直于运动方向不发生长度收缩；适用于接近光速的相对论情形。",
+      "aliases": [
+        "动尺变短",
+        "洛伦兹收缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:4ad9f068c9201f6d",
+      "canonical_name": "飞船对接",
+      "node_type": "process",
+      "definition": "飞船对接是使飞船与空间站轨道和速度相匹配并完成连接的过程，常通过加速做离心运动或先减速降高再加速提升高度来调整轨道。",
+      "scope": "适用于低轨道飞船追上高轨道空间站或同轨道飞船对接；直接加速会改变轨道，不能简单靠加速追上同轨道目标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:53733d585e08f778",
+      "canonical_name": "地球同步卫星",
+      "node_type": "concept",
+      "definition": "地球同步卫星是与地球自转具有相同周期的卫星，周期为 24 h，角速度等于地球自转角速度，高度和环绕速率确定。",
+      "scope": "必须位于赤道上空特定高度，离地面约 3.6×10⁴ km，线速度约 3.1×10³ m/s；与一般极地卫星不同。",
+      "aliases": [
+        "同步卫星",
+        "静止卫星"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:5f3f1c395d0b41a9",
+      "canonical_name": "开普勒第三定律",
+      "node_type": "law",
+      "definition": "开普勒第三定律又称周期定律，指所有行星轨道半长轴的三次方跟公转周期的二次方的比值都相等，即 a³/T²=k。",
+      "scope": "用于比较同一中心天体周围不同行星或卫星的轨道半长轴与周期；k 只与中心天体有关。",
+      "aliases": [
+        "周期定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:604742e1c5b6ab4b",
+      "canonical_name": "牛顿力学的成就与局限性",
+      "node_type": "principle",
+      "definition": "牛顿力学的成就与局限性是指牛顿运动定律和万有引力定律在低速、宏观、弱引力条件下取得广泛成功，但不适用于高速、微观、强引力情形。",
+      "scope": "用于判断经典力学适用范围；接近光速需相对论，微观需量子力学，强引力需广义相对论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:625fbfe14fa8e206",
+      "canonical_name": "卡文迪什扭秤实验",
+      "node_type": "experiment",
+      "definition": "卡文迪什扭秤实验是英国物理学家卡文迪什于 1798 年利用扭秤测定引力常量的实验，主要思想是放大微小引力效果。",
+      "scope": "通过四个球间引力使 T 形架转动并用平面镜反射光放大观察；用于验证万有引力定律并测定引力常量。",
+      "aliases": [
+        "卡文迪许扭秤实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:642aa81dfd496fd6",
+      "canonical_name": "开普勒三定律",
+      "node_type": "law",
+      "definition": "开普勒三定律是描述行星绕太阳运动的三条规律，包括轨道定律、面积定律和周期定律。",
+      "scope": "分别描述行星轨道形状、行星在轨道上运动快慢以及不同行星公转周期与半长轴的关系；是万有引力定律的重要基础。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "包含开普勒第一定律、开普勒第二定律和开普勒第三定律三个独立规律。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:64d6e027a2879776",
+      "canonical_name": "卫星追及问题",
+      "node_type": "method",
+      "definition": "卫星追及问题是研究同一中心天体的两颗卫星相距最近或最远的方法，用角速度差与时间判断相对角位置。",
+      "scope": "相距最远条件为(ωa-ωb)t=(2n+1)π，相距最近条件为(ωa-ωb)t=2nπ；分析时用转过角度而非轨迹长度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:7a539f60a6970da4",
+      "canonical_name": "多星模型",
+      "node_type": "model",
+      "definition": "多星模型是三星或四星系统中由所研究星体所受万有引力的合力提供向心力，除中央星体外各星体角速度或周期相同的模型。",
+      "scope": "包括三星直线绕中央星、三等质量星位于等边三角形顶点及四星正方形等构型；需按具体构型分解万有引力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:8078cf8ef2080be7",
+      "canonical_name": "双星模型",
+      "node_type": "model",
+      "definition": "双星模型是两个相距较近的天体在彼此万有引力作用下绕连线上某点做圆周运动的模型，两星周期和角速度相同，轨道半径之和等于两星间距。",
+      "scope": "向心力由彼此万有引力提供，轨道半径比等于质量反比；双星系统圆心在连线上的共同质心附近。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:86359dd49154c0d4",
+      "canonical_name": "发现海王星",
+      "node_type": "event",
+      "definition": "发现海王星是指亚当斯和勒维耶根据天王星观测资料独立利用万有引力定律计算出未知行星轨道，1846 年伽勒在预言位置附近发现海王星的事件。",
+      "scope": "属于万有引力定律在天体发现中的应用史实；展示理论预言与观测验证的结合。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:99e717f2b0f3bfdb",
+      "canonical_name": "开普勒第一定律",
+      "node_type": "law",
+      "definition": "开普勒第一定律又称轨道定律，指所有行星绕太阳运动的轨道都是椭圆，太阳处在椭圆的一个焦点上。",
+      "scope": "描述行星轨道形状和太阳位置；不涉及行星运动快慢或周期关系。",
+      "aliases": [
+        "轨道定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:a3b73796565c482f",
+      "canonical_name": "地球卫星运行参数",
+      "node_type": "law",
+      "definition": "地球卫星运行参数是由万有引力提供向心力导出的线速度、角速度、周期和向心加速度随轨道半径变化的规律，概括为高轨低速长周期。",
+      "scope": "适用于绕地球做匀速圆周运动的卫星；公式为 v=√(GM/r)、ω=√(GM/r³)、T=2π√(r³/GM)、a=GM/r²。",
+      "aliases": [
+        "高轨低速长周期规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:b0376ae103905407",
+      "canonical_name": "卫星变轨",
+      "node_type": "process",
+      "definition": "卫星变轨是卫星通过点火加速或减速改变轨道的过程，加速时做离心运动进入较高或椭圆轨道，减速时做近心运动进入较低轨道。",
+      "scope": "适用于圆轨道与椭圆轨道间转移；加速离心时机械能增加，减速近心时机械能减小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:b422e78ab2015cad",
+      "canonical_name": "天体质量与密度的估算",
+      "node_type": "method",
+      "definition": "天体质量与密度的估算方法是利用环绕天体的运行参数或天体表面重力加速度和半径，结合万有引力提供向心力或重力等于万有引力，估算中心天体质量和密度。",
+      "scope": "环绕法需已知 r、T 等运行参数，表面法需已知 g、R；密度计算还需中心天体半径并代入 ρ=M/V。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

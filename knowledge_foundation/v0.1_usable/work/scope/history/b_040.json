@@ -1,0 +1,459 @@
+{
+  "subject": "历史",
+  "batch": 40,
+  "request_ids": [
+    "kfch:历史:18d0b088a39b686f",
+    "kfch:历史:196c1458de02a933",
+    "kfch:历史:1c5cb6cb8a54c537",
+    "kfch:历史:3137ace3d05c0e3c",
+    "kfch:历史:32a08c928f8af4fa",
+    "kfch:历史:34503f2367d2e0cd",
+    "kfch:历史:37bbf82406f7ba4b",
+    "kfch:历史:394645ec045faaa3",
+    "kfch:历史:3f713ff9c5495458",
+    "kfch:历史:47fb58ec79822a2d",
+    "kfch:历史:4b24f3fe6ef7053d",
+    "kfch:历史:4c1390050ab39da4",
+    "kfch:历史:4fa30a73d7326399",
+    "kfch:历史:4ff1acff529d868a",
+    "kfch:历史:59e513cfe7a9157c",
+    "kfch:历史:5fd4dd3a210e3fd1",
+    "kfch:历史:63e145f49d8d7b95",
+    "kfch:历史:68646d271dff379e",
+    "kfch:历史:6c94bc3d08f785dc",
+    "kfch:历史:7154a931ecc2d9cb",
+    "kfch:历史:756043293fb6d92b",
+    "kfch:历史:7be371a06a0abcd2",
+    "kfch:历史:7d179301edcc6e89",
+    "kfch:历史:7fa0d53627555eb7",
+    "kfch:历史:83fe889bf9337b31",
+    "kfch:历史:86af0c8c86ba3b62",
+    "kfch:历史:8cd382b96e93233a",
+    "kfch:历史:8fcb442fba55b6f9",
+    "kfch:历史:968601a2b1ada13b",
+    "kfch:历史:97d44671eab2cf83"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:18d0b088a39b686f",
+      "canonical_name": "古代疫病频发的原因",
+      "node_type": "concept",
+      "definition": "指在传统社会条件下促使疫病频繁发生的多重因素，包括政治腐败、战争和社会动荡、灾荒与不良旧俗、公共卫生和医疗条件落后以及交通贸易活动等。",
+      "scope": "用于解释古代疫病传播的社会与自然条件，不等同于具体疫病事件或防治措施。",
+      "aliases": [
+        "古代疫病多发原因"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:196c1458de02a933",
+      "canonical_name": "西方国家医疗卫生改革的特点",
+      "node_type": "concept",
+      "definition": "指英国、美国、德国等西方国家在医疗卫生服务组织与管理上形成的不同体制特征，分别表现为政府导向、市场导向和社会导向。",
+      "scope": "用于比较西方国家医疗卫生体制类型，不涵盖中国医疗卫生体系。",
+      "aliases": [
+        "西方国家医疗卫生体制特点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:1c5cb6cb8a54c537",
+      "canonical_name": "儒家思想",
+      "node_type": "concept",
+      "definition": "由孔子创立并经历代发展，以礼乐文明和伦理政治为核心，汉武帝尊崇儒术后成为中华传统文化主流的思潮流派。",
+      "scope": "主要说明儒家思想的历史地位与核心形成，与家国情怀、自强不息等具体精神观念有交叉但不等同。",
+      "aliases": [
+        "儒学",
+        "儒家学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:3137ace3d05c0e3c",
+      "canonical_name": "中医药的成就",
+      "node_type": "concept",
+      "definition": "指中国古代在医学、药学、针灸等方面取得的重要成果，以及中华人民共和国成立后中医药事业的继续发展。",
+      "scope": "涵盖中医药历史成就和现代发展，不专门讨论中医药发展特点或单部典籍。",
+      "aliases": [
+        "中医药成就"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:32a08c928f8af4fa",
+      "canonical_name": "细胞与细菌学说",
+      "node_type": "concept",
+      "definition": "19世纪迅速发展的关于细胞和细菌的医学基础学说，为近代医学认识疾病与防治传染病提供理论支持。",
+      "scope": "属于近代医学成就之一，不等同于巴氏消毒法或青霉素发现等具体应用。",
+      "aliases": [
+        "细胞学说与细菌学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:34503f2367d2e0cd",
+      "canonical_name": "人民健康状况的改善",
+      "node_type": "concept",
+      "definition": "指20世纪下半叶以来，随着基础医学进步、防疫工作推进和医疗技术应用，世界及中国人口健康水平提高的现象。",
+      "scope": "描述健康结果与医疗社会效益，不列举具体医学发现。",
+      "aliases": [
+        "民众健康状况改善"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:37bbf82406f7ba4b",
+      "canonical_name": "西医在中国的传播",
+      "node_type": "process",
+      "definition": "指明末清初以来西医传入中国并逐步扩大影响的过程，鸦片战争后通过西式医院、西医院校和公共卫生措施加快传播。",
+      "scope": "聚焦西医传入中国的历程与影响，不涵盖世界医学发展整体。",
+      "aliases": [
+        "近代西医传入中国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:394645ec045faaa3",
+      "canonical_name": "基本医疗卫生体系",
+      "node_type": "concept",
+      "definition": "现代医疗卫生体系的组成部分，指由各层级医院、专业公共卫生机构和基层医疗单位等构成的基础性医疗卫生服务网络及相关制度。",
+      "scope": "侧重基本医疗与公共卫生服务网络，与医疗服务体系、药品供应体系和医疗保障体系并列而非等同。",
+      "aliases": [
+        "基本医疗卫生服务体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:3f713ff9c5495458",
+      "canonical_name": "疫病的危害",
+      "node_type": "concept",
+      "definition": "指疫病造成劳动力短缺、生产停滞、健康威胁乃至政治经济变动等后果。",
+      "scope": "说明疫病的社会与健康影响，不解释疫病频发原因或防治措施。",
+      "aliases": [
+        "疫病影响"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:47fb58ec79822a2d",
+      "canonical_name": "华佗的医学成就",
+      "node_type": "concept",
+      "definition": "指东汉末年华佗在外科手术、麻醉和健身养生方面的医学贡献，包括创制麻沸散和五禽戏。",
+      "scope": "属于中国古代医学人物成就，不涵盖中医药整体成就。",
+      "aliases": [
+        "华佗医学贡献"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4b24f3fe6ef7053d",
+      "canonical_name": "中华文化",
+      "node_type": "concept",
+      "definition": "指中国境内多元起源、以中原华夏族为核心逐步一体发展并绵延传承的文化体系。",
+      "scope": "宏观文化体系，与中华文化多元一体、儒家思想等具体特征或流派不同。",
+      "aliases": [
+        "中国文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4c1390050ab39da4",
+      "canonical_name": "中医药学发展的特点及当代价值",
+      "node_type": "concept",
+      "definition": "指对中医药学理论体系、诊疗方法、临床经验、专著、政府管理和对外影响等特点的概括，以及其在传统文化、世界医学和文化自信方面的当代意义。",
+      "scope": "属于对中医药学的评价性归纳，不列举具体医学成就或单部著作。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:4fa30a73d7326399",
+      "canonical_name": "弗莱明发现青霉素",
+      "node_type": "concept",
+      "definition": "指1928年英国弗莱明发现青霉素这一医学事件，青霉素后来改变了人类对细菌传染束手无策的状态。",
+      "scope": "属于近代医学成就中的具体事件，不等同于整个近代医学成就。",
+      "aliases": [
+        "弗莱明青霉素",
+        "青霉素的发现"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:4ff1acff529d868a",
+      "canonical_name": "全球大流感",
+      "node_type": "concept",
+      "definition": "指1918—1919年全球暴发的大流感，造成死亡人口在2000万人以上。",
+      "scope": "属于历史上的重大疫病之一，不等同于所有重大疫病的总称。",
+      "aliases": [
+        "1918年大流感",
+        "西班牙大流感"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:59e513cfe7a9157c",
+      "canonical_name": "中华人民共和国成立后中医药事业",
+      "node_type": "concept",
+      "definition": "指新中国成立后在中西医结合方针指导下，通过设立中医院校、整理典籍、开发中成药和推动中医药走向世界等发展起来的中医药事业。",
+      "scope": "聚焦新中国成立后的中医药发展，不涵盖古代中医药成就。",
+      "aliases": [
+        "新中国中医药事业",
+        "新中国成立后中医药事业"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5fd4dd3a210e3fd1",
+      "canonical_name": "医疗保障体系",
+      "node_type": "concept",
+      "definition": "现代医疗卫生体系的组成部分，指通过医疗保险、医疗救助等制度安排分担医疗费用、保障居民就医的制度体系。",
+      "scope": "侧重医疗费用保障和制度覆盖，不等同于医疗服务体系或基本医疗卫生体系。",
+      "aliases": [
+        "医疗保障制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:63e145f49d8d7b95",
+      "canonical_name": "鼠疫",
+      "node_type": "concept",
+      "definition": "指由鼠疫杆菌引起的烈性传染病，历史上曾在雅典、地中海沿岸、14世纪欧洲和中国明末等地大流行，14世纪欧洲大流行被称为黑死病。",
+      "scope": "属于具体疫病，与全球大流感、天花等并列，不涵盖所有疫病。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:68646d271dff379e",
+      "canonical_name": "古代疫病的防治",
+      "node_type": "method",
+      "definition": "指古代社会为预防和控制疫病所采取的措施，包括未病先防、隔离治疗、巡视散药、赐棺埋葬、开仓放粮、减免租税和颁布医方等。",
+      "scope": "聚焦古代防治方法，不等同于古代疫病频发原因或具体疫病事件。",
+      "aliases": [
+        "古代防治疫病措施",
+        "古代防疫措施"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6c94bc3d08f785dc",
+      "canonical_name": "现代医疗卫生体系",
+      "node_type": "concept",
+      "definition": "指包括基本医疗卫生体系、医疗服务体系、药品供应体系和医疗保障体系等在内的现代健康保障系统。",
+      "scope": "总体性概念，涵盖多个子体系，与各子体系是整体与部分关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7154a931ecc2d9cb",
+      "canonical_name": "历史上的重大疫病",
+      "node_type": "concept",
+      "definition": "指在历史上造成严重死亡和社会影响的若干重大传染病，如天花、鼠疫、黄热病、斑疹伤寒和全球大流感等。",
+      "scope": "概括重大疫病类别与事例，不等同于疫病的一般定义或单个疫病。",
+      "aliases": [
+        "重大疫病"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:756043293fb6d92b",
+      "canonical_name": "《本草纲目》",
+      "node_type": "concept",
+      "definition": "指明代李时珍著成的药物学著作，集中药学知识之大成，被誉为东方药学巨典。",
+      "scope": "属于中医药典籍，不涵盖中医药全部成就。",
+      "aliases": [
+        "本草纲目"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:7be371a06a0abcd2",
+      "canonical_name": "巴斯德创立巴氏消毒法",
+      "node_type": "method",
+      "definition": "指法国巴斯德创立的巴氏消毒法，后被广泛应用于医学等领域。",
+      "scope": "属于近代医学成就中的具体方法，不等同于细胞与细菌学说等理论。",
+      "aliases": [
+        "巴氏消毒法",
+        "巴斯德消毒法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7d179301edcc6e89",
+      "canonical_name": "家国情怀",
+      "node_type": "concept",
+      "definition": "指以天下为己任、重视修身齐家治国平天下的情怀与担当，常以孟子、张载等表述为典型。",
+      "scope": "属于中华文化精神观念，与儒家思想和自强不息等相邻但不等同。",
+      "aliases": [
+        "家国天下情怀"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:7fa0d53627555eb7",
+      "canonical_name": "疫病",
+      "node_type": "concept",
+      "definition": "指由细菌、病毒等强烈致病性微生物感染人体而引起的急性传染病。",
+      "scope": "一般性概念，涵盖鼠疫、天花、流感等具体疫病，不等同于疫病危害或重大疫病列表。",
+      "aliases": [
+        "瘟疫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:83fe889bf9337b31",
+      "canonical_name": "近代医学成就",
+      "node_type": "concept",
+      "definition": "指近代以来在预防、消毒、细菌学、抗生素等方面的重要医学进展，包括牛痘接种法、细胞与细菌学说、巴氏消毒法和青霉素发现等。",
+      "scope": "概括近代医学多项成就，不等同于其中某一具体发现或方法。",
+      "aliases": [
+        "近代医学进展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:86af0c8c86ba3b62",
+      "canonical_name": "青蒿素",
+      "node_type": "concept",
+      "definition": "指屠呦呦等受《肘后备急方》青蒿抗疟记载启发，从青蒿中分离出的有效抵抗疟疾的药物。",
+      "scope": "属于中医药现代成就和具体药物，不等同于中医药事业整体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:8cd382b96e93233a",
+      "canonical_name": "自强不息、厚德载物",
+      "node_type": "concept",
+      "definition": "指源自《周易》的中华民族精神表述，强调奋发向上、刚健有为和包容厚德的精神境界。",
+      "scope": "属于中华文化精神观念，与家国情怀、儒家思想有联系但不等同。",
+      "aliases": [
+        "自强不息厚德载物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8fcb442fba55b6f9",
+      "canonical_name": "中华文化多元一体",
+      "node_type": "concept",
+      "definition": "指中华文化由多个区域起源、以中原华夏族为核心并向四周辐射，逐步形成多元一体格局的特征。",
+      "scope": "描述中华文化格局特征，不等同于中华文化整体概念。",
+      "aliases": [
+        "中华文化多元一体格局"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:968601a2b1ada13b",
+      "canonical_name": "古代防治疫病措施",
+      "node_type": "method",
+      "definition": "指古代社会通过重视公共卫生、探索防治方法和建立疫病救治机构等应对疫病的做法。",
+      "scope": "与古代疫病防治同义重复，聚焦措施类型而非原因或危害。",
+      "aliases": [
+        "古代疫病防治措施",
+        "古代防疫措施"
+      ],
+      "duplicate_of": "kfch:历史:68646d271dff379e",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:97d44671eab2cf83",
+      "canonical_name": "医疗服务体系",
+      "node_type": "concept",
+      "definition": "现代医疗卫生体系的组成部分，指由医疗机构及其服务职能构成的医疗服务供给系统。",
+      "scope": "侧重医疗服务提供，与基本医疗卫生体系、医疗保障体系等并列。",
+      "aliases": [
+        "医疗服务系统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

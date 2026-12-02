@@ -1,0 +1,472 @@
+{
+  "subject": "历史",
+  "batch": 13,
+  "request_ids": [
+    "kfch2:历史:0c111fbeccc456df",
+    "kfch2:历史:216dc812f1b54615",
+    "kfch2:历史:22ba1b826e54a633",
+    "kfch2:历史:23973a3a257c188c",
+    "kfch2:历史:4103b7dca4fb5beb",
+    "kfch2:历史:5280d39738437386",
+    "kfch2:历史:53861dc988db7a09",
+    "kfch2:历史:671eee60f3e5185d",
+    "kfch2:历史:697bde30c268d859",
+    "kfch2:历史:6cca6bda287b46c3",
+    "kfch2:历史:6e764bde383111e1",
+    "kfch2:历史:7e1483bff076512a",
+    "kfch2:历史:812939d9db682d6e",
+    "kfch2:历史:9477ed0d190b0709",
+    "kfch2:历史:9ac64e0e66a8e189",
+    "kfch2:历史:a1cd8d01f88d6eea",
+    "kfch2:历史:b3cf783dcd9edafd",
+    "kfch2:历史:b7fe6714b7862395",
+    "kfch2:历史:ba4b36f0afbb39a8",
+    "kfch2:历史:baf795572fb9aa96",
+    "kfch2:历史:bf32eb82cc2aa4c2",
+    "kfch2:历史:d1413e16d8f9319c",
+    "kfch2:历史:d2de3c7be28ecbe1",
+    "kfch2:历史:d7eccc6eb50a8547",
+    "kfch2:历史:da95824ef2540799",
+    "kfch2:历史:e399d85326674d50",
+    "kfch2:历史:e5d585add8d59e7d",
+    "kfch2:历史:e9818ef6c789cbb8",
+    "kfch2:历史:f6b53ddbdbe2fe9e",
+    "kfch2:历史:faf35e8891af1cb9"
+  ],
+  "items": [
+    {
+      "id": "kfch2:历史:0c111fbeccc456df",
+      "canonical_name": "中日正式建交",
+      "node_type": "event",
+      "definition": "1972年中日两国实现邦交正常化，建立正式外交关系。",
+      "scope": "指中日两国政府间正式外交关系的建立，区别于此前民间交往和未建交状态。",
+      "aliases": [
+        "中日邦交正常化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:216dc812f1b54615",
+      "canonical_name": "过渡时期总路线",
+      "node_type": "principle",
+      "definition": "中国共产党在过渡时期提出的总任务，即逐步实现国家社会主义工业化，并逐步实现对农业、手工业和资本主义工商业的社会主义改造。",
+      "scope": "适用于1949年至1956年由新民主主义向社会主义过渡的阶段，核心是“一化三改”。",
+      "aliases": [
+        "一化三改",
+        "过渡时期总任务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:22ba1b826e54a633",
+      "canonical_name": "日内瓦会议",
+      "node_type": "event",
+      "definition": "1954年4月在日内瓦召开的国际会议，讨论朝鲜问题和印度支那问题。",
+      "scope": "新中国首次以五大国之一地位参加讨论国际问题的重要会议，区别于1955年亚非会议。",
+      "aliases": [
+        "1954年日内瓦会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:23973a3a257c188c",
+      "canonical_name": "土地改革",
+      "node_type": "event",
+      "definition": "1950年夏至1952年底新中国依据《中华人民共和国土地改革法》在新解放区废除封建土地制度、实行农民土地所有制的改革。",
+      "scope": "主要针对大陆新解放区农村，区别于社会主义改造中的农业合作化。",
+      "aliases": [
+        "新中国土地改革",
+        "土地改革运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:4103b7dca4fb5beb",
+      "canonical_name": "中美关系正常化",
+      "node_type": "event",
+      "definition": "1972年中美两国结束长期敌对状态、开始走向关系正常化的外交进程。",
+      "scope": "以尼克松访华和《中美联合公报》为标志，区别于1979年中美正式建交。",
+      "aliases": [
+        "中美关系解冻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:5280d39738437386",
+      "canonical_name": "稳定物价、统一财经",
+      "node_type": "process",
+      "definition": "新中国成立初期为恢复国民经济而采取的打击投机资本、稳定市场物价和统一全国财政经济管理的措施。",
+      "scope": "包括“银元之战”“米棉之战”和统一财政收支、物资、现金管理，主要针对建国初经济困难。",
+      "aliases": [
+        "稳定物价和统一财经",
+        "统一财经、稳定物价"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:53861dc988db7a09",
+      "canonical_name": "八字方针",
+      "node_type": "principle",
+      "definition": "1961年中共八届九中全会决定对国民经济实行“调整、巩固、充实、提高”的方针。",
+      "scope": "用于纠正“大跃进”和人民公社化运动造成的国民经济比例失调，区别于1958年社会主义建设总路线。",
+      "aliases": [
+        "调整、巩固、充实、提高",
+        "国民经济八字方针"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:671eee60f3e5185d",
+      "canonical_name": "人民公社化运动",
+      "node_type": "event",
+      "definition": "1958年在全国农村兴起的大办人民公社的运动，实行政社合一和平均主义分配。",
+      "scope": "属于“大跃进”时期生产关系变革，因超越生产力发展水平而挫伤农民积极性。",
+      "aliases": [
+        "人民公社化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:697bde30c268d859",
+      "canonical_name": "“文化大革命”",
+      "node_type": "event",
+      "definition": "1966年至1976年由领导者错误发动、被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱。",
+      "scope": "不是任何意义上的革命或社会进步；以1966年夏全面发动、1976年10月粉碎江青反革命集团为起止标志。",
+      "aliases": [
+        "文化大革命",
+        "文革"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:6cca6bda287b46c3",
+      "canonical_name": "独立自主的和平外交方针",
+      "node_type": "principle",
+      "definition": "新中国奉行的以独立自主为核心、以维护和平为宗旨的外交基本方针。",
+      "scope": "适用于新中国成立初期的外交活动，区别于和平共处五项原则等具体外交原则。",
+      "aliases": [
+        "独立自主和平外交政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:6e764bde383111e1",
+      "canonical_name": "国防科技成就",
+      "node_type": "concept",
+      "definition": "社会主义建设探索时期中国在原子弹、氢弹、中远程弹道导弹和人造卫星等方面取得的国防科技成就。",
+      "scope": "主要指20世纪六七十年代“两弹一星”等成就，体现国防实力和科技水平提升。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:7e1483bff076512a",
+      "canonical_name": "三线建设",
+      "node_type": "event",
+      "definition": "20世纪六七十年代国家在大西南、大西北等内陆地区开展的大规模国防和工业建设。",
+      "scope": "以增强国防力量、改善工业布局为目标，区别于第一个五年计划以东北等为重点的工业建设。",
+      "aliases": [
+        "三线建设运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:812939d9db682d6e",
+      "canonical_name": "三大改造",
+      "node_type": "process",
+      "definition": "1953年至1956年底对农业、手工业和资本主义工商业进行的社会主义改造。",
+      "scope": "通过合作化、公私合营等方式变私有制为公有制，标志社会主义经济制度初步建立，区别于土地改革。",
+      "aliases": [
+        "社会主义三大改造",
+        "三大改造运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:9477ed0d190b0709",
+      "canonical_name": "社会主义建设总路线",
+      "node_type": "principle",
+      "definition": "1958年提出的“鼓足干劲、力争上游、多快好省地建设社会主义”的总路线。",
+      "scope": "反映片面追求高速度的倾向，忽视客观经济规律，与1961年八字方针相区别。",
+      "aliases": [
+        "鼓足干劲、力争上游、多快好省地建设社会主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:9ac64e0e66a8e189",
+      "canonical_name": "第一个五年计划",
+      "node_type": "process",
+      "definition": "1953年至1957年中国实施的发展国民经济计划，优先发展重工业。",
+      "scope": "属于过渡时期经济建设内容，提前完成并开始改变工业落后面貌，区别于三线建设。",
+      "aliases": [
+        "一五计划"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:a1cd8d01f88d6eea",
+      "canonical_name": "抗美援朝",
+      "node_type": "event",
+      "definition": "1950年10月至1953年7月中国人民志愿军赴朝鲜抗击美国侵略、保家卫国的战争。",
+      "scope": "以中国人民志愿军参战和美国在停战协定上签字为标志，属于巩固新生人民政权的外部军事行动。",
+      "aliases": [
+        "抗美援朝战争",
+        "抗美援朝运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:b3cf783dcd9edafd",
+      "canonical_name": "社会主义政治制度体系",
+      "node_type": "institution",
+      "definition": "1954年宪法通过后，以人民代表大会制度为核心，包括中国共产党领导的多党合作和政治协商制度、民族区域自治制度等初步构成的社会主义政治制度体系。",
+      "scope": "确立于1954年第一届全国人民代表大会后，区别于社会主义经济制度。",
+      "aliases": [
+        "社会主义政治制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:b7fe6714b7862395",
+      "canonical_name": "时代精神",
+      "node_type": "concept",
+      "definition": "社会主义建设探索时期在先进典型和英雄模范人物身上体现出的具有特定内涵的精神风貌。",
+      "scope": "用于概括艰苦奋斗、无私奉献等时代价值，需结合具体人物和事迹理解。",
+      "aliases": [
+        "社会主义建设时期的时代精神"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:历史:ba4b36f0afbb39a8",
+      "canonical_name": "人民政权的巩固",
+      "node_type": "process",
+      "definition": "新中国成立初期通过土地改革、稳定物价、剿匪镇反、抗美援朝等重大决策巩固新生人民政权的进程。",
+      "scope": "时间为1949年至1953年前后，为向社会主义转变和工业化准备条件，包含多个具体事件而非单一事件。",
+      "aliases": [
+        "巩固人民政权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:baf795572fb9aa96",
+      "canonical_name": "正确处理人民内部矛盾的重要思想",
+      "node_type": "concept",
+      "definition": "1957年春毛泽东提出的把正确处理人民内部矛盾作为国家政治生活主题的思想。",
+      "scope": "用于分析社会主义社会两类矛盾，为认识中国基本国情奠定理论基础，区别于敌我矛盾处理。",
+      "aliases": [
+        "关于正确处理人民内部矛盾的问题",
+        "正确处理人民内部矛盾思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:bf32eb82cc2aa4c2",
+      "canonical_name": "1954年《中华人民共和国宪法》",
+      "node_type": "institution",
+      "definition": "1954年9月第一届全国人民代表大会第一次会议通过的社会主义类型宪法。",
+      "scope": "体现人民民主原则和社会主义原则，是新中国第一部社会主义类型的宪法，区别于《共同纲领》的临时宪法作用。",
+      "aliases": [
+        "1954年宪法",
+        "五四宪法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:d1413e16d8f9319c",
+      "canonical_name": "中国人民政治协商会议第一届全体会议",
+      "node_type": "event",
+      "definition": "1949年9月在北平召开的中国人民政治协商会议第一届全体会议，承担新中国成立筹备任务。",
+      "scope": "通过国名、《共同纲领》并选举中央人民政府委员会，体现中国共产党领导的多党合作团结建设精神。",
+      "aliases": [
+        "政协第一届全体会议",
+        "新政协第一届全体会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:d2de3c7be28ecbe1",
+      "canonical_name": "“大跃进”",
+      "node_type": "event",
+      "definition": "1958年全国掀起的片面追求经济建设高速度的运动。",
+      "scope": "忽视客观经济规律，造成国民经济比例失调，与人民公社化运动同属“大跃进”时期错误。",
+      "aliases": [
+        "大跃进运动",
+        "大跃进"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:d7eccc6eb50a8547",
+      "canonical_name": "恢复联合国合法权利",
+      "node_type": "event",
+      "definition": "1971年中华人民共和国恢复在联合国的一切合法权利。",
+      "scope": "是20世纪70年代中国外交突破之一，区别于恢复安理会常任理事国席位等具体表述。",
+      "aliases": [
+        "恢复在联合国的合法权利",
+        "中国恢复联合国合法席位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:da95824ef2540799",
+      "canonical_name": "毛泽东思想",
+      "node_type": "concept",
+      "definition": "以毛泽东为代表的中国共产党人把马克思列宁主义基本原理同中国具体实际相结合形成的理论成果。",
+      "scope": "不仅是新民主主义革命的指导思想，也是社会主义革命和社会主义建设的指导思想，区别于毛泽东个人思想。",
+      "aliases": [
+        "毛泽东思想体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:e399d85326674d50",
+      "canonical_name": "亚非会议",
+      "node_type": "event",
+      "definition": "1955年4月在印度尼西亚万隆召开的亚非国家国际会议。",
+      "scope": "是战后第一次没有西方殖民国家参加的国际会议，中国提出并坚持“求同存异”方针推动会议达成协议。",
+      "aliases": [
+        "万隆会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:e5d585add8d59e7d",
+      "canonical_name": "社会主义基本制度",
+      "node_type": "institution",
+      "definition": "1956年底社会主义改造基本完成、1954年宪法确立政治制度并确立马克思主义指导地位后建立的社会主义制度。",
+      "scope": "标志中国进入社会主义社会，为当代中国发展进步奠定根本政治前提和制度基础，涵盖政治、经济等方面。",
+      "aliases": [
+        "社会主义制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:e9818ef6c789cbb8",
+      "canonical_name": "中共八大",
+      "node_type": "event",
+      "definition": "1956年召开的中国共产党第八次全国代表大会。",
+      "scope": "正确分析国内主要矛盾和主要任务，是我国建设社会主义道路的一次成功探索，区别于1958年八大二次会议。",
+      "aliases": [
+        "中国共产党第八次全国代表大会",
+        "八大"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:f6b53ddbdbe2fe9e",
+      "canonical_name": "《中国人民政治协商会议共同纲领》",
+      "node_type": "institution",
+      "definition": "1949年中国人民政治协商会议第一届全体会议通过的新中国建国纲领。",
+      "scope": "具有临时宪法作用，没有提出明确的社会主义目标和任务，具有过渡性和临时性特征。",
+      "aliases": [
+        "《共同纲领》",
+        "共同纲领"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:历史:faf35e8891af1cb9",
+      "canonical_name": "独立的、比较完整的工业体系和国民经济体系",
+      "node_type": "property",
+      "definition": "改革开放前新中国建立起来的门类较齐全、相对独立完整的工业体系和国民经济体系。",
+      "scope": "为后续现代化建设提供物质基础，强调体系完整性而非某一具体工业部门成就。",
+      "aliases": [
+        "独立完整的工业体系和国民经济体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

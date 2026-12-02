@@ -1,0 +1,442 @@
+{
+  "subject": "语文",
+  "batch": 10,
+  "request_ids": [
+    "kfch:语文:e52ee5bdffc4a904",
+    "kfch:语文:e909bfac5197a3e1",
+    "kfch:语文:ee011a4600d3f052",
+    "kfch:语文:f277689cf6b2c5c3",
+    "kfch:语文:f73c61b0852bf868",
+    "kfch:语文:f80ca11befad520c",
+    "kfch:语文:fb98a6be88cd9494",
+    "kfch:语文:ff5112d7e5ead092",
+    "kfch:语文:0489af631750bf51",
+    "kfch:语文:12ad97cd69940bfa",
+    "kfch:语文:1a0f26dc7b72c8bd",
+    "kfch:语文:1bbe00a92fff7ad8",
+    "kfch:语文:23aa5be95aa87efd",
+    "kfch:语文:28815b4013ac41e5",
+    "kfch:语文:2d5e02a851f7df11",
+    "kfch:语文:2fd94a299a633e3b",
+    "kfch:语文:3efa5d7ccedba507",
+    "kfch:语文:407740a3f579e79f",
+    "kfch:语文:4f1921e8927e3209",
+    "kfch:语文:6643e3b38fab436d",
+    "kfch:语文:6d7ee97bf101dcbe",
+    "kfch:语文:74103d2fc6128929",
+    "kfch:语文:753b42b73f644be2",
+    "kfch:语文:779efeb2cb8f408b",
+    "kfch:语文:7a882e5cc86a9161",
+    "kfch:语文:7cf830d4fa8b6b30",
+    "kfch:语文:7de31f039696ea94",
+    "kfch:语文:820b1edfa8c78b3d",
+    "kfch:语文:86c0b6f00c7bb0c5",
+    "kfch:语文:8968b7057e3e4c6b"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:e52ee5bdffc4a904",
+      "canonical_name": "默写常见的名句名篇",
+      "node_type": "concept",
+      "definition": "高考语文要求准确写出课标与教材规定背诵篇目中名句名篇的考查内容，包括直接默写与理解式默写两种形式。",
+      "scope": "适用于专题13所收录的高中教材背诵篇目与课标要求背诵的其他篇目；其下位对象为具体篇目，不含文言文阅读理解等其他考点。",
+      "aliases": [
+        "名句名篇默写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:e909bfac5197a3e1",
+      "canonical_name": "将进酒",
+      "node_type": "concept",
+      "definition": "唐代李白沿用乐府旧题创作的七言歌行，以劝酒放歌抒发怀才不遇的愤激与自信。",
+      "scope": "在本专题中作为背诵篇目，考查其中名句的识记与理解式默写，不展开为独立的文学史专题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:ee011a4600d3f052",
+      "canonical_name": "六国论",
+      "node_type": "concept",
+      "definition": "北宋苏洵所作的史论，论述六国破灭弊在赂秦，借古事以讽谏时政。",
+      "scope": "在本专题中作为背诵篇目，考查名句默写；其论证方法与思想内容属论述类文本阅读范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:f277689cf6b2c5c3",
+      "canonical_name": "报任安书",
+      "node_type": "concept",
+      "definition": "西汉司马迁写给任安的书信体散文，陈述自己受刑的缘由与发愤著书之志。",
+      "scope": "在本专题中作为背诵篇目，考查名句默写；不涉及书信文体知识的系统讲解。",
+      "aliases": [
+        "报任少卿书"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:f73c61b0852bf868",
+      "canonical_name": "登快阁",
+      "node_type": "concept",
+      "definition": "北宋黄庭坚所作的七言律诗，写登快阁所见所感并抒发归隐之思。",
+      "scope": "在本专题中作为背诵篇目，考查名句默写；诗歌鉴赏层面的手法分析不在本对象范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:f80ca11befad520c",
+      "canonical_name": "涉江采芙蓉",
+      "node_type": "concept",
+      "definition": "汉代《古诗十九首》中的一首五言诗，写采芳赠远而相思难寄的情怀。",
+      "scope": "在本专题中作为背诵篇目，考查名句默写；不涉及《古诗十九首》整体文学史知识的展开。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:fb98a6be88cd9494",
+      "canonical_name": "阿房宫赋",
+      "node_type": "concept",
+      "definition": "唐代杜牧所作的赋体散文，铺写阿房宫的奢华与秦的速亡，以讽谏当世君主。",
+      "scope": "在本专题中作为背诵篇目，考查名句默写；赋体特征与写作手法的分析属文学类文本阅读范围。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:ff5112d7e5ead092",
+      "canonical_name": "游园",
+      "node_type": "concept",
+      "definition": "明代汤显祖《牡丹亭》中的一出，高中教材节选其【皂罗袍】等唱段作为背诵内容。",
+      "scope": "在本专题中作为背诵篇目，考查曲词名句的默写；戏曲文体与情节不作展开。",
+      "aliases": [
+        "牡丹亭·游园"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.8
+    },
+    {
+      "id": "kfch:语文:0489af631750bf51",
+      "canonical_name": "驳论文",
+      "node_type": "text_type",
+      "definition": "针对错误或反动的思想、言论、行动等加以驳斥，以驳论为主的文章。",
+      "scope": "与立论文相对，行文多在树靶、析误、立正的过程中展开；判断依据是文章以驳论为主而非以立论为主。",
+      "aliases": [
+        "驳论性文章"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:12ad97cd69940bfa",
+      "canonical_name": "比较材料异同题",
+      "node_type": "skill",
+      "definition": "要求比较两则或两则以上材料在信息来源、报道侧重点、观点立场、语言表达等方面异同的主观题。",
+      "scope": "适用于信息类文本阅读中的多材料（复合文本）阅读；单则材料内部的前后比较不在其适用范围。",
+      "aliases": [
+        "材料异同比较题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:1a0f26dc7b72c8bd",
+      "canonical_name": "通讯",
+      "node_type": "text_type",
+      "definition": "运用记叙、描写、议论等多种表达方式，具体生动地报道新闻事件或典型人物的新闻体裁。",
+      "scope": "属新闻的一种，与消息相比篇幅更长、形象性更强而时效稍缓；分人物通讯、事件通讯、工作通讯、概貌通讯等。",
+      "aliases": [
+        "通讯报道"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:1bbe00a92fff7ad8",
+      "canonical_name": "实用类文本",
+      "node_type": "text_type",
+      "definition": "以传递实用信息为主要目的的文本类别，通常分为新闻传媒类作品、知识性读物和社会交往类文本。",
+      "scope": "与论述类文本并列，同属信息类文本阅读的两大阅读对象；涵盖新闻、调查报告、传记、科普文章、演讲、致辞等。",
+      "aliases": [
+        "实用性文本"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:23aa5be95aa87efd",
+      "canonical_name": "访谈",
+      "node_type": "text_type",
+      "definition": "就某人、某事或特定问题访问专家或知情者，以谈话纪实方式进行报道的文章。",
+      "scope": "形式上由问答组成，内容具有针对性、专题性、典型性；与消息、通讯等叙述体式的新闻体裁相区别。",
+      "aliases": [
+        "访谈录"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:28815b4013ac41e5",
+      "canonical_name": "信息筛选、理解、分析题六大错误类型",
+      "node_type": "method",
+      "definition": "信息类文本选择题选项设置的六类常见错误，即无中生有、以偏概全、曲解文意、偷换概念、张冠李戴、混淆时态或条件关系。",
+      "scope": "用于判定文内信息筛选、理解、分析类选择题的设误方式；不涵盖论证方法分析和图表转换类试题的设误判断。",
+      "aliases": [
+        "六大错误类型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:2d5e02a851f7df11",
+      "canonical_name": "特写",
+      "node_type": "text_type",
+      "definition": "以描写为主要手段，截取新闻事件中最有表现力和特征的片段，集中突出地表现新闻人物、事件或主题的新闻体裁。",
+      "scope": "分人物特写、事件特写、景物特写；与通讯相比更强调片段的截取与镜头式的再现。",
+      "aliases": [
+        "新闻特写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:2fd94a299a633e3b",
+      "canonical_name": "信息类文本阅读",
+      "node_type": "concept",
+      "definition": "以求知求真的态度与方式阅读文本，获取相关信息并在实际情境中加以运用的阅读活动，又称信息性阅读。",
+      "scope": "阅读对象包括论述类文本与实用类文本，文本形式有单一文本与复合文本（非连续性文本）；以拓宽知识面、提升思维品质为目的。",
+      "aliases": [
+        "信息性阅读"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:3efa5d7ccedba507",
+      "canonical_name": "信息类文本阅读客观题",
+      "node_type": "skill",
+      "definition": "信息类文本阅读中各类选择题的总称，包括文内信息筛选理解分析、观点推理判断、文外信息印证、论证与说明方法分析、图表转换梳理等考点。",
+      "scope": "仅指客观题（选择题），不含主观简答题；作答强调定位比对、逻辑推断与图表拼装。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:407740a3f579e79f",
+      "canonical_name": "观点迁移运用题",
+      "node_type": "skill",
+      "definition": "要求运用文本中的观点去分析题干所给生活情境或具体问题的主观题。",
+      "scope": "适用于信息类文本阅读的主观题作答，按审题干明要求、找准契合点、结合观点分析情境三步进行；与概括题、比较题的作答指向不同。",
+      "aliases": [
+        "观点迁移题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:4f1921e8927e3209",
+      "canonical_name": "信息类文本阅读四步法",
+      "node_type": "method",
+      "definition": "阅读信息类文本的通读步骤，即判断文本类型、圈点关键信息、厘清行文思路、把握材料异同并明确命题意图。",
+      "scope": "属整体阅读策略，适用于单一文本与多材料文本的通读阶段；不涉及各具体题型的作答步骤。",
+      "aliases": [
+        "四步阅读法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:语文:6643e3b38fab436d",
+      "canonical_name": "书评",
+      "node_type": "text_type",
+      "definition": "评论或介绍书籍，探求其创作的思想性、学术性、知识性和艺术性的文章。",
+      "scope": "以书为对象作出价值判断，常含介绍、评价与推荐；与侧重个人阅读体会的读后感不同。",
+      "aliases": [
+        "图书评论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:6d7ee97bf101dcbe",
+      "canonical_name": "科普文章",
+      "node_type": "text_type",
+      "definition": "以科学技术知识为题材、用文艺性笔调写成的说明性文章，分科学小品和介绍性说明文。",
+      "scope": "具有短小性、知识性、文学性、思想性；阅读时关注说明对象及其特征、说明顺序、结构特点与说明方法。",
+      "aliases": [
+        "科普文"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:74103d2fc6128929",
+      "canonical_name": "论点",
+      "node_type": "concept",
+      "definition": "作者对所议论问题所持的见解或主张，回答证明什么的问题。",
+      "scope": "一般表述为一句准确鲜明的话，位置可在开头、结尾、中间或标题；一篇文章只有一个中心论点并由其统率分论点。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:753b42b73f644be2",
+      "canonical_name": "信息筛选、理解、分析题",
+      "node_type": "skill",
+      "definition": "信息类文本中要求筛选、理解并分析文内信息的单项选择题。",
+      "scope": "按扫描锁定、圈点勾画、比较分析三步作答，只判断选项转述是否改变原文原意；与文外信息印证题、图表题不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:779efeb2cb8f408b",
+      "canonical_name": "论证",
+      "node_type": "concept",
+      "definition": "用论据证明论点的方法和过程，回答怎样证明的问题。",
+      "scope": "包括论证结构与论证方法，旨在揭示论点与论据之间的内在逻辑关系；与论点、论据并列为议论文三要素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:7a882e5cc86a9161",
+      "canonical_name": "图表转换、梳理题",
+      "node_type": "skill",
+      "definition": "要求把文字材料转换为图表或将图表转换为文字再作判断的客观题。",
+      "scope": "适用于含数据图、流程图、结构图的信息类文本；按检索归纳要点、提取图表要素、拼装组合比对三步作答。",
+      "aliases": [
+        "图表转换题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:7cf830d4fa8b6b30",
+      "canonical_name": "调查报告",
+      "node_type": "text_type",
+      "definition": "对某项工作、事件或问题深入调查后，将材料系统整理、分析研究，以书面形式向领导或组织汇报的文书。",
+      "scope": "具有写实性、针对性和逻辑性；阅读时关注观点与材料的统一及数据运用，并联系社会背景评价其倾向和影响。",
+      "aliases": [
+        "调研报告"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:7de31f039696ea94",
+      "canonical_name": "论证方法",
+      "node_type": "method",
+      "definition": "用论据证明论点的具体方法，如举例论证、对比论证、比喻论证、类比论证、因果论证、道理论证、归谬法等。",
+      "scope": "是论证的组成部分，只回答用什么方法证明；不含论证结构与论证语言的分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:820b1edfa8c78b3d",
+      "canonical_name": "立论文",
+      "node_type": "text_type",
+      "definition": "用确凿事实和充分理由从正面论证自己观点、以立论为主的文章。",
+      "scope": "与驳论文相对，二者依文章以立论为主还是以驳论为主划分；判断时不看是否兼有驳论成分。",
+      "aliases": [
+        "立论性文章"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:86c0b6f00c7bb0c5",
+      "canonical_name": "新闻",
+      "node_type": "text_type",
+      "definition": "对新近发生、正在发生或新近发现的有价值事实的及时报道。",
+      "scope": "特点为内容真实、迅速及时、语言简明；包括消息、通讯、访谈、特写等具体体裁。",
+      "aliases": [
+        "新闻报道"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:8968b7057e3e4c6b",
+      "canonical_name": "消息",
+      "node_type": "text_type",
+      "definition": "又称简讯、短讯或快讯，用概括性叙述和简明文字迅速报道新闻事实的新闻体裁。",
+      "scope": "特点为真、新、活、短，要素为5W+1H，结构一般由标题、导语、主体、背景、结语组成，其中标题、导语、主体必不可少。",
+      "aliases": [
+        "简讯",
+        "短讯",
+        "快讯"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

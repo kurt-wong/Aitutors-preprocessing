@@ -1,0 +1,426 @@
+{
+  "subject": "物理",
+  "batch": 22,
+  "request_ids": [
+    "kfch2:物理:c687cf00b4570286",
+    "kfch2:物理:c9d7880a1a840540",
+    "kfch2:物理:cf8c873911452fd6",
+    "kfch2:物理:d22e6609c9026da0",
+    "kfch2:物理:d52adf232b4846dd",
+    "kfch2:物理:d687e544837799f4",
+    "kfch2:物理:eb2320e56a55722d",
+    "kfch2:物理:f33c203346a12d46",
+    "kfch2:物理:1d24e235ad97f44b",
+    "kfch2:物理:2bb0b0d5fd08e3a0",
+    "kfch2:物理:2e36e61ffb85684a",
+    "kfch2:物理:3750b66894d5fcbe",
+    "kfch2:物理:3eb1c475d0c320cd",
+    "kfch2:物理:5506765cd3988292",
+    "kfch2:物理:5834245563fc30af",
+    "kfch2:物理:5af99315e7f8d5cb",
+    "kfch2:物理:5de0e020547dc3e6",
+    "kfch2:物理:6696a6007259ce34",
+    "kfch2:物理:68e004aa4b083bf4",
+    "kfch2:物理:6ab54c1297beaf85",
+    "kfch2:物理:920d34527b5ec0be",
+    "kfch2:物理:926f22d098a39125",
+    "kfch2:物理:a2375d3ad9543379",
+    "kfch2:物理:a5611c9d678d260c",
+    "kfch2:物理:bb5d8bab8d20d520",
+    "kfch2:物理:bd8448f28b7f5a2a",
+    "kfch2:物理:bf81ada0c8f2583a",
+    "kfch2:物理:c0a68e437d64e949",
+    "kfch2:物理:cc8339b6df62b005",
+    "kfch2:物理:d455a648e638891a"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:c687cf00b4570286",
+      "canonical_name": "干簧管",
+      "node_type": "application",
+      "definition": "干簧管是一种利用磁体靠近时簧片被磁化而吸合接通电路的开关型磁传感器。它能感知磁场并起到开关作用。",
+      "scope": "适用于需要由磁场触发通断的报警、计数、位置检测等场合；输出为开关通断，而非连续磁感应强度。",
+      "aliases": [
+        "磁簧管",
+        "簧片开关"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c9d7880a1a840540",
+      "canonical_name": "电谐振",
+      "node_type": "concept",
+      "definition": "电谐振是接收电路的固有频率与收到的电磁波频率相同时，接收电路中产生的振荡电流最强的现象。",
+      "scope": "发生在可调谐接收电路与外来电磁波之间；产生条件是接收电路固有频率等于电磁波频率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:cf8c873911452fd6",
+      "canonical_name": "应变式力传感器",
+      "node_type": "application",
+      "definition": "应变式力传感器利用电阻应变片感受外力引起的形变，将应变转换为电阻变化并输出与外力对应的电压差值。",
+      "scope": "用于测量力或由力引起的形变；输出大小反映外力，需要转换电路把电阻变化转换为电压信号。",
+      "aliases": [
+        "应变片式力传感器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:d22e6609c9026da0",
+      "canonical_name": "传感器应用的一般模式",
+      "node_type": "model",
+      "definition": "传感器应用的一般模式是把敏感元件、转换元件、转换电路以及显示或计算机系统等环节连接起来，完成非电学量到可处理信号的转换与显示。",
+      "scope": "描述典型传感器系统的组成流程；不限定某一具体传感器或具体被测量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:d52adf232b4846dd",
+      "canonical_name": "解调",
+      "node_type": "process",
+      "definition": "解调是从接收到的高频电流中还原出声音或图像等调制信号的过程，是调制的逆过程。调幅波的解调也叫检波。",
+      "scope": "用于无线电接收端；需先接收并放大高频调制信号，再分离出原始信息。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:d687e544837799f4",
+      "canonical_name": "LC回路电磁振荡分析方法",
+      "node_type": "method",
+      "definition": "分析LC回路电磁振荡时，先根据电容器极板带电性与电流方向判断充电或放电阶段，再依据电荷量q的变化及同步同变或异变关系判断其他物理量变化。",
+      "scope": "用于LC回路电磁振荡的定性分析；需明确电流方向、极板带电和所考察物理量之间的依赖关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:eb2320e56a55722d",
+      "canonical_name": "电容式传感器原理分析方法",
+      "node_type": "method",
+      "definition": "利用C=ε_r S/(4πkd)判断S、d或电介质变化引起的电容变化，并由电容变化推断待测量变化的方法。",
+      "scope": "用于平行板电容器类电容式传感器；需明确被测量改变的是极板正对面积、板间距还是电介质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f33c203346a12d46",
+      "canonical_name": "无阻尼振荡",
+      "node_type": "concept",
+      "definition": "无阻尼振荡是在电磁振荡中无能量损失、振幅不衰减且可持续进行的振荡。",
+      "scope": "属于理想化模型；实际LC回路因电阻和辐射等存在能量损耗，振荡不能无限持续。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:1d24e235ad97f44b",
+      "canonical_name": "气体分子运动特点",
+      "node_type": "property",
+      "definition": "气体分子除碰撞外可认为不受力而做匀速直线运动，能充满容器；频繁碰撞使分子速度大小和方向频繁改变；任一时刻向各方向运动的分子数目几乎相等。",
+      "scope": "描述通常压强和温度下气体分子的微观运动图像；不适用于分子间作用显著或极高压、极低温的稠密气体近似。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:2bb0b0d5fd08e3a0",
+      "canonical_name": "分子力与分子间距离关系",
+      "node_type": "law",
+      "definition": "分子间引力和斥力都随距离增大而减小且斥力变化更快，其合力在r<r0时表现为斥力，r=r0时为零，r>r0时表现为引力，r>10^-9 m时可忽略。",
+      "scope": "描述两个分子间作用力随中心距离r变化的关系；r0约为10^-10 m，是引力和斥力平衡位置。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:2e36e61ffb85684a",
+      "canonical_name": "分子动理论基本内容",
+      "node_type": "principle",
+      "definition": "分子动理论的基本内容是：物体由大量分子组成；分子在做永不停息的无规则运动；分子之间存在着相互作用力。",
+      "scope": "是热学微观解释的基础框架；热学中分子统称包括原子、分子或离子，不完全等同化学分子。",
+      "aliases": [
+        "分子运动论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:3750b66894d5fcbe",
+      "canonical_name": "气体压强微观表达式",
+      "node_type": "formula",
+      "definition": "由分子碰撞器壁的动量定理，结合分子数密度n、单个分子质量m和速率v，可得气体压强p=1/3 nmv^2。",
+      "scope": "针对大量分子碰撞器壁的微观模型；推导中采用理想气体和分子速率统计平均等处理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3eb1c475d0c320cd",
+      "canonical_name": "油酸分子直径公式",
+      "node_type": "formula",
+      "definition": "油酸分子直径公式为d=V/S，其中V为1滴油酸酒精溶液中纯油酸的体积，S为单分子油膜面积。",
+      "scope": "用于油膜法估测分子大小；前提是油酸在水面形成单分子层且分子近似球形紧密排列。",
+      "aliases": [
+        "d=V/S"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:5506765cd3988292",
+      "canonical_name": "分子平均动能",
+      "node_type": "concept",
+      "definition": "分子平均动能是物体内所有分子热运动动能的平均值；温度是分子热运动平均动能的标志。",
+      "scope": "对大量分子统计才有意义；温度相同时不同理想气体分子平均动能相等，但平均速率可不同。",
+      "aliases": [
+        "分子热运动平均动能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:5834245563fc30af",
+      "canonical_name": "球体模型",
+      "node_type": "model",
+      "definition": "球体模型把固体或液体看成由紧挨着的球形分子排列而成，并由分子体积V0与直径d关系得到d=∛(6V0/π)。",
+      "scope": "用于估测固体、液体分子大小或分子间距；不适用于气体分子间距远大于分子本身的情形。",
+      "aliases": [
+        "球形分子模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:5af99315e7f8d5cb",
+      "canonical_name": "物体内能",
+      "node_type": "concept",
+      "definition": "物体内能是物体中所有分子的热运动动能与分子势能的总和。宏观上取决于温度、体积和物质的量。",
+      "scope": "一切物体都具有内能；物体做机械运动具有的机械能不计入内能。",
+      "aliases": [
+        "内能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:5de0e020547dc3e6",
+      "canonical_name": "阿伏加德罗常数",
+      "node_type": "concept",
+      "definition": "阿伏加德罗常数是1 mol任何物质中所含的分子数，用N_A表示，约为6.02×10^23 mol^-1。",
+      "scope": "联系宏观物质的量与微观分子数；对由分子组成的物质适用，具体数值可按精度要求取值。",
+      "aliases": [
+        "阿伏伽德罗常数",
+        "N_A"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:6696a6007259ce34",
+      "canonical_name": "温度是分子平均动能标志",
+      "node_type": "law",
+      "definition": "温度越高，分子热运动的平均动能越大，热运动越剧烈；温度相同时，分子热运动的平均动能一定相等。",
+      "scope": "适用于大量分子组成的系统；只标志平均动能，不直接决定单个分子动能或分子平均速率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:68e004aa4b083bf4",
+      "canonical_name": "PM2.5布朗运动",
+      "node_type": "application",
+      "definition": "PM2.5的无规则运动是空气分子对颗粒撞击不平衡引起的布朗运动；颗粒越小布朗运动越显著，因此PM2.5的无规则运动比PM10更显著。",
+      "scope": "用于说明悬浮颗粒物受分子撞击的布朗运动；PM2.5本身不是分子，其运动不等于分子热运动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:6ab54c1297beaf85",
+      "canonical_name": "扩散现象",
+      "node_type": "concept",
+      "definition": "扩散现象是不同物质相接触时，物质分子彼此进入对方中的现象。",
+      "scope": "可发生在固体、液体和气体中；由分子无规则运动引起，快慢与物态和温度有关。",
+      "aliases": [
+        "扩散"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:920d34527b5ec0be",
+      "canonical_name": "常用微观量关系式",
+      "node_type": "formula",
+      "definition": "常用微观量关系式包括m0=Mmol/N_A=ρVmol/N_A、V0=Vmol/N_A=Mmol/(ρN_A)、N=m/Mmol·N_A等，用于联系宏观量与微观量。",
+      "scope": "适用于由相同分子组成的物质；注意气体密度ρ不等于单个分子质量m0除以单个分子所占体积V0。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:926f22d098a39125",
+      "canonical_name": "油膜法估测油酸分子大小",
+      "node_type": "experiment",
+      "definition": "油膜法估测油酸分子大小是通过配制油酸酒精溶液，测量1滴溶液中纯油酸体积V和单分子油膜面积S，再由d=V/S估测分子直径的实验。",
+      "scope": "用于估测油酸分子大小；需形成单分子油膜并忽略分子间隙，误差来自浓度、体积读数、油膜面积测量等。",
+      "aliases": [
+        "油膜法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:a2375d3ad9543379",
+      "canonical_name": "布朗运动",
+      "node_type": "concept",
+      "definition": "布朗运动是悬浮在液体或气体中的微粒所做的无规则运动，由液体或气体分子对微粒撞击作用不平衡引起。",
+      "scope": "是分子无规则运动的间接证明，不是分子本身的运动；微粒越小、温度越高越显著。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:a5611c9d678d260c",
+      "canonical_name": "分子大小与质量数量级",
+      "node_type": "concept",
+      "definition": "分子大小的数量级约为10^-10 m，分子质量的数量级约为10^-26 kg，分子体积的数量级约为10^-31 m^3。",
+      "scope": "给出一般分子尺度与质量的粗略数量级；不同物质分子差异较大，具体值需由摩尔质量和密度等计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:bb5d8bab8d20d520",
+      "canonical_name": "热运动",
+      "node_type": "concept",
+      "definition": "热运动是分子永不停息的无规则运动，温度越高热运动越剧烈。",
+      "scope": "运动主体是分子；扩散现象和布朗运动可反映热运动，但布朗运动的主体是悬浮微粒而非分子。",
+      "aliases": [
+        "分子热运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:bd8448f28b7f5a2a",
+      "canonical_name": "大气层分子数估算",
+      "node_type": "application",
+      "definition": "大气层分子数估算是由大气压由大气重力产生求出大气总质量，再由n=m/M·N_A估算地球周围空气分子数的方法，并可进一步估算液化大气层厚度。",
+      "scope": "用于数量级估算；采用大气均匀或液化后均匀覆盖等近似，结果约为10^44个分子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:bf81ada0c8f2583a",
+      "canonical_name": "分子势能与分子间距离关系",
+      "node_type": "law",
+      "definition": "分子势能随分子间距离变化：r>r0时分子力为引力，r增大势能增大；r<r0时分子力为斥力，r减小势能增大；r=r0时分子力为零，分子势能最小。",
+      "scope": "描述两个分子间势能与距离的关系；通常规定无限远处势能为零，势能最小位置与零点选取无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:c0a68e437d64e949",
+      "canonical_name": "气体压强微观解释",
+      "node_type": "principle",
+      "definition": "气体压强是大量气体分子不断撞击器壁的结果，器壁受到的作用力与面积之比就是气体压强。",
+      "scope": "从微观上解释气体压强；单个分子撞击间断而不均匀，大量分子总作用表现为连续而均匀。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:cc8339b6df62b005",
+      "canonical_name": "分子势能类比法",
+      "node_type": "method",
+      "definition": "分子势能类比法是用弹簧类比分子势能：r=r0类比弹簧原长、势能最小；r<r0且减小类比压缩、势能增大；r>r0且增大类比伸长、势能增大。",
+      "scope": "用于定性判断分子势能随距离的变化；类比不表示分子间真有弹簧，也不改变势能零点的约定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:d455a648e638891a",
+      "canonical_name": "分子间作用力",
+      "node_type": "concept",
+      "definition": "分子间同时存在引力和斥力，分子间作用力是这两个力的合力；引力和斥力都随距离增大而减小，但斥力变化更快。",
+      "scope": "描述分子间相互作用的合力性质；与分子力随距离的具体关系图像相邻但不等同。",
+      "aliases": [
+        "分子力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

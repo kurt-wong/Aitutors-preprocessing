@@ -1,0 +1,434 @@
+{
+  "subject": "英语",
+  "batch": 0,
+  "request_ids": [
+    "kfch:英语:00fdfb9a09919822",
+    "kfch:英语:01df94f26dc4fe06",
+    "kfch:英语:03395ffff63f9dd7",
+    "kfch:英语:073374d0b84e460d",
+    "kfch:英语:08a80e2511f318f4",
+    "kfch:英语:0992868e973a2b23",
+    "kfch:英语:09b626dc191405aa",
+    "kfch:英语:0a34eda5fbd7b33f",
+    "kfch:英语:0c2b6f6a5e863a8d",
+    "kfch:英语:0d3c9efcac6be1ad",
+    "kfch:英语:0e80b19a5283a217",
+    "kfch:英语:10a5eef7ba90ce2b",
+    "kfch:英语:15a8c20f712af72f",
+    "kfch:英语:17d9a60803a15d58",
+    "kfch:英语:19bbaacb4b366bda",
+    "kfch:英语:1a2e8e7b7a650f31",
+    "kfch:英语:1f3cdd3d99326f0c",
+    "kfch:英语:23428ba941daf30f",
+    "kfch:英语:277d4cc25edf58d5",
+    "kfch:英语:282a1dfd8423ebf9",
+    "kfch:英语:29b2de032609d3e8",
+    "kfch:英语:2a147dfa51d7f0bc",
+    "kfch:英语:2ae66b5ec8a9d86b",
+    "kfch:英语:2ebb6ffba8ec94f1",
+    "kfch:英语:2ff78519814b8df7",
+    "kfch:英语:30a688d84b1c3321",
+    "kfch:英语:33c5f802dcc1905e",
+    "kfch:英语:3764649380e3b7e2",
+    "kfch:英语:37d083c4e8a1985b",
+    "kfch:英语:3843c2a434064207"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:00fdfb9a09919822",
+      "canonical_name": "-'s所有格",
+      "node_type": "language_rule",
+      "definition": "在名词词尾加-'s或-'构成的所有格形式，主要表示有生命名词的所有关系，也可用于时间、距离、价格、节日、国家、城市、机构等。",
+      "scope": "适用于名词作定语表所有关系的场景；以-s结尾的单复数名词写法与读音有差异，需与of所有格和双重所有格区分。",
+      "aliases": [
+        "-'s属格"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:01df94f26dc4fe06",
+      "canonical_name": "all和both",
+      "node_type": "concept",
+      "definition": "all表示三个或三个以上都或全部，both表示两者都；二者可修饰名词、与of连用并充当主语、宾语、同位语或定语。",
+      "scope": "all可修饰可数名词复数和不可数名词，both只修饰可数名词复数；与not连用时表示部分否定而非全部否定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含all与both两个独立用法对象，需分别说明。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:03395ffff63f9dd7",
+      "canonical_name": "人称代词并列顺序",
+      "node_type": "concept",
+      "definition": "指多个人称代词并列作主语或宾语时通常遵循的排列次序，常见为第二人称、第三人称在前，第一人称在后。",
+      "scope": "适用于并列人称代词的语序选择；在强调自己、承担责任或与不定代词并列时存在特殊次序，需与单一人称代词用法区分。",
+      "aliases": [
+        "人称代词排列顺序"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:073374d0b84e460d",
+      "canonical_name": "具体名词抽象化",
+      "node_type": "language_rule",
+      "definition": "指具体名词由表示具体实物转为表示与该实物相关的活动、状态或行为，并由可数名词转为不可数名词的语言现象。",
+      "scope": "常见于固定搭配和零冠词结构中，如at table、go to school等；需与抽象名词具体化及名词普通可数用法区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:08a80e2511f318f4",
+      "canonical_name": "介词短语的构成",
+      "node_type": "concept",
+      "definition": "介词短语由介词和其宾语构成，宾语可为名词、代词、数词、动名词、不定式、副词、形容词或从句等。",
+      "scope": "描述介词短语的内部结构，不涉及介词短语在句中的功能；与介词短语的句法功能对象相邻但不同。",
+      "aliases": [
+        "介词短语结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:0992868e973a2b23",
+      "canonical_name": "短语动词",
+      "node_type": "concept",
+      "definition": "由动词与名词、介词或副词等组合而成、通常作为一个动词单位使用的固定短语。",
+      "scope": "包括动词加介词、及物或不及物动词加副词、动词加名词加介词、动词加副词加介词、动词加反身代词加介词等类型；研究重点是组合后的整体意义和句法行为。",
+      "aliases": [
+        "phrasal verb"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:09b626dc191405aa",
+      "canonical_name": "物质名词与物品、物件名词的转化",
+      "node_type": "language_rule",
+      "definition": "指少数物质名词由表示不可数的物质材料转为表示由该材料制成的物品或物件，从而由不可数名词转为可数名词的现象。",
+      "scope": "适用于glass、paper、cloth、rubber等少数词；转化后词义和可数性同时变化，需与一般物质名词的不可数用法区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:0a34eda5fbd7b33f",
+      "canonical_name": "倍数的表示",
+      "node_type": "concept",
+      "definition": "用twice、double、基数词加times以及特定句型表达倍数关系的语法内容。",
+      "scope": "常见句型包括倍数加as原级as、倍数加比较级than、比较级than加by倍数、倍数加the size等加of、倍数加what从句和倍数加that of；也可用half、分数或百分数表示小于1的倍数。",
+      "aliases": [
+        "倍数表达法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:0c2b6f6a5e863a8d",
+      "canonical_name": "from的用法",
+      "node_type": "concept",
+      "definition": "from是表示起点、来源、范围、开始时间、原因、距离、原料不可见制成、使免遭、判断根据或区别等关系的介词。",
+      "scope": "研究from在不同介词短语中的意义和搭配；需与since、for等表示时间或原因的介词区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:0d3c9efcac6be1ad",
+      "canonical_name": "形容词性物主代词",
+      "node_type": "concept",
+      "definition": "形容词性物主代词是起形容词作用、不能单独使用、只能作名词前置定语或动名词逻辑主语的物主代词。",
+      "scope": "包括my、your、his、her、its、our、their等形式；其加own可表示某人自己的，需与名词性物主代词区分。",
+      "aliases": [
+        "possessive adjective"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:0e80b19a5283a217",
+      "canonical_name": "抽象名词具体化",
+      "node_type": "language_rule",
+      "definition": "指抽象名词由表示性质、特征、状态或情感等抽象意义转为表示具有该特征的具体事物或人，从而可加a或an或变复数的现象。",
+      "scope": "转化后由不可数名词转为可数名词，如success由抽象成功转为一个成功的人或事；需与具体名词抽象化区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:10a5eef7ba90ce2b",
+      "canonical_name": "情态动词",
+      "node_type": "concept",
+      "definition": "情态动词是表示说话者对行为的态度、观点、命令、要求、许诺、威胁、揣测或判断等情态的动词类别。",
+      "scope": "不能单独作谓语，须与动词原形构成谓语，通常无人称和数变化，have to除外；部分情态动词有过去式，需与助动词区分。",
+      "aliases": [
+        "modal verb"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:英语:15a8c20f712af72f",
+      "canonical_name": "on的用法",
+      "node_type": "concept",
+      "definition": "on是表示在物体表面、活动或状态、关于、根据、吃或喝、支付、方向、一就、使用或通过、成员、带着以及具体某天等关系的介词。",
+      "scope": "研究on在介词短语中的多种意义和固定搭配；需与in、at等表示时间或位置的介词区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:17d9a60803a15d58",
+      "canonical_name": "不可数名词复数形式构成的新名词",
+      "node_type": "language_rule",
+      "definition": "指少数不可数名词具有复数形式，且该复数形式词义与原词相关但有区别，从而构成新的名词。",
+      "scope": "例如force变为forces表示兵力或部队，ruin变为ruins表示废墟；研究重点是复数形式带来的词义变化，而非一般可数名词的复数规则。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:19bbaacb4b366bda",
+      "canonical_name": "for的用法",
+      "node_type": "concept",
+      "definition": "for是表示目的、对象或用途、去向、一段时间或距离、等值或比例、支持、原因、安排时间、就而言或对于等关系的介词。",
+      "scope": "研究for在介词短语中的意义和搭配；需与since、during、because of等介词或短语区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:1a2e8e7b7a650f31",
+      "canonical_name": "助动词",
+      "node_type": "concept",
+      "definition": "助动词是本身没有完整词汇意义、只辅助实义动词构成时态、语态、否定句、疑问句等语法形式的动词。",
+      "scope": "主要有be、have、do、shall、will、would、should等，不能单独作谓语；需与情态动词和实义动词区分。",
+      "aliases": [
+        "auxiliary verb"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:1f3cdd3d99326f0c",
+      "canonical_name": "either和neither",
+      "node_type": "concept",
+      "definition": "either表示两者中的任何一个并表肯定，neither表示两者中任何一个都不并表否定；二者可作主语、宾语或定语。",
+      "scope": "后可接单数名词，与of连用时of后跟特指的复数名词或them、us、you；单独作主语或接单数名词作主语时谓语用单数，either或neither of加复数名词作主语时谓语常用单数，有时也用复数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含either与neither两个独立用法对象，需分别说明。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:23428ba941daf30f",
+      "canonical_name": "连接代词和关系代词",
+      "node_type": "concept",
+      "definition": "连接代词用于引导主语从句、宾语从句、表语从句和同位语从句，关系代词用于引导定语从句。",
+      "scope": "本对象只是代词分类中的上位说明，具体用法分别归入名词性从句和定语从句专项；需与疑问代词区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含连接代词与关系代词两个独立类别，应分别展开。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:英语:277d4cc25edf58d5",
+      "canonical_name": "百分数",
+      "node_type": "concept",
+      "definition": "百分数是用基数词加percent表示的百分比表达方式。",
+      "scope": "表示百分数时把基数词放在percent前；百分数of加名词作主语时，谓语单复数常取决于of后的名词，需与分数表达区分。",
+      "aliases": [
+        "百分比"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:282a1dfd8423ebf9",
+      "canonical_name": "as的用法",
+      "node_type": "concept",
+      "definition": "as作介词时可表示作为、当作，也可表示如同、像。",
+      "scope": "本对象聚焦as的介词性用法；其作连词、关系代词或副词等用法需与相应从句或比较结构区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:29b2de032609d3e8",
+      "canonical_name": "双重所有格",
+      "node_type": "language_rule",
+      "definition": "双重所有格是由of加名词所有格或名词性物主代词构成的所有格形式。",
+      "scope": "of短语所修饰名词前通常有数量限定词；与this、that、these、those连用时常带赞赏、厌恶或不满等感情色彩，需与普通of所有格区分。",
+      "aliases": [
+        "双重属格"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:2a147dfa51d7f0bc",
+      "canonical_name": "介词短语的句法功能",
+      "node_type": "concept",
+      "definition": "介词短语在句中可充当定语、状语、表语和宾语补足语。",
+      "scope": "研究介词短语的句法作用而非内部构成；与介词短语的构成对象相邻但不同。",
+      "aliases": [
+        "介词短语的句法作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:2ae66b5ec8a9d86b",
+      "canonical_name": "疑问代词",
+      "node_type": "concept",
+      "definition": "疑问代词是表达疑问意义、一般置于句首构成特殊疑问句的代词，可作主语、宾语、表语或定语。",
+      "scope": "疑问代词没有性别和数量变化，除who外也没有格的变化；需与连接代词和关系代词区分。",
+      "aliases": [
+        "interrogative pronoun"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:2ebb6ffba8ec94f1",
+      "canonical_name": "it的用法",
+      "node_type": "concept",
+      "definition": "it是第三人称单数主格或宾格代词，可充当主语、宾语或表语，并有指代、形式主语、形式宾语和强调句型等多种用法。",
+      "scope": "可指代上文事物、想法、this或that、性别不明的婴儿、身份不明者、可确认事物或已知事实、情形，以及时间、天气、距离和环境；需与one、that等替代词区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:2ff78519814b8df7",
+      "canonical_name": "形容词作定语时的位置",
+      "node_type": "language_rule",
+      "definition": "形容词作定语时一般位于名词前作前置定语，多个形容词并列时有固定排序，特定形容词或结构可后置。",
+      "scope": "排序涉及限定词、数词、描绘性形容词、大小长短形状、新老温度、颜色、国籍、材料、用途类别等；表语形容词、修饰复合不定代词、成对形容词、带介词短语或不定式短语、数量词短语等情形可后置。",
+      "aliases": [
+        "形容词定语位置"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:30a688d84b1c3321",
+      "canonical_name": "集体名词的数",
+      "node_type": "concept",
+      "definition": "集体名词的数指集体名词按可数性集体名词、统称性不可数集体名词和通常视为复数的集体名词分类，并据此决定谓语动词单复数。",
+      "scope": "可数性集体名词单数主语侧重整体时谓语常用单数、侧重个体时常用复数，复数主语谓语用复数；统称性集体名词通常不可数，需与普通可数名词的数区分。",
+      "aliases": [
+        "集体名词数的一致性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:33c5f802dcc1905e",
+      "canonical_name": "名词所有格",
+      "node_type": "concept",
+      "definition": "名词所有格是表示所有关系并作定语的名词形式，包括名词词尾加-'s、of加名词和双重所有格三种形式。",
+      "scope": "研究名词所有格的构成和句法作用；其下位形式如-'s所有格和双重所有格另有独立条目，包含关系不视为重复。",
+      "aliases": [
+        "名词属格"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:3764649380e3b7e2",
+      "canonical_name": "动词的基本形式",
+      "node_type": "language_rule",
+      "definition": "动词的基本形式包括动词原形、一般现在时第三人称单数、过去式、过去分词和现在分词。",
+      "scope": "涉及规则动词过去式和过去分词的-ed构成与读音、双写规则、现在分词-ing构成及不规则形式记忆；需与动词时态和语态的具体用法区分。",
+      "aliases": [
+        "动词五种基本形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:37d083c4e8a1985b",
+      "canonical_name": "情态动词+have done结构",
+      "node_type": "concept",
+      "definition": "情态动词加have done是表示对过去情况的推测或虚拟的结构，如must have done、can't have done、may have done、should have done、needn't have done等。",
+      "scope": "不同情态动词与have done组合表达肯定推测、否定推测、本可做而未做、本不必做而做了等不同意义；需与情态动词加动词原形区分。",
+      "aliases": [
+        "情态动词完成式结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:英语:3843c2a434064207",
+      "canonical_name": "some和any",
+      "node_type": "concept",
+      "definition": "some和any是表示一些、若干的不定代词或限定词，some常用于肯定句，any常用于否定句、疑问句和条件状语从句。",
+      "scope": "some也可用于希望肯定回答的疑问句或表建议邀请，any在肯定句中与单数可数名词连用表示任何一个；二者还可作副词，some表大约，any表一点儿或丝毫。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含some与any两个独立用法对象，需分别说明。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

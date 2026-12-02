@@ -1,0 +1,458 @@
+{
+  "subject": "物理",
+  "batch": 23,
+  "request_ids": [
+    "kfch2:物理:e1870d6f6514efc6",
+    "kfch2:物理:0001f2020f27eba0",
+    "kfch2:物理:00c775eeeee9cf3a",
+    "kfch2:物理:01f1d6c47ccea2bb",
+    "kfch2:物理:01fb8910c4ea8c18",
+    "kfch2:物理:04201a3daf91f8ea",
+    "kfch2:物理:07cc4753713cd65b",
+    "kfch2:物理:0baba783fb119a68",
+    "kfch2:物理:0cd4c2b72a4efe52",
+    "kfch2:物理:11fab11664d6e003",
+    "kfch2:物理:146a0b7d515fa841",
+    "kfch2:物理:16a84a3a77a4e91f",
+    "kfch2:物理:25f4ffee925fb5a2",
+    "kfch2:物理:28aa7114b94c2a47",
+    "kfch2:物理:322c635a2b98364c",
+    "kfch2:物理:479d69875f78cbe0",
+    "kfch2:物理:558fda214a268cbe",
+    "kfch2:物理:55aa61f588da2396",
+    "kfch2:物理:5834d287bd179540",
+    "kfch2:物理:6301b1fda986e222",
+    "kfch2:物理:75b2bcf1c56dc7f7",
+    "kfch2:物理:76a5d4639b80f1f5",
+    "kfch2:物理:789af523d97ee8fd",
+    "kfch2:物理:7ab6ff770cac4275",
+    "kfch2:物理:7ee45c9cc2e2ec9f",
+    "kfch2:物理:84ff43ec49fcf68c",
+    "kfch2:物理:8df63fecbf1bf9f8",
+    "kfch2:物理:8df7e805e594b589",
+    "kfch2:物理:93e97da773dff8ed",
+    "kfch2:物理:94abbd6609e3ac68"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:e1870d6f6514efc6",
+      "canonical_name": "立方体模型",
+      "node_type": "model",
+      "definition": "一种估算气体分子平均占有空间和分子间距的微观模型，将气体分子视为位于若干等大小立方体中心，每个立方体体积等于每个分子平均占有的体积V0。",
+      "scope": "适用于分子数目很大、分子间空隙远大于分子本身、只需作数量级估算的气体；d=∛V0表示相邻分子平均间距的估算。",
+      "aliases": [
+        "气体分子立方体模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:0001f2020f27eba0",
+      "canonical_name": "浸润",
+      "node_type": "concept",
+      "definition": "一种液体与固体接触时润湿固体并附着在固体表面的现象。",
+      "scope": "其成因由液体分子间作用与液体和固体分子间作用的强弱比较决定；前者弱于后者时浸润，反之不浸润。",
+      "aliases": [
+        "浸润现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:00c775eeeee9cf3a",
+      "canonical_name": "绝对零度",
+      "node_type": "concept",
+      "definition": "热力学温度的下限，即T=0 K，是低温的理论极限。",
+      "scope": "只能无限接近而不能达到；不是摄氏零度，与摄氏温度零点不同。",
+      "aliases": [
+        "0 K",
+        "热力学温度零点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:01f1d6c47ccea2bb",
+      "canonical_name": "热平衡",
+      "node_type": "concept",
+      "definition": "两个系统相互接触传热后，各自状态参量不再随时间变化的状态。",
+      "scope": "描述系统之间没有净热交换的条件；与单个系统内部达到稳定状态的平衡态概念不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:01fb8910c4ea8c18",
+      "canonical_name": "等压变化",
+      "node_type": "process",
+      "definition": "一定质量气体在压强保持不变时发生的状态变化过程。",
+      "scope": "对理想气体遵循盖-吕萨克定律，体积与热力学温度成正比；与等温变化、等容变化按控制参量区分。",
+      "aliases": [
+        "等压过程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:04201a3daf91f8ea",
+      "canonical_name": "各向异性",
+      "node_type": "property",
+      "definition": "晶体沿不同方向某些物理性质不同的特性。",
+      "scope": "常见于单晶体，如导热性、导电性、光学性质随方向不同；多晶体和非晶体通常表现各向同性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:07cc4753713cd65b",
+      "canonical_name": "非晶体",
+      "node_type": "concept",
+      "definition": "原子或分子排列不规则、无空间周期性、没有确定熔化温度且物理性质各向同性的固体。",
+      "scope": "与晶体相对；不能仅凭外形判断，应看有无确定熔点及微观排列特征。",
+      "aliases": [
+        "非晶态固体",
+        "无定形体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0baba783fb119a68",
+      "canonical_name": "克拉伯龙方程",
+      "node_type": "formula",
+      "definition": "描述理想气体状态量关系的方程pV=nRT，其中n为气体的物质的量，R为普适气体常量。",
+      "scope": "适用于理想气体，也可由一定质量理想气体状态方程改写得到；R=8.31 J/(mol·K)。",
+      "aliases": [
+        "pV=nRT",
+        "普适气体方程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0cd4c2b72a4efe52",
+      "canonical_name": "热力学系统",
+      "node_type": "concept",
+      "definition": "热学中作为研究对象的由大量分子组成的系统，系统之外与其相互作用的其他物体称为外界。",
+      "scope": "用于区分研究对象与外界，便于分析能量和物质交换；与具体容器、气体等实例相关但不等同。",
+      "aliases": [
+        "热学系统"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:11fab11664d6e003",
+      "canonical_name": "温控装置",
+      "node_type": "application",
+      "definition": "利用密闭气体等压膨胀或压缩推动水银柱移动，使电路接通或断开以实现温度控制的装置。",
+      "scope": "以气体等压变化和电路接触点位置为条件；设定温度由水银柱上升或下降至接触点决定。",
+      "aliases": [
+        "温度控制装置"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:146a0b7d515fa841",
+      "canonical_name": "气体实验定律的微观解释",
+      "node_type": "concept",
+      "definition": "用气体分子数密度、分子平均动能和碰撞器壁的微观机制解释气体实验定律。",
+      "scope": "基于理想气体分子模型，说明温度、体积变化如何影响压强；不替代宏观实验定律本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:16a84a3a77a4e91f",
+      "canonical_name": "理想气体",
+      "node_type": "model",
+      "definition": "在任何温度、任何压强下都遵从气体实验定律的气体，是对实际气体的理想化模型。",
+      "scope": "实际气体在压强不太大、温度不太低时可近似视为理想气体；模型忽略分子自身体积和分子间相互作用。",
+      "aliases": [
+        "理想气体模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:25f4ffee925fb5a2",
+      "canonical_name": "液体表面张力",
+      "node_type": "concept",
+      "definition": "作用在液体表面层内、使液面绷紧的力，方向与液面相切且垂直于分界线。",
+      "scope": "来源于表面层分子间引力，使液面有收缩到表面积最小的趋势；与浸润、毛细现象相关但不同。",
+      "aliases": [
+        "表面张力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:28aa7114b94c2a47",
+      "canonical_name": "玻意耳定律",
+      "node_type": "law",
+      "definition": "一定质量的某种气体在温度不变时，压强与体积成反比，即pV=C或p1V1=p2V2。",
+      "scope": "适用于温度不变、质量一定的气体，实际气体在压强不太大、温度不太低时近似成立；描述等温变化。",
+      "aliases": [
+        "玻意耳-马略特定律",
+        "pV=C"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:322c635a2b98364c",
+      "canonical_name": "理想气体状态方程分态式",
+      "node_type": "formula",
+      "definition": "一定质量气体分成若干部分或若干部分合成一份时，总状态量关系可写成p0V0/T0=p1V1/T1+…+pnVn/Tn。",
+      "scope": "要求变化前后气体总质量不变；用于分态或合态且各部分可分别视为理想气体的情形。",
+      "aliases": [
+        "分态式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:物理:479d69875f78cbe0",
+      "canonical_name": "多晶体",
+      "node_type": "concept",
+      "definition": "由许多单晶体杂乱无章组合而成、有确定熔点但没有规则几何外形且物理性质各向同性的晶体。",
+      "scope": "属于晶体，与非晶体的区别之一是有确定熔点；与单晶体在规则外形和各向异性上不同。",
+      "aliases": [
+        "多晶"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:558fda214a268cbe",
+      "canonical_name": "查理定律",
+      "node_type": "law",
+      "definition": "一定质量的某种气体在体积不变时，压强与热力学温度成正比，即p=CT或p1/T1=p2/T2。",
+      "scope": "适用于质量一定、体积不变的气体，描述等容变化；实际气体在压强不太大、温度不太低时近似成立。",
+      "aliases": [
+        "p/T=C"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:55aa61f588da2396",
+      "canonical_name": "晶体的微观结构",
+      "node_type": "concept",
+      "definition": "晶体中原子或分子、离子按一定规则排列并具有空间周期性，且在平衡位置附近做微小振动的结构特征。",
+      "scope": "用于解释晶体有确定熔点、各向异性等宏观性质；与非晶体中粒子排列无空间周期性相对。",
+      "aliases": [
+        "晶体微观结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:5834d287bd179540",
+      "canonical_name": "盖-吕萨克定律",
+      "node_type": "law",
+      "definition": "一定质量的某种气体在压强不变时，体积与热力学温度成正比，即V=CT或V1/T1=V2/T2。",
+      "scope": "适用于质量一定、压强不变的气体，描述等压变化；实际气体在压强不太大、温度不太低时近似成立。",
+      "aliases": [
+        "盖·吕萨克定律",
+        "V/T=C"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6301b1fda986e222",
+      "canonical_name": "液晶的光学各向异性",
+      "node_type": "property",
+      "definition": "分子取向排列的液晶对不同方向光呈现不同光学性质的性质。",
+      "scope": "是液晶在特定分子取向排列下表现出的性质；不是所有液晶态都必然具有。",
+      "aliases": [
+        "液晶光学各向异性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:75b2bcf1c56dc7f7",
+      "canonical_name": "液晶",
+      "node_type": "concept",
+      "definition": "介于固态和液态之间的一种物质状态，既有液体的流动性，又在一定程度上具有晶体分子的规则排列性质。",
+      "scope": "分子取向排列时可表现光学各向异性；与普通液体、晶体和非晶体均有区别。",
+      "aliases": [
+        "液晶态",
+        "液态晶体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:76a5d4639b80f1f5",
+      "canonical_name": "晶体",
+      "node_type": "concept",
+      "definition": "具有确定熔点的一类固体；其中单晶体有规则外形和各向异性，多晶体则各向同性。",
+      "scope": "与无确定熔点的非晶体相对；判断晶体不能只看外形，应看有无确定熔点及结构特征。",
+      "aliases": [
+        "结晶固体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:789af523d97ee8fd",
+      "canonical_name": "等温变化",
+      "node_type": "process",
+      "definition": "一定质量气体在温度保持不变时发生的状态变化过程。",
+      "scope": "对理想气体遵循玻意耳定律，压强与体积成反比；与等压变化、等容变化按控制参量区分。",
+      "aliases": [
+        "等温过程"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:7ab6ff770cac4275",
+      "canonical_name": "热平衡定律",
+      "node_type": "law",
+      "definition": "如果两个系统分别与第三个系统达到热平衡，那么这两个系统彼此之间也必定处于热平衡。",
+      "scope": "又称热力学第零定律，是建立温度概念和温度计测温的逻辑基础。",
+      "aliases": [
+        "热力学第零定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:7ee45c9cc2e2ec9f",
+      "canonical_name": "平衡态",
+      "node_type": "concept",
+      "definition": "在没有外界影响时，经过足够长时间系统各部分状态参量达到稳定的状态。",
+      "scope": "描述单个系统内部宏观状态稳定；与两个系统间达到热平衡的热平衡概念不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:84ff43ec49fcf68c",
+      "canonical_name": "玻璃管—水银柱模型",
+      "node_type": "model",
+      "definition": "处理玻璃管内封闭气体压强时，利用同种静止液体在同一水平面上压强相等来建立压强关系的模型。",
+      "scope": "常用于水银柱封闭气体问题，可用cmHg作压强单位简化计算；与立方体模型等微观模型不同。",
+      "aliases": [
+        "玻璃管水银柱模型",
+        "水银柱模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:8df63fecbf1bf9f8",
+      "canonical_name": "变质量问题",
+      "node_type": "method",
+      "definition": "处理充气、抽气、灌气、漏气等气体质量发生变化过程的方法，通过选取整体或隔离部分转化为定质量问题。",
+      "scope": "常见方法有口袋法、隔离法、比较法、推论法；适用于气体实验定律和理想气体状态方程相关计算。",
+      "aliases": [
+        "变质量气体问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:8df7e805e594b589",
+      "canonical_name": "毛细现象",
+      "node_type": "concept",
+      "definition": "浸润液体在细管中上升以及不浸润液体在细管中下降的现象。",
+      "scope": "由表面张力和浸润或不浸润共同作用产生，管的内径越小现象越明显；与单纯浸润不同。",
+      "aliases": [
+        "毛细作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:93e97da773dff8ed",
+      "canonical_name": "理想气体状态方程",
+      "node_type": "formula",
+      "definition": "一定质量理想气体状态变化时，压强和体积的乘积与热力学温度的比保持不变，即pV/T=C或p1V1/T1=p2V2/T2。",
+      "scope": "适用于质量一定的理想气体；与克拉伯龙方程pV=nRT等价，但本式针对固定质量。",
+      "aliases": [
+        "理想气体方程",
+        "pV/T=C"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:94abbd6609e3ac68",
+      "canonical_name": "各向同性",
+      "node_type": "property",
+      "definition": "非晶体沿各个方向的物理性质都相同的特性。",
+      "scope": "多晶体通常也表现各向同性；与单晶体的各向异性相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

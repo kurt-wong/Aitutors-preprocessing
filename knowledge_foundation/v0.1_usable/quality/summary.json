@@ -1,0 +1,143 @@
+{
+  "subjects": {
+    "化学": {
+      "nodes": 714,
+      "contents": 1423,
+      "relations": 550,
+      "scope": 714,
+      "aliases": 424,
+      "merged": 7,
+      "split_candidates": 13,
+      "quarantined": 105
+    },
+    "历史": {
+      "nodes": 1378,
+      "contents": 2716,
+      "relations": 1148,
+      "scope": 1378,
+      "aliases": 905,
+      "merged": 14,
+      "split_candidates": 40,
+      "quarantined": 88
+    },
+    "地理": {
+      "nodes": 723,
+      "contents": 1233,
+      "relations": 541,
+      "scope": 723,
+      "aliases": 462,
+      "merged": 2,
+      "split_candidates": 9,
+      "quarantined": 84
+    },
+    "思想政治": {
+      "nodes": 1030,
+      "contents": 2395,
+      "relations": 1017,
+      "scope": 1030,
+      "aliases": 584,
+      "merged": 6,
+      "split_candidates": 30,
+      "quarantined": 138
+    },
+    "数学": {
+      "nodes": 678,
+      "contents": 750,
+      "relations": 341,
+      "scope": 678,
+      "aliases": 523,
+      "merged": 4,
+      "split_candidates": 19,
+      "quarantined": 1116
+    },
+    "物理": {
+      "nodes": 841,
+      "contents": 1178,
+      "relations": 411,
+      "scope": 841,
+      "aliases": 603,
+      "merged": 3,
+      "split_candidates": 29,
+      "quarantined": 1070
+    },
+    "生物": {
+      "nodes": 754,
+      "contents": 1433,
+      "relations": 603,
+      "scope": 754,
+      "aliases": 394,
+      "merged": 1,
+      "split_candidates": 25,
+      "quarantined": 85
+    },
+    "英语": {
+      "nodes": 456,
+      "contents": 773,
+      "relations": 192,
+      "scope": 456,
+      "aliases": 326,
+      "merged": 12,
+      "split_candidates": 51,
+      "quarantined": 478
+    },
+    "语文": {
+      "nodes": 656,
+      "contents": 843,
+      "relations": 253,
+      "scope": 656,
+      "aliases": 441,
+      "merged": 1,
+      "split_candidates": 14,
+      "quarantined": 46
+    }
+  },
+  "totals": {
+    "nodes": 7230,
+    "contents": 12744,
+    "relations": 5056,
+    "quarantined": 3210
+  },
+  "tiers": {
+    "fact": 10480,
+    "explanation": 2264
+  },
+  "content_levels": {
+    "faithful_paraphrase_with_quote": 8188,
+    "page_confirmed_explanation": 1734,
+    "verbatim_source": 2292,
+    "semantic_consolidation": 530
+  },
+  "relation_levels": {
+    "source_evidence": 4758,
+    "semantic_derived": 298
+  },
+  "relation_types": {
+    "related_to": 1629,
+    "applies_to": 691,
+    "derives_from": 222,
+    "prerequisite": 90,
+    "has_part": 322,
+    "is_a": 313,
+    "part_of": 1459,
+    "contrasts_with": 217,
+    "depends_on": 58,
+    "explains": 55
+  },
+  "audit": {
+    "update": 17039,
+    "rename": 169,
+    "flag": 253,
+    "quarantine": 55,
+    "merge": 50,
+    "create": 714
+  },
+  "quarantine_reasons": {
+    "model_non_knowledge": 44,
+    "content_source_unverifiable": 840,
+    "source_page_is_toc_index": 1519,
+    "index_entry_not_knowledge_content": 438,
+    "all_related_nodes_quarantined": 1567,
+    "curriculum_heading_not_knowledge_object": 46,
+    "toc_index_description": 171
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "subject": "生物",
+  "batch": 14,
+  "request_ids": [
+    "kfch:生物:9653cdc183fd9171",
+    "kfch:生物:96dedee94a65e936",
+    "kfch:生物:98b3929fc2e4e746",
+    "kfch:生物:9d579226dfda8d93",
+    "kfch:生物:a479ca66750dd4b4",
+    "kfch:生物:a6c3850f917bfa20",
+    "kfch:生物:abbe1afaea1d394a",
+    "kfch:生物:bcc34c5e3031d3f2",
+    "kfch:生物:c5d9662de185d1f3",
+    "kfch:生物:c7275aa1bfe0cfcb",
+    "kfch:生物:c859f6c5329b14ef",
+    "kfch:生物:dd756daef0e12e74",
+    "kfch:生物:e20f2abfc827bafb",
+    "kfch:生物:e9a7c11668623acc",
+    "kfch:生物:f57643f8271093de",
+    "kfch:生物:01b992b2c902a3a0",
+    "kfch:生物:0259395a52becf34",
+    "kfch:生物:0ce90052f514cd23",
+    "kfch:生物:0e709c230661e2dc",
+    "kfch:生物:10583ad1011964d5",
+    "kfch:生物:172f199b58929f5e",
+    "kfch:生物:1a62bb29bd6acd10",
+    "kfch:生物:212d4f43ccea41d1",
+    "kfch:生物:22d6894c0a64d50d",
+    "kfch:生物:284935293845d2d8",
+    "kfch:生物:291f498f7577ca48",
+    "kfch:生物:2acaf37b75abee6d",
+    "kfch:生物:348e58f4cd145858",
+    "kfch:生物:375ba3528f8c7eb1",
+    "kfch:生物:37ae2dd69096eaef"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:9653cdc183fd9171",
+      "canonical_name": "反馈调节",
+      "node_type": "concept",
+      "definition": "在一个系统中，系统本身工作的效果反过来作为信息调节该系统工作的调节方式，分为负反馈和正反馈。",
+      "scope": "用于描述维持稳态或偏离稳态的调节机制；负反馈有利于维持稳态，正反馈使系统更加偏离正常水平。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:96dedee94a65e936",
+      "canonical_name": "血糖平衡调节",
+      "node_type": "concept",
+      "definition": "机体通过神经—体液调节维持血糖来源与去向相对平衡的过程，以体液调节为主；胰岛素降低血糖，胰高血糖素升高血糖。",
+      "scope": "研究对象是血糖浓度的稳态维持；调节中枢在下丘脑，涉及胰岛素和胰高血糖素等激素。与具体血糖来源去向知识相邻但不同。",
+      "aliases": [
+        "血糖调节"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:98b3929fc2e4e746",
+      "canonical_name": "激素功能实验探究",
+      "node_type": "concept",
+      "definition": "通过摘除法、移植法、饲喂法或注射法研究动物激素功能的实验方法体系。",
+      "scope": "适用于动物激素功能研究；多肽和蛋白质类激素易被消化酶水解，一般用注射法而不宜饲喂。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:9d579226dfda8d93",
+      "canonical_name": "血糖来源和去向",
+      "node_type": "concept",
+      "definition": "血糖的来源包括食物糖类消化吸收、肝糖原分解和非糖物质转化；去路包括氧化分解、合成糖原和转变为甘油三酯等。",
+      "scope": "说明血液中葡萄糖的来源与去路如何共同维持血糖平衡；不等同于血糖平衡的神经—体液调节机制。",
+      "aliases": [
+        "血糖来源与去路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a479ca66750dd4b4",
+      "canonical_name": "甲状腺激素分泌的调节",
+      "node_type": "concept",
+      "definition": "甲状腺激素分泌受下丘脑—垂体—甲状腺轴分级调节，并受血液中甲状腺激素浓度的反馈调节。",
+      "scope": "研究对象是甲状腺激素分泌量的调控；包括分级调节和负反馈，不涉及甲状腺激素的具体生理作用。",
+      "aliases": [
+        "甲状腺激素分泌调节"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a6c3850f917bfa20",
+      "canonical_name": "体温调定点",
+      "node_type": "concept",
+      "definition": "下丘脑体温调节中枢所设定的体温参考值，体温偏离该值时通过调节产热和散热维持体温恒定。",
+      "scope": "用于解释体温调节中枢的作用方式；不是实际体温本身，也不等同于全部体温调节过程。",
+      "aliases": [
+        "调定点"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:abbe1afaea1d394a",
+      "canonical_name": "抗利尿激素",
+      "node_type": "concept",
+      "definition": "由下丘脑合成并分泌、由垂体释放的激素，可促进肾小管和集合管对水的重吸收。",
+      "scope": "主要参与水盐平衡和尿液浓缩的调节；其缺乏或作用缺陷可导致尿崩症。与醛固酮的钠钾调节不同。",
+      "aliases": [
+        "ADH",
+        "血管升压素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:bcc34c5e3031d3f2",
+      "canonical_name": "醛固酮",
+      "node_type": "concept",
+      "definition": "肾上腺皮质分泌的盐皮质激素，可促进肾小管等对Na+的重吸收和K+的排泄，并相应增加水的重吸收。",
+      "scope": "主要参与盐平衡和水盐平衡调节；与抗利尿激素促进水重吸收的作用对象和侧重点不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:c5d9662de185d1f3",
+      "canonical_name": "胰岛素",
+      "node_type": "concept",
+      "definition": "胰岛B细胞分泌的蛋白质类激素，作用于全身，促进组织细胞摄取、利用和储存葡萄糖，从而降低血糖。",
+      "scope": "是降低血糖的主要激素；与胰高血糖素升高血糖的作用相反，共同参与血糖平衡调节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:c7275aa1bfe0cfcb",
+      "canonical_name": "垂体",
+      "node_type": "concept",
+      "definition": "内分泌腺，分为腺垂体和神经垂体；腺垂体分泌促激素和生长激素等，神经垂体释放下丘脑合成的抗利尿激素和催产素。",
+      "scope": "作为内分泌系统的重要腺体参与分级调节；神经垂体自身不能合成其释放的抗利尿激素和催产素。",
+      "aliases": [
+        "脑下垂体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c859f6c5329b14ef",
+      "canonical_name": "体液调节",
+      "node_type": "concept",
+      "definition": "激素等化学物质通过体液传送的方式对生命活动进行调节，其主要内容是激素调节。",
+      "scope": "与神经调节并列，强调化学物质经体液运输发挥作用；不把所有体液中的调节物质都等同于激素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:dd756daef0e12e74",
+      "canonical_name": "激素调节的特点",
+      "node_type": "concept",
+      "definition": "激素调节具有通过体液运输、作用于靶器官和靶细胞、作为信使传递信息以及微量高效等特点。",
+      "scope": "概括激素调节的一般特征；激素一经靶细胞接受并起作用后就失活，不提供能量也不起催化作用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e20f2abfc827bafb",
+      "canonical_name": "尿崩症",
+      "node_type": "concept",
+      "definition": "因抗利尿激素不同程度缺乏或肾脏对ADH敏感性缺陷，导致肾小管重吸收水功能障碍的疾病。",
+      "scope": "临床特点为多尿、烦渴、低比重尿或低渗尿；与糖尿病的高血糖和尿糖表现不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:e9a7c11668623acc",
+      "canonical_name": "糖尿病",
+      "node_type": "concept",
+      "definition": "以高血糖和尿糖为主要表现的疾病，1型与胰岛素分泌减少有关，2型可能与组织细胞对胰岛素敏感性降低有关。",
+      "scope": "研究对象是糖代谢异常疾病；1型可注射胰岛素治疗，2型机制不同于1型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:f57643f8271093de",
+      "canonical_name": "内分泌系统",
+      "node_type": "concept",
+      "definition": "由内分泌腺和分散的内分泌细胞组成的系统，通过分泌激素调节生命活动。",
+      "scope": "包括垂体、甲状腺、肾上腺、胰腺、卵巢、睾丸等内分泌腺；与神经系统共同参与机体调节。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:01b992b2c902a3a0",
+      "canonical_name": "极性运输",
+      "node_type": "concept",
+      "definition": "在胚芽鞘、芽、幼叶和幼根中，生长素只能从形态学上端运输到形态学下端的单方向运输。",
+      "scope": "是一种主动运输，消耗能量并需要载体蛋白；区别于生长素在成熟组织中的其他运输方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:0259395a52becf34",
+      "canonical_name": "细胞免疫",
+      "node_type": "process",
+      "definition": "当病原体进入细胞内部时，主要靠T细胞直接接触靶细胞来作战的特异性免疫方式。",
+      "scope": "针对胞内病原体等靶细胞发挥作用；与主要靠抗体作战的体液免疫相区别。",
+      "aliases": [
+        "细胞介导免疫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:0ce90052f514cd23",
+      "canonical_name": "体液免疫",
+      "node_type": "process",
+      "definition": "B细胞激活后产生抗体，抗体存在于体液中，主要靠抗体作战的特异性免疫方式。",
+      "scope": "B细胞活化需要病原体接触和辅助性T细胞辅助；辅助性T细胞分泌细胞因子促进B细胞分裂分化，抗体随体液循环并与特定病原体结合。",
+      "aliases": [
+        "抗体介导免疫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:0e709c230661e2dc",
+      "canonical_name": "免疫治疗",
+      "node_type": "application",
+      "definition": "在病原体感染后，通过注射免疫活性物质或免疫抑制剂，以增强或降低免疫系统功能的治疗方法。",
+      "scope": "属于感染后治疗手段；与感染前注射疫苗的免疫预防不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:10583ad1011964d5",
+      "canonical_name": "艾滋病",
+      "node_type": "concept",
+      "definition": "由HIV感染引起的获得性免疫缺陷病，HIV主要侵染辅助性T细胞，最终可导致特异性免疫功能几乎丧失。",
+      "scope": "传播途径包括性接触传播、血液传播和母婴传播；与HIV病毒本身是疾病与病原体的关系。",
+      "aliases": [
+        "获得性免疫缺陷综合征",
+        "AIDS"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:172f199b58929f5e",
+      "canonical_name": "免疫诊断",
+      "node_type": "application",
+      "definition": "利用抗原抗体反应的高度特异性进行疾病诊断的方法。",
+      "scope": "属于免疫学应用；其机理是抗原与相应抗体特异性结合，不涉及治疗。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:1a62bb29bd6acd10",
+      "canonical_name": "免疫自稳",
+      "node_type": "concept",
+      "definition": "机体清除衰老或损伤的细胞，进行自身调节以维持内环境稳态的免疫功能。",
+      "scope": "是免疫系统的基本功能之一；区别于免疫防御和免疫监视。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:212d4f43ccea41d1",
+      "canonical_name": "三代疫苗技术",
+      "node_type": "concept",
+      "definition": "疫苗技术按发展代次包括第一代减毒活疫苗和灭活疫苗、第二代重组蛋白疫苗、第三代重组载体疫苗和核酸疫苗。",
+      "scope": "用于概括疫苗制备技术类型；不同代疫苗的免疫效果、安全性和接种要求不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称涵盖第一代、第二代和第三代疫苗技术，可按代次拆分为多个独立对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:生物:22d6894c0a64d50d",
+      "canonical_name": "免疫系统",
+      "node_type": "concept",
+      "definition": "由免疫器官、免疫细胞和免疫活性物质共同构成的人体系统，是免疫调节的结构和物质基础。",
+      "scope": "包括免疫器官、免疫细胞和免疫活性物质三部分；与免疫调节功能相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:284935293845d2d8",
+      "canonical_name": "细胞因子风暴",
+      "node_type": "concept",
+      "definition": "免疫应答时免疫细胞分泌大量细胞因子，细胞因子又刺激免疫细胞，正反馈调节失灵所引起的现象。",
+      "scope": "可发生于多种疾病；本质是细胞因子网络过度激活和正反馈失控。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:291f498f7577ca48",
+      "canonical_name": "HIV",
+      "node_type": "concept",
+      "definition": "人类免疫缺陷病毒，是RNA病毒，属于逆转录病毒，主要攻击人体免疫系统并侵染辅助性T细胞。",
+      "scope": "是艾滋病的病原体；与艾滋病疾病本身不同。",
+      "aliases": [
+        "人类免疫缺陷病毒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:2acaf37b75abee6d",
+      "canonical_name": "非特异性免疫",
+      "node_type": "concept",
+      "definition": "生来就有、在长期进化过程中遗传下来的天然防御功能，包括第一、二道防线，对多种病原体起作用且无特异性。",
+      "scope": "与特异性免疫相区别；不针对某一特定病原体，也不产生针对特定抗原的记忆细胞。",
+      "aliases": [
+        "先天性免疫",
+        "固有免疫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:348e58f4cd145858",
+      "canonical_name": "免疫预防",
+      "node_type": "application",
+      "definition": "在病原体感染前注射疫苗等经处理的抗原，激发机体自身免疫反应，产生抗体和记忆细胞的预防措施。",
+      "scope": "属于感染前预防；与感染后增强或降低免疫功能的免疫治疗不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:375ba3528f8c7eb1",
+      "canonical_name": "免疫豁免",
+      "node_type": "concept",
+      "definition": "机体某些特定部位如眼、睾丸、脑在植入异体组织后不发生排斥且移植组织可长期存活的现象。",
+      "scope": "说明特定部位免疫排斥反应较弱或受限制；不等同于全身免疫耐受。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:37ae2dd69096eaef",
+      "canonical_name": "抗原呈递细胞",
+      "node_type": "concept",
+      "definition": "包括B细胞、树突状细胞和巨噬细胞等，能摄取和加工处理抗原，并将抗原信息暴露在细胞表面呈递给其他免疫细胞的细胞。",
+      "scope": "参与特异性免疫的抗原识别和激活过程；不同于单纯吞噬病原体的吞噬细胞。",
+      "aliases": [
+        "APC"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

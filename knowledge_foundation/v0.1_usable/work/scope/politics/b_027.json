@@ -1,0 +1,416 @@
+{
+  "subject": "思想政治",
+  "batch": 27,
+  "request_ids": [
+    "kfch:思想政治:3089b5312c67c2a2",
+    "kfch:思想政治:350db924fb5ce219",
+    "kfch:思想政治:3f24dc85326dd0d0",
+    "kfch:思想政治:441b5b2e4824fc66",
+    "kfch:思想政治:4a398a4dfdca1ab8",
+    "kfch:思想政治:4c588e9c29c245f2",
+    "kfch:思想政治:4c9bae6882cbbf5d",
+    "kfch:思想政治:5a1abd9a5414b45c",
+    "kfch:思想政治:5c42b861ff098bbc",
+    "kfch:思想政治:5e6da2b4f16f97f0",
+    "kfch:思想政治:688c4f0fb0f40359",
+    "kfch:思想政治:689d5619fc1772ba",
+    "kfch:思想政治:6af4a6cdac38325b",
+    "kfch:思想政治:7419a898d2e1ecc0",
+    "kfch:思想政治:748bf6e12048278a",
+    "kfch:思想政治:7e11638c8cd26f73",
+    "kfch:思想政治:816548516c112b44",
+    "kfch:思想政治:8e5a7b9333998751",
+    "kfch:思想政治:9325e95b9d5e5e10",
+    "kfch:思想政治:9a380842a2f44fde",
+    "kfch:思想政治:9c40db9eb1d71028",
+    "kfch:思想政治:a0f83b0bf1b8b45a",
+    "kfch:思想政治:a6ad11a990b974a7",
+    "kfch:思想政治:ac289287ed80af7c",
+    "kfch:思想政治:aca732e79b011e93",
+    "kfch:思想政治:b2f957ba99601508",
+    "kfch:思想政治:b6e8d7f310f1c05f",
+    "kfch:思想政治:b7785c9a3a268a1d",
+    "kfch:思想政治:b7b3291e8e17cd6c",
+    "kfch:思想政治:d0e2a0086e0246b7"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:3089b5312c67c2a2",
+      "canonical_name": "纠纷的多元解决方式",
+      "node_type": "concept",
+      "definition": "指发生纠纷后可供当事人选择的多种解决途径，主要包括和解、调解、仲裁和诉讼。",
+      "scope": "适用于民事纠纷等社会争议的解决；诉讼是最后途径，调解通常被优先考虑，但不同途径的适用条件和效力不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:350db924fb5ce219",
+      "canonical_name": "附带民事诉讼",
+      "node_type": "institution",
+      "definition": "指在刑事诉讼过程中，因被告人的犯罪行为遭受物质损失的被害人等提起的、要求赔偿物质损失的民事诉讼。",
+      "scope": "以刑事诉讼正在进行为前提；国家、集体财产受损失时，人民检察院可在提起公诉时提起附带民事诉讼。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:3f24dc85326dd0d0",
+      "canonical_name": "辩护人",
+      "node_type": "concept",
+      "definition": "指在刑事诉讼中接受犯罪嫌疑人、被告人委托或依法接受指派，帮助其进行辩护等诉讼活动的人。",
+      "scope": "适用于刑事诉讼；辩护人具有独立诉讼地位，不同于附属于被代理人的诉讼代理人。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:441b5b2e4824fc66",
+      "canonical_name": "在线矛盾纠纷多元化解平台",
+      "node_type": "concept",
+      "definition": "指互联网时代建设的、具有在线咨询、评估、调解、仲裁等功能的纠纷解决平台。",
+      "scope": "服务于纠纷主体便捷解决争议；其功能是辅助多元解纷，不取代诉讼等法定途径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:思想政治:4a398a4dfdca1ab8",
+      "canonical_name": "仲裁委员会",
+      "node_type": "concept",
+      "definition": "指我国依法设立、受理仲裁案件的仲裁机构。",
+      "scope": "独立于行政机关，与行政机关无隶属关系；其管辖权来自当事人仲裁协议，无协议一般无权受理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4c588e9c29c245f2",
+      "canonical_name": "诉讼代理人",
+      "node_type": "concept",
+      "definition": "指在民事诉讼、行政诉讼中帮助当事人进行诉讼活动，或在刑事诉讼中帮助被害人、自诉人、附带民事诉讼当事人进行诉讼活动的人。",
+      "scope": "适用于各类诉讼中的代理关系；诉讼代理人不具有独立诉讼地位，附属于被代理人。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4c9bae6882cbbf5d",
+      "canonical_name": "公开审判制度",
+      "node_type": "institution",
+      "definition": "指人民法院审理案件的过程和结果原则上依法向社会公开的审判制度。",
+      "scope": "适用于法院审判活动；涉及国家秘密、个人隐私、商业秘密、未成年人犯罪等案件可不公开审理，但宣判仍应公开。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5a1abd9a5414b45c",
+      "canonical_name": "不正当竞争行为的危害",
+      "node_type": "concept",
+      "definition": "指经营者实施不正当竞争行为对市场竞争秩序、其他经营者合法权益以及自身造成的负面后果。",
+      "scope": "用于评价违反反不正当竞争法行为的后果；包括扰乱竞争秩序、损害其他经营者权益和给行为人带来经济与法律不利后果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:5c42b861ff098bbc",
+      "canonical_name": "审判监督程序",
+      "node_type": "concept",
+      "definition": "指人民法院对已经发生法律效力的判决、裁定发现确有错误时进行再次审理、予以纠正的程序。",
+      "scope": "针对生效裁判的纠错程序，不同于针对一审未生效裁判的二审程序；通常称再审程序。",
+      "aliases": [
+        "再审程序"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:5e6da2b4f16f97f0",
+      "canonical_name": "不正当竞争行为的判断标准",
+      "node_type": "concept",
+      "definition": "指认定某项经营行为构成不正当竞争所需考察的主体、行为、损害、因果关系和主观过错等要件。",
+      "scope": "适用于反不正当竞争法上的责任认定；通常要求主体为经营者，并以过错推定原则判断主观过错。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:688c4f0fb0f40359",
+      "canonical_name": "诉讼权利",
+      "node_type": "concept",
+      "definition": "指诉讼法赋予当事人在诉讼过程中享有的各项程序性权利。",
+      "scope": "适用于民事诉讼、行政诉讼和刑事诉讼等诉讼活动；司法机关应保障当事人充分行使。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:689d5619fc1772ba",
+      "canonical_name": "和解",
+      "node_type": "concept",
+      "definition": "指纠纷发生后，当事人自行协商并达成合意，从而解决纠纷的方式。",
+      "scope": "通常发生于纠纷初期，依靠当事人自主协商；和解协议一般不具有强制执行力，不同于调解、仲裁和诉讼。",
+      "aliases": [
+        "自行和解"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6af4a6cdac38325b",
+      "canonical_name": "仲裁",
+      "node_type": "concept",
+      "definition": "指当事人根据仲裁协议将纠纷提交仲裁机构裁决的纠纷解决方式。",
+      "scope": "包括商事仲裁、劳动争议仲裁等；具有便捷、经济特点，仲裁裁决一经作出即发生法律效力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7419a898d2e1ecc0",
+      "canonical_name": "管辖制度",
+      "node_type": "institution",
+      "definition": "指人民法院系统内部关于受理第一审案件的分工和权限的制度。",
+      "scope": "主要包括级别管辖和地域管辖；起诉应向有管辖权的人民法院提出，以确保案件得到公正、及时审判。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:748bf6e12048278a",
+      "canonical_name": "自诉",
+      "node_type": "concept",
+      "definition": "指被害人或其法定代理人、近亲属为追究被告人刑事责任，直接向人民法院提起的刑事诉讼。",
+      "scope": "适用于法律规定的自诉案件；与由人民检察院提起的公诉相对。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7e11638c8cd26f73",
+      "canonical_name": "刑事诉讼",
+      "node_type": "concept",
+      "definition": "指国家专门机关在当事人和其他诉讼参与人参加下，解决犯罪嫌疑人、被告人是否犯罪、犯何罪以及应处何种刑罚的活动。",
+      "scope": "除自诉案件由自诉人提起自诉外，通常由人民检察院提起公诉；与民事诉讼、行政诉讼在解决对象和程序上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:816548516c112b44",
+      "canonical_name": "起诉",
+      "node_type": "concept",
+      "definition": "指公民、法人或其他组织认为合法权益受到侵害或发生争议，向有管辖权的人民法院提出诉讼请求，要求予以审判的行为。",
+      "scope": "是诉讼程序的第一步，民事诉讼和行政诉讼一般实行不告不理；起诉须向有管辖权的法院提出，符合条件才立案。",
+      "aliases": [
+        "告状"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8e5a7b9333998751",
+      "canonical_name": "侵犯商业秘密",
+      "node_type": "concept",
+      "definition": "指以盗窃、贿赂、欺诈、胁迫、电子侵入等不正当手段获取、披露、使用或允许他人使用权利人商业秘密，以及违反保密义务披露、使用或允许他人使用商业秘密等行为。",
+      "scope": "属于不正当竞争行为的一种；对象是商业秘密，认定需结合获取手段、披露使用行为及保密义务等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:9325e95b9d5e5e10",
+      "canonical_name": "回避制度",
+      "node_type": "institution",
+      "definition": "指审判人员和其他有关人员具有法定不宜参加案件审理或有关诉讼活动情形时，当事人有权要求其退出诉讼的制度。",
+      "scope": "适用于诉讼中的审判人员及其他有关人员；目的在于保证案件公正审理、消除当事人疑虑并增强裁判正当性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:9a380842a2f44fde",
+      "canonical_name": "举证责任",
+      "node_type": "concept",
+      "definition": "指当事人对自己提出的主张或待证事实负有提供证据加以证明的责任。",
+      "scope": "民事诉讼一般实行谁主张谁举证；行政诉讼中行政机关负举证责任；刑事诉讼中公诉案件由人民检察院承担被告人有罪的举证责任，自诉案件由自诉人承担。",
+      "aliases": [
+        "证明责任"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:9c40db9eb1d71028",
+      "canonical_name": "民事诉讼",
+      "node_type": "concept",
+      "definition": "指人民法院在当事人和其他诉讼参与人参加下，解决平等主体之间民事权利和义务纠纷的活动。",
+      "scope": "适用于平等主体之间的财产关系和人身关系纠纷；双方当事人均可提起，一般实行谁主张谁举证。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a0f83b0bf1b8b45a",
+      "canonical_name": "人民调解委员会",
+      "node_type": "concept",
+      "definition": "指依法设立的、调解民间纠纷的群众性组织。",
+      "scope": "主要调解民间纠纷；其达成的调解协议可依法申请司法确认，以取得强制执行力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a6ad11a990b974a7",
+      "canonical_name": "行政诉讼",
+      "node_type": "concept",
+      "definition": "指人民法院应公民、法人或其他组织请求，对行政机关实施的行政行为是否合法进行审查并作出裁判的活动。",
+      "scope": "解决行政行为合法性争议；主要由行政相对人提起，行政机关始终处于被告地位并负举证责任。",
+      "aliases": [
+        "民告官"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:ac289287ed80af7c",
+      "canonical_name": "不当有奖销售",
+      "node_type": "concept",
+      "definition": "指经营者违反法律规定，在有奖销售中实施信息不明确影响兑奖、谎称有奖或故意让内定人员中奖、抽奖式最高奖金额超过五万元等行为。",
+      "scope": "属于不正当竞争行为的一种；适用于经营者有奖销售活动，判断时看奖项信息、中奖方式和最高奖金额等是否违法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:aca732e79b011e93",
+      "canonical_name": "法律援助制度",
+      "node_type": "institution",
+      "definition": "指国家建立法律援助机构，指派律师、基层法律服务工作者、法律援助志愿者等，为经济困难公民和符合法定条件的其他当事人无偿提供法律咨询、代理、刑事辩护等法律服务的制度。",
+      "scope": "适用于符合经济困难等法定条件的公民；民事、行政纠纷中特定事项可申请，维护英雄烈士人格权益或见义勇为等情形可不受经济困难条件限制。",
+      "aliases": [
+        "法律援助"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b2f957ba99601508",
+      "canonical_name": "公诉",
+      "node_type": "concept",
+      "definition": "指人民检察院依照法律规定，代表国家追究被告人刑事责任，向人民法院提起的诉讼。",
+      "scope": "适用于刑事公诉案件；与自诉相对，由检察机关代表国家提起。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b6e8d7f310f1c05f",
+      "canonical_name": "立案",
+      "node_type": "concept",
+      "definition": "指人民法院对符合法律规定的起诉予以登记立案，从而使诉讼开始并进入第一审程序的诉讼环节。",
+      "scope": "发生在起诉之后、审理之前；立案登记后起诉方为原告，被诉方为被告，诉讼程序正式开始。",
+      "aliases": [
+        "登记立案"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b7785c9a3a268a1d",
+      "canonical_name": "司法确认",
+      "node_type": "concept",
+      "definition": "指双方当事人共同向人民法院申请，由人民法院依法确认调解协议效力的程序。",
+      "scope": "申请期限为调解协议生效之日起三十日内；经确认有效的调解协议具有强制执行效力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b7b3291e8e17cd6c",
+      "canonical_name": "仲裁协议",
+      "node_type": "concept",
+      "definition": "指当事人约定将特定纠纷提交仲裁解决的协议，通常表现为合同中的争议解决条款。",
+      "scope": "应载明请求仲裁的意思表示、仲裁事项和选定的仲裁委员会等信息；没有仲裁协议，一方申请仲裁的，仲裁委员会一般不予受理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:d0e2a0086e0246b7",
+      "canonical_name": "诉讼",
+      "node_type": "concept",
+      "definition": "指在纠纷主体参与下，由人民法院依照法定程序解决具体纠纷的活动。",
+      "scope": "是解决纠纷的最后途径；与和解、调解、仲裁相比具有公权性、程序性、强制性和终局性，包括民事诉讼、行政诉讼和刑事诉讼等类型。",
+      "aliases": [
+        "打官司"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

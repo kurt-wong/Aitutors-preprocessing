@@ -1,0 +1,443 @@
+{
+  "subject": "历史",
+  "batch": 30,
+  "request_ids": [
+    "kfch:历史:35ee2d934f9dbdf9",
+    "kfch:历史:64f29d8fa6df3f49",
+    "kfch:历史:6c3c450ad3427491",
+    "kfch:历史:8c68e81f272401d4",
+    "kfch:历史:a7064ca4fdc6a8ff",
+    "kfch:历史:aa60cd04cf9db7cf",
+    "kfch:历史:afb53f0996c8f34b",
+    "kfch:历史:b84ec81225186fc9",
+    "kfch:历史:bf40d98327c1b2cc",
+    "kfch:历史:f55c3a9dad2be883",
+    "kfch:历史:05cd2aa7a6f3a96a",
+    "kfch:历史:194a6bc4248dc1eb",
+    "kfch:历史:1f0562b7fa2a2537",
+    "kfch:历史:2a7df53d9bd9db92",
+    "kfch:历史:32e24340c6b45ade",
+    "kfch:历史:362468d948851dfd",
+    "kfch:历史:4bae7352ea1d1890",
+    "kfch:历史:6f873a76d65f869d",
+    "kfch:历史:793cdcb30c369bb7",
+    "kfch:历史:97092104917d38d9",
+    "kfch:历史:aa8364dbe531cd1a",
+    "kfch:历史:aaba44382f9c3b97",
+    "kfch:历史:b95a3552611f5ade",
+    "kfch:历史:c19e251d2cbc2146",
+    "kfch:历史:c1c8e7ae78553168",
+    "kfch:历史:d45edb21b5c5d0bd",
+    "kfch:历史:dc51c2a471604c1b",
+    "kfch:历史:dcc557f14b1f7242",
+    "kfch:历史:efb8f9a1e92db855",
+    "kfch:历史:f67f5028f0837825"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:35ee2d934f9dbdf9",
+      "canonical_name": "政治中立",
+      "node_type": "principle",
+      "definition": "西方文官制度的一项原则，要求文官在资产阶级各政党之间保持中立，不公开参与政治活动。",
+      "scope": "适用于常任文官队伍，区别于经选举或政治任命产生的政务官。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:64f29d8fa6df3f49",
+      "canonical_name": "西方文官制度",
+      "node_type": "concept",
+      "definition": "19世纪在英国首先建立的官员选拔与管理制度，以公开考试、择优录取、政治中立、职务常任和论功晋升为基本特点。",
+      "scope": "主要适用于资本主义国家常任文官系统，不涵盖政党竞选和政务官政治任命。",
+      "aliases": [
+        "文官制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6c3c450ad3427491",
+      "canonical_name": "上计制",
+      "node_type": "concept",
+      "definition": "秦汉时期对官员进行考核的主要制度，地方郡国定期上报政绩，上计考核结果是官员赏罚的依据。",
+      "scope": "用于中央对地方官员的定期考核，区别于科举等选官制度。",
+      "aliases": [
+        "上计"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:8c68e81f272401d4",
+      "canonical_name": "公务员制度",
+      "node_type": "concept",
+      "definition": "南京国民政府曾建立公务员制度；新中国自1993年开始推行公务员制度，2005年公务员法标志其正式形成。",
+      "scope": "适用于中国近现代公务员选拔与管理，新中国部分区别于西方文官制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:a7064ca4fdc6a8ff",
+      "canonical_name": "晚清选官制度",
+      "node_type": "concept",
+      "definition": "清末废除科举后形成的官员选拔制度，主要包括学堂选官制度和留学毕业生选官制度。",
+      "scope": "适用于晚清新政时期，区别于隋唐至清的科举选官。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:aa60cd04cf9db7cf",
+      "canonical_name": "政党分肥制",
+      "node_type": "concept",
+      "definition": "内阁制和政党政治形成后出现的官员任用制度，执政党将官职分配给本党支持者，造成腐败并影响政府工作连续性。",
+      "scope": "主要存在于近代西方政党政治国家，是文官制度改革前需克服的弊端。",
+      "aliases": [
+        "政党分赃制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:afb53f0996c8f34b",
+      "canonical_name": "台谏合一",
+      "node_type": "concept",
+      "definition": "宋朝监察制度，将御史台和谏院职权合二为一，御史拥有议事权、谏官拥有监察权。",
+      "scope": "属于宋代中央监察体制，目的是强化皇权，区别于此前台谏分职。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b84ec81225186fc9",
+      "canonical_name": "世官制",
+      "node_type": "concept",
+      "definition": "西周至春秋时期官位世袭的制度，贵族世代垄断高官。",
+      "scope": "适用于西周至春秋贵族政治，后随官僚制兴起而逐渐被取代。",
+      "aliases": [
+        "世卿世禄制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:bf40d98327c1b2cc",
+      "canonical_name": "科道",
+      "node_type": "institution",
+      "definition": "明清时期都察院和六科的合称，是行使监察权的中央监察机构。",
+      "scope": "适用于明清中央监察体系，与地方监察或行政机构相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f55c3a9dad2be883",
+      "canonical_name": "官员选拔与管理",
+      "node_type": "concept",
+      "definition": "统摄中国古代官员选拔、考核、监察制度，西方文官制度，以及近代以来中国官员选拔与管理制度的单元主题。",
+      "scope": "用于组织第二单元相关知识，不是单一制度或事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称为单元主题，统摄选官、考核、监察等独立知识点。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:05cd2aa7a6f3a96a",
+      "canonical_name": "朝贡体制",
+      "node_type": "concept",
+      "definition": "历代王朝处理对外关系的基本模式，以周边国家朝贡和王朝回赐为核心，明清政府致力于维护朝贡体制和朝贡贸易体系。",
+      "scope": "主要适用于古代东亚国际关系，区别于近代条约体系和主权国家外交。",
+      "aliases": [
+        "朝贡体系",
+        "朝贡制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:194a6bc4248dc1eb",
+      "canonical_name": "无罪推定",
+      "node_type": "principle",
+      "definition": "近代西方法律原则，指所有被审判者在判决之前都被视为无罪。",
+      "scope": "适用于刑事审判中被告人的地位判定，与有罪推定相对。",
+      "aliases": [
+        "无罪推定原则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:1f0562b7fa2a2537",
+      "canonical_name": "《十二铜表法》",
+      "node_type": "law",
+      "definition": "公元前450年左右罗马共和国颁布的成文法，目的是缓和平民和贵族的矛盾，内容涉及债务法、继承法、婚姻法以及诉讼程序等多个方面。",
+      "scope": "适用于罗马共和国早期公民，是罗马成文法发展的重要起点。",
+      "aliases": [
+        "十二铜表法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:2a7df53d9bd9db92",
+      "canonical_name": "乡约",
+      "node_type": "concept",
+      "definition": "宋朝以后儒学士人教化乡里形成的规约，经政府利用和推广而具有约束力，并与法律合流。",
+      "scope": "主要适用于基层社会教化与治理，区别于国家正式法律。",
+      "aliases": [
+        "乡约制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:32e24340c6b45ade",
+      "canonical_name": "土司制度",
+      "node_type": "concept",
+      "definition": "明朝在西南少数民族地区沿袭元朝办法设立的制度，任用当地少数民族首领担任世袭土司长官，但必须效忠朝廷。",
+      "scope": "适用于西南少数民族地区，体现中央王朝对边疆的间接治理。",
+      "aliases": [
+        "土司制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:362468d948851dfd",
+      "canonical_name": "民法典",
+      "node_type": "law",
+      "definition": "2020年十三届全国人大三次会议通过的《中华人民共和国民法典》，是新中国第一部以法典命名的法律，被称为社会生活的百科全书。",
+      "scope": "调整民事关系，适用于平等民事主体之间的人身关系和财产关系。",
+      "aliases": [
+        "《中华人民共和国民法典》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:4bae7352ea1d1890",
+      "canonical_name": "铸刑书",
+      "node_type": "event",
+      "definition": "郑国子产制定并公布中国历史上最早的成文法，引发早期德治与法治之争。",
+      "scope": "发生于春秋时期郑国，是成文法公布的重要标志。",
+      "aliases": [
+        "子产铸刑书"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:6f873a76d65f869d",
+      "canonical_name": "律令儒家化",
+      "node_type": "process",
+      "definition": "魏晋时期法律以亲属之间尊卑亲疏作为量刑重要原则，以维护儒家提倡的三纲五常。",
+      "scope": "适用于魏晋至后世中国古代法律发展，体现礼法结合趋势。",
+      "aliases": [
+        "法律儒家化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:793cdcb30c369bb7",
+      "canonical_name": "民族关系与国家关系",
+      "node_type": "concept",
+      "definition": "统摄中国古代民族关系与对外交往、近代西方民族国家与国际法、当代中国民族政策与外交的单元主题。",
+      "scope": "用于组织民族关系、对外关系和国际法相关知识，不是单一制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称为单元主题，统摄民族关系、对外交往、国际法等独立知识点。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:97092104917d38d9",
+      "canonical_name": "《唐律疏议》",
+      "node_type": "law",
+      "definition": "唐高宗命人解释《永徽律》撰成的法典，是中国现存最早最完整的封建法典，中华法系确立的标志和礼法结合典范。",
+      "scope": "适用于唐代及后世中华法系，体现礼法结合。",
+      "aliases": [
+        "唐律疏议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:aa8364dbe531cd1a",
+      "canonical_name": "依法治国",
+      "node_type": "concept",
+      "definition": "中共十五大提出的治国基本方略，强调建设社会主义法治国家，1999年和2004年宪法修正案写入相关内容。",
+      "scope": "适用于当代中国法治建设，区别于以人治为主的治理方式。",
+      "aliases": [
+        "依法治国基本方略"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:aaba44382f9c3b97",
+      "canonical_name": "维也纳体系",
+      "node_type": "concept",
+      "definition": "1815年维也纳会议及此后条约建立的国际关系体系，以大国协调、欧洲均势为特征。",
+      "scope": "适用于19世纪欧洲国际关系，是近代国际体系之一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b95a3552611f5ade",
+      "canonical_name": "民族国家",
+      "node_type": "concept",
+      "definition": "欧洲各专制王权国家逐渐转变而成的具有独立主权的国家形态，国家统一和主权独立等特征突出。",
+      "scope": "主要适用于近代欧洲国家形成过程，与国际法中的主权国家概念相关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c19e251d2cbc2146",
+      "canonical_name": "羁縻府州",
+      "node_type": "concept",
+      "definition": "唐朝在少数民族地区首创的地方行政制度，任命各族首领为都督或刺史，允许其继续统辖，但须由中央任命，赋税不上交中央财政。",
+      "scope": "适用于唐代边疆少数民族地区，体现中央对边疆的间接管理。",
+      "aliases": [
+        "羁縻州府"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c1c8e7ae78553168",
+      "canonical_name": "威斯特伐利亚体系",
+      "node_type": "concept",
+      "definition": "1648年《威斯特伐利亚和约》签订后形成的国际关系体系，确立国家领土、主权与独立等原则。",
+      "scope": "适用于近代欧洲国际关系，标志主权国家国际体系的重要发展。",
+      "aliases": [
+        "威斯特伐利亚和约体系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:d45edb21b5c5d0bd",
+      "canonical_name": "社会主义核心价值观",
+      "node_type": "concept",
+      "definition": "当代中国倡导的核心价值观，国家层面为富强、民主、文明、和谐，社会层面为自由、平等、公正、法治，个人层面为爱国、敬业、诚信、友善。",
+      "scope": "适用于当代中国精神文明建设和社会教化，区别于一般法律规范。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:dc51c2a471604c1b",
+      "canonical_name": "1982年宪法",
+      "node_type": "law",
+      "definition": "五届全国人大五次会议通过的新修改的《中华人民共和国宪法》，增加适应改革开放和社会主义现代化建设的新规定，标志我国社会主义民主政治建设进入新阶段。",
+      "scope": "适用于当代中国国家根本制度与公民基本权利义务，是根本法。",
+      "aliases": [
+        "八二宪法",
+        "1982年《中华人民共和国宪法》"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:dcc557f14b1f7242",
+      "canonical_name": "大陆法系",
+      "node_type": "concept",
+      "definition": "以罗马法为基础、以《法国民法典》为代表的世界性法律体系，以成文法为主要法律渊源，也称民法系。",
+      "scope": "主要适用于欧洲大陆及受其影响的国家，与英美法系相区别。",
+      "aliases": [
+        "民法法系",
+        "罗马法系",
+        "法典法系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:efb8f9a1e92db855",
+      "canonical_name": "法律与教化",
+      "node_type": "concept",
+      "definition": "统摄中国古代法治与教化、近代西方法律与教化、当代中国法治与精神文明建设的单元主题。",
+      "scope": "用于组织法律制度和教化实践相关知识，不是单一法律或制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称为单元主题，统摄法律制度、教化实践、法治建设等独立知识点。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:f67f5028f0837825",
+      "canonical_name": "英美法系",
+      "node_type": "concept",
+      "definition": "以判例法为主要法律渊源，由英国、美国等国家构成的法律体系，也称普通法系。",
+      "scope": "主要适用于英美及受其影响的国家和地区，与大陆法系相区别。",
+      "aliases": [
+        "普通法系",
+        "判例法系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

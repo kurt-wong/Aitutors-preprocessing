@@ -1,0 +1,429 @@
+{
+  "subject": "生物",
+  "batch": 10,
+  "request_ids": [
+    "kfch:生物:43541a4dfbacd443",
+    "kfch:生物:4df3232044c805e1",
+    "kfch:生物:56168b38c57d6774",
+    "kfch:生物:5e9b1d1b3e75f560",
+    "kfch:生物:65c4919e7a696b94",
+    "kfch:生物:7180f60d2e358678",
+    "kfch:生物:7bbb879bbac1ea2a",
+    "kfch:生物:7e784403bf52cae5",
+    "kfch:生物:855bc4eddec8eca8",
+    "kfch:生物:8816a5ca8deaea10",
+    "kfch:生物:9e2f242e0a665f60",
+    "kfch:生物:9ebb2f04ebd612b4",
+    "kfch:生物:9ff838855c81e136",
+    "kfch:生物:a17816051cdad4d6",
+    "kfch:生物:a6ddf8e9e953d6d4",
+    "kfch:生物:b09571bc79c6ff1f",
+    "kfch:生物:cc93c4b014721c7f",
+    "kfch:生物:ccb63477ce60393c",
+    "kfch:生物:da41cbc66fb2bbbd",
+    "kfch:生物:e1212e214796662d",
+    "kfch:生物:e6de57ca25bf0e03",
+    "kfch:生物:f013c5e460305364",
+    "kfch:生物:040a581be4b779f2",
+    "kfch:生物:06afc9df8f9cd662",
+    "kfch:生物:086bb1206e835c9c",
+    "kfch:生物:0a5023371a1855d6",
+    "kfch:生物:0fdcb66ffcca46b0",
+    "kfch:生物:27a12aafe0964bfa",
+    "kfch:生物:34c906089c6b45e4",
+    "kfch:生物:3a3dd9d45dea3005"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:43541a4dfbacd443",
+      "canonical_name": "杂交育种",
+      "node_type": "method",
+      "definition": "杂交育种是以基因重组为基本原理，通过不同品种或品系间的杂交，把多个优良性状集中到一个品种中的育种方法。",
+      "scope": "适用于有性生殖且目标性状可由不同亲本组合的作物或家畜育种；其遗传学基础是基因重组，不产生新基因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:4df3232044c805e1",
+      "canonical_name": "育种方式比较",
+      "node_type": "method",
+      "definition": "育种方式比较是汇总比较杂交育种、诱变育种、单倍体育种、多倍体育种和基因工程育种的原理、方法、优缺点及适用目标的归纳性知识。",
+      "scope": "用于依据育种目标选择育种途径；比较对象限于本批次列出的五类育种方式，不等同于某一具体育种方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:56168b38c57d6774",
+      "canonical_name": "染色体组",
+      "node_type": "concept",
+      "definition": "染色体组是细胞中一组完整非同源染色体，形态和功能各不相同，互相协调并携带控制该种生物生长、发育、遗传和变异的全部遗传信息。",
+      "scope": "一个染色体组内不含同源染色体；常用于判断染色体数目变异和多倍体、单倍体的染色体组成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:5e9b1d1b3e75f560",
+      "canonical_name": "原癌基因和抑癌基因",
+      "node_type": "concept",
+      "definition": "原癌基因和抑癌基因是正常细胞中存在、共同调节细胞生长和增殖的两类基因，而不是各指某一个基因。",
+      "scope": "两类基因的突变积累与细胞癌变有关；原癌基因并非癌细胞特有，抑癌基因也不是只在肿瘤中才出现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称合并了原癌基因和抑癌基因两个相互关联但可分别界定的概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:65c4919e7a696b94",
+      "canonical_name": "基因治疗",
+      "node_type": "method",
+      "definition": "基因治疗是通过基因编辑等方法用正常基因取代或修补患者细胞中有缺陷的基因，使细胞恢复或获得正常功能，从而达到治疗疾病目的的方法。",
+      "scope": "适用于由特定基因缺陷导致的疾病；其操作对象是遗传物质，不等同于药物治疗或普通基因检测。",
+      "aliases": [
+        "基因疗法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7180f60d2e358678",
+      "canonical_name": "单倍体育种",
+      "node_type": "method",
+      "definition": "单倍体育种是以染色体数目变异为原理，先通过花药离体培养获得单倍体，再用秋水仙素等处理使染色体数目加倍，从而获得纯种植株的育种方法。",
+      "scope": "可明显缩短育种年限，但技术复杂、要求较高；应与仅得到单倍体的花药离体培养相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7bbb879bbac1ea2a",
+      "canonical_name": "基因检测",
+      "node_type": "method",
+      "definition": "基因检测是通过检测人体细胞中的DNA序列来了解个体基因状况的方法。",
+      "scope": "可用于精确诊断病因、预测个体患病风险及推算后代患遗传病的概率；属于检测手段，不等同于产前诊断或遗传咨询。",
+      "aliases": [
+        "DNA检测"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7e784403bf52cae5",
+      "canonical_name": "显性突变和隐性突变",
+      "node_type": "concept",
+      "definition": "显性突变和隐性突变是按突变效果划分的基因突变类型；显性突变可当代表现新性状，隐性突变在常染色体上当代可能不表现，表现时通常已纯合。",
+      "scope": "用于分析突变个体后代表型与基因型的关系；判断时需结合突变所在染色体和显隐性关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称合并了显性突变和隐性突变两个可分别界定的类型。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:855bc4eddec8eca8",
+      "canonical_name": "产前诊断",
+      "node_type": "method",
+      "definition": "产前诊断是在胎儿出生前确定胎儿是否患有某种遗传病或先天性疾病的医学检查方法。",
+      "scope": "包括羊水检查、B超检查、孕妇血细胞检查和基因检测等；属于优生措施之一，不等同于所有基因检测。",
+      "aliases": [
+        "出生前诊断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:8816a5ca8deaea10",
+      "canonical_name": "调查人群中的遗传病",
+      "node_type": "method",
+      "definition": "调查人群中的遗传病是通过社会调查和家系调查了解某种遗传病在人群中的发病率及其遗传方式的方法。",
+      "scope": "发病率调查需在人群中进行随机抽样并以患者数除以被调查人数计算；遗传方式调查通常需结合家系分析。",
+      "aliases": [
+        "遗传病调查"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9e2f242e0a665f60",
+      "canonical_name": "单基因遗传病",
+      "node_type": "concept",
+      "definition": "单基因遗传病是受一对等位基因控制的遗传病。",
+      "scope": "可按致病基因位于常染色体或性染色体进一步分类；与受多对等位基因控制的多基因遗传病相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9ebb2f04ebd612b4",
+      "canonical_name": "染色体结构变异",
+      "node_type": "concept",
+      "definition": "染色体结构变异是染色体片段发生缺失、重复、倒位或易位，从而改变染色体上基因数目或排列顺序的变异类型。",
+      "scope": "属于染色体变异的一类，与染色体数目变异相区分；结构改变可导致性状改变。",
+      "aliases": [
+        "染色体结构异常"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9ff838855c81e136",
+      "canonical_name": "优生措施",
+      "node_type": "method",
+      "definition": "优生措施是为预防遗传病的产生和发展而采取的一系列措施，包括遗传咨询、产前诊断、禁止近亲结婚和提倡适龄生育等。",
+      "scope": "用于降低遗传病患儿出生风险；是综合措施，不等同于单一遗传咨询或产前诊断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a17816051cdad4d6",
+      "canonical_name": "诱变育种",
+      "node_type": "method",
+      "definition": "诱变育种是以基因突变为主要原理，利用物理、化学等因素处理生物，提高突变率以获得优良变异类型的育种方法。",
+      "scope": "可提高突变率并在较短时间内获得更多优良变异类型，也可大幅度改良某些性状；与基因工程育种和杂交育种的原理不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a6ddf8e9e953d6d4",
+      "canonical_name": "唐氏综合征",
+      "node_type": "concept",
+      "definition": "唐氏综合征又称21三体综合征，是由21号染色体多一条引起的染色体数目异常遗传病。",
+      "scope": "典型病例可由异常卵细胞与正常精子结合形成具有3条21号染色体的个体；属于染色体异常遗传病而非单基因遗传病。",
+      "aliases": [
+        "21三体综合征"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:b09571bc79c6ff1f",
+      "canonical_name": "基因重组",
+      "node_type": "process",
+      "definition": "基因重组是在生物体有性生殖过程中，控制不同性状的基因重新组合，主要发生在减数分裂Ⅰ前期和后期，产生新的基因型。",
+      "scope": "基因重组不产生新基因，只改变基因型组合；区别于基因突变产生新等位基因和染色体变异改变基因数目或排列。",
+      "aliases": [
+        "遗传重组"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:cc93c4b014721c7f",
+      "canonical_name": "染色体异常遗传病",
+      "node_type": "concept",
+      "definition": "染色体异常遗传病是由染色体结构异常或染色体数目异常引起的遗传病。",
+      "scope": "包括染色体结构异常遗传病和染色体数目异常遗传病；与单基因遗传病、多基因遗传病并列。",
+      "aliases": [
+        "染色体病"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ccb63477ce60393c",
+      "canonical_name": "多基因遗传病",
+      "node_type": "concept",
+      "definition": "多基因遗传病是受两对或两对以上等位基因控制的遗传病。",
+      "scope": "在群体中发病率较高，家族聚集倾向明显且易受环境影响；与单基因遗传病和染色体异常遗传病相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:da41cbc66fb2bbbd",
+      "canonical_name": "遗传咨询",
+      "node_type": "method",
+      "definition": "遗传咨询是医生对咨询对象进行身体检查、了解家族病史，作出是否患某种遗传病的诊断，分析遗传病传递方式、推算后代再发风险并提出防治建议的方法。",
+      "scope": "属于优生措施之一；不等同于产前诊断或基因检测，通常结合家系和检测结果进行风险评估。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e1212e214796662d",
+      "canonical_name": "镰状细胞贫血",
+      "node_type": "concept",
+      "definition": "镰状细胞贫血是由基因突变引起的遗传病，患者红细胞呈弯曲镰刀状，易破裂并导致溶血性贫血。",
+      "scope": "是基因突变导致蛋白质结构改变的实例；严重时可致死，不等同于所有染色体异常遗传病。",
+      "aliases": [
+        "镰刀型细胞贫血症",
+        "镰状细胞贫血症"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e6de57ca25bf0e03",
+      "canonical_name": "人类遗传病",
+      "node_type": "concept",
+      "definition": "人类遗传病通常是指由遗传物质改变而引起的人类疾病。",
+      "scope": "包括单基因遗传病、多基因遗传病和染色体异常遗传病；与先天性疾病、家族性疾病不能简单等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:f013c5e460305364",
+      "canonical_name": "细胞癌变",
+      "node_type": "process",
+      "definition": "细胞癌变是正常细胞在原癌基因、抑癌基因等突变积累后转化为癌细胞的过程，癌细胞能无限增殖且形态结构发生显著变化。",
+      "scope": "本质是基因突变积累；癌细胞还可分散转移，与正常细胞的分裂和分化受控状态不同。",
+      "aliases": [
+        "癌变"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:040a581be4b779f2",
+      "canonical_name": "可遗传变异",
+      "node_type": "concept",
+      "definition": "可遗传变异是由遗传物质改变引起、可遗传给后代的变异，来源包括基因重组、基因突变和染色体变异。",
+      "scope": "其特点是随机的、不定向的，为生物进化提供原材料；与仅由环境引起而遗传物质未改变的不遗传变异相区分。",
+      "aliases": [
+        "可遗传的变异"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:06afc9df8f9cd662",
+      "canonical_name": "收割理论",
+      "node_type": "concept",
+      "definition": "收割理论认为捕食者往往捕食个体数量多的物种，避免一种或少数几种生物占绝对优势，为其他物种形成腾出空间，从而有利于增加物种多样性。",
+      "scope": "用于解释捕食者对群落物种多样性的影响；与精明的捕食者策略所强调的捕食者选择年老、病弱或年幼个体不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:086bb1206e835c9c",
+      "canonical_name": "中性突变学说",
+      "node_type": "concept",
+      "definition": "中性突变学说认为大量基因突变是中性的，自然选择对其不起作用，中性突变的逐渐积累可决定生物进化方向。",
+      "scope": "是一种解释分子水平进化的学说；与以自然选择为核心的达尔文进化论在解释对象和机制上有所区别。",
+      "aliases": [
+        "中性学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:生物:0a5023371a1855d6",
+      "canonical_name": "物种",
+      "node_type": "concept",
+      "definition": "物种是能够在自然状态下相互交配并且产生可育后代的一群生物。",
+      "scope": "生殖隔离是区分物种的重要标志；与种群不同，物种强调自然状态下可交配并产生可育后代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:0fdcb66ffcca46b0",
+      "canonical_name": "物种形成",
+      "node_type": "process",
+      "definition": "物种形成是产生新物种的过程，通常涉及突变和基因重组、自然选择以及隔离等环节。",
+      "scope": "隔离是物种形成的必要条件，生殖隔离是物种形成的标志；与物种这一静态分类单位相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:27a12aafe0964bfa",
+      "canonical_name": "精明的捕食者策略",
+      "node_type": "concept",
+      "definition": "精明的捕食者策略是指捕食者大多吃掉被捕食者中年老、病弱或年幼的个体，客观上促进被捕食者种群发展，且一般不能吃掉所有猎物。",
+      "scope": "用于说明捕食者与被捕食者之间的协同进化关系；与收割理论强调捕食增加物种多样性的角度不同。",
+      "aliases": [
+        "精明的捕食者"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:生物:34c906089c6b45e4",
+      "canonical_name": "耐药性细菌",
+      "node_type": "concept",
+      "definition": "耐药性细菌是在抗生素选择作用下，具有耐药性变异的个体存活并繁殖，使种群中耐药基因频率升高的细菌群体或类型。",
+      "scope": "是自然选择导致种群基因频率改变的实例；其耐药性来自可遗传变异，不是抗生素诱导产生的定向变异。",
+      "aliases": [
+        "抗药性细菌"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3a3dd9d45dea3005",
+      "canonical_name": "基因型频率",
+      "node_type": "concept",
+      "definition": "基因型频率是在一个种群基因库中，某个基因型的个体占种群个体总数的比值。",
+      "scope": "用于描述种群遗传结构；与基因频率描述某基因占该位点全部等位基因的比例相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

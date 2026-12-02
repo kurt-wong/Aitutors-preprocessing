@@ -1,0 +1,432 @@
+{
+  "subject": "数学",
+  "batch": 13,
+  "request_ids": [
+    "kfch2:数学:fe588dec0ab3772c",
+    "kfch2:数学:00b6a8744f5f862e",
+    "kfch2:数学:0e1b51658612285c",
+    "kfch2:数学:1d10f9a6c5eb27ad",
+    "kfch2:数学:1ecc4c4f1c7f0e30",
+    "kfch2:数学:23ca4ec3f68f07b9",
+    "kfch2:数学:24edce0ab92c09bd",
+    "kfch2:数学:2df1d9e80cbab31d",
+    "kfch2:数学:2f61105f6d31a2da",
+    "kfch2:数学:3011d909cfc2cec6",
+    "kfch2:数学:31c3e9710773616d",
+    "kfch2:数学:4096e88f3fca36af",
+    "kfch2:数学:466474a80ac68127",
+    "kfch2:数学:4e4f3c05b30c1608",
+    "kfch2:数学:567bd44f76f3e73a",
+    "kfch2:数学:5f447d57e6820e89",
+    "kfch2:数学:5f6fb2154f424f0f",
+    "kfch2:数学:6413e30d0cefde19",
+    "kfch2:数学:6d6fc63f5dcdbefe",
+    "kfch2:数学:7c88be9cd016233d",
+    "kfch2:数学:7ccb5b9ac8711dd1",
+    "kfch2:数学:7d74f1a6c7914b30",
+    "kfch2:数学:8509056d5da34f5d",
+    "kfch2:数学:8ade24dbf2f1286a",
+    "kfch2:数学:90680bb52a22f71b",
+    "kfch2:数学:a17d0b9717eb6f8b",
+    "kfch2:数学:a5fbad77acb43a32",
+    "kfch2:数学:b47e7f26db929de5",
+    "kfch2:数学:b7829157b2b36192",
+    "kfch2:数学:bad594eacbbb94b3"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:fe588dec0ab3772c",
+      "canonical_name": "求百分位数的步骤",
+      "node_type": "method",
+      "definition": "求百分位数是按从小到大排列数据后，计算i=n×p%，再依据i是否为整数确定第p百分位数的方法步骤。",
+      "scope": "适用于可排序的定量数据，n为样本容量，p为百分位；需区分i为整数与非整数两种情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:00b6a8744f5f862e",
+      "canonical_name": "样本点",
+      "node_type": "concept",
+      "definition": "随机试验E的每个可能的基本结果称为样本点，记作ω，是试验中不能再分的最简结果。",
+      "scope": "样本点是构成样本空间的元素；用于逐一描述随机试验的全部基本结果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:0e1b51658612285c",
+      "canonical_name": "总体中个体数估计方法",
+      "node_type": "method",
+      "definition": "通过先从总体抽取容量n1的样本并标记，放回混匀后再抽取容量n2的样本，查出其中带标记个体数m，用N=n1n2/m估计总体个体数的方法。",
+      "scope": "适用于总体封闭、抽样随机且标记个体混匀后放回的情形，通常要求m>0且样本有代表性。",
+      "aliases": [
+        "标记重捕法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:1d10f9a6c5eb27ad",
+      "canonical_name": "样本空间",
+      "node_type": "concept",
+      "definition": "随机试验E的全体样本点所构成的集合称为试验E的样本空间，记作Ω。",
+      "scope": "样本空间作为随机事件的集合论基础，样本点是其元素；可以是有限集或无限集。",
+      "aliases": [
+        "Ω"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:1ecc4c4f1c7f0e30",
+      "canonical_name": "有限样本空间",
+      "node_type": "concept",
+      "definition": "若随机试验只有有限个可能结果ω1,ω2,…,ωn，则由这些结果组成的样本空间Ω={ω1,ω2,…,ωn}称为有限样本空间。",
+      "scope": "仅适用于样本点个数有限的随机试验；样本点个数无限时不是有限样本空间。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:23ca4ec3f68f07b9",
+      "canonical_name": "复杂事件概率求法",
+      "node_type": "method",
+      "definition": "复杂事件概率求法是指先分析事件间关系，明确至少有一个发生、同时发生、恰有一个发生、至多有一个发生等含义，再按互斥或相互独立等情形计算概率的方法。",
+      "scope": "适用于可分解为若干已知概率简单事件的事件；计算前须判断事件间是互斥还是相互独立，不能混用相应公式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:24edce0ab92c09bd",
+      "canonical_name": "求互斥事件概率的方法",
+      "node_type": "method",
+      "definition": "求互斥事件概率可用直接法，也可用间接法：先求事件A的对立事件A补的概率，再由P(A)=1-P(A补)求解。",
+      "scope": "间接法适用于对立事件概率更易求的情形；使用互斥事件加法公式时要求相关事件两两互斥。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:2df1d9e80cbab31d",
+      "canonical_name": "相互独立事件的性质",
+      "node_type": "property",
+      "definition": "相互独立事件具有性质：若A与B相互独立，则A与B补、A补与B、A补与B补也相互独立，且P(AB)=P(A)P(B)。必然事件和不可能事件与任意事件相互独立。",
+      "scope": "用于简化独立事件及其补事件的概率计算；这些性质不适用于互斥事件，互斥与独立不能混淆。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:2f61105f6d31a2da",
+      "canonical_name": "概率",
+      "node_type": "concept",
+      "definition": "概率是刻画随机事件发生可能性大小的客观确定数值，事件A的概率记作P(A)，不随试验次数改变。",
+      "scope": "反映事件的本质属性；频率随试验变化并稳定于概率，二者概念不同。",
+      "aliases": [],
+      "duplicate_of": "kfch2:数学:8ade24dbf2f1286a",
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:3011d909cfc2cec6",
+      "canonical_name": "伪随机数",
+      "node_type": "concept",
+      "definition": "伪随机数是由计算器或计算机按确定算法产生、具有很长周期并类似随机数性质的数，不是真正的随机数。",
+      "scope": "用于随机模拟；其结果依赖算法和初始值，可重复生成，不同于物理随机数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:31c3e9710773616d",
+      "canonical_name": "画树状图法",
+      "node_type": "method",
+      "definition": "画树状图法是通过画树状图按层次列举试验所有可能结果，以求样本点个数或样本空间的方法。",
+      "scope": "适用于按顺序分步进行且每步结果有限的较复杂问题；列举时需按一定顺序做到不重不漏。",
+      "aliases": [
+        "树状图法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:4096e88f3fca36af",
+      "canonical_name": "相等事件",
+      "node_type": "concept",
+      "definition": "若事件B包含A且事件A也包含B，即A与B所含样本点相同，则称事件A与B相等，记作A=B。",
+      "scope": "用于判断事件间的等价关系；相等事件发生情况完全一致，区别于仅概率相等的事件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:466474a80ac68127",
+      "canonical_name": "随机数",
+      "node_type": "concept",
+      "definition": "随机数是在一定范围内随机产生、并且得到该范围内每一个数的机会相等的数。",
+      "scope": "可用于随机模拟和抽样；按来源可分为真随机数与计算器或计算机产生的伪随机数等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:4e4f3c05b30c1608",
+      "canonical_name": "不可能事件",
+      "node_type": "concept",
+      "definition": "空集∅不包含任何样本点，在每次试验中都不会发生，称∅为不可能事件。",
+      "scope": "不可能事件是样本空间的空子集，与必然事件相对；在有限样本空间中其概率为0。",
+      "aliases": [
+        "∅"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:567bd44f76f3e73a",
+      "canonical_name": "蒙特卡洛方法",
+      "node_type": "method",
+      "definition": "蒙特卡洛方法是利用计算器或计算机软件产生随机数做模拟试验，由模拟试验得到的频率来估计概率并解决问题的方法。",
+      "scope": "适用于难以直接计算或实际试验成本较高的问题；模拟次数越多，估计通常越稳定。",
+      "aliases": [
+        "随机模拟方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:5f447d57e6820e89",
+      "canonical_name": "不放回抽取",
+      "node_type": "concept",
+      "definition": "不放回抽取是指抽取物体时每次取出后不再放回，使后一次抽取时被抽对象总数比前一次少的抽取方式。",
+      "scope": "与有放回抽取相对；会改变后续抽取的条件和概率，常用于描述抽样方式。",
+      "aliases": [
+        "无放回抽取"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:5f6fb2154f424f0f",
+      "canonical_name": "随机事件",
+      "node_type": "concept",
+      "definition": "样本空间Ω的子集称为随机事件，简称事件，通常用大写字母A,B,C等表示；当且仅当A中某个样本点出现时称事件A发生。",
+      "scope": "研究可能发生也可能不发生的事件；必然事件Ω和不可能事件∅是两类特殊事件。",
+      "aliases": [
+        "事件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:6413e30d0cefde19",
+      "canonical_name": "并事件",
+      "node_type": "concept",
+      "definition": "由事件A与B至少有一个发生所构成的事件称为A与B的并事件或和事件，记作A∪B或A+B。",
+      "scope": "并事件的样本点属于A或属于B；用于表示至少一个发生的复合事件。",
+      "aliases": [
+        "和事件",
+        "A∪B",
+        "A+B"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:6d6fc63f5dcdbefe",
+      "canonical_name": "包含关系",
+      "node_type": "concept",
+      "definition": "若事件A发生则事件B一定发生，就称B包含A或A包含于B，记作B⊇A或A⊆B。",
+      "scope": "描述事件对应样本点集合的包含关系；由A⊆B可得P(A)≤P(B)，但概率大小不能反推包含。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:7c88be9cd016233d",
+      "canonical_name": "相互独立事件判断方法",
+      "node_type": "method",
+      "definition": "判断两个事件是否相互独立，可直接判断一个事件发生与否是否影响另一个事件，也可用定义验证P(AB)=P(A)P(B)是否成立，或转化为补事件独立性判断。",
+      "scope": "适用于两个或多个事件的独立性判断；不能以事件互斥、概率数值相近等作为独立依据。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:数学:7ccb5b9ac8711dd1",
+      "canonical_name": "事件间运算的方法",
+      "node_type": "method",
+      "definition": "事件间运算的方法是利用事件运算定义、Venn图和集合运算思想，把复杂事件表示为简单事件的和或积，以分析和计算事件的方法。",
+      "scope": "适用于事件关系复杂、需要分解为简单事件的情形；运算中需正确识别并、交、对立等关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:7d74f1a6c7914b30",
+      "canonical_name": "互斥事件",
+      "node_type": "concept",
+      "definition": "如果事件A与B不能同时发生，即A∩B为不可能事件，则称事件A与B互斥或互不相容。",
+      "scope": "互斥事件满足概率加法公式；互斥不一定对立，对立事件一定互斥。",
+      "aliases": [
+        "互不相容事件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:8509056d5da34f5d",
+      "canonical_name": "样本空间中样本点的求法",
+      "node_type": "method",
+      "definition": "求样本空间中样本点可用列举法、列表法或画树状图法，按一定顺序逐一列出试验的所有基本结果。",
+      "scope": "适用于样本点个数有限且可枚举的试验；列举时须不重不漏，分步较复杂时宜用列表或树状图。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:8ade24dbf2f1286a",
+      "canonical_name": "事件的概率",
+      "node_type": "concept",
+      "definition": "对随机事件发生可能性大小的度量数值称为事件的概率，事件A的概率记作P(A)。",
+      "scope": "概率是事件的确定属性，与频率不同；可通过古典概型计算或用频率估计等途径确定。",
+      "aliases": [
+        "概率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:90680bb52a22f71b",
+      "canonical_name": "频率的稳定性",
+      "node_type": "law",
+      "definition": "随着试验次数n增大，事件A发生的频率fn(A)偏离其概率P(A)的幅度会缩小，并逐渐稳定于P(A)，这一性质称为频率的稳定性。",
+      "scope": "为用频率估计概率提供理论依据；稳定性是统计规律，不表示频率随试验次数单调接近概率。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:a17d0b9717eb6f8b",
+      "canonical_name": "概率的单调性",
+      "node_type": "property",
+      "definition": "若事件A包含于事件B，即A⊆B，则P(A)≤P(B)，这一性质称为概率的单调性。",
+      "scope": "用于比较具有包含关系事件的概率；由P(A)≤P(B)不能反推出A⊆B。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:a5fbad77acb43a32",
+      "canonical_name": "交事件",
+      "node_type": "concept",
+      "definition": "由事件A与B同时发生所构成的事件称为A与B的交事件或积事件，记作A∩B或AB。",
+      "scope": "交事件的样本点既属于A又属于B；用于表示同时发生的复合事件。",
+      "aliases": [
+        "积事件",
+        "A∩B",
+        "AB"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:b47e7f26db929de5",
+      "canonical_name": "极大似然法",
+      "node_type": "method",
+      "definition": "极大似然法是依据在一次试验中概率大的事件比概率小的事件更可能出现，选择使观测结果概率最大的假设进行决策的方法。",
+      "scope": "用于根据观测结果推断更可能的来源或参数；需能比较各假设下出现该结果的概率。",
+      "aliases": [
+        "最大似然法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:b7829157b2b36192",
+      "canonical_name": "对立事件",
+      "node_type": "concept",
+      "definition": "如果事件A与B在任何一次试验中有且仅有一个发生，则称事件A与B互为对立事件，事件A的对立事件记作A补。",
+      "scope": "对立事件一定互斥，但互斥事件不一定对立；在样本空间中对立事件互为补集。",
+      "aliases": [
+        "互逆事件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:数学:bad594eacbbb94b3",
+      "canonical_name": "对立事件的概率公式",
+      "node_type": "formula",
+      "definition": "如果事件A与B互为对立事件，那么P(B)=1-P(A)且P(A)=1-P(B)，也可写成P(A补)=1-P(A)。",
+      "scope": "用于直接求概率困难而对对立事件概率易求的情形；使用前提是A与B确为对立事件。",
+      "aliases": [
+        "P(A补)=1-P(A)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

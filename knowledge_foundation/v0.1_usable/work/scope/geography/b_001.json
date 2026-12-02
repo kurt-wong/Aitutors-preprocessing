@@ -1,0 +1,430 @@
+{
+  "subject": "地理",
+  "batch": 1,
+  "request_ids": [
+    "kfch:地理:f16a6458d602aa89",
+    "kfch:地理:f5ac59ad2c800643",
+    "kfch:地理:fdd94caf22d215e2",
+    "kfch:地理:feec3c53ed7d9f92",
+    "kfch:地理:051d4c37df5fe5f8",
+    "kfch:地理:0f3a5d9f8c90d321",
+    "kfch:地理:124ebe696de5926d",
+    "kfch:地理:26d28bebe2df1557",
+    "kfch:地理:2edc8191337a165d",
+    "kfch:地理:468cad3e2e9fec86",
+    "kfch:地理:472465db1c9cc15d",
+    "kfch:地理:51a50adf8d3a9776",
+    "kfch:地理:596b6f5c7154af64",
+    "kfch:地理:5b4bdac606763f37",
+    "kfch:地理:62be843f24d6f547",
+    "kfch:地理:6d8b6f99dfe039e4",
+    "kfch:地理:78c4478630d6a188",
+    "kfch:地理:7c8f2cf59f165364",
+    "kfch:地理:7f25f0ba9a4831b0",
+    "kfch:地理:7f84e31c54d780b4",
+    "kfch:地理:8a36c396b5d242e8",
+    "kfch:地理:9162378afce9cfe1",
+    "kfch:地理:9c4ec1a5be2a5cbc",
+    "kfch:地理:9ccf9a94aa44eeb6",
+    "kfch:地理:a345bd14b9b21a9d",
+    "kfch:地理:a63782585a1504ba",
+    "kfch:地理:a67ff2e5a3e8b40d",
+    "kfch:地理:ab658734d9b94398",
+    "kfch:地理:ae836c3c7cfa9689",
+    "kfch:地理:b26e577082239380"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:f16a6458d602aa89",
+      "canonical_name": "等高线地形图相关计算",
+      "node_type": "concept",
+      "definition": "等高线地形图相关计算是依据等高线数值、等高距和地形部位判断相对高度、陡崖高度、闭合等高线区域海拔及两地气温差的方法集合。",
+      "scope": "适用于等高线地形图判读题，需已知等高距、等高线数值和所求地点位置；不等同于等高线地形图本身的制图原理。",
+      "aliases": [
+        "等高线地形图计算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:f5ac59ad2c800643",
+      "canonical_name": "经度",
+      "node_type": "concept",
+      "definition": "经度是地球表面某点所在经线相对本初子午线的角度距离，从本初子午线向东、向西各划分180度，分别称东经和西经。",
+      "scope": "用于确定地点的东西方向位置和经线差异；东经度向东增大、西经度向西增大，并用于东西半球划分；与纬度共同构成地理坐标。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:fdd94caf22d215e2",
+      "canonical_name": "最短航线",
+      "node_type": "method",
+      "definition": "最短航线是地球表面两点之间沿过两点大圆的劣弧飞行的路径。",
+      "scope": "用于球面两点间方向与航线判断，须区分同一经线圈、同一纬线和不同半球情形；与普通地图上的直线航线不同。",
+      "aliases": [
+        "大圆航线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:feec3c53ed7d9f92",
+      "canonical_name": "通视问题判断",
+      "node_type": "method",
+      "definition": "通视问题判断是通过作地形剖面图并分析视线是否被山脊、山岭、凸形坡或升高地形阻挡来判断两点能否互相看见的方法。",
+      "scope": "适用于等高线地形图上的两点通视判断；需结合地形剖面和坡形，不能仅凭水平距离或海拔高低简单判定。",
+      "aliases": [
+        "通视判断"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:051d4c37df5fe5f8",
+      "canonical_name": "地核",
+      "node_type": "concept",
+      "definition": "地核是地球内部位于古登堡界面以内的圈层，由外核和内核组成。",
+      "scope": "研究地震波传播和地球内部结构时使用；其外核呈液态或熔融状态、内核呈固态等性质需依据地震波资料判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:0f3a5d9f8c90d321",
+      "canonical_name": "生物圈",
+      "node_type": "concept",
+      "definition": "生物圈是地球表层生物及其生存环境的总称，是地球上最大的生态系统。",
+      "scope": "包括全部生物及其生存环境，与其他圈层交错分布；不等同于单个生态系统或某一生物群落。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:124ebe696de5926d",
+      "canonical_name": "大气圈",
+      "node_type": "concept",
+      "definition": "大气圈是由气体和悬浮物质组成的复杂系统，主要成分是氮气和氧气，包围地球并影响温度、提供氧气和产生天气现象。",
+      "scope": "研究地球外部圈层和生命存在条件时使用；与天气现象、大气运动和大气环境问题相关，但不包括地球内部气体。",
+      "aliases": [
+        "大气层"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:26d28bebe2df1557",
+      "canonical_name": "化石",
+      "node_type": "concept",
+      "definition": "化石是保存在沉积岩层中的生物遗体或遗迹，可用于确定地层年代和推断古地理环境。",
+      "scope": "主要出现在沉积岩中；同一时代地层常含相同或相似化石，越古老地层一般含越简单、越低级的生物化石。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:2edc8191337a165d",
+      "canonical_name": "太阳黑子",
+      "node_type": "concept",
+      "definition": "太阳黑子是出现在太阳光球层上的相对低温、亮度较暗的斑点，是太阳活动强弱的标志。",
+      "scope": "位于光球层，常以黑子相对数衡量太阳活动强弱；与色球层的太阳耀斑、日珥和日冕层的日冕物质抛射相区别。",
+      "aliases": [
+        "黑子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:468cad3e2e9fec86",
+      "canonical_name": "地幔",
+      "node_type": "concept",
+      "definition": "地幔是地球内部位于地壳与地核之间的圈层，软流层以上的上地幔顶部与地壳共同组成岩石圈。",
+      "scope": "研究地球内部圈层和岩石圈范围时使用；莫霍界面为其上界，古登堡界面为其下界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:472465db1c9cc15d",
+      "canonical_name": "地球存在生命的条件",
+      "node_type": "concept",
+      "definition": "地球存在生命的条件是地球成为太阳系中唯一存在高级智慧生命星球所具备的外部安全稳定环境和自身适宜温度、适合生物生存的大气及液态水等条件。",
+      "scope": "用于分析地球生命存在原因和比较其他天体；通常从宇宙环境安全稳定与自身三个适中两方面判断，不等同于生命起源过程。",
+      "aliases": [
+        "地球生命存在条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:51a50adf8d3a9776",
+      "canonical_name": "太阳活动",
+      "node_type": "concept",
+      "definition": "太阳活动是太阳大气不同圈层出现的活动现象总称，包括太阳黑子、太阳耀斑、日珥和日冕物质抛射等。",
+      "scope": "分布于光球层、色球层和日冕层，并以黑子相对数等标志强弱；其影响包括扰动电离层、产生极光、磁暴和关联天气气候变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:596b6f5c7154af64",
+      "canonical_name": "太阳系",
+      "node_type": "concept",
+      "definition": "太阳系是由太阳、行星及其卫星、小行星、彗星和行星际物质等构成的天体系统，太阳是中心天体。",
+      "scope": "属于银河系中的天体系统层次，研究行星运动、地球宇宙环境和生命存在条件时使用；与地月系、银河系等层次相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:5b4bdac606763f37",
+      "canonical_name": "太阳耀斑",
+      "node_type": "concept",
+      "definition": "太阳耀斑是太阳色球层上出现的大而亮的斑块，会释放巨大能量。",
+      "scope": "位于色球层，常与太阳黑子活动相关；与日珥、日冕物质抛射等太阳活动类型相区别。",
+      "aliases": [
+        "耀斑"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:62be843f24d6f547",
+      "canonical_name": "中生代",
+      "node_type": "concept",
+      "definition": "中生代是地质年代中距今约2.52亿年至6600万年的阶段，以爬行动物尤其是恐龙盛行、裸子植物极度兴盛为特征。",
+      "scope": "位于古生代之后、新生代之前，包括三叠纪、侏罗纪和白垩纪；末期发生物种大灭绝，是重要成煤期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:6d8b6f99dfe039e4",
+      "canonical_name": "太阳风",
+      "node_type": "concept",
+      "definition": "太阳风是太阳大气不断释放的高速带电粒子流。",
+      "scope": "源自太阳外层大气并向行星际空间扩散；与日冕物质抛射的突发大规模抛射不同，太阳风更强调持续存在的粒子流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:78c4478630d6a188",
+      "canonical_name": "中国天眼选址",
+      "node_type": "concept",
+      "definition": "中国天眼选址是500米口径球面射电望远镜FAST在贵州平塘大窝凼洼地建设的区位选择案例。",
+      "scope": "分析地形、喀斯特地貌、人类活动和大气能见度等条件对大型射电望远镜选址的影响，并涉及科技旅游发展的局限；不等同于FAST本身的结构与观测原理。",
+      "aliases": [
+        "FAST选址"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:地理:7c8f2cf59f165364",
+      "canonical_name": "地质年代表",
+      "node_type": "concept",
+      "definition": "地质年代表是根据地层顺序、生物演化阶段和岩石年龄等，将地球历史按宙、代、纪等时间单位进行系统编年的表。",
+      "scope": "用于表示地球演化阶段和比较地层时代；包含冥古宙、太古宙、元古宙、显生宙及显生宙各代纪，不等同于某一具体年代地层单位。",
+      "aliases": [
+        "地质时间表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:7f25f0ba9a4831b0",
+      "canonical_name": "太阳大气层",
+      "node_type": "concept",
+      "definition": "太阳大气层是太阳外层大气，由光球层、色球层和日冕层组成。",
+      "scope": "用于说明太阳活动现象发生的圈层位置；与太阳内部核反应区相区分。",
+      "aliases": [
+        "太阳大气"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:7f84e31c54d780b4",
+      "canonical_name": "地震波",
+      "node_type": "concept",
+      "definition": "地震波是地震发生时向四周传播的弹性波，分为纵波和横波，波速随通过物质改变而变化。",
+      "scope": "用于探测地球内部结构；纵波可通过固体、液体和气体且速度快，横波只能通过固体且速度慢。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:8a36c396b5d242e8",
+      "canonical_name": "前寒武纪",
+      "node_type": "concept",
+      "definition": "前寒武纪是自地球诞生至距今约5.41亿年的漫长地质时期，包括冥古宙、太古宙和元古宙。",
+      "scope": "位于显生宙之前，以原核生物、真核生物和多细胞生物出现、大气含氧量增加及重要成矿为特征；不包括古生代以来的时期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9162378afce9cfe1",
+      "canonical_name": "莫霍界面",
+      "node_type": "concept",
+      "definition": "莫霍界面是地壳与地幔的分界面，位于地下平均约33千米处，地震波通过时波速均明显加快。",
+      "scope": "作为地球内部圈层划分的不连续面之一；其上为地壳，其下为地幔，与古登堡界面相区别。",
+      "aliases": [
+        "莫霍面"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:9c4ec1a5be2a5cbc",
+      "canonical_name": "地层",
+      "node_type": "concept",
+      "definition": "地层是具有时间顺序的层状岩石，通常具有明显层理构造，先沉积的层在下、后沉积的层在上。",
+      "scope": "用于研究地壳演化和地质年代；一般保存在沉积岩中，与化石、岩层产状等概念相关但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:9ccf9a94aa44eeb6",
+      "canonical_name": "新生代",
+      "node_type": "concept",
+      "definition": "新生代是距今约6600万年至今的地质年代阶段，以现代海陆格局形成、被子植物繁盛、哺乳动物快速发展和第四纪出现人类为特征。",
+      "scope": "位于中生代之后，包括古近纪、新近纪和第四纪；地壳运动剧烈，高大山脉形成，第四纪出现冷暖交替。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:a345bd14b9b21a9d",
+      "canonical_name": "全球三大成煤期",
+      "node_type": "concept",
+      "definition": "全球三大成煤期是古生代石炭纪和二叠纪、中生代侏罗纪和白垩纪、新生代第三纪三个全球性重要成煤时期。",
+      "scope": "用于说明地质历史中植物演化与煤炭形成的关系；各成煤期成煤植物和主要煤种不同，不等同于单个煤田的形成过程。",
+      "aliases": [
+        "三大成煤期"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:a63782585a1504ba",
+      "canonical_name": "太阳辐射",
+      "node_type": "concept",
+      "definition": "太阳辐射是太阳源源不断地以电磁波形式向宇宙空间放射能量的现象，能量来源于太阳内部核聚变。",
+      "scope": "为地球提供光和热，维持地表温度，是水、大气运动和生命活动的主要动力，并为人类生产生活提供能量；与太阳活动相区别。",
+      "aliases": [
+        "太阳辐射能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:a67ff2e5a3e8b40d",
+      "canonical_name": "日冕物质抛射",
+      "node_type": "concept",
+      "definition": "日冕物质抛射是日冕层向外抛射大量带电粒子的太阳活动，是规模最大、程度最剧烈的太阳活动。",
+      "scope": "发生在日冕层，常影响地球磁场和电离层；与持续存在的太阳风和色球层的太阳耀斑相区别。",
+      "aliases": [
+        "CME"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:ab658734d9b94398",
+      "canonical_name": "古登堡界面",
+      "node_type": "concept",
+      "definition": "古登堡界面是地幔与地核的分界面，位于地下约2900千米处，地震波通过时横波完全消失、纵波传播速度突然下降。",
+      "scope": "作为地球内部圈层划分的不连续面之一；其上为地幔，其下为地核，与莫霍界面相区别。",
+      "aliases": [
+        "古登堡面"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:地理:ae836c3c7cfa9689",
+      "canonical_name": "天体",
+      "node_type": "concept",
+      "definition": "天体是宇宙中物质的存在形式，常见类型有星云、恒星、行星和卫星等。",
+      "scope": "判断天然天体通常看空间位置、物质形态和运行轨道；与天体系统不同，天体系统强调天体间相互吸引和绕转关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:地理:b26e577082239380",
+      "canonical_name": "天体系统",
+      "node_type": "concept",
+      "definition": "天体系统是运动中的天体相互吸引、相互绕转形成的系统，具有地月系、太阳系、银河系和可观测宇宙等层次。",
+      "scope": "用于描述天体之间的从属和绕转关系；与单个天体相区别，层次由低到高依次为地月系、太阳系、银河系、可观测宇宙。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

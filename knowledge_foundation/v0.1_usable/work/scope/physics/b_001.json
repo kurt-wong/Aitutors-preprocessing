@@ -1,0 +1,480 @@
+{
+  "subject": "物理",
+  "batch": 1,
+  "request_ids": [
+    "kfch2:物理:0a9d503595517dc4",
+    "kfch2:物理:0ce27f1d814263fc",
+    "kfch2:物理:1745d9948422913e",
+    "kfch2:物理:275602fb557e96bc",
+    "kfch2:物理:2aa68bd59ddc4f89",
+    "kfch2:物理:2bd70e77be32118c",
+    "kfch2:物理:2d867438629e335d",
+    "kfch2:物理:474e176fa1c83773",
+    "kfch2:物理:4e1eafaad9476413",
+    "kfch2:物理:56b182b34967c2f6",
+    "kfch2:物理:783b5780c25644cf",
+    "kfch2:物理:7ad478f1a0c04058",
+    "kfch2:物理:8375d9e81fd27030",
+    "kfch2:物理:967344f454921aa3",
+    "kfch2:物理:969defc278a45567",
+    "kfch2:物理:977d1d15cf40309e",
+    "kfch2:物理:99c7645e9330a281",
+    "kfch2:物理:9d227501e6cec96e",
+    "kfch2:物理:a9f0c9b1744952c3",
+    "kfch2:物理:ac5ee7aef79117c5",
+    "kfch2:物理:ca0e76aee8a7e735",
+    "kfch2:物理:cc83a1fb98989ee4",
+    "kfch2:物理:d2fddecc5a12bf1c",
+    "kfch2:物理:d301c7608c6c0590",
+    "kfch2:物理:d58dea18d4ad6e80",
+    "kfch2:物理:d8f00f68ec55271d",
+    "kfch2:物理:dda324cee7afc8bf",
+    "kfch2:物理:f4c839a7c8c7cd8f",
+    "kfch2:物理:fc61a52645a9f846",
+    "kfch2:物理:fcc856e66055e890"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:0a9d503595517dc4",
+      "canonical_name": "追及相遇问题",
+      "node_type": "model",
+      "definition": "在同一平直轨道上两个运动物体能否追上、何时何地相遇以及间距极值的运动学问题。",
+      "scope": "适用于两个物体在同一直线上运动的追及、相遇和避碰分析；核心是位移关系与速度相等临界。",
+      "aliases": [
+        "追及与相遇问题",
+        "追及相遇模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:0ce27f1d814263fc",
+      "canonical_name": "位移与时间关系式",
+      "node_type": "formula",
+      "definition": "匀变速直线运动的位移随时间变化的关系式 x=v0t+1/2at²，其中 v0 为初速度，a 为加速度，t 为时间。",
+      "scope": "仅适用于匀变速直线运动；使用前需统一正方向。",
+      "aliases": [
+        "位移公式",
+        "x=v0t+1/2at²"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:1745d9948422913e",
+      "canonical_name": "自由落体运动",
+      "node_type": "concept",
+      "definition": "物体只在重力作用下从静止开始下落的运动；是初速度为零、加速度为 g 的匀加速直线运动。",
+      "scope": "忽略空气阻力、物体只受重力且初速度为零；方向竖直向下。",
+      "aliases": [
+        "自由落体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:275602fb557e96bc",
+      "canonical_name": "速度与时间关系式",
+      "node_type": "formula",
+      "definition": "匀变速直线运动的速度随时间变化关系式 v=v0+at，v0 为初速度，a 为加速度。",
+      "scope": "只适用于匀变速直线运动；a 恒定且与 v0 同向或反向决定加速或减速。",
+      "aliases": [
+        "速度公式",
+        "v=v0+at"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:2aa68bd59ddc4f89",
+      "canonical_name": "竖直上抛运动",
+      "node_type": "concept",
+      "definition": "物体以一定初速度竖直向上抛出且只受重力作用的运动，加速度为 g、方向竖直向下。",
+      "scope": "忽略空气阻力；上升阶段为匀减速，下降阶段为自由落体，整体可视为匀变速直线运动。",
+      "aliases": [
+        "竖直上抛"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:2bd70e77be32118c",
+      "canonical_name": "自由落体加速度",
+      "node_type": "concept",
+      "definition": "同一地点一切物体自由下落的加速度相同，称为自由落体加速度或重力加速度，通常用 g 表示。",
+      "scope": "方向竖直向下，大小随纬度和高度变化；计算中常取 9.8 m/s² 或 10 m/s²。",
+      "aliases": [
+        "重力加速度",
+        "g"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:2d867438629e335d",
+      "canonical_name": "逆向思维法",
+      "node_type": "method",
+      "definition": "把末速度为零的匀减速直线运动逆向看成初速度为零的匀加速直线运动来研究的方法。",
+      "scope": "适用于末速度为零的匀减速直线运动；逆向转换后加速度大小不变、方向需按新过程处理。",
+      "aliases": [
+        "逆向思维",
+        "逆向转换法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:474e176fa1c83773",
+      "canonical_name": "位移中点瞬时速度公式",
+      "node_type": "formula",
+      "definition": "匀变速直线运动中，某段位移中点处的瞬时速度满足 v中点=sqrt((v0²+v²)/2)。",
+      "scope": "只适用于匀变速直线运动；区别于中间时刻瞬时速度。",
+      "aliases": [
+        "位移中点速度公式",
+        "位移中点速度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:4e1eafaad9476413",
+      "canonical_name": "纸带的选取与测量",
+      "node_type": "method",
+      "definition": "在打点计时器实验中选取点迹清晰纸带、确定计数点并测量各计数点到计时起点距离的操作规范。",
+      "scope": "用于纸带运动学实验的数据采集；常舍去开头过密点并按每5个点取一个计数点。",
+      "aliases": [
+        "纸带选取与测量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:56b182b34967c2f6",
+      "canonical_name": "位移公式选取方法",
+      "node_type": "method",
+      "definition": "计算匀变速直线运动位移时，根据题目是否涉及时间选择 x=v0t+1/2at² 或 v²-v0²=2ax 的方法。",
+      "scope": "仅针对匀变速直线运动位移计算；涉及时间优先用前者，不涉及时间优先用后者。",
+      "aliases": [
+        "位移公式选择方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:783b5780c25644cf",
+      "canonical_name": "临界条件法",
+      "node_type": "method",
+      "definition": "追及相遇问题中，把两物体到达同一位置时速度相同作为恰能追上或恰追不上的临界条件来分析的方法。",
+      "scope": "适用于同一直线上追及、相遇和避碰问题；是判断临界状态的常用方法。",
+      "aliases": [
+        "临界状态法",
+        "速度相等临界法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:7ad478f1a0c04058",
+      "canonical_name": "研究自由落体运动规律的实验",
+      "node_type": "experiment",
+      "definition": "利用打点计时器或频闪照相等记录自由落体运动，并用逐差法或 v-t 图像求重力加速度的实验。",
+      "scope": "在忽略空气阻力条件下研究自由落体；实验数据处理可求 g 并验证匀加速规律。",
+      "aliases": [
+        "自由落体实验",
+        "测重力加速度实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:8375d9e81fd27030",
+      "canonical_name": "非质点自由落体运动分析方法",
+      "node_type": "method",
+      "definition": "当物体大小形状不可忽略时，用物体上某点的运动代表整体运动来分析直杆等物体自由下落过程的方法。",
+      "scope": "适用于不能视为质点的自由落体问题；需明确所取代表点及其位移对应关系。",
+      "aliases": [
+        "非质点自由落体分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:967344f454921aa3",
+      "canonical_name": "匀减速直线运动",
+      "node_type": "concept",
+      "definition": "加速度方向与初速度方向相反的匀变速直线运动，速度随时间均匀减小。",
+      "scope": "属于匀变速直线运动；当速度减到零后若加速度仍存在，需按题设判断是否反向加速。",
+      "aliases": [
+        "匀减速运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:969defc278a45567",
+      "canonical_name": "自由落体运动公式",
+      "node_type": "formula",
+      "definition": "描述自由落体运动的公式组，包括 v=gt、h=1/2gt²、v²=2gh、平均速度 vbar=v/2 和连续相等时间位移差 Δh=gT²。",
+      "scope": "只适用于初速度为零、加速度为 g 的自由落体运动；取竖直向下为正方向。",
+      "aliases": [
+        "自由落体公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称是一组公式，含速度、位移、速度—位移和平均速度等多个关系式。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:977d1d15cf40309e",
+      "canonical_name": "速度与位移关系式",
+      "node_type": "formula",
+      "definition": "由速度公式和位移公式消去时间得到的匀变速直线运动关系式 v²-v0²=2ax。",
+      "scope": "适用于匀变速直线运动，尤其不涉及时间的问题；需统一正方向。",
+      "aliases": [
+        "速度—位移公式",
+        "v²-v0²=2ax"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:99c7645e9330a281",
+      "canonical_name": "连续相等时间间隔位移差公式",
+      "node_type": "formula",
+      "definition": "匀变速直线运动中连续相邻相等时间间隔内的位移差为定值，即 Δx=x2-x1=x3-x2=…=aT²。",
+      "scope": "适用于匀变速直线运动且时间间隔 T 相等；可用来判断匀变速并求加速度。",
+      "aliases": [
+        "逐差公式",
+        "Δx=aT²"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:9d227501e6cec96e",
+      "canonical_name": "竖直上抛运动对称性",
+      "node_type": "property",
+      "definition": "竖直上抛运动中，上升阶段与下降阶段通过同一段竖直距离所用时间相等，经过同一位置时速度大小相等、方向相反。",
+      "scope": "在只受重力、忽略空气阻力时成立；以最高点为对称中心。",
+      "aliases": [
+        "竖直上抛对称性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:a9f0c9b1744952c3",
+      "canonical_name": "函数法",
+      "node_type": "method",
+      "definition": "用位移关系建立关于时间的一元二次方程，并由判别式判断追及相遇次数或是否相遇的方法。",
+      "scope": "适用于可写出两物体位移—时间关系的追及相遇问题；需注意根的时间非负等实际约束。",
+      "aliases": [
+        "函数方程法",
+        "判别式法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:ac5ee7aef79117c5",
+      "canonical_name": "中间时刻瞬时速度公式",
+      "node_type": "formula",
+      "definition": "匀变速直线运动中，某段时间中间时刻的瞬时速度等于该段时间的平均速度，也等于初、末速度的平均值。",
+      "scope": "只适用于匀变速直线运动；与位移中点瞬时速度公式不同。",
+      "aliases": [
+        "中间时刻速度公式",
+        "平均速度公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:ca0e76aee8a7e735",
+      "canonical_name": "竖直上抛运动公式",
+      "node_type": "formula",
+      "definition": "取竖直向上为正方向时，竖直上抛运动的速度、位移和速度—位移关系分别为 vt=v0-gt、h=v0t-1/2gt²、vt²-v0²=-2gh；上升时间 t=v0/g，最大高度 H=v0²/(2g)。",
+      "scope": "只适用于忽略空气阻力、只受重力的竖直上抛运动；正方向取竖直向上。",
+      "aliases": [
+        "竖直上抛公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称是一组公式，含速度、位移、速度—位移、上升时间和最大高度等关系式。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:cc83a1fb98989ee4",
+      "canonical_name": "竖直上抛空中相遇问题",
+      "node_type": "model",
+      "definition": "两个物体分别做自由落体或竖直上抛运动时，在空中相遇的条件是同一时刻位于同一位置。",
+      "scope": "适用于不同位置先后抛出的自由落体与竖直上抛组合；需分别写出两物体位置随时间关系。",
+      "aliases": [
+        "竖直上抛相遇问题",
+        "空中相遇问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d2fddecc5a12bf1c",
+      "canonical_name": "等效替代法处理纸带数据",
+      "node_type": "method",
+      "definition": "把纸带按计数点剪下并并列粘贴，用所得图像等效替代 v-t 图像来分析运动性质的方法。",
+      "scope": "用于纸带实验数据处理；要求纸带宽度相同且按相等时间间隔剪取。",
+      "aliases": [
+        "等效替代法",
+        "纸带剪贴法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:d301c7608c6c0590",
+      "canonical_name": "图像法",
+      "node_type": "method",
+      "definition": "在同一坐标系中画出两物体的速度—时间图像，利用图像分析追及相遇问题的方法。",
+      "scope": "适用于追及相遇问题的定性或半定量分析；图像交点、面积和斜率有明确运动学意义。",
+      "aliases": [
+        "v-t图像法",
+        "速度—时间图像法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d58dea18d4ad6e80",
+      "canonical_name": "匀变速直线运动",
+      "node_type": "concept",
+      "definition": "沿一条直线且加速度不变的运动，其速度随时间均匀变化。",
+      "scope": "包括匀加速和匀减速直线运动；任意相等时间间隔内速度变化量相同。",
+      "aliases": [
+        "匀变速直线",
+        "匀变速运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:d8f00f68ec55271d",
+      "canonical_name": "伽利略对自由落体运动的研究",
+      "node_type": "event",
+      "definition": "伽利略通过归谬法、斜面实验和逻辑推理研究自由落体运动，把实验与逻辑推理结合起来。",
+      "scope": "属于物理学史事件；其斜面实验用于间接验证速度与时间成正比并外推到自由落体。",
+      "aliases": [
+        "伽利略自由落体研究"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:dda324cee7afc8bf",
+      "canonical_name": "v-t图像斜率求加速度",
+      "node_type": "method",
+      "definition": "作出速度—时间图像，用图线斜率 Δv/Δt 求加速度的方法。",
+      "scope": "适用于 v-t 图像为直线或可求切线斜率的运动；斜率值表示加速度，不能简单用 tanα 代替。",
+      "aliases": [
+        "斜率法求加速度",
+        "v-t图像求加速度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:f4c839a7c8c7cd8f",
+      "canonical_name": "平均速度法",
+      "node_type": "method",
+      "definition": "利用某段时间内的平均速度等于该段时间中间时刻的瞬时速度，由相邻两段位移求计数点速度的方法。",
+      "scope": "用于匀变速直线运动纸带数据处理；公式 vn=(xn+xn+1)/(2T) 要求两段位移时间间隔相等。",
+      "aliases": [
+        "平均速度求速度法",
+        "中间时刻速度法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:fc61a52645a9f846",
+      "canonical_name": "初速度为零的匀加速直线运动比例关系",
+      "node_type": "formula",
+      "definition": "初速度为零的匀加速直线运动中，连续相等时间内的位移比、连续相等位移所用时间比以及各时刻速度比等比例关系。",
+      "scope": "只适用于初速度为零的匀加速直线运动；比例关系中的时间间隔或位移段需连续且相等。",
+      "aliases": [
+        "初速度为零的匀加速运动比例式",
+        "初速为零匀加速比例关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "名称是一组比例关系，含连续相等时间位移比、连续相等位移时间比和速度比等。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:fcc856e66055e890",
+      "canonical_name": "相对运动法",
+      "node_type": "method",
+      "definition": "取一个物体为参考系研究另一物体的相对运动，以相对速度为零且距离恰好为零作为碰撞或避碰临界条件的方法。",
+      "scope": "适用于两物体相对运动可转化为一个物体运动的追及避碰问题；参考系选择需使分析简化。",
+      "aliases": [
+        "相对运动分析法",
+        "参考系法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

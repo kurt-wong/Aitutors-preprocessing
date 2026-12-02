@@ -1,0 +1,461 @@
+{
+  "subject": "数学",
+  "batch": 7,
+  "request_ids": [
+    "kfch2:数学:2c9cf90ad0298245",
+    "kfch2:数学:3abc41cd72f144b3",
+    "kfch2:数学:59e05218a87cd019",
+    "kfch2:数学:616e272cd2312a52",
+    "kfch2:数学:6a059da1e30d5a31",
+    "kfch2:数学:6fc665f5c900b900",
+    "kfch2:数学:70ca94da5861116c",
+    "kfch2:数学:801f92e36725cda0",
+    "kfch2:数学:830295b9ba62e4c2",
+    "kfch2:数学:8cf7ab4649657fae",
+    "kfch2:数学:95cfcfd117328b37",
+    "kfch2:数学:9ceb3a356193ed8c",
+    "kfch2:数学:b285cbff8cd1f522",
+    "kfch2:数学:bc7fb07238f978d4",
+    "kfch2:数学:be2dec1173b25e57",
+    "kfch2:数学:c50d408627455253",
+    "kfch2:数学:c6d374937c5c59b2",
+    "kfch2:数学:e1f35a1bb9f16c55",
+    "kfch2:数学:e31c1328a145707d",
+    "kfch2:数学:e3e3ba8cc724546a",
+    "kfch2:数学:ecee3385a97624af",
+    "kfch2:数学:edcd20f5b6d286b9",
+    "kfch2:数学:f172d39e4791de8a",
+    "kfch2:数学:043cf7a6c221c6fc",
+    "kfch2:数学:0bc2664558157235",
+    "kfch2:数学:0be8bf34e72a0451",
+    "kfch2:数学:208e161faede2bd5",
+    "kfch2:数学:21d944ee79b90f5d",
+    "kfch2:数学:2fbf42402ec7fe45",
+    "kfch2:数学:347dbf0e3d5b039d"
+  ],
+  "items": [
+    {
+      "id": "kfch2:数学:2c9cf90ad0298245",
+      "canonical_name": "向量数量积的运算律",
+      "node_type": "property",
+      "definition": "平面向量的数量积满足交换律、数乘结合律和对向量加法的分配律。",
+      "scope": "适用于平面内任意向量及实数数乘；数量积的运算结果始终是实数。",
+      "aliases": [
+        "数量积运算律",
+        "内积运算律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:3abc41cd72f144b3",
+      "canonical_name": "极化恒等式",
+      "node_type": "formula",
+      "definition": "对任意向量a,b，有a·b=1/4[(a+b)²−(a−b)²]，可用于把数量积转化为模平方的差。",
+      "scope": "常用于平面向量中处理数量积、线段长度及平行四边形或三角形中的数量积转化。",
+      "aliases": [
+        "极化公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:59e05218a87cd019",
+      "canonical_name": "用向量方法解决物理问题",
+      "node_type": "method",
+      "definition": "把物理量抽象为向量，建立向量模型，通过向量运算求解模型，并用结果解释物理问题的方法。",
+      "scope": "适用于力、速度、位移等可向量化的物理问题，强调建模、运算和物理解释三个环节。",
+      "aliases": [
+        "向量法解物理问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:616e272cd2312a52",
+      "canonical_name": "基底",
+      "node_type": "concept",
+      "definition": "若平面内两个向量e1,e2不共线，则{e1,e2}叫做表示该平面内所有向量的一个基底。",
+      "scope": "只要求两个基向量不共线；平面内任一向量可唯一表示为这两个基向量的实数线性组合。",
+      "aliases": [
+        "平面向量基底",
+        "平面基底"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:6a059da1e30d5a31",
+      "canonical_name": "向量的数乘",
+      "node_type": "method",
+      "definition": "实数λ与向量a的积λa规定为一个向量，这种运算叫做向量的数乘。",
+      "scope": "结果向量的模为|λ||a|，方向由λ的正负决定；当λ=0或a=0时结果为零向量。",
+      "aliases": [
+        "数乘向量",
+        "向量数乘"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:6fc665f5c900b900",
+      "canonical_name": "向量数量积的性质",
+      "node_type": "property",
+      "definition": "设非零向量a,b的夹角为θ，e是与b同向的单位向量，则a·e=e·a=|a|cosθ，a⊥b当且仅当a·b=0，且a·a=|a|²。",
+      "scope": "还用于由cosθ=a·b/(|a||b|)求夹角、由|a·b|≤|a||b|作估计；讨论夹角时通常要求两向量非零。",
+      "aliases": [
+        "数量积性质",
+        "内积性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:70ca94da5861116c",
+      "canonical_name": "平面向量的坐标运算",
+      "node_type": "method",
+      "definition": "在平面直角坐标系中，用向量的坐标进行加法、减法、数乘、数量积、求模、判断平行垂直和求夹角等运算。",
+      "scope": "设a=(x1,y1),b=(x2,y2)，则平行条件为x1y2−x2y1=0，垂直条件为x1x2+y1y2=0；运算依赖所选正交单位基底。",
+      "aliases": [
+        "向量坐标运算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:801f92e36725cda0",
+      "canonical_name": "零向量",
+      "node_type": "concept",
+      "definition": "长度为0的向量叫做零向量，记作0，其方向任意。",
+      "scope": "规定零向量与任一向量平行；零向量不能作为基底中的向量，且其相反向量仍为零向量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:830295b9ba62e4c2",
+      "canonical_name": "平行向量",
+      "node_type": "concept",
+      "definition": "方向相同或相反的非零向量叫做平行向量，也叫共线向量。",
+      "scope": "规定零向量与任一向量平行；平行向量可通过平移落在同一直线上，因此与共线向量同义。",
+      "aliases": [
+        "共线向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:8cf7ab4649657fae",
+      "canonical_name": "中点坐标公式",
+      "node_type": "formula",
+      "definition": "若P1(x1,y1),P2(x2,y2)，则线段P1P2的中点P的坐标为((x1+x2)/2,(y1+y2)/2)。",
+      "scope": "适用于平面直角坐标系中的任意两点，是定比分点公式当λ=1时的特例。",
+      "aliases": [
+        "线段中点坐标公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:95cfcfd117328b37",
+      "canonical_name": "平面向量的数量积",
+      "node_type": "concept",
+      "definition": "已知两个非零向量a与b的夹角为θ，数量|a||b|cosθ叫做a与b的数量积或内积，记作a·b。",
+      "scope": "数量积的结果是实数而非向量；零向量与任一向量的数量积为0，求夹角时需两向量非零。",
+      "aliases": [
+        "内积",
+        "点积"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:9ceb3a356193ed8c",
+      "canonical_name": "三角形中线向量公式",
+      "node_type": "formula",
+      "definition": "在三角形ABC中，若D为BC的中点，则向量AD=1/2(向量AB+向量AC)。",
+      "scope": "用于把中线向量表示为两边向量的平均，是向量加法平行四边形法则的推论。",
+      "aliases": [
+        "中线向量公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:b285cbff8cd1f522",
+      "canonical_name": "用向量方法解决平面几何问题",
+      "node_type": "method",
+      "definition": "用向量表示平面几何元素，通过向量运算研究距离、夹角、平行垂直等关系，再把运算结果翻译成几何结论的方法。",
+      "scope": "通常分为建立几何与向量联系、进行向量运算、翻译为几何关系三步；适用于证明和计算类平面几何问题。",
+      "aliases": [
+        "向量法解平面几何问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:bc7fb07238f978d4",
+      "canonical_name": "相反向量",
+      "node_type": "concept",
+      "definition": "与向量a长度相等、方向相反的向量叫做a的相反向量，记作−a。",
+      "scope": "规定零向量的相反向量为自身；向量a与其相反向量的和为零向量。",
+      "aliases": [
+        "负向量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:be2dec1173b25e57",
+      "canonical_name": "向量的夹角",
+      "node_type": "concept",
+      "definition": "已知两个非零向量a与b，任取点O作OA=a,OB=b，则∠AOB=θ(0≤θ≤π)叫做向量a与b的夹角。",
+      "scope": "仅对非零向量定义；θ=0表示同向，θ=π表示反向，θ=π/2表示垂直。",
+      "aliases": [
+        "两向量的夹角",
+        "向量夹角"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c50d408627455253",
+      "canonical_name": "向量的减法",
+      "node_type": "method",
+      "definition": "求两个向量差的运算叫做向量的减法，且a−b=a+(−b)。",
+      "scope": "可转化为向量加法与相反向量；几何上可用同起点两向量终点连线表示差向量。",
+      "aliases": [
+        "向量减法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:c6d374937c5c59b2",
+      "canonical_name": "三角形重心向量公式",
+      "node_type": "formula",
+      "definition": "在三角形ABC中，若G为重心，则向量GA+向量GB+向量GC=0。",
+      "scope": "重心是三条中线的交点；该式可用于重心判定及用向量表达重心位置。",
+      "aliases": [
+        "重心向量公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:e1f35a1bb9f16c55",
+      "canonical_name": "相等向量",
+      "node_type": "concept",
+      "definition": "长度相等且方向相同的向量叫做相等向量，向量a与b相等记作a=b。",
+      "scope": "向量相等与起点位置无关，只比较模和方向；零向量之间彼此相等。",
+      "aliases": [
+        "向量相等"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:e31c1328a145707d",
+      "canonical_name": "单位向量",
+      "node_type": "concept",
+      "definition": "模为1的向量叫做单位向量；非零向量a方向上的单位向量为±a/|a|。",
+      "scope": "单位向量长度固定为1但方向可任意；零向量没有方向确定的单位向量。",
+      "aliases": [
+        "单位矢量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:e3e3ba8cc724546a",
+      "canonical_name": "向量的线性运算",
+      "node_type": "method",
+      "definition": "向量的加法、减法和数乘运算统称为向量的线性运算。",
+      "scope": "线性运算的结果仍是向量；数量积等结果为实数的运算不属于线性运算。",
+      "aliases": [
+        "向量线性运算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:ecee3385a97624af",
+      "canonical_name": "向量的加法",
+      "node_type": "method",
+      "definition": "求两个向量和的运算叫做向量的加法。",
+      "scope": "可用三角形法则或平行四边形法则进行；结果仍为向量，并满足交换律和结合律。",
+      "aliases": [
+        "向量加法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:edcd20f5b6d286b9",
+      "canonical_name": "向量加法的平行四边形法则",
+      "node_type": "method",
+      "definition": "以同一点O为起点的两个向量a,b，以OA,OB为邻边作平行四边形OACB，则对角线向量OC就是a与b的和。",
+      "scope": "要求两个向量同起点；与三角形法则等价，常用于不共线向量的求和。",
+      "aliases": [
+        "平行四边形法则"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:f172d39e4791de8a",
+      "canonical_name": "定比分点坐标公式",
+      "node_type": "formula",
+      "definition": "若P1P=λPP2且λ≠−1，则分点P的坐标为((x1+λx2)/(1+λ),(y1+λy2)/(1+λ))。",
+      "scope": "适用于平面内定比分点；λ>0时为内分，λ<0且λ≠−1时为外分，λ=−1时分点不存在。",
+      "aliases": [
+        "定比分点公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:043cf7a6c221c6fc",
+      "canonical_name": "复数分类",
+      "node_type": "concept",
+      "definition": "复数a+bi(a,b∈R)按虚部b是否为0分为实数与虚数；虚数中按实部a是否为0分为纯虚数与非纯虚数。",
+      "scope": "纯虚数必须同时满足a=0且b≠0；只有两个实数可以比较大小，虚数不能比较大小。",
+      "aliases": [
+        "复数的分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:0bc2664558157235",
+      "canonical_name": "三角形式下复数相等",
+      "node_type": "theorem",
+      "definition": "两个非零复数相等当且仅当它们的模与辐角主值分别相等。",
+      "scope": "该判定在复数的三角表示式中使用；涉及辐角主值时通常取0≤θ<2π。",
+      "aliases": [
+        "三角形式复数相等条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:0be8bf34e72a0451",
+      "canonical_name": "复数的三角表示式",
+      "node_type": "concept",
+      "definition": "非零复数z=a+bi可表示成r(cosθ+i sinθ)，其中r是模，θ是辐角，该式叫做复数的三角表示式。",
+      "scope": "结构特征为模非负、角相同、余弦前、加号连；零复数一般不写成这种带确定辐角的标准三角形式。",
+      "aliases": [
+        "三角形式",
+        "复数的三角形式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:208e161faede2bd5",
+      "canonical_name": "辐角与辐角主值",
+      "node_type": "concept",
+      "definition": "以x轴非负半轴为始边、向量OZ所在射线为终边的角θ叫做复数z的辐角；在0≤θ<2π范围内的辐角叫做辐角主值，记作arg z。",
+      "scope": "非零复数的辐角不唯一，彼此相差2π的整数倍；辐角主值由所在象限和范围唯一确定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称同时包含辐角与辐角主值两个相关概念，宜分别说明。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:数学:21d944ee79b90f5d",
+      "canonical_name": "复数乘法运算律",
+      "node_type": "law",
+      "definition": "复数乘法满足交换律z1z2=z2z1、结合律(z1z2)z3=z1(z2z3)以及乘法对加法的分配律z1(z2+z3)=z1z2+z1z3。",
+      "scope": "对任意复数成立，与复数加法一起构成复数域的基本运算律。",
+      "aliases": [
+        "复数乘法的运算律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:2fbf42402ec7fe45",
+      "canonical_name": "|z-z0|的几何意义",
+      "node_type": "principle",
+      "definition": "|z−z0|表示复平面内点Z到定点Z0的距离，|z1−z2|表示两点Z1与Z2之间的距离。",
+      "scope": "由此|z−z0|=r表示以Z0为圆心、r为半径的圆，|z−z1|=|z−z2|表示线段Z1Z2的垂直平分线。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:数学:347dbf0e3d5b039d",
+      "canonical_name": "关于共轭复数的常用结论",
+      "node_type": "property",
+      "definition": "若z=a+bi(a,b∈R)，则z乘以其共轭等于|z|²；z为实数当且仅当z等于其共轭；非零复数z为纯虚数当且仅当z与其共轭之和为0。",
+      "scope": "共轭运算对加减乘除保持相应运算，常用于化简含共轭的表达式、判定实虚及分母实数化。",
+      "aliases": [
+        "共轭复数常用结论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

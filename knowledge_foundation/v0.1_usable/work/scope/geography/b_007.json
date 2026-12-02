@@ -1,0 +1,424 @@
+{
+  "subject": "地理",
+  "batch": 7,
+  "request_ids": [
+    "kfch:地理:a13684b02c14507a",
+    "kfch:地理:a6adacad93e83cbe",
+    "kfch:地理:b74a7dc22743d3ff",
+    "kfch:地理:d3ff9b9b567c7735",
+    "kfch:地理:d6cbd9836aceb304",
+    "kfch:地理:d7c925e9a327e6e8",
+    "kfch:地理:f0142cdcbc489009",
+    "kfch:地理:072a8a6c002b19aa",
+    "kfch:地理:088b86662fc43976",
+    "kfch:地理:1e8e0ef43bec0ae4",
+    "kfch:地理:2028060ff01ee484",
+    "kfch:地理:2b33e60ebed0ec58",
+    "kfch:地理:38c95dcfc11497fa",
+    "kfch:地理:3cd0b22e4cd8d63a",
+    "kfch:地理:41bbfa0db106eddd",
+    "kfch:地理:433b4825867d5a7a",
+    "kfch:地理:55ff3b8c83225a0e",
+    "kfch:地理:57bcf6fc8c502f58",
+    "kfch:地理:5936630a54c07195",
+    "kfch:地理:5b307fde15d2ff6c",
+    "kfch:地理:63c0ccf44ddc4ab4",
+    "kfch:地理:67443a04eca275f4",
+    "kfch:地理:6e4bc1c9423a6020",
+    "kfch:地理:75e1db83360599fe",
+    "kfch:地理:78de0dd520a00845",
+    "kfch:地理:7be3b4ef03ada869",
+    "kfch:地理:7e2d79317c520dcb",
+    "kfch:地理:82e445e30350cfd8",
+    "kfch:地理:8827c6a341585d1f",
+    "kfch:地理:8a6e1cf2029cedcd"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:a13684b02c14507a",
+      "canonical_name": "中国人口迁移",
+      "node_type": "concept",
+      "definition": "中国人口迁移指中国境内人口在不同地区之间发生长期或永久性居住地变动的现象，其迁移原因、特点和主要流向随历史时期而变化。",
+      "scope": "研究对象为中国国内跨区域人口移动，不含国际迁移；分析时需区分不同时期，并关注务工经商等主导原因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:a6adacad93e83cbe",
+      "canonical_name": "木桶效应",
+      "node_type": "principle",
+      "definition": "木桶效应指区域资源环境承载力受最短缺资源制约，木桶盛水量由最短木板决定。",
+      "scope": "用于解释资源环境承载力中资源短板对人口容量的限制，不等同于所有环境因素的综合评价。",
+      "aliases": [
+        "短板效应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:b74a7dc22743d3ff",
+      "canonical_name": "胡焕庸线",
+      "node_type": "concept",
+      "definition": "胡焕庸线是中国人口密度分布突变线，大致从黑河至腾冲，反映东南人口稠密、西北人口稀疏的格局。",
+      "scope": "用于描述中国人口分布的宏观格局，不是严格行政界线，也不能替代人口密度的具体测度。",
+      "aliases": [
+        "黑河—腾冲线",
+        "瑷珲—腾冲线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d3ff9b9b567c7735",
+      "canonical_name": "人口密度",
+      "node_type": "concept",
+      "definition": "人口密度是单位土地面积上的人口数量，通常以人每平方千米表示。",
+      "scope": "用于比较区域人口分布的平均疏密程度，是平均数，不能完全反映内部实际分布格局。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d6cbd9836aceb304",
+      "canonical_name": "人口分布特征描述",
+      "node_type": "method",
+      "definition": "人口分布特征描述是描述区域人口等地理事物空间分布特征的方法，通常按整体、方位差异和极值范围组织表述。",
+      "scope": "适用于区域人口分布等地理事物分布特征的文字描述，不等同于人口分布成因分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d7c925e9a327e6e8",
+      "canonical_name": "区域资源环境承载力",
+      "node_type": "concept",
+      "definition": "区域资源环境承载力是在保证资源合理开发利用和保护良好生态环境的前提下，区域资源环境条件所能承载的人口数量。",
+      "scope": "衡量区域人口容量上限，受资源、环境等条件制约；人口超过承载力可能引发资源枯竭、污染和人口减少。",
+      "aliases": [
+        "资源环境承载力"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:f0142cdcbc489009",
+      "canonical_name": "人口迁移图判读",
+      "node_type": "method",
+      "definition": "人口迁移图判读是依据图名、图例和迁移箭头等信息，判断净迁入区、净迁出区并分析原因和影响的方法。",
+      "scope": "适用于人口迁移专题地图的阅读分析，不等同于人口迁移概念本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:072a8a6c002b19aa",
+      "canonical_name": "城镇化",
+      "node_type": "concept",
+      "definition": "城镇化也称城市化，是乡村人口向城镇地区集聚以及乡村地区转变为城镇地区的过程。",
+      "scope": "关注人口和地域的城镇性转变，常与工业化、社会经济发展相联系；不等同于单一的城市人口数量增长。",
+      "aliases": [
+        "城市化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:088b86662fc43976",
+      "canonical_name": "地域文化",
+      "node_type": "concept",
+      "definition": "地域文化是在一定地理环境中成长起来、独具特色并传承至今仍发挥作用的文化传统。",
+      "scope": "可表现为物质和非物质方面，用于分析乡村景观、城镇景观等地域文化现象；不等同于一般文化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:1e8e0ef43bec0ae4",
+      "canonical_name": "城镇内部空间结构演变",
+      "node_type": "process",
+      "definition": "城镇内部空间结构演变是城镇不同功能区分布和组合随时间发生变化的过程。",
+      "scope": "教材主要以示意图呈现其演变，分析时需结合城镇发展阶段的用地选择和功能分区变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:地理:2028060ff01ee484",
+      "canonical_name": "世界城镇化进程",
+      "node_type": "process",
+      "definition": "世界城镇化进程是世界城镇人口比重和城镇规模随时间提高的历史过程，18世纪中叶前水平很低，工业革命后加快，20世纪以来速度和规模空前提高。",
+      "scope": "描述全球尺度的城镇化发展阶段和总体趋势，不针对单个国家或城市的内部空间结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:2b33e60ebed0ec58",
+      "canonical_name": "城镇化进程S形曲线",
+      "node_type": "concept",
+      "definition": "城镇化进程S形曲线是用稍被拉平的S形曲线表示城镇化水平随时间变化，并划分初期、中期和后期阶段。",
+      "scope": "用于概括城镇化发展阶段特征，初期低于30%发展缓慢，中期加速，后期高于70%趋缓甚至停滞。",
+      "aliases": [
+        "城镇化S形曲线",
+        "诺瑟姆曲线"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:38c95dcfc11497fa",
+      "canonical_name": "地租曲线图",
+      "node_type": "concept",
+      "definition": "地租曲线图是以坐标图、立体图或等值线图表示城市不同区域地租差异的图表。",
+      "scope": "用于判读地租最高值区、向外变化和波动区，分析交通通达度等因素对城市土地利用的影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:3cd0b22e4cd8d63a",
+      "canonical_name": "乡村景观",
+      "node_type": "concept",
+      "definition": "乡村景观是乡村地区农业生产景观和乡村聚落景观的综合表现，可反映地域文化。",
+      "scope": "包括宅高田低、梯田、土楼、村落水系等具体景观，用于感受顺应自然、趋利避害和御外凝内等地域文化，不等同于乡村土地利用类型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:41bbfa0db106eddd",
+      "canonical_name": "中央商务区",
+      "node_type": "concept",
+      "definition": "中央商务区是大城市中心形成的商业活动高度集中、交通便利、地价最高的功能区。",
+      "scope": "是商业区的一种特殊类型，常见于大城市中心，不等同于一般商业区。",
+      "aliases": [
+        "CBD"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:433b4825867d5a7a",
+      "canonical_name": "智慧城市",
+      "node_type": "concept",
+      "definition": "智慧城市是通过数字城市技术和云计算实时处理与反馈城市人、物信息数据，并进行智能化控制的城市管理和运行方式。",
+      "scope": "强调城市智慧化管理和运行，不等同于地理信息技术在城市管理中的全部应用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:55ff3b8c83225a0e",
+      "canonical_name": "商业区",
+      "node_type": "concept",
+      "definition": "商业区是城镇中商业活动集中、多位于城镇中心、交通干线两侧或街角路口的功能区。",
+      "scope": "主要呈点状或条状分布，大城市中心常形成中央商务区；不等同于居住区或工业区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:57bcf6fc8c502f58",
+      "canonical_name": "城镇内部空间结构",
+      "node_type": "concept",
+      "definition": "城镇内部空间结构是城镇不同功能区的分布和组合所形成的空间格局。",
+      "scope": "关注功能区的相对位置和组合关系，不等同于单个功能区或城镇内部空间结构演变。",
+      "aliases": [
+        "城市内部空间结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:5936630a54c07195",
+      "canonical_name": "新型城镇化",
+      "node_type": "concept",
+      "definition": "新型城镇化是我国以人为核心的城镇化，基本特征包括城乡统筹、城乡一体、产业与城镇互动、资源节约和集约利用、生态宜居、和谐发展。",
+      "scope": "针对我国城镇化道路和模式，不等同于一般城镇化过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:5b307fde15d2ff6c",
+      "canonical_name": "乡村土地利用",
+      "node_type": "concept",
+      "definition": "乡村土地利用是乡村地区土地按用途划分的利用类型，包括农业用地、居住用地和公共设施用地等。",
+      "scope": "关注乡村土地用途分类，不等同于乡村景观或城镇功能区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:63c0ccf44ddc4ab4",
+      "canonical_name": "城镇化意义",
+      "node_type": "concept",
+      "definition": "城镇化意义是城镇化对区域发展产生的积极作用，包括促进区域经济增长、提高资源利用效率、改善城乡居住环境、增强区域社会和谐。",
+      "scope": "侧重城镇化的积极影响，不等同于城镇化问题。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:67443a04eca275f4",
+      "canonical_name": "再城镇化",
+      "node_type": "concept",
+      "definition": "再城镇化是城镇化后期人口由周边地区向中心地区流动、城市环境质量得到改善的过程。",
+      "scope": "对应城镇化后期阶段，需与郊区城镇化和逆城镇化区分。",
+      "aliases": [
+        "再城市化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:6e4bc1c9423a6020",
+      "canonical_name": "城镇化问题",
+      "node_type": "concept",
+      "definition": "城镇化问题是城镇化过程中出现的环境问题和社会问题，如污染、交通拥堵、住房紧张等。",
+      "scope": "包括污染物排放超出限度引发的环境问题和人口规模密度增加、规划管理不合理等引发的社会问题，不等同于城镇化意义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:75e1db83360599fe",
+      "canonical_name": "城镇化动力",
+      "node_type": "concept",
+      "definition": "城镇化动力是推动城镇化发展的因素，社会经济发展是其主要动力，并与工业化密切相关。",
+      "scope": "用于解释城镇化进程的驱动机制，不等同于城镇化进程本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:78de0dd520a00845",
+      "canonical_name": "郊区城镇化",
+      "node_type": "concept",
+      "definition": "郊区城镇化是城镇郊区形成城镇、人口和产业向城镇集中、城镇规模扩大的过程。",
+      "scope": "属于加速城镇化进程中的现象，需与再城镇化和逆城镇化区分。",
+      "aliases": [
+        "郊区城市化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:7be3b4ef03ada869",
+      "canonical_name": "居住区",
+      "node_type": "concept",
+      "definition": "居住区是城镇中广泛分布、以居住功能为主的功能区，是城市最基本的功能区。",
+      "scope": "不等同于商业区或工业区，关注城镇内部功能分区中的居住用地集中区域。",
+      "aliases": [
+        "住宅区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7e2d79317c520dcb",
+      "canonical_name": "城镇功能区",
+      "node_type": "concept",
+      "definition": "城镇功能区是城镇土地开发利用中形成的相对专业化的土地利用类型，如商业区、居住区等。",
+      "scope": "功能区划分是相对的，功能区之间一般无明显界线并可能兼有其他用地；其分布和组合构成城镇内部空间结构。",
+      "aliases": [
+        "城市功能区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:82e445e30350cfd8",
+      "canonical_name": "城镇景观",
+      "node_type": "concept",
+      "definition": "城镇景观是城镇色调、建筑风格和空间布局等外在景观的综合表现，可反映地域文化与价值追求。",
+      "scope": "用于分析城镇地域文化，如江南粉墙黛瓦和瓦尔帕莱索老城区住房色彩；不等同于乡村景观。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:8827c6a341585d1f",
+      "canonical_name": "地理信息技术在城市管理中的应用",
+      "node_type": "concept",
+      "definition": "地理信息技术在城市管理中的应用是依托数据管理、图层分析、制图等功能，为城市信息管理、规划、交通、防灾减灾、环境和公共卫生管理等提供服务的应用。",
+      "scope": "关注地理信息技术在城市管理中的具体服务领域，不等同于智慧城市概念本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:8a6e1cf2029cedcd",
+      "canonical_name": "乡村",
+      "node_type": "concept",
+      "definition": "乡村是以农业经济活动为主的地区，人口分布较为分散。",
+      "scope": "与城镇相对，土地利用可包括耕地、林地、草地等；不等同于乡村土地利用或乡村景观。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

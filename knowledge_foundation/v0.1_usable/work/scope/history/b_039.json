@@ -1,0 +1,425 @@
+{
+  "subject": "历史",
+  "batch": 39,
+  "request_ids": [
+    "kfch:历史:a79cd7f798f3b6f0",
+    "kfch:历史:b6aa1d4e0319cd1e",
+    "kfch:历史:b7dd9ae347b562fb",
+    "kfch:历史:b8282c957fc7ea72",
+    "kfch:历史:b97ae5eae9098ae4",
+    "kfch:历史:b9f1afc41a5859e4",
+    "kfch:历史:bae0cde5ccb0ad42",
+    "kfch:历史:bf11676414c7607a",
+    "kfch:历史:c1b62e7e7a571873",
+    "kfch:历史:c9e244fd3f7ea694",
+    "kfch:历史:d165d2db7d199024",
+    "kfch:历史:d32fc4888bb52599",
+    "kfch:历史:d39aa986f2bfb9bc",
+    "kfch:历史:d3fd4e581df1b6b5",
+    "kfch:历史:dd70209a2aa68a44",
+    "kfch:历史:de5e8bdcde3a4fd6",
+    "kfch:历史:df973089ba37dffd",
+    "kfch:历史:e5625d35639157c5",
+    "kfch:历史:e5c921dd81e9f173",
+    "kfch:历史:ea78a3736337a843",
+    "kfch:历史:ef374114819ef155",
+    "kfch:历史:f174b63127097eea",
+    "kfch:历史:fce0aed49460ece1",
+    "kfch:历史:0156d5170a64ef2e",
+    "kfch:历史:0799a34b1bba3902",
+    "kfch:历史:0a495e665ba6bce9",
+    "kfch:历史:0bdff2a09921f157",
+    "kfch:历史:0e1a6e36cdfc8575",
+    "kfch:历史:10de3e3e536069a5",
+    "kfch:历史:175efcb2e0ef7f28"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:a79cd7f798f3b6f0",
+      "canonical_name": "唐胥铁路",
+      "node_type": "concept",
+      "definition": "唐胥铁路是1881年建成的、中国人在自己国土上修建的第一条实用铁路。",
+      "scope": "属于中国近代铁路建设的具体实例，用于说明近代交通起步；不等同于中国铁路网整体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b6aa1d4e0319cd1e",
+      "canonical_name": "古代水路交通",
+      "node_type": "concept",
+      "definition": "古代水路交通指中国古代和西方通过开凿运河、利用天然河道等方式形成的水上运输体系。",
+      "scope": "涵盖灵渠、隋朝大运河、元朝京杭大运河以及米迪运河、阿姆斯特丹运河系统等；与近代轮船航运相区别。",
+      "aliases": [
+        "古代水运"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:b7dd9ae347b562fb",
+      "canonical_name": "苏伊士运河",
+      "node_type": "concept",
+      "definition": "苏伊士运河是1869年开通、连接红海和地中海的人工运河，成为西欧与南亚、东亚之间最近最直接的水上通道。",
+      "scope": "属于国际航运通道；与巴拿马运河等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:b8282c957fc7ea72",
+      "canonical_name": "高速铁路",
+      "node_type": "concept",
+      "definition": "高速铁路是20世纪出现、以较高运行速度为主要特征的铁路运输方式，1964年日本东海道新干线是世界上第一条商业运营高铁。",
+      "scope": "与普通铁路、高速公路相区别；包括各国高铁线路及技术体系。",
+      "aliases": [
+        "高铁"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:b97ae5eae9098ae4",
+      "canonical_name": "工业革命与交通发展",
+      "node_type": "concept",
+      "definition": "工业革命与交通发展指工业革命推动火车与铁路、轮船航运和汽车等交通变革的历史关系。",
+      "scope": "用于说明工业化对交通运输的推动作用；不是单一交通工具。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:b9f1afc41a5859e4",
+      "canonical_name": "航空",
+      "node_type": "concept",
+      "definition": "航空是以飞机等航空器进行空中运输和活动的交通方式，1903年莱特兄弟飞行者1号升空标志飞机时代开始。",
+      "scope": "包括民航、航线、喷气式飞机和宽体客机等发展；与陆路、水路交通相区别。",
+      "aliases": [
+        "航空运输"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:bae0cde5ccb0ad42",
+      "canonical_name": "轮船",
+      "node_type": "concept",
+      "definition": "轮船是以蒸汽机或内燃机等机械动力驱动船舶的近代水上运输工具，1807年富尔顿发明汽船。",
+      "scope": "与古代人力风力船相区别；包括蒸汽轮船和 later 内燃机轮船。",
+      "aliases": [
+        "汽船",
+        "蒸汽船"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:bf11676414c7607a",
+      "canonical_name": "航运技术",
+      "node_type": "concept",
+      "definition": "航运技术是用于提高船舶航行安全与通信能力的相关技术，20世纪突出表现为航海雷达和海事卫星通信系统。",
+      "scope": "聚焦船舶航行保障和通信；不等同于造船业或港口建设。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c1b62e7e7a571873",
+      "canonical_name": "中国近代交通业发展",
+      "node_type": "concept",
+      "definition": "中国近代交通业发展指近代中国在列强影响下逐步兴起的铁路、航运、公路等交通事业。",
+      "scope": "具有半殖民地半封建特点，受列强控制且发展不平衡；与新中国交通建设相区别。",
+      "aliases": [
+        "近代中国交通业"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:c9e244fd3f7ea694",
+      "canonical_name": "中国造船业",
+      "node_type": "concept",
+      "definition": "中国造船业指中国船舶制造产业，1978年前主要服务国防建设，此后逐渐融入市场并进入世界造船市场。",
+      "scope": "包括造船完工量、出口船舶和国际市场份额等；不等同于航运技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:d165d2db7d199024",
+      "canonical_name": "灵渠",
+      "node_type": "concept",
+      "definition": "灵渠是秦朝开凿的连接湘水和离水、沟通长江和珠江两大水系的人工运河。",
+      "scope": "属于中国古代水路交通工程；与隋朝大运河等相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:d32fc4888bb52599",
+      "canonical_name": "现代交通运输的新变化",
+      "node_type": "concept",
+      "definition": "现代交通运输的新变化指汽车、高速公路、高速铁路、航运和航空等发展带来的陆海空交通提升。",
+      "scope": "概括现代交通运输的新特点及对社会生活的影响；不是单一交通工具。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:d39aa986f2bfb9bc",
+      "canonical_name": "中国邮政通信的近代化",
+      "node_type": "concept",
+      "definition": "中国邮政通信的近代化指中国邮政由古代官方邮驿向面向公众的近代邮政和电报电话通信转变的过程。",
+      "scope": "包括民信局、海关书信馆、大清邮政官局及晚清电报电话传入；不等同于交通基础设施。",
+      "aliases": [
+        "中国近代邮政通信"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:d3fd4e581df1b6b5",
+      "canonical_name": "汽车",
+      "node_type": "concept",
+      "definition": "汽车是以内燃机等动力驱动、在道路上行驶的交通工具，19世纪80年代由德国人发明，1908年福特T型汽车成为量产车代表。",
+      "scope": "与火车、轮船、飞机相区别；包括乘用车、商用车等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dd70209a2aa68a44",
+      "canonical_name": "巴拿马运河",
+      "node_type": "concept",
+      "definition": "巴拿马运河是1914年通航、连接大西洋和太平洋的人工运河，极大缩短两洋之间航行距离。",
+      "scope": "属于国际航运通道；与苏伊士运河相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:de5e8bdcde3a4fd6",
+      "canonical_name": "交通发展与城乡经济协调发展",
+      "node_type": "concept",
+      "definition": "交通发展与城乡经济协调发展指交通与城乡经济之间相互支撑、相互促进的关系。",
+      "scope": "关注交通路网广度密度加大后城市带动乡村协调发展的机制；不等同于单一交通方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch:历史:df973089ba37dffd",
+      "canonical_name": "隋朝大运河",
+      "node_type": "concept",
+      "definition": "隋朝大运河是隋朝开凿、以洛阳为中心沟通中国南方和北方的人工运河。",
+      "scope": "属于中国古代水路交通工程；与元朝京杭大运河相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:e5625d35639157c5",
+      "canonical_name": "高速公路",
+      "node_type": "concept",
+      "definition": "高速公路是专供汽车高速行驶的现代化道路，1929至1932年德国修建世界第一条高速公路，1988年上海沪嘉高速是中国大陆第一条高速公路。",
+      "scope": "与普通公路、高速铁路相区别；其建设受汽车工业发展推动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e5c921dd81e9f173",
+      "canonical_name": "飞行者1号",
+      "node_type": "concept",
+      "definition": "飞行者1号是1903年12月美国莱特兄弟设计并成功升空的飞机，标志飞机时代开始。",
+      "scope": "属于航空史具体事件和航空器；不等同于航空整体。",
+      "aliases": [
+        "飞行者一号"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:ea78a3736337a843",
+      "canonical_name": "天然道路",
+      "node_type": "concept",
+      "definition": "天然道路指采集渔猎时期由习惯性足迹形成的路，以及定居后以住地为中心发展起来的早期交通线路。",
+      "scope": "与人工修筑道路相区别；属于古代陆路交通的早期形态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:ef374114819ef155",
+      "canonical_name": "古代陆路交通",
+      "node_type": "concept",
+      "definition": "古代陆路交通指古代天然道路和人工道路构成的道路交通体系，包括罗马道路及中国秦、汉、唐、元道路网。",
+      "scope": "涵盖道路网和驿路系统；与水路交通相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:f174b63127097eea",
+      "canonical_name": "现代交通运输的新特点",
+      "node_type": "concept",
+      "definition": "现代交通运输的新特点指交通运输呈现高速化、大型化、海陆空立体化以及便捷化、网络化和精准化等特征。",
+      "scope": "用于概括现代交通发展趋势；与具体交通工具和线路相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:fce0aed49460ece1",
+      "canonical_name": "元朝驿站与驿路交通网",
+      "node_type": "institution",
+      "definition": "元朝驿站与驿路交通网是元朝扩展汉唐交通网、遍设驿站形成的以大都为中心通向全国乃至境外的交通体系。",
+      "scope": "属于古代陆路交通制度与网络；不等同于一般道路。",
+      "aliases": [
+        "元朝驿路交通网"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:0156d5170a64ef2e",
+      "canonical_name": "中国古代疫灾发生特点",
+      "node_type": "concept",
+      "definition": "中国古代疫灾发生特点指疫灾历时长、频发，并出现魏晋南北朝和明清两个高峰期，发生频率呈上升趋势。",
+      "scope": "概括古代疫灾的时间分布和频率；不涉及具体防疫措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:0799a34b1bba3902",
+      "canonical_name": "中国近代中西医论争",
+      "node_type": "concept",
+      "definition": "中国近代中西医论争指鸦片战争后西方近代医学传入中国并挑战中医所引发的争论。",
+      "scope": "前期以争医术为主，后期以争医政为主；与当代中西医结合相区别。",
+      "aliases": [
+        "中西医论争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:0a495e665ba6bce9",
+      "canonical_name": "天人合一",
+      "node_type": "concept",
+      "definition": "天人合一是中国传统哲学中追求人与自然和谐的思想，老子提出道法自然，荀子强调天行有常并发挥人的主观能动性。",
+      "scope": "属于中华优秀传统文化和医疗公共卫生思想背景；不等同于具体医学技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:0bdff2a09921f157",
+      "canonical_name": "近代西医的发展",
+      "node_type": "concept",
+      "definition": "近代西医的发展指以化学、生物学、物理学等实验科学为依托，借助精密仪器和数据分析，在解剖学、诊断学、药学等方面取得成就的医学进程。",
+      "scope": "与中医及古代医学相区别；聚焦近代医学科学化。",
+      "aliases": [
+        "近代西医"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:0e1a6e36cdfc8575",
+      "canonical_name": "中华优秀传统文化内涵",
+      "node_type": "concept",
+      "definition": "中华优秀传统文化内涵包括以人为本、天人合一、家国情怀、崇德尚贤、自强不息、厚德载物、和而不同等思想。",
+      "scope": "用于概括传统文化核心价值；不等同于某一具体学派或医学方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:10de3e3e536069a5",
+      "canonical_name": "人痘接种法",
+      "node_type": "method",
+      "definition": "人痘接种法是中国古人为防治天花而发明的一种接种方法，明朝中期广泛使用并 later 传到欧洲。",
+      "scope": "属于中国古代防疫技术；与近代牛痘接种相区别。",
+      "aliases": [
+        "人痘接种"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:175efcb2e0ef7f28",
+      "canonical_name": "扁鹊四诊法",
+      "node_type": "method",
+      "definition": "扁鹊四诊法是扁鹊使用望、闻、问、切四种方法进行诊断的中医诊断方法。",
+      "scope": "属于中医诊断方法；不等同于具体方药。",
+      "aliases": [
+        "四诊法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,425 @@
+{
+  "subject": "化学",
+  "batch": 14,
+  "request_ids": [
+    "kfch:化学:8d518f3890328610",
+    "kfch:化学:8d550c88da1c1505",
+    "kfch:化学:8f154de60ea7c16c",
+    "kfch:化学:914b92b49648b7c9",
+    "kfch:化学:9d8a4d951336733b",
+    "kfch:化学:aee9908eafaa7262",
+    "kfch:化学:bfd676ec331d27be",
+    "kfch:化学:c251b3af60dc51e0",
+    "kfch:化学:c29c07c51f9df4fa",
+    "kfch:化学:ca21467d0e37adc8",
+    "kfch:化学:e29965e1bb33a513",
+    "kfch:化学:eb16fc47d3915ba3",
+    "kfch:化学:f1278ad9096cd871",
+    "kfch:化学:fba8f132065cbc8f",
+    "kfch:化学:fe2b01b1bfd2c3dd",
+    "kfch:化学:00fa533097f64b87",
+    "kfch:化学:045d3da0a4ec06d8",
+    "kfch:化学:0b80f6a5472e3b8d",
+    "kfch:化学:1dfbb8e22d0e9578",
+    "kfch:化学:215844fba649f7d4",
+    "kfch:化学:29eb579f85cab589",
+    "kfch:化学:2b21a9922c8dd35b",
+    "kfch:化学:32ec5f3b69ab3f98",
+    "kfch:化学:33e3467fe842459b",
+    "kfch:化学:3628dcfb55144218",
+    "kfch:化学:3ac4a0093a932555",
+    "kfch:化学:3c8e5cfc3cd1142e",
+    "kfch:化学:3e4426ab9146d5f6",
+    "kfch:化学:3f1d3b56c1bdde56",
+    "kfch:化学:417cf029cb41e771"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:8d518f3890328610",
+      "canonical_name": "元素周期系",
+      "node_type": "concept",
+      "definition": "元素按原子核电荷数递增排列形成的序列，可有多种排列样式。",
+      "scope": "描述元素整体排列关系，不等同于具体的元素周期表分区或周期表本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:8d550c88da1c1505",
+      "canonical_name": "电离能",
+      "node_type": "concept",
+      "definition": "气态基态原子或气态基态离子失去一个电子所需要的最低能量，常用符号I表示，单位为kJ·mol⁻¹。",
+      "scope": "用于比较原子或离子失电子的难易；第一电离能特指从中性气态基态原子失去第一个电子。",
+      "aliases": [
+        "I",
+        "电离势"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:8f154de60ea7c16c",
+      "canonical_name": "能级交错",
+      "node_type": "concept",
+      "definition": "随核电荷数递增，电子按3p→4s→3d而不是按3p→3d→4s的顺序填充的现象。",
+      "scope": "用于说明多电子原子中能级能量顺序发生交叉，并辅助判断构造原理中的电子填充顺序。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:914b92b49648b7c9",
+      "canonical_name": "洪特规则",
+      "node_type": "principle",
+      "definition": "基态原子中，电子填入简并轨道时总是先单独分占，且自旋平行。",
+      "scope": "用于解释和书写基态原子电子排布，特别适用于同一能级中多个等价轨道上的电子分配。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:9d8a4d951336733b",
+      "canonical_name": "泡利原理",
+      "node_type": "principle",
+      "definition": "一个原子轨道里最多只能容纳2个电子，且它们的自旋相反。",
+      "scope": "限制同一原子轨道中电子的自旋状态，不涉及不同轨道之间的电子分配。",
+      "aliases": [
+        "泡利不相容原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:aee9908eafaa7262",
+      "canonical_name": "能级组",
+      "node_type": "concept",
+      "definition": "将能量相近的能级归为一组，按能量由低到高与元素周期表中的周期相对应。",
+      "scope": "每一个能级组对应一个周期，且该能级组中最大的电子层数等于元素的周期序数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:bfd676ec331d27be",
+      "canonical_name": "对角线规则",
+      "node_type": "principle",
+      "definition": "元素周期表中某些主族元素与其右下方主族元素性质相似的现象。",
+      "scope": "常见于Li与Mg、Be与Al、B与Si等比较，属于经验性相似规律，不等同于同族递变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c251b3af60dc51e0",
+      "canonical_name": "电负性",
+      "node_type": "concept",
+      "definition": "描述不同元素原子对键合电子吸引力大小的相对值。",
+      "scope": "以氟的电负性4.0和锂的电负性1.0为相对标准，用于比较元素非金属性和键的极性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:c29c07c51f9df4fa",
+      "canonical_name": "简并轨道",
+      "node_type": "concept",
+      "definition": "同一能级中能量相同的不同原子轨道。",
+      "scope": "如p能级的三个轨道、d能级的五个轨道；与能级交错中的不同能级相区分。",
+      "aliases": [
+        "等价轨道"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:ca21467d0e37adc8",
+      "canonical_name": "电极电势",
+      "node_type": "concept",
+      "definition": "对于金属元素而言，处于基态的原子与水溶液中的水合离子之间的电势差。",
+      "scope": "可用于比较金属性或非金属性强弱，但需结合电化学体系和标准条件理解。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:e29965e1bb33a513",
+      "canonical_name": "元素周期表分区",
+      "node_type": "concept",
+      "definition": "按构造原理最后填入电子的能级符号将元素周期表分为s、p、d、f区，并将第ⅠB族和第ⅡB族列为ds区。",
+      "scope": "分区依据是最后填入电子的能级，不等同于按金属与非金属或按周期划分。",
+      "aliases": [
+        "周期表分区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:化学:eb16fc47d3915ba3",
+      "canonical_name": "能层",
+      "node_type": "concept",
+      "definition": "按核外电子能量差异划分的电子层，每个能层最多容纳2n²个电子。",
+      "scope": "能层序数n对应电子层，同一能层内还可分成不同的能级。",
+      "aliases": [
+        "电子层"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:f1278ad9096cd871",
+      "canonical_name": "原子光谱",
+      "node_type": "concept",
+      "definition": "不同元素原子中电子发生跃迁时吸收或释放不同光，用光谱仪摄取的吸收光谱或发射光谱的总称。",
+      "scope": "包括吸收光谱和发射光谱，可用于元素鉴定；焰色试验属于电子跃迁伴随光释放的物理变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:fba8f132065cbc8f",
+      "canonical_name": "激发态原子",
+      "node_type": "concept",
+      "definition": "基态原子吸收能量后，电子跃迁到较高能级所形成的原子。",
+      "scope": "激发态是相对基态而言的不稳定状态，电子返回较低能级时会释放能量。",
+      "aliases": [
+        "激发态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:fe2b01b1bfd2c3dd",
+      "canonical_name": "能级",
+      "node_type": "concept",
+      "definition": "同一能层中能量不同的电子分成不同能级；多电子原子中同一能层各能级能量顺序为ns<np<nd<nf。",
+      "scope": "能级存在于能层之内，能级符号由电子层和能级类型决定，不等同于能层或能级组。",
+      "aliases": [
+        "原子能级"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:00fa533097f64b87",
+      "canonical_name": "sp3杂化",
+      "node_type": "concept",
+      "definition": "1个s轨道与3个p轨道杂化形成4个sp3杂化轨道，轨道间夹角约为109°28′，空间取向为正四面体形。",
+      "scope": "适用于中心原子形成四个等价σ键或含孤对电子的四面体相关结构，如甲烷。",
+      "aliases": [
+        "sp³杂化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:045d3da0a4ec06d8",
+      "canonical_name": "典型有机物中的化学键类型",
+      "node_type": "concept",
+      "definition": "描述乙烷、乙烯、乙炔等典型有机物中σ键和π键的数目与类型。",
+      "scope": "用于依据单键、双键、三键判断σ键和π键数目，不涵盖所有有机物的完整结构分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称是典型有机物中σ键和π键类型的归纳，不是单一化学键概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:化学:0b80f6a5472e3b8d",
+      "canonical_name": "孤电子对数",
+      "node_type": "concept",
+      "definition": "中心原子上未用于形成共价键的电子对数，可用二分之一乘以a减xb的公式计算。",
+      "scope": "式中a为中心原子价电子数并按离子电荷校正，b为配位原子最多能接受的电子数；用于判断VSEPR模型和分子空间结构。",
+      "aliases": [
+        "孤对电子数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:1dfbb8e22d0e9578",
+      "canonical_name": "sp杂化",
+      "node_type": "concept",
+      "definition": "1个s轨道与1个p轨道杂化形成2个sp杂化轨道，轨道间夹角为180°，呈直线形。",
+      "scope": "适用于中心原子形成两个等价σ键或直线形结构，如乙炔中的碳原子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:215844fba649f7d4",
+      "canonical_name": "键长",
+      "node_type": "concept",
+      "definition": "构成化学键的两个原子的核间距。",
+      "scope": "原子半径越小键长通常越短，同种原子间单键键长大于双键键长大于三键键长；键长与键角共同描述分子空间结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:29eb579f85cab589",
+      "canonical_name": "价层电子对数",
+      "node_type": "concept",
+      "definition": "中心原子周围价层电子对的数目，等于σ键电子对数与孤电子对数之和。",
+      "scope": "用于VSEPR模型判断电子对空间构型，再区分孤电子对得到分子空间结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:2b21a9922c8dd35b",
+      "canonical_name": "手性异构体",
+      "node_type": "concept",
+      "definition": "具有完全相同的组成和原子排列、互为镜像但在三维空间不能叠合的一对分子。",
+      "scope": "常见形成条件是一个碳原子连有四个不同的原子或原子团；与顺反异构不同。",
+      "aliases": [
+        "对映异构体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:化学:32ec5f3b69ab3f98",
+      "canonical_name": "σ键",
+      "node_type": "concept",
+      "definition": "由成键原子的s轨道或p轨道沿键轴头碰头重叠形成的共价键，具有轴对称特征，可自由旋转。",
+      "scope": "可单独存在，通常比π键强度大；共价单键为σ键，双键和三键中含σ键。",
+      "aliases": [
+        "西格玛键"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:33e3467fe842459b",
+      "canonical_name": "分子间作用力",
+      "node_type": "concept",
+      "definition": "分子之间存在的较弱相互作用力，包括范德华力和氢键。",
+      "scope": "比化学键弱，主要影响熔点、沸点、溶解度等物理性质，不等同于分子内化学键。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:3628dcfb55144218",
+      "canonical_name": "杂化轨道理论",
+      "node_type": "principle",
+      "definition": "解释原子成键时能量相近的原子轨道重新组合成杂化轨道以增强成键能力的理论。",
+      "scope": "杂化轨道数等于参与杂化的原子轨道数；杂化只发生在形成分子的过程中，孤立原子不发生杂化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:3ac4a0093a932555",
+      "canonical_name": "键角",
+      "node_type": "concept",
+      "definition": "多原子分子中两个相邻共价键之间的夹角。",
+      "scope": "是描述分子空间结构的重要参数，键角和键长共同决定分子空间结构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:3c8e5cfc3cd1142e",
+      "canonical_name": "共价键的饱和性",
+      "node_type": "property",
+      "definition": "一个原子有几个未成对电子，便与几个自旋相反的电子配对形成共价键的性质。",
+      "scope": "决定原子形成分子时相互结合的数量关系，并与共价键方向性共同描述共价键特征。",
+      "aliases": [
+        "共价键饱和性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:3e4426ab9146d5f6",
+      "canonical_name": "价层电子对数其他计算方法",
+      "node_type": "method",
+      "definition": "对AB_n型分子，用m等于A原子价层电子数加B原子提供价层电子数乘n再除以2计算价层电子对数的方法。",
+      "scope": "需按中心原子和配位原子角色处理价层电子数，阳离子减电荷数、阴离子加电荷数绝对值。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:化学:3f1d3b56c1bdde56",
+      "canonical_name": "非极性键",
+      "node_type": "concept",
+      "definition": "共用电子对不发生偏移的共价键，一般由同种元素的原子形成，成键原子呈电中性。",
+      "scope": "如Cl—Cl、H—H；与极性键以共用电子对是否偏移区分，不等同于非极性分子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:化学:417cf029cb41e771",
+      "canonical_name": "极性键",
+      "node_type": "concept",
+      "definition": "由不同原子形成且共用电子对偏向吸引电子能力较强原子的共价键，成键原子分别呈δ+和δ−。",
+      "scope": "如H—Cl、O—H；键的极性是分子极性的基础，但含极性键的分子不一定为极性分子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

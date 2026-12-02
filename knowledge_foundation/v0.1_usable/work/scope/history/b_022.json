@@ -1,0 +1,442 @@
+{
+  "subject": "历史",
+  "batch": 22,
+  "request_ids": [
+    "kfch:历史:0a89c4217214fb6f",
+    "kfch:历史:0f5684d0f1b2be60",
+    "kfch:历史:1700783c7b010ebf",
+    "kfch:历史:174dc1acc66e8dd9",
+    "kfch:历史:1cf2319fb49dda58",
+    "kfch:历史:1e272eb36bbce2bc",
+    "kfch:历史:287695ab39c6152c",
+    "kfch:历史:36753d72c29f7d80",
+    "kfch:历史:3d4906ed54c36e2f",
+    "kfch:历史:3ec10babce90befa",
+    "kfch:历史:4721a53779be1e91",
+    "kfch:历史:4bd7a43026d2a24d",
+    "kfch:历史:523659d0ef1369b0",
+    "kfch:历史:5767a7d80f3cd1ef",
+    "kfch:历史:5e82d2c970ed6786",
+    "kfch:历史:60ccfb23eb8635c1",
+    "kfch:历史:62f465be30d3afef",
+    "kfch:历史:676d9cabb4ef2924",
+    "kfch:历史:6e59598875e691d0",
+    "kfch:历史:75e7ec06d2a11bb3",
+    "kfch:历史:79e6fa9d8321d628",
+    "kfch:历史:8698193da7637598",
+    "kfch:历史:991c80df390ee62d",
+    "kfch:历史:9d0ac7bf4e03d000",
+    "kfch:历史:a9af7d60d63282c2",
+    "kfch:历史:b80aa61ac797aeff",
+    "kfch:历史:c4cd9ea3fad60e3e",
+    "kfch:历史:cc274ab2b57e7b52",
+    "kfch:历史:cc84f5ff6c6e975f",
+    "kfch:历史:dfbf0dd732af0f2e"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:0a89c4217214fb6f",
+      "canonical_name": "拉丁美洲的殖民地化",
+      "node_type": "process",
+      "definition": "拉丁美洲的殖民地化指今天美国以南的美洲地区逐步被西班牙、葡萄牙等欧洲列强征服并置于殖民统治之下的历史过程。到18世纪晚期，该地区已完全处于欧洲列强殖民统治之下。",
+      "scope": "研究对象为拉美殖民统治形成过程，时间从15世纪末延续到18世纪晚期；不包括19世纪拉美独立运动。",
+      "aliases": [
+        "拉美殖民地化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:0f5684d0f1b2be60",
+      "canonical_name": "亚洲的觉醒",
+      "node_type": "concept",
+      "definition": "亚洲的觉醒是19世纪末20世纪初亚洲反帝反封建的民族民主运动。其背景包括帝国主义侵略加深民族危机、民族资本主义一定发展和民族民主意识觉醒。",
+      "scope": "适用于19世纪末20世纪初亚洲各国反帝反封建斗争；与19世纪上半期以农民领袖或封建王公为领导的亚洲革命风暴相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1700783c7b010ebf",
+      "canonical_name": "巴西共和国建立",
+      "node_type": "concept",
+      "definition": "巴西共和国建立指1889年巴西废除君主制、建立共和国的历史事件。",
+      "scope": "时间限定1889年，属于拉美独立后政治制度变革；与1822年巴西独立相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:174dc1acc66e8dd9",
+      "canonical_name": "大地产制",
+      "node_type": "concept",
+      "definition": "大地产制是拉丁美洲独立后存在的土地制度，以大土地占有为特征。它与考迪罗体制等共同影响拉美发展道路。",
+      "scope": "适用于分析拉美独立后社会经济结构；不等同于考迪罗体制这一政治军事独裁体制。",
+      "aliases": [
+        "大庄园制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:1cf2319fb49dda58",
+      "canonical_name": "墨西哥资产阶级革命",
+      "node_type": "concept",
+      "definition": "墨西哥资产阶级革命是1910年爆发的资产阶级革命，1917年颁布资产阶级宪法。该宪法体现资产阶级民主原则，为墨西哥人民争取民主和进步奠定基础。",
+      "scope": "时间范围为1910年爆发至1917年宪法颁布；属于拉美民族民主运动，不包括此前墨西哥独立战争。",
+      "aliases": [
+        "墨西哥革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1e272eb36bbce2bc",
+      "canonical_name": "非洲的抗争",
+      "node_type": "concept",
+      "definition": "非洲的抗争指非洲人民反对殖民侵略、争取民族独立的武装斗争等反抗形式。其主要形式为武装斗争，并出现政党组织、带有宗教色彩。",
+      "scope": "适用于19世纪后期至20世纪初非洲反殖民斗争；与亚洲的觉醒和拉美独立运动在区域和背景上相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:历史:287695ab39c6152c",
+      "canonical_name": "大棒政策",
+      "node_type": "concept",
+      "definition": "大棒政策是美国对拉丁美洲施加武力威胁和干涉的外交政策。",
+      "scope": "属于美国对拉美政策工具，强调武力威慑；与金元外交的经济渗透手段相区别。",
+      "aliases": [
+        "巨棒政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:36753d72c29f7d80",
+      "canonical_name": "阿拉比",
+      "node_type": "concept",
+      "definition": "阿拉比是1882年领导埃及军民抵抗英国侵略的埃及民族运动领导人。",
+      "scope": "作为历史人物，适用于埃及抗英斗争；与祖国党这一组织相区别。",
+      "aliases": [
+        "艾哈迈德·阿拉比"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:3d4906ed54c36e2f",
+      "canonical_name": "英国东印度公司",
+      "node_type": "concept",
+      "definition": "英国东印度公司是17至19世纪中叶英国政府特许设立、对东方主要是印度和中国经营垄断贸易并进行殖民掠夺的组织。它拥有军队和舰队，1858年撤销。",
+      "scope": "适用于英国在印度和中国的殖民扩张与贸易垄断；不等同于荷兰或法国东印度公司。",
+      "aliases": [
+        "英属东印度公司"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:3ec10babce90befa",
+      "canonical_name": "巴西独立",
+      "node_type": "concept",
+      "definition": "巴西独立指1822年巴西摆脱葡萄牙统治获得独立的历史事件。",
+      "scope": "时间限定1822年，属于拉丁美洲民族独立运动的一部分；与1889年巴西共和国建立相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:4721a53779be1e91",
+      "canonical_name": "拉丁美洲民族独立运动",
+      "node_type": "concept",
+      "definition": "拉丁美洲民族独立运动是18世纪末19世纪初拉美人民反抗欧洲殖民统治、争取民族独立的运动。1804年海地独立拉开序幕，1826年西属拉美殖民地基本实现独立。",
+      "scope": "适用于18世纪末至19世纪初拉美反殖民独立进程；与独立后拉美的考迪罗体制、大地产制等发展问题相区别。",
+      "aliases": [
+        "拉美独立运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:4bd7a43026d2a24d",
+      "canonical_name": "埃及抗英斗争",
+      "node_type": "concept",
+      "definition": "埃及抗英斗争是埃及祖国党领导、阿拉比指挥的反对英国侵略的斗争。斗争失败后英国占领埃及。",
+      "scope": "主要限定1882年埃及反英事件；与苏丹马赫迪起义和埃塞俄比亚抗意战争相区别。",
+      "aliases": [
+        "埃及抗英战争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:523659d0ef1369b0",
+      "canonical_name": "西方列强瓜分非洲",
+      "node_type": "process",
+      "definition": "西方列强瓜分非洲指15至19世纪中叶列强在非洲沿海进行奴隶贸易和据点占领，并在19世纪末20世纪初侵占几乎整个非洲的过程。该过程造成部落、民族分离，为冲突埋下隐患。",
+      "scope": "研究对象为列强在非洲殖民扩张与瓜分；不包括非洲人民反抗斗争本身。",
+      "aliases": [
+        "列强瓜分非洲"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:5767a7d80f3cd1ef",
+      "canonical_name": "资本主义世界体系",
+      "node_type": "concept",
+      "definition": "资本主义世界体系是资本主义国家通过殖民扩张、商品倾销、原料掠夺、资本输出和对世界的瓜分而确立的世界体系。它包括资本主义政治体系、经济体系和殖民体系。",
+      "scope": "用于概括资本主义制度、世界市场和殖民体系的世界性联系；不等同于单个国家的资本主义制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:5e82d2c970ed6786",
+      "canonical_name": "祖国党",
+      "node_type": "concept",
+      "definition": "祖国党是埃及抗英斗争中成立的组织，提出“埃及是埃及人的埃及”。",
+      "scope": "适用于埃及反英民族运动中的政治组织；与阿拉比这一领导人相区别。",
+      "aliases": [
+        "埃及祖国党"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:60ccfb23eb8635c1",
+      "canonical_name": "西属拉丁美洲独立",
+      "node_type": "concept",
+      "definition": "西属拉丁美洲独立指西属拉美殖民地在19世纪初争取脱离西班牙统治的运动，1826年基本实现独立。",
+      "scope": "区域限于西班牙在拉美的殖民地；与巴西摆脱葡萄牙统治的独立相区别。",
+      "aliases": [
+        "西属拉美独立运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:62f465be30d3afef",
+      "canonical_name": "亚洲沦为殖民地半殖民地",
+      "node_type": "process",
+      "definition": "亚洲沦为殖民地半殖民地指16世纪以来葡萄牙、西班牙以及后来英国、荷兰、法国、美国等列强在亚洲侵略扩张，使许多地区沦为殖民地或半殖民地的过程。",
+      "scope": "研究对象为亚洲殖民化过程，涵盖东亚、东南亚、南亚等区域；不包括亚洲各国反殖民斗争的全过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:676d9cabb4ef2924",
+      "canonical_name": "印度民族解放运动",
+      "node_type": "concept",
+      "definition": "印度民族解放运动是印度反对英国殖民统治、争取民族平等自治和独立的斗争。其领导组织包括印度国大党。",
+      "scope": "适用于英国殖民统治时期的印度民族运动；与印度国大党这一组织相区别。",
+      "aliases": [
+        "印度民族独立运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6e59598875e691d0",
+      "canonical_name": "印度国大党",
+      "node_type": "concept",
+      "definition": "印度国大党是1885年成立的印度民族解放运动领导组织。",
+      "scope": "作为政治组织，适用于印度民族解放运动的领导力量；不等同于整个印度民族解放运动。",
+      "aliases": [
+        "印度国民大会党"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:75e7ec06d2a11bb3",
+      "canonical_name": "金元外交",
+      "node_type": "concept",
+      "definition": "金元外交是美国对拉丁美洲进行经济侵略和政治渗透的外交手段。",
+      "scope": "属于美国对拉美政策，强调资本输出和经济控制；与大棒政策的武力干涉相区别。",
+      "aliases": [
+        "美元外交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:79e6fa9d8321d628",
+      "canonical_name": "埃塞俄比亚抗意战争",
+      "node_type": "concept",
+      "definition": "埃塞俄比亚抗意战争是1894至1896年埃塞俄比亚抗击意大利侵略并获胜的战争。孟尼利克二世号召人民抗击侵略者，1896年打败侵埃意军，迫使意大利签约承认埃塞俄比亚独立。",
+      "scope": "时间限于1894至1896年第一次埃意战争；是非洲抗争中这一时期唯一胜利，与苏丹马赫迪起义相区别。",
+      "aliases": [
+        "第一次埃意战争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:8698193da7637598",
+      "canonical_name": "亚洲革命风暴",
+      "node_type": "concept",
+      "definition": "亚洲革命风暴是19世纪上半期亚洲反殖反封斗争。其领导者为农民领袖或封建王公，性质是反殖反封。",
+      "scope": "适用于19世纪上半期亚洲斗争；与19世纪末20世纪初以资产阶级民族民主运动为主的亚洲的觉醒相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:991c80df390ee62d",
+      "canonical_name": "考迪罗体制",
+      "node_type": "concept",
+      "definition": "考迪罗体制是拉丁美洲独立后政治上的军事独裁体制。它与大地产制等共同影响拉美发展道路。",
+      "scope": "属于拉美独立后政治领域；不等同于大地产制这一土地制度。",
+      "aliases": [
+        "考迪罗主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:9d0ac7bf4e03d000",
+      "canonical_name": "孟尼利克二世",
+      "node_type": "concept",
+      "definition": "孟尼利克二世是埃塞俄比亚皇帝，在抗意战争中号召人民抗击意大利侵略者、保卫国家独立。",
+      "scope": "作为历史人物，适用于埃塞俄比亚抗意战争；与埃塞俄比亚抗意战争这一事件相区别。",
+      "aliases": [
+        "孟尼利克二世皇帝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:a9af7d60d63282c2",
+      "canonical_name": "门罗主义",
+      "node_type": "concept",
+      "definition": "门罗主义是美国宣称“美洲是美洲人的美洲”、将拉丁美洲视为自己势力范围的政策。",
+      "scope": "属于美国对拉美政策，强调排斥欧洲干涉并扩大美国影响；与大棒政策、金元外交的具体手段相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b80aa61ac797aeff",
+      "canonical_name": "苏丹马赫迪起义",
+      "node_type": "concept",
+      "definition": "苏丹马赫迪起义是1881年苏丹爆发并持续近20年的反英大起义。它沉重打击英国侵略者，但起义失败后英国控制苏丹。",
+      "scope": "时间始于1881年，区域限于苏丹反英斗争；与埃及抗英斗争和埃塞俄比亚抗意战争相区别。",
+      "aliases": [
+        "马赫迪起义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:c4cd9ea3fad60e3e",
+      "canonical_name": "英国在印度的殖民扩张",
+      "node_type": "process",
+      "definition": "英国在印度的殖民扩张指英国通过东印度公司经济掠夺并辅以政治分化或直接武力侵略，到19世纪中后期几乎控制印度全境的过程。英国在印度还承担破坏旧社会与为西方式社会奠定物质基础的“双重使命”。",
+      "scope": "研究对象为英国在印度的殖民统治建立过程；不包括印度民族解放运动本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:cc274ab2b57e7b52",
+      "canonical_name": "中国辛亥革命",
+      "node_type": "concept",
+      "definition": "中国辛亥革命是推翻清王朝、结束两千多年君主专制制度、建立亚洲第一个共和国的资产阶级革命。它传播民主共和理念，推动思想解放和社会变革。",
+      "scope": "适用于1911年爆发的中国革命；与亚洲其他民族民主运动相区别。",
+      "aliases": [
+        "辛亥革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:cc84f5ff6c6e975f",
+      "canonical_name": "海地独立",
+      "node_type": "concept",
+      "definition": "海地独立指1804年海地摆脱殖民统治获得独立的历史事件。它拉开拉丁美洲民族独立运动序幕。",
+      "scope": "时间限定1804年，区域限于海地；属于拉美独立运动开端，不等同于整个拉美独立运动。",
+      "aliases": [
+        "海地革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:dfbf0dd732af0f2e",
+      "canonical_name": "柏林会议",
+      "node_type": "concept",
+      "definition": "柏林会议是1884年英、法、德等国在柏林召开、确立“有效占领”原则的会议。它被称为“地图上作业”，之后列强瓜分非洲速度大大加快。",
+      "scope": "时间限定1884年，适用于列强瓜分非洲的国际协调；不等同于列强瓜分非洲的整个历史过程。",
+      "aliases": [
+        "柏林西非会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

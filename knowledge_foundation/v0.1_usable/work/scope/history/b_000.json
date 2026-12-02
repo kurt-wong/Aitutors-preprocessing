@@ -1,0 +1,440 @@
+{
+  "subject": "历史",
+  "batch": 0,
+  "request_ids": [
+    "kfch2:历史:117e0ebe46396844",
+    "kfch2:历史:11c52035ec8c8660",
+    "kfch2:历史:15d8901924ab8061",
+    "kfch2:历史:165f21d89d634a2b",
+    "kfch2:历史:1882b8a8560cd037",
+    "kfch2:历史:19b9ae03d93cffcc",
+    "kfch2:历史:1af33c8c5b6b9283",
+    "kfch2:历史:1c357957a11bdc73",
+    "kfch2:历史:1df608c7a065af58",
+    "kfch2:历史:1fe80fc536498d14",
+    "kfch2:历史:2394f44040284ecb",
+    "kfch2:历史:25741eb631193d32",
+    "kfch2:历史:277cae28394fbb2c",
+    "kfch2:历史:30774500f4820f80",
+    "kfch2:历史:30cc2724b556858a",
+    "kfch2:历史:346c2d79fb974dcf",
+    "kfch2:历史:353bfe4ac5ca56ac",
+    "kfch2:历史:415ea880b9334f60",
+    "kfch2:历史:5c99d5b6540b3e0a",
+    "kfch2:历史:5faeed8270dd5ac9",
+    "kfch2:历史:60dad459814aac7a",
+    "kfch2:历史:61bfc10cea0356eb",
+    "kfch2:历史:62a1a9e657cf05c2",
+    "kfch2:历史:640f37f7aa7605ca",
+    "kfch2:历史:6b869e8d0b482d66",
+    "kfch2:历史:6d1816b6a28e6776",
+    "kfch2:历史:6e981eb2e305757e",
+    "kfch2:历史:77426ec64674c1a4",
+    "kfch2:历史:7ff056fb4371c2df",
+    "kfch2:历史:8017917116faba19"
+  ],
+  "items": [
+    {
+      "id": "kfch2:历史:117e0ebe46396844",
+      "canonical_name": "西域都护府",
+      "node_type": "institution",
+      "definition": "西汉设置的管辖西域地区的军政机构。",
+      "scope": "管理西域军政事务，标志西域正式归属中央政权；与后来的安西都护府等不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:11c52035ec8c8660",
+      "canonical_name": "大一统",
+      "node_type": "concept",
+      "definition": "董仲舒提出的以国家统一和中央集权为核心的政治思想。",
+      "scope": "服务于封建统治者强化中央集权、巩固统一的需要；属于儒学政治伦理主张，不等同于秦汉政治制度。",
+      "aliases": [
+        "大一统思想"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:15d8901924ab8061",
+      "canonical_name": "老子思想",
+      "node_type": "concept",
+      "definition": "以道为天地万物本原，主张道法自然、无为而治并含朴素辩证法的道家学说。",
+      "scope": "指老子及道家学派早期思想；与庄子思想有联系但不等同。",
+      "aliases": [
+        "老子学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:165f21d89d634a2b",
+      "canonical_name": "盐铁官营",
+      "node_type": "institution",
+      "definition": "汉武帝时期由政府垄断盐、铁生产和销售的经济制度。",
+      "scope": "属于汉武帝加强中央集权的财政经济政策；与均输平准等政策并列但不同。",
+      "aliases": [
+        "盐铁专卖"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:1882b8a8560cd037",
+      "canonical_name": "墨子思想",
+      "node_type": "concept",
+      "definition": "墨子代表的墨家主张，提倡节俭，强调兼爱、非攻和尚贤。",
+      "scope": "反映下层平民利益；与儒家仁政、礼治主张相区别。",
+      "aliases": [
+        "墨子学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:19b9ae03d93cffcc",
+      "canonical_name": "共和行政",
+      "node_type": "event",
+      "definition": "西周国人暴动后由召公、周公共同执政的时期。",
+      "scope": "发生于周厉王出逃后，与国人暴动相连但为不同事件；不是近代共和制度。",
+      "aliases": [
+        "周召共和"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:1af33c8c5b6b9283",
+      "canonical_name": "刺史制度",
+      "node_type": "institution",
+      "definition": "汉武帝将全国分为十三州部并设刺史巡视监察郡级官员、子弟和豪强的监察制度。",
+      "scope": "旨在加强中央集权，监察对象为地方郡级官员及豪强；与秦朝御史大夫监察体系不同。",
+      "aliases": [
+        "刺史制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:1c357957a11bdc73",
+      "canonical_name": "光武中兴",
+      "node_type": "event",
+      "definition": "东汉光武帝刘秀重建汉朝后通过加强皇权、整顿吏治、清查垦田户口、释放奴婢和重视儒学使社会经济恢复的局面。",
+      "scope": "指刘秀统治时期东汉政权恢复发展的过程；与西汉文景之治等不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:1df608c7a065af58",
+      "canonical_name": "仰韶文化",
+      "node_type": "concept",
+      "definition": "距今约7000至5000年前分布于黄河中游的新石器时代文化，以彩绘陶器和粟作农业为典型。",
+      "scope": "属于中国新石器时代中期文化；与辽河上游红山文化、长江下游河姆渡文化等相区别。",
+      "aliases": [
+        "彩陶文化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:历史:1fe80fc536498d14",
+      "canonical_name": "荀子思想",
+      "node_type": "concept",
+      "definition": "荀子提出人性恶、主张隆礼重法并以君舟民水说明民本的政治伦理学说。",
+      "scope": "属于战国儒家思想；与孟子性善论、仁政主张相区别。",
+      "aliases": [
+        "荀子学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:2394f44040284ecb",
+      "canonical_name": "华夏认同",
+      "node_type": "concept",
+      "definition": "春秋战国时期中原各国自称华夏，周边戎狄蛮夷在交往中逐渐认同华夏并融入华夏族的民族观念。",
+      "scope": "描述民族关系与族群融合过程；不等同于秦汉统一多民族国家的制度建构。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:历史:25741eb631193d32",
+      "canonical_name": "二重证据法",
+      "node_type": "method",
+      "definition": "王国维提出的以传世文献与考古发掘材料相互印证来证明历史的研究方法。",
+      "scope": "用于古史考证和史料辨伪；不能替代全部史学方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:277cae28394fbb2c",
+      "canonical_name": "蔡伦改进造纸术",
+      "node_type": "process",
+      "definition": "105年东汉蔡伦改进造纸工艺，使纸逐渐成为主要书写材料。",
+      "scope": "指造纸术改进过程；与造纸术发明及后世传播相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:30774500f4820f80",
+      "canonical_name": "夏朝",
+      "node_type": "event",
+      "definition": "约公元前2070年禹建立的我国最早的奴隶制王朝，中央设官，地方实行直接与间接统治。",
+      "scope": "中国早期国家形成的重要阶段；约前1600年为商所灭。",
+      "aliases": [
+        "夏"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:30cc2724b556858a",
+      "canonical_name": "禅让制",
+      "node_type": "institution",
+      "definition": "尧年老时根据推举和对舜的考察将首领之位传给舜的部落联盟首领继承方式。",
+      "scope": "适用于原始社会末期部落联盟；与夏朝启开始的世袭制相区别。",
+      "aliases": [
+        "禅让"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:346c2d79fb974dcf",
+      "canonical_name": "新石器时代",
+      "node_type": "concept",
+      "definition": "距今约1万年前开始，以磨制石器、陶器、原始农业、饲养家畜和逐渐定居为特征的时代。",
+      "scope": "考古学分期概念；区别于旧石器时代以打制石器、渔猎采集为主。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:353bfe4ac5ca56ac",
+      "canonical_name": "世袭制",
+      "node_type": "institution",
+      "definition": "禹死后其子启继位，王位在一家一姓中传承的制度。",
+      "scope": "代替禅让制，成为夏以后王位继承的重要形式；与选举推举的禅让制不同。",
+      "aliases": [
+        "王位世袭制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:415ea880b9334f60",
+      "canonical_name": "东汉衰败",
+      "node_type": "process",
+      "definition": "东汉后期外戚宦官交替专权、党锢之祸、豪强地主发展、黄巾起义和军阀割据导致政权名存实亡的过程。",
+      "scope": "描述东汉中后期政治社会衰亡；与东汉建立和光武中兴相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:5c99d5b6540b3e0a",
+      "canonical_name": "张骞通西域",
+      "node_type": "event",
+      "definition": "汉武帝派张骞两次出使西域，开辟中西交通道路并促进西域与中原联系的事件。",
+      "scope": "属于西汉对外关系和丝绸之路开拓；与西域都护府设置相关但不同。",
+      "aliases": [
+        "张骞出使西域"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:5faeed8270dd5ac9",
+      "canonical_name": "《汉书》",
+      "node_type": "text_type",
+      "definition": "班固所著我国第一部纪传体断代史。",
+      "scope": "记述西汉一朝历史；与司马迁《史记》的纪传体通史相区别。",
+      "aliases": [
+        "汉书",
+        "前汉书"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:60dad459814aac7a",
+      "canonical_name": "焚书坑儒",
+      "node_type": "event",
+      "definition": "秦朝为钳制思想而焚烧书籍、坑杀儒生的文化专制事件。",
+      "scope": "属于秦朝思想文化政策；与汉武帝尊崇儒术不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:61bfc10cea0356eb",
+      "canonical_name": "三纲五常",
+      "node_type": "concept",
+      "definition": "董仲舒提出的以三纲五常为核心的伦理规范和等级观念。",
+      "scope": "成为封建伦理关系准则和维护封建等级制度的精神力量；属于儒学伦理主张，不等同于大一统政治思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:62a1a9e657cf05c2",
+      "canonical_name": "春秋战国社会转型",
+      "node_type": "process",
+      "definition": "春秋战国时期经济上井田制瓦解、铁犁牛耕推广，政治上贵族政治向官僚政治演变，文化上百家争鸣，民族关系上华夏认同增强的社会变革过程。",
+      "scope": "概括春秋战国时期整体社会变迁；不等同于某一具体变法或事件。",
+      "aliases": [
+        "春秋战国时期社会转型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:640f37f7aa7605ca",
+      "canonical_name": "楚汉战争",
+      "node_type": "event",
+      "definition": "秦朝灭亡后刘邦和项羽争夺统治权、持续四年的战争，最终刘邦胜利。",
+      "scope": "发生于秦亡至西汉建立之间；与秦末农民起义相区别。",
+      "aliases": [
+        "楚汉之争"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:6b869e8d0b482d66",
+      "canonical_name": "孟子思想",
+      "node_type": "concept",
+      "definition": "孟子提出人性善、提倡仁政并主张民贵君轻的儒家政治伦理学说。",
+      "scope": "属于战国儒家思想；与荀子性恶论、隆礼重法主张相区别。",
+      "aliases": [
+        "孟子学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:6d1816b6a28e6776",
+      "canonical_name": "分封制",
+      "node_type": "institution",
+      "definition": "西周分封王族、功臣和古代帝王后代为诸侯，诸侯承担镇守疆土、随从作战、交纳贡赋、朝觐述职等义务的制度。",
+      "scope": "西周地方管理制度；与秦朝郡县制、汉代郡国并行制相区别。",
+      "aliases": [
+        "分封制度",
+        "封邦建国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:历史:6e981eb2e305757e",
+      "canonical_name": "红山文化",
+      "node_type": "concept",
+      "definition": "距今约5000年前分布于辽河上游的新石器时代文化，有玉器、祭坛、神庙等遗存。",
+      "scope": "属于中国北方新石器时代文化；与黄河中游仰韶文化相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:历史:77426ec64674c1a4",
+      "canonical_name": "国人暴动",
+      "node_type": "event",
+      "definition": "公元前841年西周都城国人发动的暴动，周厉王出逃。",
+      "scope": "导致共和行政出现；与共和行政本身相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:7ff056fb4371c2df",
+      "canonical_name": "商朝",
+      "node_type": "event",
+      "definition": "约公元前1600年汤灭夏后建立的王朝，定都于殷，实行内外服制并有发达甲骨文和青铜器。",
+      "scope": "中国早期王朝；约前1046年为周所灭。",
+      "aliases": [
+        "商",
+        "殷商",
+        "殷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:历史:8017917116faba19",
+      "canonical_name": "邹衍五行说",
+      "node_type": "concept",
+      "definition": "邹衍认为五行之间相互促进又相互制约，提出相生相胜理论。",
+      "scope": "代表古代对自然界朴素的科学认识；与董仲舒天人感应等思想相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

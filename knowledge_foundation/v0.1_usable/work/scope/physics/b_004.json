@@ -1,0 +1,424 @@
+{
+  "subject": "物理",
+  "batch": 4,
+  "request_ids": [
+    "kfch2:物理:69ad0458235c50b0",
+    "kfch2:物理:70254e41a32486fb",
+    "kfch2:物理:79cde7cae66094a5",
+    "kfch2:物理:7d84c4f0125d45ac",
+    "kfch2:物理:7e6ba9bf5e5e16e2",
+    "kfch2:物理:83096dbbecd7da44",
+    "kfch2:物理:841816d82e385df0",
+    "kfch2:物理:86df4b4a639d0041",
+    "kfch2:物理:8c2fe086845916d8",
+    "kfch2:物理:a4e6753dd9f6a5b5",
+    "kfch2:物理:a9a60e4a2279377c",
+    "kfch2:物理:aa74afd75773c5bc",
+    "kfch2:物理:c0b11a604c7ee3eb",
+    "kfch2:物理:c2506f1018c7ca0e",
+    "kfch2:物理:c88457f7323298b8",
+    "kfch2:物理:d15e143e9f9dadc5",
+    "kfch2:物理:d2aa848c40e060d7",
+    "kfch2:物理:d98a5537f5e48fd0",
+    "kfch2:物理:ee0e5d9e2348a976",
+    "kfch2:物理:f1dc34bfb3254ccf",
+    "kfch2:物理:f2adbbfa50bea6da",
+    "kfch2:物理:f2df398167f987b3",
+    "kfch2:物理:fb2d64956c464546",
+    "kfch2:物理:009eef1d47c7a79d",
+    "kfch2:物理:05926a998fd7d558",
+    "kfch2:物理:11a445ebd60f7289",
+    "kfch2:物理:1b3ae1623c6f770b",
+    "kfch2:物理:1c556c4ac9551ebf",
+    "kfch2:物理:316d80ffee8c511e",
+    "kfch2:物理:32ec4cf9ebd1822a"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:69ad0458235c50b0",
+      "canonical_name": "倾斜传送带模型",
+      "node_type": "model",
+      "definition": "倾斜传送带上物块运动的动力学模型，物块受重力、支持力和摩擦力，运动状态由初速度、带速及μ与tanθ的关系决定，可表现为持续加速、先加速后匀速或先减速后匀速等。",
+      "scope": "适用于物块与倾斜传送带间存在相对滑动或相对静止的动力学分析，需明确斜面倾角、动摩擦因数及带速方向。",
+      "aliases": [
+        "倾斜传送带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:70254e41a32486fb",
+      "canonical_name": "加速度定义式",
+      "node_type": "formula",
+      "definition": "加速度被定义为单位时间内速度的变化量，表达式为a=Δv/Δt，方向与速度变化量方向相同。",
+      "scope": "适用于描述任意运动的速度变化快慢；a由Δv与Δt的比值定义，但不由Δv或Δt单独决定。",
+      "aliases": [
+        "a=Δv/Δt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:79cde7cae66094a5",
+      "canonical_name": "探究加速度与力、质量的关系实验",
+      "node_type": "experiment",
+      "definition": "用控制变量法研究小车加速度与所受合力、质量关系的学生实验，需平衡摩擦并使槽码质量远小于小车质量，通过纸带测加速度并作a-F、a-1/M图像。",
+      "scope": "适用于牛顿第二定律的实验探究；强调控制变量、阻力补偿和绳与板平行等条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:7d84c4f0125d45ac",
+      "canonical_name": "实验参考案例二",
+      "node_type": "experiment",
+      "definition": "用弹簧测力计直接测量小车所受拉力的实验方案，通过纸带计算加速度，并仍需补偿阻力。",
+      "scope": "作为探究加速度与力关系的参考方案，适用于弹簧测力计示数可视为小车拉力的情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:7e6ba9bf5e5e16e2",
+      "canonical_name": "自动扶梯模型",
+      "node_type": "application",
+      "definition": "分析顾客在自动扶梯上受力与运动状态的模型；无台阶扶梯支持面倾斜，有台阶扶梯支持面水平，加速和匀速阶段受力不同。",
+      "scope": "用于判断顾客所受重力、支持力、摩擦力及超重失重状态，需区分扶梯类型和运动阶段。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:83096dbbecd7da44",
+      "canonical_name": "实验误差分析",
+      "node_type": "method",
+      "definition": "对探究加速度与力、质量关系实验中误差来源和减小方法的分析，包括系统误差和偶然误差。",
+      "scope": "适用于评估槽码重力替代拉力、阻力补偿、纸带与细绳平行性及测量作图等对结果的影响。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:841816d82e385df0",
+      "canonical_name": "惯性参考系",
+      "node_type": "concept",
+      "definition": "惯性参考系是使牛顿运动定律成立的参考系，地面或相对地面静止、相对地面做匀速直线运动的物体可近似作为惯性参考系。",
+      "scope": "用于研究地面附近物体的运动；非惯性参考系中需引入惯性力或改用非惯性系方法。",
+      "aliases": [
+        "惯性系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:86df4b4a639d0041",
+      "canonical_name": "动力学两类问题",
+      "node_type": "method",
+      "definition": "动力学问题按已知量与待求量分为两类：由受力情况确定运动情况，或由运动情况确定受力情况。",
+      "scope": "以牛顿第二定律和运动学公式为工具，加速度是联系力与运动的桥梁；适用于可视为质点的物体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8c2fe086845916d8",
+      "canonical_name": "力是改变物体运动状态的原因",
+      "node_type": "principle",
+      "definition": "牛顿第一定律所揭示的结论：力不是维持物体运动状态的原因，而是改变物体运动状态即产生加速度的原因。",
+      "scope": "用于纠正亚里士多德式观点；说明不受力时物体保持静止或匀速直线运动状态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:a4e6753dd9f6a5b5",
+      "canonical_name": "超重失重图像问题",
+      "node_type": "method",
+      "definition": "利用速度时间图像判断加速度方向，从而判定超重或失重，并结合牛顿第二定律建立支持力或拉力随时间变化关系的问题。",
+      "scope": "适用于电梯、体重计等竖直方向运动情境，需由图像斜率确定加速度正负和大小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:a9a60e4a2279377c",
+      "canonical_name": "水平传送带模型",
+      "node_type": "model",
+      "definition": "水平传送带上物块运动的动力学模型，物块可能一直加速、先加速后匀速，或在有初速度时匀速、先减速再匀速、先加速再匀速等。",
+      "scope": "适用于物块与传送带间有相对滑动或达到共速的分析，需比较初速度、带速及摩擦力方向。",
+      "aliases": [
+        "水平传送带"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:aa74afd75773c5bc",
+      "canonical_name": "等时圆模型",
+      "node_type": "model",
+      "definition": "竖直圆环中，从最高点沿不同光滑弦由静止滑到下端，或沿不同光滑弦滑到最低点，所用时间相等的几何运动模型。",
+      "scope": "适用于光滑弦轨道且初速度为零的匀加速直线运动问题，弦的端点需在竖直圆环上。",
+      "aliases": [
+        "等时圆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:c0b11a604c7ee3eb",
+      "canonical_name": "牛顿第二定律",
+      "node_type": "law",
+      "definition": "物体加速度的大小跟所受作用力成正比、跟质量成反比，加速度方向跟作用力方向相同，表达式为F=ma。",
+      "scope": "适用于惯性参考系中的宏观低速物体；F指合力，a与F同向且同时变化。",
+      "aliases": [
+        "F=ma"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch2:物理:c2506f1018c7ca0e",
+      "canonical_name": "瞬时加速度",
+      "node_type": "concept",
+      "definition": "物体在某一瞬间的加速度，由该瞬间所受合力决定，合力突变时加速度随之突变。",
+      "scope": "用于分析绳、杆、弹簧等约束突然变化瞬间的加速度，需区分能突变和不能突变的弹力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:c88457f7323298b8",
+      "canonical_name": "亚里士多德观点",
+      "node_type": "concept",
+      "definition": "关于运动的错误观点，认为必须有力作用在物体上物体才能运动，没有力物体就静止。",
+      "scope": "作为牛顿第一定律建立前的历史观点，用于对比说明力不是维持运动的原因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:d15e143e9f9dadc5",
+      "canonical_name": "惯性",
+      "node_type": "concept",
+      "definition": "惯性是物体保持原来匀速直线运动状态或静止状态的性质，反映物体抵抗运动状态变化的本领。",
+      "scope": "一切物体都有惯性，惯性大小只由质量决定；惯性不是力，不能表述为受到惯性作用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:d2aa848c40e060d7",
+      "canonical_name": "失重",
+      "node_type": "concept",
+      "definition": "失重是物体对支持物的压力或对悬挂物的拉力小于物体所受重力的现象。",
+      "scope": "产生条件是物体具有向下加速度，包括完全失重；物体实际重力不变。",
+      "aliases": [
+        "失重现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:d98a5537f5e48fd0",
+      "canonical_name": "超重",
+      "node_type": "concept",
+      "definition": "超重是物体对支持物的压力或对悬挂物的拉力大于物体所受重力的现象。",
+      "scope": "产生条件是物体具有向上加速度；物体实际重力不变。",
+      "aliases": [
+        "超重现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:ee0e5d9e2348a976",
+      "canonical_name": "实验参考案例四",
+      "node_type": "experiment",
+      "definition": "把小车、小盘和砝码视为整体，在整体质量一定时探究加速度与力关系的实验方案，不需满足小车质量远大于槽码质量。",
+      "scope": "适用于用整体法处理拉力来源的实验；仍需补偿阻力，a-F图线上端不易弯曲。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.91
+    },
+    {
+      "id": "kfch2:物理:f1dc34bfb3254ccf",
+      "canonical_name": "理想实验",
+      "node_type": "method",
+      "definition": "理想实验是在可靠事实基础上通过科学抽象和逻辑推理揭示物理现象本质的思维方法，实验室中不能直接验证。",
+      "scope": "用于牛顿第一定律等理想化推理；结论依赖前提和逻辑，不等同于真实实验测量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:f2adbbfa50bea6da",
+      "canonical_name": "实重和视重",
+      "node_type": "concept",
+      "definition": "实重是物体实际所受的重力，与运动状态无关；视重是弹簧测力计或体重计显示的对物体支持力或拉力大小。",
+      "scope": "用于区分重力本身与测量示数，在超重失重分析中视重可大于、等于或小于实重。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含实重和视重两个独立概念，宜分别建档。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:f2df398167f987b3",
+      "canonical_name": "国际单位制基本单位",
+      "node_type": "concept",
+      "definition": "国际单位制中规定为基本量的单位，共有米、千克、秒、安培、开尔文、摩尔、坎德拉七个。",
+      "scope": "用于构成导出单位和统一单位制；力学中常用米、千克、秒作为基本单位。",
+      "aliases": [
+        "SI基本单位"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:fb2d64956c464546",
+      "canonical_name": "实验参考案例三",
+      "node_type": "experiment",
+      "definition": "利用气垫导轨和光电门探究加速度与力、质量关系的实验方案，由滑块经过两个光电门的速度和位移计算加速度。",
+      "scope": "适用于气垫导轨近似无摩擦情形，加速度可由a=(v2²-v1²)/(2x)求出。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.91
+    },
+    {
+      "id": "kfch2:物理:009eef1d47c7a79d",
+      "canonical_name": "平抛运动射程",
+      "node_type": "formula",
+      "definition": "平抛运动的水平射程是水平方向位移，表达式为x=v0t=v0√(2h/g)。",
+      "scope": "适用于初速度水平、只受重力的平抛运动；射程由初速度、下落高度和重力加速度共同决定。",
+      "aliases": [
+        "x=v0√(2h/g)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:05926a998fd7d558",
+      "canonical_name": "逆向思维在斜上抛运动中的运用",
+      "node_type": "method",
+      "definition": "把斜上抛运动的上升阶段视为平抛运动的逆过程，或从最高点将斜上抛运动分成两个对称平抛运动来处理的方法。",
+      "scope": "适用于斜上抛运动的运动学分析，利用对称性可简化时间和位移计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:11a445ebd60f7289",
+      "canonical_name": "小船渡河问题",
+      "node_type": "model",
+      "definition": "小船渡河的运动模型，实际运动是船随水流的运动与船相对静水运动的合运动。",
+      "scope": "用于讨论最短渡河时间和最短渡河路径，需明确水流速度、船在静水中的速度和河宽。",
+      "aliases": [
+        "渡河问题"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:1b3ae1623c6f770b",
+      "canonical_name": "斜抛运动",
+      "node_type": "concept",
+      "definition": "斜抛运动是物体抛出时速度沿斜向上方或斜向下方且只受重力作用的运动。",
+      "scope": "适用于忽略空气阻力的抛体运动，可分解为水平匀速直线运动和竖直匀变速直线运动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:1c556c4ac9551ebf",
+      "canonical_name": "曲线运动速率变化规律",
+      "node_type": "law",
+      "definition": "曲线运动中速率变化的判据：合力与速度方向夹角为锐角时速率增大，为钝角时速率减小，始终垂直时速率不变。",
+      "scope": "用于由力和速度方向判断速率增减；不直接给出速度方向改变的具体规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:316d80ffee8c511e",
+      "canonical_name": "斜上抛运动对称性",
+      "node_type": "property",
+      "definition": "斜上抛运动轨迹关于过最高点的竖直线对称，同一高度处速率相等，上升时间与下降时间相等。",
+      "scope": "适用于只受重力的斜上抛运动；对称性以最高点为界，忽略空气阻力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:32ec4cf9ebd1822a",
+      "canonical_name": "平抛运动位移与速度偏转角关系",
+      "node_type": "formula",
+      "definition": "平抛运动中速度偏转角θ的正切等于位移与水平方向夹角φ正切的两倍，即tanθ=2tanφ。",
+      "scope": "适用于初速度水平的平抛运动；θ为速度与水平方向夹角，φ为位移与水平方向夹角。",
+      "aliases": [
+        "tanθ=2tanφ"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

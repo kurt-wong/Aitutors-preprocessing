@@ -1,0 +1,443 @@
+{
+  "subject": "化学",
+  "batch": 1,
+  "request_ids": [
+    "kfch2:化学:8b1950ce3af41058",
+    "kfch2:化学:9b4c871f96f8b8de",
+    "kfch2:化学:a545fb8bbb8ccc54",
+    "kfch2:化学:a77b3ba852c90a70",
+    "kfch2:化学:be0e4226d156354f",
+    "kfch2:化学:bf45a35f2487355c",
+    "kfch2:化学:c043448bf97b7a35",
+    "kfch2:化学:c36eb81aee66e41e",
+    "kfch2:化学:c518f1a1630e17e4",
+    "kfch2:化学:c72522d9ab8fc832",
+    "kfch2:化学:c76ed0c98a6c7ba3",
+    "kfch2:化学:cea722ec98439257",
+    "kfch2:化学:df5a5b1211c7e3b2",
+    "kfch2:化学:e1b9dd48a2ef6698",
+    "kfch2:化学:e9970a41b751f068",
+    "kfch2:化学:eba49e1ce4286177",
+    "kfch2:化学:ed72b23772eaaf40",
+    "kfch2:化学:f49c6ea2381d8729",
+    "kfch2:化学:fb16762a24b57d5f",
+    "kfch:化学:009e9d876aaf9ee7",
+    "kfch:化学:00b48cea24a7934b",
+    "kfch:化学:071b15edff76e395",
+    "kfch:化学:09503ffe389eb4fb",
+    "kfch:化学:0bfdef0cc5649708",
+    "kfch:化学:1fc1ef87ab808a04",
+    "kfch:化学:318446b83abb58c9",
+    "kfch:化学:3566d19f37f6dc30",
+    "kfch:化学:38e9ee4925f1f68a",
+    "kfch:化学:46c04c76b5b4a853",
+    "kfch:化学:4835757f7a1fd5dd"
+  ],
+  "items": [
+    {
+      "id": "kfch2:化学:8b1950ce3af41058",
+      "canonical_name": "碱性氧化物",
+      "node_type": "concept",
+      "definition": "能与酸反应生成盐和水，且生成物仅为盐和水的氧化物。",
+      "scope": "属于氧化物中的一类，判断依据是氧化物与酸反应后的产物；金属氧化物不一定是碱性氧化物（如Mn₂O₇是酸性氧化物、Al₂O₃是两性氧化物），与酸性氧化物、两性氧化物相区分。",
+      "aliases": [
+        "碱性氧化物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:9b4c871f96f8b8de",
+      "canonical_name": "树状分类法",
+      "node_type": "method",
+      "definition": "按照同一标准，用树状分层形式对同类事物进行归类的分类方法。",
+      "scope": "用于物质分类等需要逐层细化的场合；同一层级为并列关系，上下层级为包含关系，与交叉分类法相区别。",
+      "aliases": [
+        "树状分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:a545fb8bbb8ccc54",
+      "canonical_name": "还原产物",
+      "node_type": "concept",
+      "definition": "氧化剂得电子，或其中元素共用电子对偏向，被还原后生成的产物。",
+      "scope": "是氧化还原反应产物分类中的一类，与氧化产物相对；判断时需依据反应物中元素的化合价变化，不能仅根据物质种类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:a77b3ba852c90a70",
+      "canonical_name": "离子反应",
+      "node_type": "concept",
+      "definition": "有离子参加或有离子生成的反应。",
+      "scope": "研究对象是电解质在溶液中的反应；复分解型离子反应需生成难溶物、挥发性物质或难电离物质，有离子参加的置换反应也可发生。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:be0e4226d156354f",
+      "canonical_name": "双线桥法",
+      "node_type": "method",
+      "definition": "用两条箭头分别标出反应前后同一元素原子得失电子情况的表示方法。",
+      "scope": "用于分析氧化还原反应中的电子转移方向和数目，须先标化合价、箭头指向同种变价元素，并保证得、失电子总数相等；与单线桥法相区别。",
+      "aliases": [
+        "双线桥"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:bf45a35f2487355c",
+      "canonical_name": "物质的分类",
+      "node_type": "concept",
+      "definition": "根据研究对象的共同点和差异点，将它们区分为不同种类和层次的科学方法。",
+      "scope": "是研究物质及其变化的常用方法，强调分类标准的选取；与具体的分类方法（如树状分类法、交叉分类法）是方法与实例的关系。",
+      "aliases": [
+        "分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:c043448bf97b7a35",
+      "canonical_name": "浊液",
+      "node_type": "concept",
+      "definition": "分散质粒子直径大于100 nm的分散系，包括悬浊液和乳浊液。",
+      "scope": "属于分散系按分散质粒子大小分类的一类，不均一、不透明、不稳定；能透过滤纸但不能透过半透膜，与溶液、胶体相区别。",
+      "aliases": [
+        "悬浊液和乳浊液"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:c36eb81aee66e41e",
+      "canonical_name": "丁达尔效应",
+      "node_type": "property",
+      "definition": "光束通过胶体时出现一条光亮“通路”的现象，由胶体粒子对光线散射形成。",
+      "scope": "是胶体的特征性质，只适用于分散质粒子大小在1~100 nm的分散系；常用作区分溶液和胶体的实验依据，与电泳等胶体性质并列。",
+      "aliases": [
+        "丁达尔现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:c518f1a1630e17e4",
+      "canonical_name": "电泳",
+      "node_type": "concept",
+      "definition": "胶体中的带电微粒在外电场作用下发生定向移动的现象。",
+      "scope": "研究对象是胶体分散质微粒，需具备外加直流电场和微粒带电两个条件，如Fe(OH)₃胶体微粒带正电时向阴极移动；与丁达尔效应同属胶体性质但不能混同。",
+      "aliases": [
+        "胶体的电泳"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:c72522d9ab8fc832",
+      "canonical_name": "溶液导电性探究",
+      "node_type": "experiment",
+      "definition": "通过观察灯泡亮度、电导率变化及相关现象，探究电解质溶液中离子浓度与导电性强弱关系的实验。",
+      "scope": "典型操作为向Ba(OH)₂溶液中滴加H₂SO₄或通入CO₂；结论只适用于离子导电的溶液体系，不能用于说明非电解质或固体的导电性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch2:化学:c76ed0c98a6c7ba3",
+      "canonical_name": "得失电子守恒规律",
+      "node_type": "law",
+      "definition": "在氧化还原反应中，氧化剂得到的电子总数与还原剂失去的电子总数相等。",
+      "scope": "是氧化还原反应计算与配平的依据，只适用于电子转移过程，需与质量守恒、电荷守恒配合使用；不适用于非氧化还原反应。",
+      "aliases": [
+        "电子守恒",
+        "电子得失守恒"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:cea722ec98439257",
+      "canonical_name": "离子共存",
+      "node_type": "principle",
+      "definition": "指若干种离子在同一溶液中能够大量存在而不发生任何反应的情形。",
+      "scope": "判断依据是离子间能否生成难溶物、难电离物质或气体，能否发生氧化还原反应或配位反应；还须考虑溶液的酸碱性、是否无色等隐含条件，属于离子反应原理的应用。",
+      "aliases": [
+        "离子大量共存"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:df5a5b1211c7e3b2",
+      "canonical_name": "Fe(OH)₃胶体的制备",
+      "node_type": "experiment",
+      "definition": "向沸水中逐滴加入饱和FeCl₃溶液并继续煮沸至液体呈红褐色，从而制得Fe(OH)₃胶体的实验操作。",
+      "scope": "原料为饱和FeCl₃溶液和蒸馏水，条件是加热至沸腾后逐滴加入并继续煮沸；不能长时间加热或加入电解质，以免胶体聚沉，与制备沉淀的操作相区别。",
+      "aliases": [
+        "氢氧化铁胶体的制备"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:e1b9dd48a2ef6698",
+      "canonical_name": "离子方程式",
+      "node_type": "formula",
+      "definition": "用实际参加反应的离子符号来表示离子反应的式子。",
+      "scope": "书写步骤为写、拆、删、查，其中只有易溶于水且易电离的物质才拆成离子；须同时满足原子守恒与电荷守恒，与化学方程式的适用范围不同。",
+      "aliases": [
+        "离子反应方程式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:e9970a41b751f068",
+      "canonical_name": "分散质",
+      "node_type": "concept",
+      "definition": "在分散系中被分散成粒子的物质。",
+      "scope": "是分散系的组成成分之一，与分散剂相对；其粒子直径决定分散系属于溶液、胶体还是浊液。",
+      "aliases": [
+        "分散相"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:eba49e1ce4286177",
+      "canonical_name": "分散系",
+      "node_type": "concept",
+      "definition": "把一种或多种物质以粒子形式分散到另一种或多种物质中所形成的混合物。",
+      "scope": "研究对象必须是混合物，故蒸馏水、冰水混合物均不是分散系；由分散质和分散剂组成，按分散质粒子大小可分为溶液、胶体和浊液。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:ed72b23772eaaf40",
+      "canonical_name": "氧化剂",
+      "node_type": "concept",
+      "definition": "在氧化还原反应中所含元素化合价降低、得到电子（或电子对偏向）的物质。",
+      "scope": "是反应物按化合价变化划分的一类，本身被还原生成还原产物；与还原剂相对，判断依据是元素化合价变化而非物质类别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:f49c6ea2381d8729",
+      "canonical_name": "溶液",
+      "node_type": "concept",
+      "definition": "分散质粒子直径小于1 nm的分散系，分散质以分子或离子形式存在。",
+      "scope": "属于分散系的一类，具有均一、透明、稳定的特点，能透过滤纸和半透膜；与胶体、浊液以分散质粒子直径大小相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:fb16762a24b57d5f",
+      "canonical_name": "氧化性",
+      "node_type": "property",
+      "definition": "物质得电子的性质或能力，物质越易得电子，其氧化性越强。",
+      "scope": "描述的是物质（常指氧化剂）的得电子能力，与还原性相对；强弱比较依据是得电子难易程度，而非得电子数目多少。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:009e9d876aaf9ee7",
+      "canonical_name": "气体摩尔体积",
+      "node_type": "concept",
+      "definition": "单位物质的量的气体所占的体积，符号Vₘ，常用单位为L·mol⁻¹或m³·mol⁻¹。",
+      "scope": "研究对象是气体，其数值随温度和压强改变，标准状况下约为22.4 L·mol⁻¹；不能用于固体或液体，使用22.4 L·mol⁻¹时须指明标准状况。",
+      "aliases": [
+        "Vₘ",
+        "摩尔体积"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:00b48cea24a7934b",
+      "canonical_name": "过氧化钠与H₂O、CO₂反应的关系",
+      "node_type": "property",
+      "definition": "指Na₂O₂与H₂O、CO₂反应中气体体积、固体质量、反应先后顺序及电子转移等定量关系的集合。",
+      "scope": "适用于涉及Na₂O₂与H₂O(g)、CO₂反应的定量分析与计算，其中每生成1个O₂转移2个电子；与单纯的化学方程式书写不同，侧重量的规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称实际包含气体体积关系、固体质量关系、反应先后顺序关系和电子转移关系等多个并列的独立规律，宜分列为不同对象。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:化学:071b15edff76e395",
+      "canonical_name": "氯气泄漏的处置",
+      "node_type": "application",
+      "definition": "氯气泄漏时采取的稀释、吸收与洗消等应急处理方法。",
+      "scope": "适用于氯气泄漏事故的现场处置，措施包括设置水幕、水带和雾状水流稀释，用碱性物质加速吸收，无法堵漏时将储罐浸入石灰乳水池，事故后期进行化学或物理洗消；属于安全应用，不属于氯气性质本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.8
+    },
+    {
+      "id": "kfch:化学:09503ffe389eb4fb",
+      "canonical_name": "阿伏加德罗常数",
+      "node_type": "concept",
+      "definition": "1 mol任何粒子的粒子数，符号N_A，单位mol⁻¹，通常取6.02×10²³ mol⁻¹。",
+      "scope": "是物质的量与粒子数之间的换算桥梁，适用于任何微观粒子（分子、原子、离子、电子等）；使用时须指明粒子种类，注意其与6.02×10²³ mol⁻¹这一近似值的关系。",
+      "aliases": [
+        "N_A"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:0bfdef0cc5649708",
+      "canonical_name": "新制氯水",
+      "node_type": "concept",
+      "definition": "氯气溶于水后得到的浅黄绿色溶液，含H₂O、Cl₂、HClO三种分子和H⁺、Cl⁻、ClO⁻、OH⁻四种离子。",
+      "scope": "描述刚配制不久的氯水，具有酸性、氧化性和漂白性；久置后因HClO分解可视为很稀的盐酸，与新制氯水在成分和性质上不同。",
+      "aliases": [
+        "氯水"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:1fc1ef87ab808a04",
+      "canonical_name": "氯气的实验室制法",
+      "node_type": "experiment",
+      "definition": "用KMnO₄、MnO₂等强氧化剂氧化浓盐酸制取氯气的实验方法。",
+      "scope": "典型条件是MnO₂与浓盐酸共热；需配套净化（饱和食盐水除HCl、浓硫酸除水蒸气）、收集（向上排空气法或排饱和食盐水法）和尾气吸收（NaOH溶液），属于气体制备实验，区别于工业制法。",
+      "aliases": [
+        "实验室制氯气"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:318446b83abb58c9",
+      "canonical_name": "钠",
+      "node_type": "concept",
+      "definition": "银白色固体金属单质，符号Na，密度比水小、比煤油大，硬度较小、熔点较低。",
+      "scope": "研究对象是单质钠，化学性质活泼、具有强还原性，需隔绝空气和水保存；与钠的化合物（Na₂O、Na₂O₂等）相区别。",
+      "aliases": [
+        "Na"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:3566d19f37f6dc30",
+      "canonical_name": "氯离子的检验",
+      "node_type": "method",
+      "definition": "用稀硝酸和AgNO₃溶液检验溶液中Cl⁻的方法：先加稀硝酸无明显现象，再加AgNO₃溶液，若生成白色沉淀则含Cl⁻。",
+      "scope": "适用于可溶性氯化物水溶液的检验；须先加稀硝酸以排除CO₃²⁻等离子的干扰，若先加AgNO₃后加稀硝酸则沉淀不溶方为Cl⁻，与其他卤离子检验相区别。",
+      "aliases": [
+        "Cl⁻的检验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:38e9ee4925f1f68a",
+      "canonical_name": "过氧化钠",
+      "node_type": "concept",
+      "definition": "化学式为Na₂O₂的淡黄色固体，属过氧化物，其中氧元素为-1价。",
+      "scope": "不属于碱性氧化物，能与水、盐酸、CO₂反应，可用作漂白剂、消毒剂和供氧剂；与氧化钠（Na₂O）在颜色、氧的化合价和性质上相区别。",
+      "aliases": [
+        "Na₂O₂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:46c04c76b5b4a853",
+      "canonical_name": "关系式法",
+      "node_type": "method",
+      "definition": "用关系式表示两种或多种物质之间物质的量关系，从而简化多步反应计算的解题方法。",
+      "scope": "适用于多步连续反应的计算，可将始态反应物与终态生成物直接关联，避免逐步计算；建立关系式的依据是原子守恒或电子守恒。",
+      "aliases": [
+        "关系式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:4835757f7a1fd5dd",
+      "canonical_name": "氧化钠",
+      "node_type": "concept",
+      "definition": "化学式为Na₂O的白色固体，属碱性氧化物，其中氧元素为-2价。",
+      "scope": "能与水、盐酸、CO₂反应，可用于制烧碱；与过氧化钠在颜色、氧的化合价及是否属碱性氧化物方面相区别。",
+      "aliases": [
+        "Na₂O"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null
+}

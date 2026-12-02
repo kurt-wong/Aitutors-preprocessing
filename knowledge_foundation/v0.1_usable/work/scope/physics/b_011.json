@@ -1,0 +1,444 @@
+{
+  "subject": "物理",
+  "batch": 11,
+  "request_ids": [
+    "kfch2:物理:97aac9f55d459e05",
+    "kfch2:物理:a9727d6f5712f48a",
+    "kfch2:物理:b29cb8b9f2b3a133",
+    "kfch2:物理:bf1eaa98cb439e59",
+    "kfch2:物理:ccb531d62f0cc576",
+    "kfch2:物理:cf96edb95bebdc54",
+    "kfch2:物理:d75d4cdcc3207ece",
+    "kfch2:物理:d7a9af5cf57cc048",
+    "kfch2:物理:d98e473a392e8f5e",
+    "kfch2:物理:e06d6042a3ed4cf3",
+    "kfch2:物理:e319fd7b96373f7a",
+    "kfch2:物理:e8328d3bc85fb049",
+    "kfch2:物理:014a8add6ffed777",
+    "kfch2:物理:07a059cb63548bbd",
+    "kfch2:物理:0edd62b954953944",
+    "kfch2:物理:0f3f36cfb74c5b6b",
+    "kfch2:物理:121f1ed51785bbce",
+    "kfch2:物理:2f0537aab64ee827",
+    "kfch2:物理:5fa552e09fd9065c",
+    "kfch2:物理:6ca29e206c193cb7",
+    "kfch2:物理:6ce6a83c6a8ea6aa",
+    "kfch2:物理:7e018e3d4640ffd6",
+    "kfch2:物理:80b7cc6e5f462032",
+    "kfch2:物理:83ba904b7630c423",
+    "kfch2:物理:84d6889def968063",
+    "kfch2:物理:922d3d4869ce55d7",
+    "kfch2:物理:99bbb95b77e8d867",
+    "kfch2:物理:9f506f05b4c71800",
+    "kfch2:物理:9fe1b7afc1a3aac8",
+    "kfch2:物理:a4f46eb8a9d74ad4"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:97aac9f55d459e05",
+      "canonical_name": "平行板电容器电容决定式",
+      "node_type": "formula",
+      "definition": "平行板电容器的电容由介质和几何尺寸决定，表达式为 C=εrS/(4πkd)，其中 εr 为相对介电常数，S 为正对面积，d 为板间距离，k 为静电力常量。",
+      "scope": "适用于板间为均匀介质、边缘效应可忽略的平行板电容器；真空中 εr=1，空气中近似为1，其他介质中 εr>1。",
+      "aliases": [
+        "平行板电容器电容公式",
+        "C=εrS/(4πkd)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:a9727d6f5712f48a",
+      "canonical_name": "等差等势面与等距等势面",
+      "node_type": "concept",
+      "definition": "等差等势面是相邻等势面电势差相等的等势面族；等距等势面是相邻等势面间距相等的等势面族。二者不一定互相等同，只有在匀强电场中等差等势面同时等距。",
+      "scope": "用于比较电场中等势面的电势分布与空间分布；非匀强电场中等差等势面间距一般不相等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b29cb8b9f2b3a133",
+      "canonical_name": "匀强电场中电势差的性质",
+      "node_type": "law",
+      "definition": "在匀强电场中，任意两点连线中点的电势等于两端点电势的平均值；平行且等长的线段两端电势差相等；两点间电势差可被连线上的 n 等分点等分。",
+      "scope": "仅适用于匀强电场或可作为匀强电场处理的区域；用于由已知点电势推求其他点电势及等势线。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:bf1eaa98cb439e59",
+      "canonical_name": "带电粒子运动轨迹类问题解法",
+      "node_type": "method",
+      "definition": "依据电场线疏密判断场强大小，依据轨迹凹侧判断电场力方向，再结合电荷电性、沿电场线电势降低和功能关系分析速度、电势能等变化的方法。",
+      "scope": "适用于已知或可判断电场线、轨迹及电荷电性的带电粒子运动定性分析；不直接给出定量轨迹方程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:ccb531d62f0cc576",
+      "canonical_name": "固定电容器",
+      "node_type": "concept",
+      "definition": "电容值固定不变的电容器，常见有聚苯乙烯电容器和电解电容器等。电解电容器具有正负极，使用时不能接反，不能接交流电。",
+      "scope": "用于电路中的储能、滤波、耦合等；与可变电容器相对，其电容不随外加电压或机械调节改变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:cf96edb95bebdc54",
+      "canonical_name": "电场力做功与电势能的关系",
+      "node_type": "law",
+      "definition": "电场力对电荷做的功等于电荷电势能的减少量，即 WAB=EpA-EpB。",
+      "scope": "适用于静电场中电荷移动过程；电场力做正功时电势能减少，做负功时电势能增加。",
+      "aliases": [
+        "电场力做功与电势能变化关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:d75d4cdcc3207ece",
+      "canonical_name": "点电荷电场的等势面",
+      "node_type": "property",
+      "definition": "点电荷电场的等势面是以点电荷为球心的一组同心球面；正场源电荷附近电势较高，负场源电荷附近电势较低。",
+      "scope": "适用于真空中点电荷或可视为点电荷的球形电荷外部区域；等势面与电场线垂直。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:d7a9af5cf57cc048",
+      "canonical_name": "等量异种点电荷电场",
+      "node_type": "model",
+      "definition": "两个等量异种点电荷形成的电场模型；连线上中点电势为零，由负电荷到正电荷电势逐渐升高，中垂线上各点电势均为零。",
+      "scope": "用于分析等量异种点电荷的电场分布和电势分布；关于中点对称的点电场强度方向相同。",
+      "aliases": [
+        "等量异种电荷电场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:d98e473a392e8f5e",
+      "canonical_name": "等量同种点电荷电场",
+      "node_type": "model",
+      "definition": "两个等量同种点电荷形成的电场模型；以等量同种正电荷为例，连线上中点电势最低，中垂线上中点电势最高。",
+      "scope": "用于分析等量同种点电荷的电场和电势分布；关于中点对称的点电场强度方向相反。",
+      "aliases": [
+        "等量同种电荷电场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:e06d6042a3ed4cf3",
+      "canonical_name": "匀强电场的等势面",
+      "node_type": "property",
+      "definition": "匀强电场的等势面是一簇垂直于电场线的平行平面，等差等势面互相平行且间距相等。",
+      "scope": "仅适用于匀强电场；等势面与电场线垂直，沿电场线方向电势降低。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:e319fd7b96373f7a",
+      "canonical_name": "等效法",
+      "node_type": "method",
+      "definition": "将重力与电场力合成得到等效重力，把复合场中的运动问题转化为等效重力场中的圆周运动等问题的方法。",
+      "scope": "适用于重力与电场力均为恒力的复合场问题；要求合力大小方向恒定，便于套用重力场中的结论。",
+      "aliases": [
+        "等效重力法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e8328d3bc85fb049",
+      "canonical_name": "电容定义式",
+      "node_type": "formula",
+      "definition": "电容定义为电容器所带电荷量 Q 与两极板间电势差 U 的比值，即 C=Q/U；对给定电容器，Q 与 U 成正比，比值 C 不变。",
+      "scope": "适用于定义和计算电容器的电容；C 由电容器本身结构决定，不随 Q 或 U 改变。",
+      "aliases": [
+        "电容公式",
+        "C=Q/U"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:014a8add6ffed777",
+      "canonical_name": "无系统误差测电阻方法",
+      "node_type": "experiment",
+      "definition": "利用已知内阻的电压表和已知定值电阻，通过两次电压测量列方程消去电源电压，从而求待测电阻的方法，可得 Rx=(U2-U1)R0Rv/((R0+Rv)U1)。",
+      "scope": "适用于电压表内阻已知且电源电压稳定的测量情境；可避免电压表分流带来的系统误差。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:07a059cb63548bbd",
+      "canonical_name": "欧姆表刻度标定",
+      "node_type": "concept",
+      "definition": "根据闭合电路欧姆定律，将欧姆表表头电流刻度对应标定为待测电阻值的刻度方法；由于电流与待测电阻呈非线性关系，欧姆表刻度不均匀。",
+      "scope": "适用于欧姆表测电阻读数；当 Ix=Ig/4 时，Rx=3R内。",
+      "aliases": [
+        "欧姆表刻度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0edd62b954953944",
+      "canonical_name": "等效环形电流",
+      "node_type": "method",
+      "definition": "把带电粒子的周期性运动等效为一个环形电流，其大小等于一个周期内通过某一截面的电荷量除以周期，即 I=q/T。",
+      "scope": "适用于带电粒子做周期性运动且可视为稳定环形电流的情形；用于求等效电流大小。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:0f3f36cfb74c5b6b",
+      "canonical_name": "电表改装",
+      "node_type": "process",
+      "definition": "将小量程表头改装为电压表或电流表：改装成电压表时串联分压电阻，改装成电流表时并联分流电阻。",
+      "scope": "适用于表头参数已知的电表扩大量程；电压表串联电阻 R=(n-1)Rg，电流表并联电阻 R=Rg/(n-1)。",
+      "aliases": [
+        "表头改装"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:121f1ed51785bbce",
+      "canonical_name": "限流式接法",
+      "node_type": "method",
+      "definition": "滑动变阻器与待测电路串联的接法，通过改变接入电阻限制电流。",
+      "scope": "优点是结构简单、操作方便、耗能少；缺点是电压或电流不能从0开始调节，调节范围较小。",
+      "aliases": [
+        "限流接法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:2f0537aab64ee827",
+      "canonical_name": "游标卡尺读数",
+      "node_type": "skill",
+      "definition": "游标卡尺读数等于主尺读数加上游标尺对齐格数乘以精确度，结果不需要估读。",
+      "scope": "适用于10分度、20分度、50分度游标卡尺，精确度分别为0.1 mm、0.05 mm、0.02 mm。",
+      "aliases": [
+        "游标卡尺读数方法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:5fa552e09fd9065c",
+      "canonical_name": "隔电墙",
+      "node_type": "application",
+      "definition": "一种通过改变水管内水道的长度和横截面积来增大水的电阻、减小漏电时通过人体电流的防护装置。",
+      "scope": "用于电热水器等涉水电器的防漏电保护；不切断电路，而是限制漏电电流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:6ca29e206c193cb7",
+      "canonical_name": "电流微观表达式",
+      "node_type": "formula",
+      "definition": "电流的微观表达式为 I=nqSv，其中 n 为自由电荷数密度，q 为每个自由电荷的电荷量，S 为导体横截面积，v 为电荷定向移动速率。",
+      "scope": "适用于导体中自由电荷定向移动形成电流的微观分析；用于解释电流与载流子密度、截面积和定向速率的关系。",
+      "aliases": [
+        "电流微观公式",
+        "I=nqSv"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:6ce6a83c6a8ea6aa",
+      "canonical_name": "电流定义式",
+      "node_type": "formula",
+      "definition": "电流等于通过导体横截面的电荷量 q 与所用时间 t 的比值，即 I=q/t。",
+      "scope": "适用于恒定电流及可求平均电流的情形；定义式不涉及载流子微观细节。",
+      "aliases": [
+        "电流定义公式",
+        "I=q/t"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:7e018e3d4640ffd6",
+      "canonical_name": "表头",
+      "node_type": "concept",
+      "definition": "小量程电流表，具有满偏电流 Ig、满偏电压 Ug 和内阻 Rg 三个参数，满足 Ug=IgRg。",
+      "scope": "用于电表改装和电流、电压测量；改装电压表或电流表时以其三个参数为基础。",
+      "aliases": [
+        "小量程电流表"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:80b7cc6e5f462032",
+      "canonical_name": "电阻定律",
+      "node_type": "law",
+      "definition": "在一定温度下，导体的电阻与长度成正比、与横截面积成反比，表达式为 R=ρl/S，ρ 为电阻率。",
+      "scope": "适用于均匀导体的电阻计算；电阻率与材料和温度有关，与导体长度、横截面积无关。",
+      "aliases": [
+        "R=ρl/S"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:83ba904b7630c423",
+      "canonical_name": "电阻",
+      "node_type": "concept",
+      "definition": "导体两端的电压 U 与通过它的电流 I 的比值叫电阻，即 R=U/I，反映导体对电流阻碍作用的大小。",
+      "scope": "适用于线性或可定义电阻的导体元件；电阻由导体本身性质决定，不由 U 或 I 决定。",
+      "aliases": [
+        "R=U/I"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:84d6889def968063",
+      "canonical_name": "螺旋测微器读数",
+      "node_type": "skill",
+      "definition": "螺旋测微器读数等于固定刻度读数加上可动刻度读数乘以0.01 mm，需要估读并保留三位小数。",
+      "scope": "适用于螺旋测微器测量长度；测量值单位为毫米，固定刻度读出整毫米及半毫米，可动刻度读出小数部分。",
+      "aliases": [
+        "千分尺读数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:922d3d4869ce55d7",
+      "canonical_name": "线性元件",
+      "node_type": "concept",
+      "definition": "伏安特性曲线是直线的电学元件，其电流与电压成正比，图线斜率的倒数表示导体电阻。",
+      "scope": "适用于满足欧姆定律的电阻元件；与非线性元件相对，非线性元件的伏安特性曲线不是直线。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:99bbb95b77e8d867",
+      "canonical_name": "电流表外接法",
+      "node_type": "method",
+      "definition": "电压表与待测电阻并联、电流表测量总电流的伏安法测量电路。",
+      "scope": "适用于测量小电阻，即 Rx 远小于电压表内阻 Rv 的情形；误差主要来源于电压表分流。",
+      "aliases": [
+        "外接法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:9f506f05b4c71800",
+      "canonical_name": "金属丝电阻率测量实验",
+      "node_type": "experiment",
+      "definition": "通过伏安法测金属丝电阻，用螺旋测微器测直径、刻度尺测有效长度，再由电阻定律求电阻率的实验。",
+      "scope": "适用于金属丝电阻率测量；需注意直径测量、有效长度测量和电路接法带来的误差。",
+      "aliases": [
+        "测金属丝电阻率实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:9fe1b7afc1a3aac8",
+      "canonical_name": "惠斯通电桥测电阻",
+      "node_type": "method",
+      "definition": "利用惠斯通电桥平衡条件测量电阻的方法；互换电阻箱与待测电阻位置后，由两次平衡示数 R 和 R' 可得 Rx=sqrt(RR')。",
+      "scope": "适用于电桥平衡时无电流通过检流计的情形；要求两次测量中其他桥臂比例关系保持相应条件。",
+      "aliases": [
+        "惠斯通电桥法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a4f46eb8a9d74ad4",
+      "canonical_name": "电流表内阻测量",
+      "node_type": "experiment",
+      "definition": "利用半偏法或替代法测量电流表内阻的实验方法，通过调节电阻箱使电流表示数由满偏变为半偏，或替代后示数相同，由电阻关系求表头内阻。",
+      "scope": "适用于表头或小量程电流表内阻测量；半偏法要求电源内阻和滑动变阻器阻值满足近似条件。",
+      "aliases": [
+        "电流表内阻测定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

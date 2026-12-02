@@ -1,0 +1,426 @@
+{
+  "subject": "生物",
+  "batch": 1,
+  "request_ids": [
+    "kfch:生物:602f7ba5eeca1857",
+    "kfch:生物:68e7acea92e8f71c",
+    "kfch:生物:7be9aa5577c82340",
+    "kfch:生物:7ff6b90f326e0390",
+    "kfch:生物:82d9d76bc0044938",
+    "kfch:生物:8827f985865459b2",
+    "kfch:生物:8b00d9d7daa37d4a",
+    "kfch:生物:8f1c66b6fc750228",
+    "kfch:生物:91f05a5c89154126",
+    "kfch:生物:9325ce4fadfe741a",
+    "kfch:生物:95046d8461c15dae",
+    "kfch:生物:9b4794d859588b65",
+    "kfch:生物:9b8ec6aed8fd3d37",
+    "kfch:生物:9f8637966b6f80c3",
+    "kfch:生物:afc51a8ddd6b4f3a",
+    "kfch:生物:b425021282d47523",
+    "kfch:生物:cab9174d3fcc4e02",
+    "kfch:生物:d249fbcd95da136f",
+    "kfch:生物:e62abc6aba61e604",
+    "kfch:生物:026002972b8a7721",
+    "kfch:生物:0d34b91733e5a1fe",
+    "kfch:生物:1204feec388b5bce",
+    "kfch:生物:15402d2f1439b9d1",
+    "kfch:生物:1f9c4687b2550fa6",
+    "kfch:生物:24ad14d38161230b",
+    "kfch:生物:2909f6658cc7e917",
+    "kfch:生物:49ddd0a85045c3bf",
+    "kfch:生物:4aff9bd31aac976c",
+    "kfch:生物:53c5d985459ff99e",
+    "kfch:生物:5aca82a4b5c46945"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:602f7ba5eeca1857",
+      "canonical_name": "糖类",
+      "node_type": "concept",
+      "definition": "糖类是主要由C、H、O组成的一类有机化合物，按水解情况分为单糖、二糖和多糖，是细胞的主要能源物质，也可作为结构成分。",
+      "scope": "研究对象为糖类及其分类和功能；不包括脂质、蛋白质等其他有机物，几丁质等含N糖类仍归入糖类。",
+      "aliases": [
+        "碳水化合物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:68e7acea92e8f71c",
+      "canonical_name": "微量元素",
+      "node_type": "concept",
+      "definition": "微量元素是细胞中含量很少但生物体生命活动不可缺少的元素，如Fe、Mn、Zn、Cu、B、Mo等。",
+      "scope": "按含量划分的元素类别，与大量元素相对；判断标准是含量少且为生命活动所必需，并非可有可无。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:7be9aa5577c82340",
+      "canonical_name": "蛋白质盐析",
+      "node_type": "concept",
+      "definition": "蛋白质盐析是向蛋白质溶液中加入高浓度中性盐使蛋白质溶解度降低而析出的现象，肽键未断裂，蛋白质不失活，且可逆。",
+      "scope": "属于蛋白质物理性质变化；与加热、强酸强碱等引起的变性不同，盐析不改变蛋白质空间结构。",
+      "aliases": [
+        "盐析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:7ff6b90f326e0390",
+      "canonical_name": "氨基酸",
+      "node_type": "concept",
+      "definition": "氨基酸是蛋白质的基本组成单位，组成人体蛋白质的氨基酸约有21种，其结构特点是至少含一个氨基和一个羧基，且都有一个氨基和一个羧基连接在同一个碳原子上。",
+      "scope": "本对象指构成蛋白质的α-氨基酸；并非所有氨基酸都参与蛋白质合成，R基不同决定氨基酸种类。",
+      "aliases": [
+        "α-氨基酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:82d9d76bc0044938",
+      "canonical_name": "脂肪检测",
+      "node_type": "experiment",
+      "definition": "脂肪检测是利用苏丹Ⅲ染液将脂肪染成橘黄色以鉴定生物组织中脂肪的实验。",
+      "scope": "适用于花生种子等富含脂肪的材料；切片法需显微镜观察并用50%酒精洗去浮色，组织样液法不需显微镜。",
+      "aliases": [
+        "脂肪的检测",
+        "检测生物组织中的脂肪"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:8827f985865459b2",
+      "canonical_name": "结合水",
+      "node_type": "concept",
+      "definition": "结合水是与细胞内其他物质相结合、失去流动性和溶解性的水，是细胞结构的重要组成部分。",
+      "scope": "与自由水相对；结合水比例变化影响细胞代谢和抗逆性，但不作为良好溶剂自由参与反应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:8b00d9d7daa37d4a",
+      "canonical_name": "大量元素",
+      "node_type": "concept",
+      "definition": "大量元素是细胞中含量较多的元素，如C、H、O、N、P、S、K、Ca、Mg等。",
+      "scope": "按含量划分的元素类别，与微量元素相对；含量多不等于生理作用更重要。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:8f1c66b6fc750228",
+      "canonical_name": "磷脂",
+      "node_type": "concept",
+      "definition": "磷脂是含C、H、O、P、有的还含N的一类脂质，由一分子甘油、两分子脂肪酸和一分子磷酸及其他衍生物构成，是生物膜的重要成分。",
+      "scope": "属于脂质中的一类，主要指甘油磷脂，区别于脂肪和固醇；其双亲性使磷脂双分子层成为膜的基本支架。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:91f05a5c89154126",
+      "canonical_name": "固醇",
+      "node_type": "concept",
+      "definition": "固醇是由C、H、O组成的一类脂质，包括胆固醇、性激素和维生素D等。",
+      "scope": "属于脂质中的小分子类别，不属于脂肪或磷脂；不同固醇功能不同，性激素的化学本质为固醇。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9325ce4fadfe741a",
+      "canonical_name": "糖类和脂质的相互转化",
+      "node_type": "process",
+      "definition": "糖类和脂质的相互转化是细胞内糖类与脂肪等脂质在代谢上可相互转变的关系，其中糖类可大量转化为脂肪，脂肪在糖类供能不足时可分解供能。",
+      "scope": "主要指糖类与脂肪的转化关系；脂肪一般不能大量转化为糖类，糖类也不能大量转化为必需氨基酸等含氮物质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:95046d8461c15dae",
+      "canonical_name": "核酸-蛋白质复合体",
+      "node_type": "concept",
+      "definition": "核酸-蛋白质复合体是由核酸与蛋白质结合形成的结构，如病毒、核糖体以及DNA与酶形成的复合体等。",
+      "scope": "研究对象是核酸与蛋白质的结合体；不是所有核酸都以复合体形式存在，也不是核酸与蛋白质的简单混合物。",
+      "aliases": [
+        "核酸蛋白复合体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:9b4794d859588b65",
+      "canonical_name": "蛋白质相关计算",
+      "node_type": "method",
+      "definition": "蛋白质相关计算是依据氨基酸脱水缩合形成肽链时肽键数、脱去水分子数、氨基酸数、肽链数和相对分子质量之间的定量关系进行推算的方法。",
+      "scope": "适用于由氨基酸缩合成的肽链或蛋白质及二硫键等简单修饰的计算；不适用于未知序列或复杂空间结构的精确预测。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9b8ec6aed8fd3d37",
+      "canonical_name": "斐林试剂",
+      "node_type": "concept",
+      "definition": "斐林试剂是检测还原糖的试剂，实质为新配制的氢氧化铜悬浊液，呈蓝色，需现用现配，与还原糖水浴加热后生成砖红色沉淀。",
+      "scope": "用于还原糖鉴定；不能直接鉴定蔗糖等非还原糖，颜色变化起点为蓝色而非无色。",
+      "aliases": [
+        "费林试剂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:9f8637966b6f80c3",
+      "canonical_name": "本尼迪特试剂",
+      "node_type": "concept",
+      "definition": "本尼迪特试剂是斐林试剂的改良试剂，又称班氏试剂，呈浅蓝色，由硫酸铜、柠檬酸钠和无水碳酸钠等配制，可较长期保存，与还原糖反应生成红黄色沉淀。",
+      "scope": "用于还原糖检测，与斐林试剂原理相近但成分和稳定性不同；不完全等同于斐林试剂。",
+      "aliases": [
+        "班氏试剂",
+        "本尼迪特氏试剂"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:afc51a8ddd6b4f3a",
+      "canonical_name": "自由水",
+      "node_type": "concept",
+      "definition": "自由水是细胞内呈游离状态、可以自由流动的水，是良好溶剂，参与生化反应并运输物质。",
+      "scope": "与结合水相对；自由水比例影响细胞代谢强度，但不属于细胞结构的主要组成成分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:b425021282d47523",
+      "canonical_name": "脂质",
+      "node_type": "concept",
+      "definition": "脂质是主要由C、H、O组成、有的含P和N的一类有机化合物，包括脂肪、磷脂和固醇，通常不溶于水而溶于脂溶性有机溶剂。",
+      "scope": "与糖类相比氧含量低而氢含量高；脂质不是单一物质，各类脂质功能不同。",
+      "aliases": [
+        "脂类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:cab9174d3fcc4e02",
+      "canonical_name": "碳链骨架",
+      "node_type": "concept",
+      "definition": "碳链骨架是指单体和生物大分子以碳链为基本骨架的结构特征，因此碳是生命的核心元素。",
+      "scope": "用于说明有机物的结构共性；不是指所有含碳化合物都具有生命功能，无机碳不属此讨论范围。",
+      "aliases": [
+        "碳骨架"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d249fbcd95da136f",
+      "canonical_name": "溶液培养法",
+      "node_type": "method",
+      "definition": "溶液培养法是通过完全培养液与缺X培养液对照，观察植物缺乏症及补充X后的恢复情况，探究某种无机盐元素是否为植物必需的方法。",
+      "scope": "适用于植物必需元素的判断；需设对照并控制光照、温度等其他条件相同，不能用于直接测定元素含量。",
+      "aliases": [
+        "水培法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e62abc6aba61e604",
+      "canonical_name": "蛋白质结构",
+      "node_type": "concept",
+      "definition": "蛋白质结构是氨基酸通过脱水缩合形成肽链后，肽链盘曲折叠形成的空间结构，其多样性由氨基酸种类、数目、排列顺序及肽链空间结构决定。",
+      "scope": "涵盖一级结构和空间结构；与蛋白质功能多样性相关，但不包括蛋白质变性后特定功能丧失的全部机制。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:026002972b8a7721",
+      "canonical_name": "细胞膜",
+      "node_type": "concept",
+      "definition": "细胞膜是细胞这个基本生命系统的边界，也称质膜，主要由脂质和蛋白质组成。",
+      "scope": "指包围细胞质的膜结构；与核膜和各种细胞器膜相区分，但共同构成生物膜系统。",
+      "aliases": [
+        "质膜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.99
+    },
+    {
+      "id": "kfch:生物:0d34b91733e5a1fe",
+      "canonical_name": "染色质与染色体",
+      "node_type": "concept",
+      "definition": "染色质与染色体是同一物质在细胞不同时期的两种存在状态，主要由DNA和蛋白质组成。",
+      "scope": "染色质呈细丝状分布于分裂间期，染色体呈圆柱状或杆状出现于分裂期；两者不是两种不同物质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:1204feec388b5bce",
+      "canonical_name": "中心体",
+      "node_type": "concept",
+      "definition": "中心体是无膜结构的细胞器，由两个互相垂直排列的中心粒及周围物质组成，分布在动物和低等植物细胞中，与有丝分裂有关。",
+      "scope": "不是所有植物细胞都有；高等植物细胞通常无中心体，中心体不参与光合作用等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:15402d2f1439b9d1",
+      "canonical_name": "生物模型",
+      "node_type": "model",
+      "definition": "生物模型是为特定目的对认识对象所作的简化概括性描述，可定性或定量，常见类型有物理模型、数学模型和概念模型。",
+      "scope": "模型不需要包含对象所有特征但应反映本质特征；不等同于对象本身，使用时需明确假设和适用条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:1f9c4687b2550fa6",
+      "canonical_name": "细胞膜的功能",
+      "node_type": "concept",
+      "definition": "细胞膜的功能包括将细胞与外界环境分隔开、控制物质进出细胞和进行细胞间信息交流。",
+      "scope": "控制物质进出体现选择透过性，具有普遍性和相对性；与细胞膜的结构特点流动性相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:24ad14d38161230b",
+      "canonical_name": "细胞膜的特性",
+      "node_type": "concept",
+      "definition": "细胞膜的特性包括结构特点具有流动性和功能特征具有选择透过性。",
+      "scope": "流动性由磷脂分子和蛋白质分子运动决定；选择透过性表现为被选择物质可通过而不被选择物质一般不能通过。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:2909f6658cc7e917",
+      "canonical_name": "细胞骨架",
+      "node_type": "concept",
+      "definition": "细胞骨架是由蛋白质纤维组成的网架结构，维持细胞形态，锚定并支撑细胞器，并参与细胞运动、分裂、分化、物质运输、能量转化和信息传递等生命活动。",
+      "scope": "存在于真核细胞中；不是细胞器膜结构，也不等同于细胞外的纤维成分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:49ddd0a85045c3bf",
+      "canonical_name": "核孔",
+      "node_type": "concept",
+      "definition": "核孔是由多种蛋白构成的复杂结构，也称核孔复合体，是核质之间物质交换的通道，对物质进出具有严格调控作用。",
+      "scope": "具有双向性和选择性，既有被动运输也有主动运输；不是简单的孔洞，也不让所有大分子自由通过。",
+      "aliases": [
+        "核孔复合体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:4aff9bd31aac976c",
+      "canonical_name": "细胞器归类",
+      "node_type": "concept",
+      "definition": "细胞器归类是从分布、组成、功能、膜结构层数等角度对细胞器进行归纳比较的知识方法。",
+      "scope": "用于比较高等动植物、真核与原核细胞中细胞器的异同；不是某一种具体细胞器。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:53c5d985459ff99e",
+      "canonical_name": "流动镶嵌模型",
+      "node_type": "model",
+      "definition": "流动镶嵌模型是1972年辛格和尼科尔森提出的细胞膜结构模型，认为磷脂双分子层构成基本支架，蛋白质分子镶嵌、贯穿或覆盖其中，膜具有一定流动性。",
+      "scope": "用于解释细胞膜结构；糖被只位于细胞膜外表面，可据此判断膜内外侧。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:5aca82a4b5c46945",
+      "canonical_name": "液泡",
+      "node_type": "concept",
+      "definition": "液泡是单层膜细胞器，内含细胞液，细胞液中含糖类、无机盐、色素和蛋白质等，可调节植物细胞内环境并使细胞保持坚挺。",
+      "scope": "主要存在于植物细胞；与动物细胞中的小囊泡不同，成熟植物细胞液泡较大，与渗透吸水、代谢物储存和花、果实颜色有关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

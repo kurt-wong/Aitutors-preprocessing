@@ -1,0 +1,419 @@
+{
+  "subject": "物理",
+  "batch": 24,
+  "request_ids": [
+    "kfch2:物理:960f2f7dc41e7c2a",
+    "kfch2:物理:99f7ec193297a6a0",
+    "kfch2:物理:b40228310505828d",
+    "kfch2:物理:b4faa94471e34ff5",
+    "kfch2:物理:be83d34ef0d2b5f5",
+    "kfch2:物理:cfed29f0276ff6b9",
+    "kfch2:物理:d3f4861389f5ff15",
+    "kfch2:物理:dcf057330bcd10a3",
+    "kfch2:物理:e53d5df4ee4d1df8",
+    "kfch2:物理:1090383df6534a4e",
+    "kfch2:物理:1728b34b94a1c428",
+    "kfch2:物理:2eb6e7c2b72bb8c3",
+    "kfch2:物理:324cb29244fc5653",
+    "kfch2:物理:3d715c475c3b7139",
+    "kfch2:物理:440544ed405b460b",
+    "kfch2:物理:4544dba1b646c995",
+    "kfch2:物理:46836e2a40a730eb",
+    "kfch2:物理:4cb38e08cf6d556f",
+    "kfch2:物理:4f724a80e0c11232",
+    "kfch2:物理:54838898c8bfd028",
+    "kfch2:物理:66978ec7ade5299d",
+    "kfch2:物理:67ad6bc5acbe8418",
+    "kfch2:物理:79c25bbe50db6a66",
+    "kfch2:物理:7ab2d3f17ac07fdf",
+    "kfch2:物理:7ca4f5582ad33363",
+    "kfch2:物理:81fe691a9aa6b736",
+    "kfch2:物理:89a91b171cd4a7f9",
+    "kfch2:物理:9095e317f0a0d75b",
+    "kfch2:物理:90f2e68e4c5b95be",
+    "kfch2:物理:9b1189864182f84c"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:960f2f7dc41e7c2a",
+      "canonical_name": "密度方程",
+      "node_type": "formula",
+      "definition": "理想气体状态方程在质量不变条件下推出的密度形式，表示同种理想气体在两个平衡态间满足p1/(ρ1T1)=p2/(ρ2T2)。",
+      "scope": "适用于质量不变的同种理想气体，温度须用热力学温度，R/M恒定；不能直接用于变质量或不同气体。",
+      "aliases": [
+        "理想气体密度方程",
+        "p1/(ρ1T1)=p2/(ρ2T2)"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:99f7ec193297a6a0",
+      "canonical_name": "探究气体等温变化规律实验",
+      "node_type": "experiment",
+      "definition": "用注射器和压强传感器改变一定质量气体体积并记录对应压强，通过p-V图像或p-1/V图像检验等温条件下p与V是否成反比的实验。",
+      "scope": "需保持气体质量和温度不变并缓慢移动活塞；结论仅对理想气体或近似理想气体的等温过程成立。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b40228310505828d",
+      "canonical_name": "等容变化",
+      "node_type": "process",
+      "definition": "一定质量气体体积保持不变时发生的状态变化过程，其压强与热力学温度成正比。",
+      "scope": "适用于质量不变且体积恒定的气体过程，遵循查理定律；应与等温变化和等压变化区分。",
+      "aliases": [
+        "等体变化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:b4faa94471e34ff5",
+      "canonical_name": "不浸润",
+      "node_type": "concept",
+      "definition": "液体与固体接触时不会润湿固体，也不会附着在固体表面的现象。",
+      "scope": "描述液固接触时附着层的宏观行为，与浸润相对；判断依据是接触角等宏观表现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:be83d34ef0d2b5f5",
+      "canonical_name": "热力学温度",
+      "node_type": "concept",
+      "definition": "用热力学温标表示的温度，符号为T，单位为开尔文，与摄氏温度满足T=t+273.15 K。",
+      "scope": "热力学定律和气体实验定律中温度必须使用热力学温度；0 K为绝对零度，不能达到。",
+      "aliases": [
+        "开尔文温度",
+        "绝对温度",
+        "T"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:cfed29f0276ff6b9",
+      "canonical_name": "单晶体",
+      "node_type": "concept",
+      "definition": "具有天然规则几何外形、确定熔点、某些物理性质各向异性且原子按空间周期性规则排列的晶体。",
+      "scope": "属于晶体的一类，与多晶体和非晶体区分；各向异性是单晶体在某些性质上的表现。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:d3f4861389f5ff15",
+      "canonical_name": "液柱移动问题处理方法",
+      "node_type": "method",
+      "definition": "先假设液柱或活塞不动，使各部分气体做等容变化，用Δp=ΔT/T·p比较两侧压强变化量来判断液柱或活塞移动方向的方法。",
+      "scope": "适用于两侧气体被液柱或活塞分隔且横截面积相等或可比较的平衡问题；若Δp同号按规则判断，异号或更复杂情况需另行分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:dcf057330bcd10a3",
+      "canonical_name": "状态参量",
+      "node_type": "concept",
+      "definition": "描述热力学系统平衡状态的物理量，包括体积V、压强p和温度T。",
+      "scope": "用于确定气体等热力学系统的宏观状态；体积是几何参量，压强是力学参量，温度是热学参量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:e53d5df4ee4d1df8",
+      "canonical_name": "汽缸类问题解题方法",
+      "node_type": "method",
+      "definition": "解决汽缸类问题时分别选取一定质量理想气体为热学研究对象、汽缸或活塞为力学研究对象，结合气体实验定律与受力平衡或牛顿定律列方程的方法。",
+      "scope": "适用于封闭气体与可动边界组成的汽缸问题；平衡态用平衡条件，非平衡态用牛顿运动定律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:1090383df6534a4e",
+      "canonical_name": "第二类永动机不可能制成",
+      "node_type": "principle",
+      "definition": "第二类永动机是不从单一热库吸热并完全变功而不产生其他影响的机器，由于热现象的方向性不可能制成。",
+      "scope": "以热力学第二定律为依据；与违反能量守恒的第一类永动机不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:1728b34b94a1c428",
+      "canonical_name": "分子热运动速率统计分布",
+      "node_type": "concept",
+      "definition": "一定温度下气体分子速率服从统计分布，温度升高时速率大的分子占总分子数的比例增大。",
+      "scope": "描述大量气体分子的统计规律，不是单个分子的确定速率；适用于平衡态气体。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:2eb6e7c2b72bb8c3",
+      "canonical_name": "热力学第一定律与第二定律的比较",
+      "node_type": "method",
+      "definition": "热力学第一定律从能量守恒给出功、热量与内能变化的定量关系，第二定律指出涉及热现象的宏观过程具有方向性。",
+      "scope": "两者相互独立又互补；第一定律不判断过程方向，第二定律不提供内能变化的定量计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:324cb29244fc5653",
+      "canonical_name": "热机效率不能达到100%",
+      "node_type": "property",
+      "definition": "由于机械能可全部转化为内能而内能不能全部转化为机械能而不引起其他变化，热机效率不可能达到100%。",
+      "scope": "适用于热机循环和涉及热功转化的宏观过程；依据热力学第二定律，不涉及具体热机结构。",
+      "aliases": [
+        "热机效率小于100%"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3d715c475c3b7139",
+      "canonical_name": "第一类永动机",
+      "node_type": "concept",
+      "definition": "不需要任何动力或燃料却能不断对外做功的机器。",
+      "scope": "因违反能量守恒定律而不能制成；与第二类永动机的区别在于是否违反能量守恒。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:440544ed405b460b",
+      "canonical_name": "热力学第二定律开尔文表述",
+      "node_type": "law",
+      "definition": "不可能从单一热库吸收热量，使之完全变成功，而不产生其他影响。",
+      "scope": "是热力学第二定律的一种表述，用于判断热功转化过程的方向性；不意味着热不能部分转化为功。",
+      "aliases": [
+        "开尔文表述"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:4544dba1b646c995",
+      "canonical_name": "ΔU的正负分析",
+      "node_type": "method",
+      "definition": "对一定质量理想气体，根据温度变化判断内能变化量ΔU的符号，温度升高取正、降低取负、不变取零。",
+      "scope": "适用于一定质量理想气体；内能只由温度决定时使用，非理想气体需考虑分子势能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:46836e2a40a730eb",
+      "canonical_name": "热力学第二定律两种表述等价",
+      "node_type": "property",
+      "definition": "热力学第二定律的开尔文表述与克劳修斯表述可以互相推出，因而等价。",
+      "scope": "用于说明第二定律不同表述的一致性；两种表述针对不同典型过程但指向同一方向性原理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:4cb38e08cf6d556f",
+      "canonical_name": "从宏观与微观两个角度研究热现象",
+      "node_type": "method",
+      "definition": "研究热现象时，微观角度分析分子动能、分子势能和内能变化，宏观角度分析做功、传热并结合热力学第一定律。",
+      "scope": "是热现象分析的方法框架；微观解释与宏观定律需对应使用，不能混用对象层次。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:4f724a80e0c11232",
+      "canonical_name": "内能变化的决定因素",
+      "node_type": "property",
+      "definition": "系统内能的变化由做功和热传递共同决定，只知其中一个因素不能确定内能变化。",
+      "scope": "适用于热力学系统内能变化分析；传热需温度差，做功可在任意温度下发生。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:54838898c8bfd028",
+      "canonical_name": "热力学第一定律的意义",
+      "node_type": "property",
+      "definition": "热力学第一定律表明做功和传热是改变内能的两种等价方式，并给出内能变化量与做功、传热之间的定量关系。",
+      "scope": "用于能量守恒角度的热力学过程分析；不说明过程能否自发进行。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:66978ec7ade5299d",
+      "canonical_name": "利用气体实验定律和热力学第一定律解题的一般思路",
+      "node_type": "method",
+      "definition": "先由图像或题意确定状态参量和过程性质，选择气体实验定律求未知状态参量，再求功并应用ΔU=Q+W求热量。",
+      "scope": "适用于一定质量理想气体参与的典型热力学过程；需正确约定W和Q的正负号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:67ad6bc5acbe8418",
+      "canonical_name": "绝热过程内能变化与功的关系",
+      "node_type": "formula",
+      "definition": "绝热过程中系统与外界无热交换，内能变化量等于外界对系统所做的功，即ΔU=W。",
+      "scope": "适用于Q=0的绝热过程；外界做功使内能增加，系统对外做功使内能减少。",
+      "aliases": [
+        "ΔU=W"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:79c25bbe50db6a66",
+      "canonical_name": "迈尔提出能量守恒思想",
+      "node_type": "event",
+      "definition": "迈尔在1841年和1842年发表论能量守恒的论文并推算热与功的相当关系，被公认为第一个提出能量守恒思想的人。",
+      "scope": "属于物理学史事件；说明能量守恒思想的提出背景，不等同于热力学第一定律的完整数学表述。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:7ab2d3f17ac07fdf",
+      "canonical_name": "熵增加原理",
+      "node_type": "principle",
+      "definition": "在自发过程中系统向无序方向发展，孤立系统的熵值总不减少。",
+      "scope": "适用于孤立系统的自发过程；用于判断过程方向，不直接给出熵变的数值计算。",
+      "aliases": [
+        "熵增原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:7ca4f5582ad33363",
+      "canonical_name": "热力学过程方向性实例",
+      "node_type": "property",
+      "definition": "热量自发从高温到低温、功自发完全变热、气体自发膨胀、不同气体自发混合等宏观过程表现出的不可逆方向性。",
+      "scope": "列举热力学第二定律的典型实例；用于说明自然宏观过程有方向，不涵盖所有具体过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:81fe691a9aa6b736",
+      "canonical_name": "Q的正负分析",
+      "node_type": "method",
+      "definition": "根据系统吸热或放热判断热量Q的符号，绝热过程Q=0，吸热取正，放热取负。",
+      "scope": "用于热力学第一定律ΔU=Q+W的符号约定；必须与做功W的正负约定配套使用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:89a91b171cd4a7f9",
+      "canonical_name": "热力学第一定律三种特殊情况",
+      "node_type": "property",
+      "definition": "热力学第一定律在绝热Q=0、不做功W=0、始末内能不变ΔU=0三种特殊条件下的简化关系。",
+      "scope": "用于简化热力学过程分析；每种情况对应特定过程条件，不能随意套用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:9095e317f0a0d75b",
+      "canonical_name": "宏观自然过程的方向性",
+      "node_type": "principle",
+      "definition": "一切与热现象有关的宏观自然过程都具有方向性，都是不可逆的。",
+      "scope": "是热力学第二定律的宏观表述；只针对与热现象有关的宏观过程，不涉及个别微观粒子的可逆运动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:90f2e68e4c5b95be",
+      "canonical_name": "做功与传热的本质区别",
+      "node_type": "property",
+      "definition": "做功时内能与其他形式的能发生转化，传热只是不同物体或同一物体不同部分之间内能的转移。",
+      "scope": "用于区分改变内能的两种方式；二者在改变内能效果上可等效，但本质不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:9b1189864182f84c",
+      "canonical_name": "热与内能的改变关系",
+      "node_type": "formula",
+      "definition": "单纯传热过程中系统吸收或放出的热量等于内能的增加量或减少量，即ΔU=Q。",
+      "scope": "适用于不做功的单纯传热过程；若有做功则须用热力学第一定律ΔU=Q+W。",
+      "aliases": [
+        "ΔU=Q"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

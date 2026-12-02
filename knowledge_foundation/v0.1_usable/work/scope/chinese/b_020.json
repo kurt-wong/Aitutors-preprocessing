@@ -1,0 +1,432 @@
+{
+  "subject": "语文",
+  "batch": 20,
+  "request_ids": [
+    "kfch2:语文:3315ea653c27476e",
+    "kfch2:语文:33550653e579e3e4",
+    "kfch2:语文:381516a838d8465b",
+    "kfch2:语文:38ab7493ea5b3d1d",
+    "kfch2:语文:38e839c76993c2ae",
+    "kfch2:语文:3c98e8fe2d5e6d2c",
+    "kfch2:语文:3d100f0e9061f6a1",
+    "kfch2:语文:42da525942546e21",
+    "kfch2:语文:44963e522fcf21e6",
+    "kfch2:语文:466a2b346d59723a",
+    "kfch2:语文:47c9dac44a0fd482",
+    "kfch2:语文:4b6d49d1d2472754",
+    "kfch2:语文:4c4f67a2785d38e1",
+    "kfch2:语文:4e25446eebf40c92",
+    "kfch2:语文:4e43832eb1a82e82",
+    "kfch2:语文:5498a1d6644e1508",
+    "kfch2:语文:54eb03113c98758a",
+    "kfch2:语文:5b271940083c951c",
+    "kfch2:语文:5d899769f636ea0b",
+    "kfch2:语文:609744bac9c51b44",
+    "kfch2:语文:63dd8b7de906dc62",
+    "kfch2:语文:6450088e20415436",
+    "kfch2:语文:68c6967da16030e8",
+    "kfch2:语文:6afd8f18485b472e",
+    "kfch2:语文:6c79198d0214371f",
+    "kfch2:语文:795ce4ad96eeb4f9",
+    "kfch2:语文:7c0a5e4bbd5d6c7f",
+    "kfch2:语文:7eba95778d24a96a",
+    "kfch2:语文:7f7149c9e4d84157",
+    "kfch2:语文:7fe3ec40b7f936b6"
+  ],
+  "items": [
+    {
+      "id": "kfch2:语文:3315ea653c27476e",
+      "canonical_name": "东山高卧",
+      "node_type": "concept",
+      "definition": "典故指出身东晋的谢安曾隐居东山，后以东山高卧指隐居不仕或悠然隐居。",
+      "scope": "用于古代诗歌典故，多表达隐逸情怀，不等同于一般闲居。",
+      "aliases": [
+        "高卧东山"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:33550653e579e3e4",
+      "canonical_name": "丁香",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，指丁香花或丁香结，因花苞似愁心，常用来表达愁思郁结。",
+      "scope": "多用于诗词中烘托愁怨、相思，不指实际植物学分类。",
+      "aliases": [
+        "丁香结"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:381516a838d8465b",
+      "canonical_name": "兰",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，指兰花，清雅幽香，常比喻美好事物、君子品德或淡泊高洁的追求。",
+      "scope": "用于咏物言志和品德象征，与具体兰科植物分类不同。",
+      "aliases": [
+        "兰花"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:38ab7493ea5b3d1d",
+      "canonical_name": "击楫中流",
+      "node_type": "concept",
+      "definition": "典故出自祖逖渡江中流击楫发誓收复中原，比喻收复失地、复兴国家的决心。",
+      "scope": "多用于表达报国壮志和北伐决心，不泛指一般努力。",
+      "aliases": [
+        "中流击楫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:语文:38e839c76993c2ae",
+      "canonical_name": "高山流水",
+      "node_type": "concept",
+      "definition": "典故出自伯牙鼓琴、钟子期知音，后形容知音难遇或乐曲高妙。",
+      "scope": "用于知音、友情或音乐鉴赏语境，不等同于一般山水景物。",
+      "aliases": [
+        "流水高山"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:3c98e8fe2d5e6d2c",
+      "canonical_name": "琵琶",
+      "node_type": "concept",
+      "definition": "古代诗歌意象和乐器名，琵琶音色多萧瑟哀伤，常寄托相思、送别、怀旧之情。",
+      "scope": "在诗词中作为情感载体，不等同于所有弹拨乐器。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:3d100f0e9061f6a1",
+      "canonical_name": "采薇",
+      "node_type": "concept",
+      "definition": "典故出自伯夷、叔齐不食周粟隐居首阳山采薇而食，后比喻隐居不仕或坚守节操。",
+      "scope": "用于隐逸、遗民气节等语境，与《诗经·采薇》篇名有关联但不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:42da525942546e21",
+      "canonical_name": "莼羹鲈脍",
+      "node_type": "concept",
+      "definition": "典故出自张翰因思念家乡莼羹鲈脍而辞官归乡，后比喻思乡之情或归隐之念。",
+      "scope": "用于表达乡愁、归隐之思，不泛指一般饮食。",
+      "aliases": [
+        "莼鲈之思"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:44963e522fcf21e6",
+      "canonical_name": "芭蕉",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，芭蕉蕉心紧缩，常象征愁苦、孤独、寂寞。",
+      "scope": "多用于烘托愁情和孤寂氛围，与植物学芭蕉属不完全同义。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:466a2b346d59723a",
+      "canonical_name": "鸿鹄",
+      "node_type": "concept",
+      "definition": "典故和意象，鸿鹄即天鹅类大鸟，后比喻志向远大的人。",
+      "scope": "用于表达远大抱负，不指一般飞鸟。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:47c9dac44a0fd482",
+      "canonical_name": "三径",
+      "node_type": "concept",
+      "definition": "典故出自蒋诩隐居开辟三径，后以三径代指隐士住处或隐居生活。",
+      "scope": "用于隐逸诗文中指代隐居处所，不等同于普通小路。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:4b6d49d1d2472754",
+      "canonical_name": "雕虫",
+      "node_type": "concept",
+      "definition": "典故出自扬雄称辞赋为雕虫小技，后比喻微不足道的技能，多指文学技巧。",
+      "scope": "常用于自谦或贬称文字技艺，不泛指所有手工技艺。",
+      "aliases": [
+        "雕虫小技"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:4c4f67a2785d38e1",
+      "canonical_name": "灞桥",
+      "node_type": "concept",
+      "definition": "古代长安东郊桥名，为送别之地，长安人士常在此折柳惜别。",
+      "scope": "多用于送别诗和长安离别语境，不泛指所有桥梁。",
+      "aliases": [
+        "灞陵桥"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:4e25446eebf40c92",
+      "canonical_name": "关山月",
+      "node_type": "concept",
+      "definition": "乐府横吹曲调名，多写征戍离别和边塞思乡之情。",
+      "scope": "作为乐府曲调或诗题使用，不等同于单纯月意象。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:4e43832eb1a82e82",
+      "canonical_name": "云",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，云可表现超脱尘世、漂泊无依、游子思乡以及盛衰变化等。",
+      "scope": "具体含义随语境变化，需结合诗句判断，不固定为单一情感。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch2:语文:5498a1d6644e1508",
+      "canonical_name": "流水",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，流水一去不返，常比喻时光流逝，也可形容情意绵长。",
+      "scope": "多用于时间、离愁、情思等语境，与具体河流描写有区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:54eb03113c98758a",
+      "canonical_name": "梨园",
+      "node_type": "concept",
+      "definition": "典故出自唐玄宗在梨园教习乐工，后为戏院或戏曲界的别称，戏曲演员称梨园弟子。",
+      "scope": "用于戏曲行业和演员称谓，不指普通梨树园。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:5b271940083c951c",
+      "canonical_name": "鹧鸪",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，鹧鸪啼声凄切，常表达离别惆怅、游子感怀或思乡之情。",
+      "scope": "多用于羁旅、送别、思乡语境，不等同于动物学鹧鸪。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:5d899769f636ea0b",
+      "canonical_name": "青鸟",
+      "node_type": "concept",
+      "definition": "神话中为西王母传信的鸟，后作为传信使者，象征书信和消息。",
+      "scope": "用于寄书、传信和相思语境，不指一般青色鸟类。",
+      "aliases": [
+        "青鸟使"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:语文:609744bac9c51b44",
+      "canonical_name": "西楼",
+      "node_type": "concept",
+      "definition": "古代诗词中多泛指楼阁，常指伤心地或排遣忧伤、遥望故国、思念亲友之处。",
+      "scope": "多用于闺怨、怀远、思乡等语境，不必坐实为某一具体建筑。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:63dd8b7de906dc62",
+      "canonical_name": "双鲤",
+      "node_type": "concept",
+      "definition": "典故出自古乐府客从远方来遗我双鲤鱼，后以双鲤借指书信。",
+      "scope": "用于书信往来和相思寄托，不指两条真实的鲤鱼。",
+      "aliases": [
+        "双鱼"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:6450088e20415436",
+      "canonical_name": "红豆",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，红豆又称相思子，常用以象征爱情或相思。",
+      "scope": "多用于爱情、相思语境，与食用红豆不同。",
+      "aliases": [
+        "相思子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:68c6967da16030e8",
+      "canonical_name": "比翼鸟",
+      "node_type": "concept",
+      "definition": "传说中鹣鹣只有一目一翼，须两鸟并飞，后比喻恩爱夫妻。",
+      "scope": "多用于夫妻情爱和婚恋祝福，不泛指所有成双鸟类。",
+      "aliases": [
+        "鹣鹣"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:6afd8f18485b472e",
+      "canonical_name": "梧桐",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，梧桐叶落可表悲秋，也常象征忠贞爱情或美好人格。",
+      "scope": "含义随语境变化，可用于秋思、爱情、品格等，不等同于植物学梧桐。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:6c79198d0214371f",
+      "canonical_name": "风骚",
+      "node_type": "concept",
+      "definition": "风指《诗经》国风，骚指屈原《离骚》，后用来泛指文学或文学才华。",
+      "scope": "多用于文学传统和文才评价，不指轻浮作风。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:795ce4ad96eeb4f9",
+      "canonical_name": "还珠",
+      "node_type": "concept",
+      "definition": "典故出自合浦珠还，后以还珠比喻官吏为政清廉、政绩卓著使百姓复业。",
+      "scope": "用于称颂地方官廉政善政，不泛指归还珍珠。",
+      "aliases": [
+        "合浦还珠",
+        "珠还合浦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:7c0a5e4bbd5d6c7f",
+      "canonical_name": "夕阳",
+      "node_type": "concept",
+      "definition": "古代诗歌意象，夕阳多给人以凄凉失落之感，易触动羁旅思归、怀古幽情或苍茫沉郁。",
+      "scope": "多用于黄昏、暮年、衰败、怀古等语境，具体情感随诗而定。",
+      "aliases": [
+        "落日",
+        "斜阳"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:7eba95778d24a96a",
+      "canonical_name": "琴瑟",
+      "node_type": "concept",
+      "definition": "古代诗歌意象和乐器组合，琴瑟合奏音谐，常比喻夫妇感情和谐或兄弟朋友情谊融洽。",
+      "scope": "多用于婚姻、友情和睦语境，不单指两种乐器本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:语文:7f7149c9e4d84157",
+      "canonical_name": "月",
+      "node_type": "concept",
+      "definition": "古代诗歌核心意象，月常联系悲欢离合、游子思归，也可用于怀人、怀古和寄托乡愁。",
+      "scope": "含义丰富，需结合语境判断，不固定为单一象征。",
+      "aliases": [
+        "明月"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:语文:7fe3ec40b7f936b6",
+      "canonical_name": "射天狼",
+      "node_type": "concept",
+      "definition": "典故出自《楚辞·九歌·东君》举长矢兮射天狼，天狼星象征侵掠，后以射天狼比喻抗击入侵异族。",
+      "scope": "多用于报国杀敌、抵御外侮语境，不泛指射箭。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

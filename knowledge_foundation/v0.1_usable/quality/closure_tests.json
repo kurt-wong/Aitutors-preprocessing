@@ -1,0 +1,198 @@
+{
+  "total": 38,
+  "passed": 38,
+  "failed": 0,
+  "pass_rate": 100.0,
+  "results": [
+    {
+      "test": "curriculum_files",
+      "pass": true,
+      "detail": "9 files"
+    },
+    {
+      "test": "curriculum_hash/biology",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/chemistry",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/chinese",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/english",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/geography",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/history",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/mathematics",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/physics",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "curriculum_hash/politics",
+      "pass": true,
+      "detail": "identical to V0.1-F"
+    },
+    {
+      "test": "structure_load/chemistry",
+      "pass": true,
+      "detail": "rows=129 chapters=21"
+    },
+    {
+      "test": "structure_load/history",
+      "pass": true,
+      "detail": "rows=203 chapters=38"
+    },
+    {
+      "test": "structure_load/geography",
+      "pass": true,
+      "detail": "rows=200 chapters=27"
+    },
+    {
+      "test": "structure_load/politics",
+      "pass": true,
+      "detail": "rows=135 chapters=24"
+    },
+    {
+      "test": "structure_load/mathematics",
+      "pass": true,
+      "detail": "rows=185 chapters=18"
+    },
+    {
+      "test": "structure_load/physics",
+      "pass": true,
+      "detail": "rows=106 chapters=25"
+    },
+    {
+      "test": "structure_load/biology",
+      "pass": true,
+      "detail": "rows=145 chapters=25"
+    },
+    {
+      "test": "structure_load/english",
+      "pass": true,
+      "detail": "rows=172 chapters=5"
+    },
+    {
+      "test": "structure_load/chinese",
+      "pass": true,
+      "detail": "rows=157 chapters=20"
+    },
+    {
+      "test": "all_nodes_bound_to_chapter",
+      "pass": true,
+      "detail": "unbound=0 of 7230"
+    },
+    {
+      "test": "chapter_name_consistent",
+      "pass": true,
+      "detail": "mismatch=0"
+    },
+    {
+      "test": "source_evidence_strict/mathematics",
+      "pass": true,
+      "detail": "source=236 bad=0"
+    },
+    {
+      "test": "source_evidence_strict/physics",
+      "pass": true,
+      "detail": "source=354 bad=0"
+    },
+    {
+      "test": "dispositions_705",
+      "pass": true,
+      "detail": "rows=705 missing=0"
+    },
+    {
+      "test": "prerequisite_evidence_policy",
+      "pass": true,
+      "detail": "violations=0"
+    },
+    {
+      "test": "derived_consumption_policy",
+      "pass": true,
+      "detail": "violations=0"
+    },
+    {
+      "test": "weak_relations_808",
+      "pass": true,
+      "detail": "rows=808"
+    },
+    {
+      "test": "domain_unique_1120",
+      "pass": true,
+      "detail": "1120"
+    },
+    {
+      "test": "domain_memberships_1121",
+      "pass": true,
+      "detail": "1121"
+    },
+    {
+      "test": "quarantine_isolation/chemistry",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/history",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/geography",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/politics",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/mathematics",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/physics",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/biology",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/english",
+      "pass": true,
+      "detail": "overlap=0"
+    },
+    {
+      "test": "quarantine_isolation/chinese",
+      "pass": true,
+      "detail": "overlap=0"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "subject": "英语",
+  "batch": 14,
+  "request_ids": [
+    "kfch:英语:89ceb8c5483476cf",
+    "kfch:英语:8a5cfffcf34a71de",
+    "kfch:英语:8f14f96365e5079f",
+    "kfch:英语:90b3f38b53949503",
+    "kfch:英语:9298d92086f4983d",
+    "kfch:英语:95254dccaa47731f",
+    "kfch:英语:9640603607109426",
+    "kfch:英语:9913c36383c732bc",
+    "kfch:英语:9b8a255b5da96ef8",
+    "kfch:英语:9c66143f231e90e8",
+    "kfch:英语:a5e55ed12185b89f",
+    "kfch:英语:a620da557e07c04c",
+    "kfch:英语:a63e36cea4e07dcb",
+    "kfch:英语:a799c1f83f05da39",
+    "kfch:英语:a9c6c4bcaf2543bd",
+    "kfch:英语:aba01084ff69ac70",
+    "kfch:英语:ad5e1b30c289592c",
+    "kfch:英语:ae6da145244753ee",
+    "kfch:英语:b1ebd40049db074c",
+    "kfch:英语:b2bb3294adc9aa1f",
+    "kfch:英语:b41eef06ccfa8a11",
+    "kfch:英语:b445c0798a9a3e3f",
+    "kfch:英语:b4c80c88c7adeccf",
+    "kfch:英语:bcc9de75c89445a9",
+    "kfch:英语:bdbd796cc4e8d123",
+    "kfch:英语:bf412c75e37b0cb9",
+    "kfch:英语:bfba3f99df5a3593",
+    "kfch:英语:bfebbab6b285b94f",
+    "kfch:英语:c2669b07dd7d38f7",
+    "kfch:英语:c3c3daaab4e8ed96"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:89ceb8c5483476cf",
+      "canonical_name": "be supposed to do sth.",
+      "node_type": "concept",
+      "definition": "表示“应当、理应做某事”，常用于表达义务、期望或按规定应做的事。",
+      "scope": "后接动词原形；核心是主语被期待履行某动作，与be supposed to be等结构区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:8a5cfffcf34a71de",
+      "canonical_name": "once in a while",
+      "node_type": "concept",
+      "definition": "表示“偶尔、有时”，指某事不经常发生但会间断出现。",
+      "scope": "作时间状语使用，频率低于often、高于rarely；不表示固定周期。",
+      "aliases": [
+        "occasionally",
+        "from time to time"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:8f14f96365e5079f",
+      "canonical_name": "make use of",
+      "node_type": "concept",
+      "definition": "表示“利用、使用某物”，后可加good或full等修饰说明利用程度。",
+      "scope": "常见结构为make use of sth.或make good/full use of sth.；强调对已有资源加以使用，不等同于创造。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:90b3f38b53949503",
+      "canonical_name": "派生词族",
+      "node_type": "concept",
+      "definition": "指由同一词根或词基通过加前缀、后缀等方式构成的一组派生词，常呈形容词、名词、副词等词性对应关系。",
+      "scope": "关注词形和词性派生，不包含仅意义相近的同义词聚合；如accurate与accuracy、adjust与adjustment。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:9298d92086f4983d",
+      "canonical_name": "高中选择性必修词汇",
+      "node_type": "concept",
+      "definition": "指教材中标注为高中选择性必修层级、在词汇表中按字母B至R分散出现的一类词条。",
+      "scope": "属于词汇来源或分级标签，不是单个语言知识点；具体词条需分别列出。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:英语:95254dccaa47731f",
+      "canonical_name": "range from ... to ...",
+      "node_type": "concept",
+      "definition": "表示范围从某一端到另一端不等，或数量在一定区间内变动。",
+      "scope": "常后接名词、数字或比例两端；强调区间跨度，不表示单向变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:9640603607109426",
+      "canonical_name": "suggest doing sth.",
+      "node_type": "concept",
+      "definition": "表示“建议做某事”，后接动名词说明建议内容。",
+      "scope": "常见结构为suggest doing sth.；suggest后不直接接不定式作宾语，应与suggest that从句区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:9913c36383c732bc",
+      "canonical_name": "set aside",
+      "node_type": "concept",
+      "definition": "表示“留出、拨出”，也可表示“把某物置于一旁”或“暂时搁置不考虑”。",
+      "scope": "可接时间、金钱、物品或意见等宾语；具体义项由语境决定。",
+      "aliases": [
+        "put aside"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:9b8a255b5da96ef8",
+      "canonical_name": "in other words",
+      "node_type": "concept",
+      "definition": "表示“换句话说”，用于用不同说法重述前文内容。",
+      "scope": "作插入语或连接语，连接两个意义相近的表述；不等同于举例。",
+      "aliases": [
+        "that is to say"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:9c66143f231e90e8",
+      "canonical_name": "不规则动词",
+      "node_type": "concept",
+      "definition": "指过去式或过去分词不按常规加-ed构成，或变化形式不符合规则动词范式的动词。",
+      "scope": "按形态变化归纳为AAA、ABA、ABC、ABB、AAB、有两种形式及情态动词等类型；与规则动词相对。",
+      "aliases": [
+        "irregular verbs"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:a5e55ed12185b89f",
+      "canonical_name": "remind sb. of sth.",
+      "node_type": "concept",
+      "definition": "表示“使某人想起某事”或“提醒某人某事”。",
+      "scope": "结构为remind sb. of sth.；与remind sb. to do sth.、remind sb. that...等结构区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:a620da557e07c04c",
+      "canonical_name": "ABA型不规则动词",
+      "node_type": "concept",
+      "definition": "ABA型指原形与过去分词同形、过去式不同形的不规则动词变化模式。",
+      "scope": "例词包括become-became-become、come-came-come、run-ran-run；按三态形式对应关系归类。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:a63e36cea4e07dcb",
+      "canonical_name": "at first sight",
+      "node_type": "concept",
+      "definition": "表示“乍一看、初看时”，指仅凭最初印象判断。",
+      "scope": "常作状语；强调初次看到的印象，不表示经过仔细考虑后的结论。",
+      "aliases": [
+        "at first glance"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:a799c1f83f05da39",
+      "canonical_name": "ABB型不规则动词",
+      "node_type": "concept",
+      "definition": "ABB型指过去式和过去分词同形、与原形不同的不规则动词变化模式。",
+      "scope": "包含~ought、~aught、变一个元音字母、~t~t、变一个辅音字母等子类；与ABA型区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:a9c6c4bcaf2543bd",
+      "canonical_name": "be strict with",
+      "node_type": "concept",
+      "definition": "表示“对某人严格要求”，常指在管教、学习或工作中要求严格。",
+      "scope": "常见结构为be strict with sb.；与be strict in sth.搭配对象不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:aba01084ff69ac70",
+      "canonical_name": "有两种形式的不规则动词",
+      "node_type": "concept",
+      "definition": "指过去式或过去分词既有规则加-ed形式又有不规则形式的动词。",
+      "scope": "如burn、dream、learn等；两种形式在语体或使用频率上可能不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:ad5e1b30c289592c",
+      "canonical_name": "keep in touch with sb.",
+      "node_type": "concept",
+      "definition": "表示“与某人保持联系”，指持续沟通或维持联络。",
+      "scope": "结构为keep in touch with sb.；强调持续状态，与get in touch with sb.的建立联系不同。",
+      "aliases": [
+        "stay in touch with sb."
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:ae6da145244753ee",
+      "canonical_name": "开音节",
+      "node_type": "concept",
+      "definition": "开音节是重读音节中元音字母发长音的一类音节，分为绝对开音节和相对开音节。",
+      "scope": "绝对开音节以发音的元音字母结尾；相对开音节为元音字母后接一个辅音字母（r除外）加不发音e结尾；用于读音规则判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:b1ebd40049db074c",
+      "canonical_name": "in relief / to one's relief",
+      "node_type": "concept",
+      "definition": "in relief表示“如释重负、宽慰地”；to one's relief表示“令某人宽慰的是”。",
+      "scope": "in relief常作状语修饰动作；to one's relief常作插入语引出令人宽慰的事实。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含in relief和to one's relief两个独立短语，应分别处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:b2bb3294adc9aa1f",
+      "canonical_name": "词汇条目结构",
+      "node_type": "concept",
+      "definition": "指词汇表中词条通常按单词、音标、词性、中文释义排列，并在需要时补充搭配或派生词的编排方式。",
+      "scope": "描述教材词表的呈现格式，不是语言知识本身；不用于判定具体词义或用法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:b41eef06ccfa8a11",
+      "canonical_name": "come true",
+      "node_type": "concept",
+      "definition": "表示愿望、理想、计划等“实现、成真”。",
+      "scope": "常以dream、wish、plan等作主语；come true不用于人作主语表示“实现某事”。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:b445c0798a9a3e3f",
+      "canonical_name": "be scared of",
+      "node_type": "concept",
+      "definition": "表示“害怕某人或某物”，说明主语对对象感到恐惧。",
+      "scope": "结构为be scared of sb./sth.；与be scared to do sth.、be scared that...等结构区分。",
+      "aliases": [
+        "be afraid of"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:b4c80c88c7adeccf",
+      "canonical_name": "result in",
+      "node_type": "concept",
+      "definition": "表示“引起、导致”，后接结果或后果。",
+      "scope": "结构为result in sth.；与result from表示“由……引起”方向相反。",
+      "aliases": [
+        "lead to",
+        "cause"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:英语:bcc9de75c89445a9",
+      "canonical_name": "be worthy of",
+      "node_type": "concept",
+      "definition": "表示“值得……的、配得上……的”，说明某人或某物应得某种对待或评价。",
+      "scope": "常见结构为be worthy of sth./doing；与be worth doing、be worthwhile to do等结构区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:bdbd796cc4e8d123",
+      "canonical_name": "keep silent",
+      "node_type": "concept",
+      "definition": "表示“保持安静”或“保持沉默”，指不作声、不发表意见。",
+      "scope": "可指环境安静，也可指人有意不说话；与keep quiet在“安静”义上相近。",
+      "aliases": [
+        "remain silent"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:bf412c75e37b0cb9",
+      "canonical_name": "be weak in",
+      "node_type": "concept",
+      "definition": "表示“在某方面不擅长、较弱”，常用于学科、技能或能力。",
+      "scope": "结构为be weak in sth.；与be weak at也可表不擅长，但本对象以in为常见搭配。",
+      "aliases": [
+        "be weak at",
+        "be poor at"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:bfba3f99df5a3593",
+      "canonical_name": "watch out",
+      "node_type": "concept",
+      "definition": "表示“小心、留神、注意”，用于提醒防范危险或注意情况。",
+      "scope": "可单独使用或后接for短语；与look out在提醒义上相近。",
+      "aliases": [
+        "look out"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:英语:bfebbab6b285b94f",
+      "canonical_name": "be reduced to/by",
+      "node_type": "concept",
+      "definition": "be reduced to表示“减少到某一数量或程度”，be reduced by表示“减少了某一幅度”。",
+      "scope": "to后接结果值，by后接减少量；两者介词不同，意义方向不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含be reduced to和be reduced by两个介词搭配不同、意义不同的短语，应分别处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c2669b07dd7d38f7",
+      "canonical_name": "on the whole",
+      "node_type": "concept",
+      "definition": "表示“总的说来、大体上”，用于对整体情况作概括性判断。",
+      "scope": "常作状语或评注语；与in general、by and large相近，但本对象为固定短语。",
+      "aliases": [
+        "by and large",
+        "in general"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c3c3daaab4e8ed96",
+      "canonical_name": "be vital to/for",
+      "node_type": "concept",
+      "definition": "表示“对……极其重要、对……至关重要”。",
+      "scope": "常见结构为be vital to/for sb./sth.；to与for为介词搭配变体，不改变核心意义。",
+      "aliases": [
+        "be essential to/for",
+        "be crucial to/for"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

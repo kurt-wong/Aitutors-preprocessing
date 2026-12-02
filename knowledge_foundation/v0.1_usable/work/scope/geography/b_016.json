@@ -1,0 +1,424 @@
+{
+  "subject": "地理",
+  "batch": 16,
+  "request_ids": [
+    "kfch:地理:b6660d515b899a91",
+    "kfch:地理:c9674881641df9b6",
+    "kfch:地理:dda8219aff3b7616",
+    "kfch:地理:de2836199ff048b1",
+    "kfch:地理:e8f2c59847b189c4",
+    "kfch:地理:ea9cc355a6a43f2f",
+    "kfch:地理:edc1aa56d2a652cd",
+    "kfch:地理:f2a70a1b26d1b857",
+    "kfch:地理:f9a852ec2d21a3f3",
+    "kfch:地理:08ff55919342870e",
+    "kfch:地理:0c22269e2ebfc6ce",
+    "kfch:地理:1e5a4fa934c4f17f",
+    "kfch:地理:497e89ef0cd0da73",
+    "kfch:地理:4eecb73cfa2a4255",
+    "kfch:地理:4fa030b4dd103eaa",
+    "kfch:地理:560f0b44da20ef84",
+    "kfch:地理:7227c0ba0011996d",
+    "kfch:地理:7c0f83765413b597",
+    "kfch:地理:81f5dbe96b22acb9",
+    "kfch:地理:a0cfa41f5a23982e",
+    "kfch:地理:b59279305a1ba3a1",
+    "kfch:地理:c5d73f2d2468bc72",
+    "kfch:地理:c887a60e6ac223c6",
+    "kfch:地理:d8d68f3febe1fcca",
+    "kfch:地理:d936f96a58b9e414",
+    "kfch:地理:e2f2373fa3e25533",
+    "kfch:地理:e3dd8fd5b5296488",
+    "kfch:地理:f3aae5b7aa1fd98d",
+    "kfch:地理:15e3023b91cb5593",
+    "kfch:地理:297c9c80e4919f0d"
+  ],
+  "items": [
+    {
+      "id": "kfch:地理:b6660d515b899a91",
+      "canonical_name": "区域差异",
+      "node_type": "concept",
+      "definition": "区域差异是指不同区域在地理位置、自然条件、社会经济发展水平等方面存在的差别。",
+      "scope": "用于比较两个或多个区域的自然与人文特征，关注差异的表现、成因及其对区域联系和发展的影响。",
+      "aliases": [
+        "地域差异"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c9674881641df9b6",
+      "canonical_name": "区域划分标准",
+      "node_type": "method",
+      "definition": "区域划分标准是划分区域时所依据的指标或特征，可按自然特征、人文特征以及单一指标、综合指标等分类。",
+      "scope": "用于说明某一区域类型为何被划定及其边界依据，不等同于区域类型本身。",
+      "aliases": [
+        "区域划分指标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:dda8219aff3b7616",
+      "canonical_name": "区域类型",
+      "node_type": "concept",
+      "definition": "区域类型是按照自然特征、人文特征、综合特征或特定行政管理目标等标准划分出的区域类别。",
+      "scope": "包括自然区、人文区、综合区和管理区等，如黄土高原区、汉语北方方言区、主体功能区、行政区；其划分依据与区域划分标准相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:de2836199ff048b1",
+      "canonical_name": "区域分析思路",
+      "node_type": "method",
+      "definition": "区域分析思路是从区域划分指标、自然标志、区域差异与联系等方面认识区域的方法。",
+      "scope": "用于判断区域划分依据和地理分异或阻隔作用，适用于分析区域边界及区域间关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:e8f2c59847b189c4",
+      "canonical_name": "因地制宜",
+      "node_type": "concept",
+      "definition": "因地制宜是指区域发展依据自身地理条件合理安排人类活动，并随地理条件和区域关联变化及时调整活动方式。",
+      "scope": "强调区域发展策略与本地自然、人文条件相匹配，不等同于自然条件决定论。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:ea9cc355a6a43f2f",
+      "canonical_name": "区域",
+      "node_type": "concept",
+      "definition": "区域是人们在地球表面按照一定目的和标准划定的空间单元，是在地域差异基础上划分出来的。",
+      "scope": "可作为地理空间分析的基本对象，范围可大可小；与地域实质相近，但区域更泛指，地域更强调较大范围的地方性和景观性。",
+      "aliases": [
+        "地域"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:edc1aa56d2a652cd",
+      "canonical_name": "长江三角洲与松嫩平原的区域差异",
+      "node_type": "concept",
+      "definition": "长江三角洲与松嫩平原的区域差异是指两个平原地区在自然环境、农业生产和工业生产等方面表现出的差别。",
+      "scope": "用于案例比较，既关注两者地势平坦、土壤肥沃、雨热同期等共同点，也关注气候、土壤、耕地、矿产等差异。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:f2a70a1b26d1b857",
+      "canonical_name": "区域地理环境特征分析思路",
+      "node_type": "method",
+      "definition": "区域地理环境特征分析思路是分析某一区域地理环境特征的方法框架。",
+      "scope": "用于区域地理环境特征分析，但本条目仅保留标题和图示线索，具体步骤未展开。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.6
+    },
+    {
+      "id": "kfch:地理:f9a852ec2d21a3f3",
+      "canonical_name": "区域发展分析方法",
+      "node_type": "method",
+      "definition": "区域发展分析方法是从时间、空间、产业结构和人地关系等维度综合认识区域发展过程与状态的方法。",
+      "scope": "用于分析区域发展阶段、空间扩展、产业演变和人地关系变化，强调多角度综合判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:08ff55919342870e",
+      "canonical_name": "资源枯竭型城市",
+      "node_type": "concept",
+      "definition": "资源枯竭型城市是资源型城市所依托资源在现有技术水平下开采殆尽，或市场需求大幅减少，导致城市经济发展趋于缓慢的城市。",
+      "scope": "属于资源型城市中的衰退类型，识别时看资源枯竭或市场萎缩与经济发展迟缓，不等同于所有资源型城市。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:0c22269e2ebfc6ce",
+      "canonical_name": "土地退化",
+      "node_type": "concept",
+      "definition": "土地退化是受自然因素和人类活动影响，土地出现质量下降、生产力降低的过程。",
+      "scope": "表现为土地沙化、石漠化、土壤侵蚀、土壤盐碱化、土壤肥力下降等，可用于诊断区域土地质量变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:1e5a4fa934c4f17f",
+      "canonical_name": "北方农牧交错带",
+      "node_type": "concept",
+      "definition": "北方农牧交错带是农区与牧区、半湿润地区与半干旱地区之间的过渡地带。",
+      "scope": "该地带在气候冷暖干湿变化下可出现农进牧退或牧进农退，草场退化时易成为北方沙尘源区。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:497e89ef0cd0da73",
+      "canonical_name": "北方农牧交错带土地退化",
+      "node_type": "concept",
+      "definition": "北方农牧交错带土地退化是该过渡地带出现的土地质量下降和生产力降低问题，由自然因素和人为因素共同作用形成。",
+      "scope": "自然原因包括降水临界性且变率大、多大风，人为原因包括过度开垦、过度放牧和不合理开矿樵采道路建设等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:4eecb73cfa2a4255",
+      "canonical_name": "自然资源与区域发展",
+      "node_type": "concept",
+      "definition": "自然资源与区域发展是研究自然资源作为区域发展物质基础并影响区域发展路径的关系性概念。",
+      "scope": "关注资源种类、丰富程度、分布组合和开发利用方式，不同发展阶段影响区域发展的资源种类不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:4fa030b4dd103eaa",
+      "canonical_name": "资源开发条件评价",
+      "node_type": "method",
+      "definition": "资源开发条件评价是从资源条件、开采条件、市场条件和交通条件等方面判断资源开发可行性与优劣的方法。",
+      "scope": "常用于资源型城市或矿区开发条件分析，评价内容需与资源开发方式和市场联系相匹配。",
+      "aliases": [
+        "资源开发条件分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:560f0b44da20ef84",
+      "canonical_name": "鲁尔区",
+      "node_type": "concept",
+      "definition": "鲁尔区是德国以煤炭和钢铁工业著称的传统工业区案例。",
+      "scope": "其区位优势包括煤炭丰富、靠近铁矿区、水源充沛、水陆交通便捷和市场广阔，并经历衰落与整治、发展新兴产业和工业旅游。",
+      "aliases": [
+        "鲁尔工业区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7227c0ba0011996d",
+      "canonical_name": "资源型城市生命周期",
+      "node_type": "process",
+      "definition": "资源型城市生命周期是资源型城市随资源开发进程经历兴起期、繁荣期和衰退期，并可能通过合适创新路径实现持续发展的过程。",
+      "scope": "用于分析资源型城市发展阶段转换和转型必要性，不等同于单个资源型城市的概念。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:7c0f83765413b597",
+      "canonical_name": "区域生态环境问题分析方法",
+      "node_type": "method",
+      "definition": "区域生态环境问题分析方法是判断区域生态环境问题类型，并从自然原因和人为原因分析其形成、提出治理措施的方法。",
+      "scope": "强调人为原因常起主导作用，治理可包括退耕还林还草、建设生态工程、改善经济结构和健全法律法规等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:81f5dbe96b22acb9",
+      "canonical_name": "生态脆弱区",
+      "node_type": "concept",
+      "definition": "生态脆弱区是生态系统抗干扰能力弱、易于退化且难以恢复的地区。",
+      "scope": "主要分布在干湿交替、农牧交错、水陆交界、森林边缘和沙漠边缘等地区，与具体治理措施相区别。",
+      "aliases": [
+        "生态脆弱地区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:a0cfa41f5a23982e",
+      "canonical_name": "自然条件与区域发展",
+      "node_type": "concept",
+      "definition": "自然条件与区域发展是研究自然条件作为区域发展重要条件并影响区域发展方式的关系性概念。",
+      "scope": "自然条件是重要条件但非唯一条件，区域可凭借比较优势发展；改造自然须遵循自然规律、谋求人地和谐。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:b59279305a1ba3a1",
+      "canonical_name": "资源型城市",
+      "node_type": "concept",
+      "definition": "资源型城市是因大规模开采自然资源而兴起，并以自然资源开采和加工业为主导产业的城市。",
+      "scope": "识别时看兴起原因和主导产业，不等同于资源枯竭型城市或资源型城市生命周期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:c5d73f2d2468bc72",
+      "canonical_name": "石漠化",
+      "node_type": "concept",
+      "definition": "石漠化是土地退化的一种表现，指喀斯特地区地表植被破坏后岩石裸露、土地生产力下降的现象。",
+      "scope": "南方喀斯特分布区问题突出，自然原因多陡坡、土层薄和成土缓慢，人为原因包括过度开垦等破坏植被。",
+      "aliases": [
+        "石质荒漠化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:地理:c887a60e6ac223c6",
+      "canonical_name": "自然资源",
+      "node_type": "concept",
+      "definition": "自然资源是区域发展的物质基础，指自然界中可被人类利用并影响社会经济发展的资源。",
+      "scope": "其数量、质量、分布和开发利用在不同历史发展阶段对区域发展的作用不同；与自然资源和区域发展的关系命题相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d8d68f3febe1fcca",
+      "canonical_name": "资源诅咒",
+      "node_type": "principle",
+      "definition": "资源诅咒是指丰富自然资源可能因过度依赖而抑制经济增长，使资源丰富国家经济增长反而更慢的现象。",
+      "scope": "用于解释资源丰富地区发展绩效不佳的可能机制，强调依赖结构和路径，不等同于资源枯竭。",
+      "aliases": [
+        "资源诅咒假说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:d936f96a58b9e414",
+      "canonical_name": "资源枯竭型城市转型发展",
+      "node_type": "method",
+      "definition": "资源枯竭型城市转型发展是通过延长产业链、开发新资源培育新主导产业并调整结构、治理环境等促进城市持续发展的路径。",
+      "scope": "适用于资源枯竭或市场萎缩的资源型城市，两条基本路径是延长产业链和开发新资源培育新主导产业。",
+      "aliases": [
+        "资源枯竭型城市转型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e2f2373fa3e25533",
+      "canonical_name": "生态脆弱区综合治理",
+      "node_type": "method",
+      "definition": "生态脆弱区综合治理是以保护、恢复自然环境为第一要务，综合运用生物、工程、经济和社会等措施改善生态脆弱区的方法。",
+      "scope": "具体包括优化土地利用结构、构筑防护体系、以地养地自然恢复、调整牲畜结构和数量、控制人口过快发展等。",
+      "aliases": [
+        "生态脆弱区治理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:e3dd8fd5b5296488",
+      "canonical_name": "焦作市",
+      "node_type": "concept",
+      "definition": "焦作市是河南省西北部南临黄河的煤炭城市案例，因煤炭开采和铁路修建而发展。",
+      "scope": "其转型措施包括推动工业多元化、发展旅游业和加快农业产业化，用于说明资源枯竭型城市转型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:f3aae5b7aa1fd98d",
+      "canonical_name": "资源、环境与区域发展",
+      "node_type": "concept",
+      "definition": "资源、环境与区域发展是第二章的章级组织条目，统摄区域发展的自然环境基础、生态脆弱区综合治理和资源枯竭型城市转型发展等内容。",
+      "scope": "作为章级主题和目录性条目使用，不作为单个地理概念参与同义合并。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "non_knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:地理:15e3023b91cb5593",
+      "canonical_name": "产业结构图判读",
+      "node_type": "method",
+      "definition": "产业结构图判读是通过图名、图例和曲线或柱状变化识别区域产业结构演变和主导产业的方法。",
+      "scope": "判读时注意产业比重下降不代表产值下降，并结合区域发展说明产业结构变化的原因及影响。",
+      "aliases": [
+        "产业结构示意图判读"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:地理:297c9c80e4919f0d",
+      "canonical_name": "城市功能",
+      "node_type": "concept",
+      "definition": "城市功能是城市在一定区域范围内社会经济生活中所发挥的作用，主要有生产、服务、管理、集散和创新等功能。",
+      "scope": "可分为单一功能和多种功能，并受自然条件、经济实力及主导产业、行政区划等影响；与城市职能常作同义使用。",
+      "aliases": [
+        "城市职能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

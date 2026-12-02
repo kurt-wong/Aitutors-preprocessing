@@ -1,0 +1,376 @@
+{
+  "subject": "英语",
+  "batch": 15,
+  "request_ids": [
+    "kfch:英语:c5668f353d4a4224",
+    "kfch:英语:c6dac7279aeeea22",
+    "kfch:英语:c76bd805156fb4f1",
+    "kfch:英语:c79a5ff56082deea",
+    "kfch:英语:c84db113020632eb",
+    "kfch:英语:c871dcf8cdf24c1a",
+    "kfch:英语:c9bccfe29c9b229b",
+    "kfch:英语:d22e7695d55ca4eb",
+    "kfch:英语:d4add317dc09a14d",
+    "kfch:英语:d84b93b9fcc670fa",
+    "kfch:英语:d9afafa4b76359fc",
+    "kfch:英语:dad3323073405b2f",
+    "kfch:英语:e22d44de9ef5e31f",
+    "kfch:英语:e30e564408215f61",
+    "kfch:英语:e46f3ef62d2f9b32",
+    "kfch:英语:e89b933f5a0a43d8",
+    "kfch:英语:ee68baceba540510",
+    "kfch:英语:ee7921af5c74ac87",
+    "kfch:英语:efa367b9f645b1c0",
+    "kfch:英语:effee06941c548ca",
+    "kfch:英语:f7c630d61ce61b1f",
+    "kfch:英语:fa9a73e3e055e482",
+    "kfch:英语:fad4b11855860b51",
+    "kfch:英语:fbfb426f7af83d28",
+    "kfch:英语:fea8ed2117895f3b",
+    "kfch:英语:ff405ff8f7e4adce"
+  ],
+  "items": [
+    {
+      "id": "kfch:英语:c5668f353d4a4224",
+      "canonical_name": "初中英语词汇（A-R）",
+      "node_type": "concept",
+      "definition": "按字母A至R排列并标注为初中层级的英语词汇条目群，条目通常含音标、词性、释义和短语搭配。",
+      "scope": "用于汇总和检索初中英语词汇，不覆盖R以后字母或高中层级词汇。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为词汇条目索引，包含多个独立词条，不是单一知识点。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.82
+    },
+    {
+      "id": "kfch:英语:c6dac7279aeeea22",
+      "canonical_name": "be worth doing",
+      "node_type": "concept",
+      "definition": "英语固定结构 be worth doing，表示某事值得被做，其中doing以主动形式表达被动意义。",
+      "scope": "用于说明主语名词或动名词所代表的事情具有价值，常与表示行为动作的动名词搭配。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c76bd805156fb4f1",
+      "canonical_name": "in a word",
+      "node_type": "concept",
+      "definition": "英语连接短语，意为一句话、总之、简言之，用于引出概括性结论。",
+      "scope": "多用于口语或书面语中对前文作总结，不用于逐条列举事实。",
+      "aliases": [
+        "in short",
+        "in brief"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c79a5ff56082deea",
+      "canonical_name": "run out / run out of",
+      "node_type": "concept",
+      "definition": "run out 是不及物短语，表示某物用完；run out of 是及物短语，表示人用完某物。",
+      "scope": "区别在于是否直接带宾语：run out 的主语通常是被用完的事物，run out of 的主语通常是使用者。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称并列两个及物性不同的短语，宜分别理解其用法。",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:c84db113020632eb",
+      "canonical_name": "on schedule",
+      "node_type": "concept",
+      "definition": "介词短语，意为按预定时间、按计划准时进行。",
+      "scope": "常作表语或状语描述事件、项目或交通等符合既定时间安排。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:英语:c871dcf8cdf24c1a",
+      "canonical_name": "英语音标",
+      "node_type": "concept",
+      "definition": "记录英语音素的符号系统，通常用国际音标符号并写在斜线内表示。",
+      "scope": "用于标注单词或话语的读音，区别于字母拼写和音标体系中的其他语言符号。",
+      "aliases": [
+        "英语国际音标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:c9bccfe29c9b229b",
+      "canonical_name": "闭音节",
+      "node_type": "concept",
+      "definition": "以一个或多个辅音字母（r和字母组合除外）结尾的重读音节，其中的元音字母通常读短音。",
+      "scope": "用于说明英语元音字母在重读闭音节中的读音规则，与开音节相对。",
+      "aliases": [
+        "closed syllable"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:d22e7695d55ca4eb",
+      "canonical_name": "replace ... with ...",
+      "node_type": "concept",
+      "definition": "动词短语结构 replace A with B，表示用B代替A。",
+      "scope": "强调替换动作，A为被替换对象，B为替代物；常用于说明技术、材料或人员替换。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:d4add317dc09a14d",
+      "canonical_name": "多义词与词性转换",
+      "node_type": "concept",
+      "definition": "词汇学习中的现象与内容：同一词形可有多个相关或不相关义项，也可在不同语境中充当不同词性。",
+      "scope": "用于辨析如back、bank、bear等词的多义项和词性变化，不等同于同形异义词或派生构词的全部内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖多义词和词性转换两个相关但可区分的词汇现象。",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:英语:d84b93b9fcc670fa",
+      "canonical_name": "try one's best",
+      "node_type": "concept",
+      "definition": "固定短语，意为尽某人最大的努力。",
+      "scope": "常接不定式说明努力去做的事，主语与物主代词one's保持一致。",
+      "aliases": [
+        "do one's best"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:d9afafa4b76359fc",
+      "canonical_name": "in one's view",
+      "node_type": "concept",
+      "definition": "介词短语，意为据某人看、在某人看来。",
+      "scope": "用于引出个人观点或判断，one's随主语或说话对象变化。",
+      "aliases": [
+        "in one's opinion"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:dad3323073405b2f",
+      "canonical_name": "on the spot",
+      "node_type": "concept",
+      "definition": "介词短语，意为当场、在现场，也可表示立即。",
+      "scope": "用于描述事件发生地点或反应时间，具体含义由语境决定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:e22d44de9ef5e31f",
+      "canonical_name": "in turn",
+      "node_type": "concept",
+      "definition": "介词短语，意为轮流、依次，也可表示相应地。",
+      "scope": "用于描述顺序、轮换或因果关联，需根据上下文判断具体义项。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:e30e564408215f61",
+      "canonical_name": "make sense",
+      "node_type": "concept",
+      "definition": "动词短语，意为讲得通、有意义、有道理；make sense of 表示理解、弄懂。",
+      "scope": "make sense 通常不及物，make sense of 后接理解对象，二者不可混用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:e46f3ef62d2f9b32",
+      "canonical_name": "音节划分",
+      "node_type": "method",
+      "definition": "把单词划分为音节的方法，划分时需结合语音形式而非只看书写形式。",
+      "scope": "适用于双音节词和多音节词，单音节词不再拆分；规则涉及辅音归属、字母组合、前后缀和合成词。",
+      "aliases": [
+        "syllabification",
+        "syllable division"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:e89b933f5a0a43d8",
+      "canonical_name": "本章词汇表（A-R）",
+      "node_type": "concept",
+      "definition": "按字母A至R排列的本章英语词汇表，含初中、高中必修和高中选择性必修等层级标签。",
+      "scope": "用于检索本章词汇条目；正文未呈现与章节标题九、书面表达相应的写作指导内容。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该对象为词汇表索引，包含多个独立词条，不应作为单一知识点处理。",
+      "object_kind": "non_knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:ee68baceba540510",
+      "canonical_name": "be responsible for",
+      "node_type": "concept",
+      "definition": "形容词短语，意为对……负责、为……承担责任。",
+      "scope": "后接名词或动名词说明负责的事项，主语通常是人或机构。",
+      "aliases": [
+        "be accountable for"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:ee7921af5c74ac87",
+      "canonical_name": "separate ... from ...",
+      "node_type": "concept",
+      "definition": "动词短语结构 separate A from B，意为把A与B分开。",
+      "scope": "强调使两个对象分离或区分，A和B为被分离或区分的事物。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:efa367b9f645b1c0",
+      "canonical_name": "概要写作同义替换",
+      "node_type": "skill",
+      "definition": "概要写作中通过同义词或近义词替换原词以压缩和改写原文的技能。",
+      "scope": "适用于名词、动词、形容词、副词等实词的改写，需保持原意和语篇连贯。",
+      "aliases": [
+        "同义替换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:effee06941c548ca",
+      "canonical_name": "tend to do sth.",
+      "node_type": "concept",
+      "definition": "动词短语 tend to do sth.，意为倾向于做某事、往往会做某事。",
+      "scope": "用于表达习惯性倾向或一般趋势，后接动词原形。",
+      "aliases": [
+        "be inclined to do sth."
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:f7c630d61ce61b1f",
+      "canonical_name": "refer to",
+      "node_type": "concept",
+      "definition": "动词短语，意为谈到、提到、涉及，也可表示指代。",
+      "scope": "后接名词、代词或动名词；表示指代时主语常为词语或符号。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:fa9a73e3e055e482",
+      "canonical_name": "易混词辨析",
+      "node_type": "concept",
+      "definition": "对拼写、读音或意义相近而容易混淆的英语词语进行对比区分的学习内容。",
+      "scope": "常以相邻词条或并列短语呈现，如 beside与besides、in front of与in the front of等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:英语:fad4b11855860b51",
+      "canonical_name": "a series of",
+      "node_type": "concept",
+      "definition": "量词短语，意为一系列、一套、一连串的。",
+      "scope": "后接可数名词复数，表示多个相关事物按顺序或成组出现。",
+      "aliases": [
+        "a set of",
+        "a succession of"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:fbfb426f7af83d28",
+      "canonical_name": "take up",
+      "node_type": "concept",
+      "definition": "动词短语，意为接受建议或挑战、开始从事某项活动，也可表示占用时间、空间或精力。",
+      "scope": "具体义项由宾语和语境决定，如 take up a challenge、take up a hobby、take up space。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:fea8ed2117895f3b",
+      "canonical_name": "be tired of",
+      "node_type": "concept",
+      "definition": "形容词短语，意为厌倦了……、对……感到厌烦。",
+      "scope": "后接名词或动名词说明厌烦对象，主语通常是人。",
+      "aliases": [
+        "be sick of",
+        "be fed up with"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:英语:ff405ff8f7e4adce",
+      "canonical_name": "stick to",
+      "node_type": "concept",
+      "definition": "动词短语，意为坚持、遵守。",
+      "scope": "后接名词或动名词，说明坚持的原则、计划、决定或遵守的规则。",
+      "aliases": [
+        "adhere to"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "26/26"
+}

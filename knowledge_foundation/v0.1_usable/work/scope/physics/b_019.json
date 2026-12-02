@@ -1,0 +1,444 @@
+{
+  "subject": "物理",
+  "batch": 19,
+  "request_ids": [
+    "kfch2:物理:4ce290de47bd9ee8",
+    "kfch2:物理:5aa415df3ccf773a",
+    "kfch2:物理:63ee1e8a1c548e88",
+    "kfch2:物理:7395c9ee2c0266b2",
+    "kfch2:物理:74d5abe08a01b043",
+    "kfch2:物理:808e180cdfc7c2e9",
+    "kfch2:物理:823db3a29e8a8247",
+    "kfch2:物理:9841368f7c756657",
+    "kfch2:物理:a65a0989dfbcef97",
+    "kfch2:物理:ad5d748a0727234c",
+    "kfch2:物理:b40d9b939bdab13f",
+    "kfch2:物理:c7ab1ece8165bc87",
+    "kfch2:物理:c7d27ee4268d29c3",
+    "kfch2:物理:ccbeb9085e5d9868",
+    "kfch2:物理:e100e04810bc3057",
+    "kfch2:物理:e91b3135e8e7ad0c",
+    "kfch2:物理:ee78d1c0b78157cb",
+    "kfch2:物理:fc0c84706d6bbcea",
+    "kfch2:物理:06263955d14ba78c",
+    "kfch2:物理:0a99249dec39717c",
+    "kfch2:物理:1bc6583d69aa0ba9",
+    "kfch2:物理:23c219dae34cfe5a",
+    "kfch2:物理:3295949d7a73bbef",
+    "kfch2:物理:363fc2f9e2ca8434",
+    "kfch2:物理:38465ba9f6ae5148",
+    "kfch2:物理:3e783576aa44e933",
+    "kfch2:物理:40a67c53762aa5e6",
+    "kfch2:物理:4642b97b695e6403",
+    "kfch2:物理:49c39497f1e2f357",
+    "kfch2:物理:4aad497d2c5b5631"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:4ce290de47bd9ee8",
+      "canonical_name": "自感电动势公式",
+      "node_type": "formula",
+      "definition": "自感电动势大小的表达式为 E=LΔI/Δt，其中 L 是自感系数。",
+      "scope": "用于描述线圈自身电流变化产生的自感电动势大小，方向需由楞次定律判断。",
+      "aliases": [
+        "E=LΔI/Δt",
+        "自感电动势表达式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:5aa415df3ccf773a",
+      "canonical_name": "电磁驱动",
+      "node_type": "concept",
+      "definition": "磁场相对导体运动时，导体中产生感应电流，安培力使导体随之运动的现象。",
+      "scope": "属于电磁感应应用，驱动力来源于安培力对相对运动的阻碍，与电磁阻尼的效果相对。",
+      "aliases": [
+        "电磁驱动现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:63ee1e8a1c548e88",
+      "canonical_name": "通电自感",
+      "node_type": "process",
+      "definition": "闭合开关时，线圈产生自感电动势阻碍电流增大，使与线圈串联的灯泡逐渐变亮的过程。",
+      "scope": "针对线圈通电瞬间的自感现象，与断电自感相对。",
+      "aliases": [
+        "通电自感现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:7395c9ee2c0266b2",
+      "canonical_name": "互感现象",
+      "node_type": "concept",
+      "definition": "两个相互靠近的线圈中，一个线圈电流变化时，其变化磁场在另一个线圈中产生感应电动势的现象。",
+      "scope": "能量可通过磁场从一个电路传递到另一个电路，是变压器等设备的工作基础，区别于自感现象。",
+      "aliases": [
+        "互感"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:74d5abe08a01b043",
+      "canonical_name": "互感电动势",
+      "node_type": "concept",
+      "definition": "互感现象中在另一个线圈中产生的感应电动势。",
+      "scope": "由另一线圈电流变化引起，遵循法拉第电磁感应定律，是互感现象的结果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:808e180cdfc7c2e9",
+      "canonical_name": "感生电动势公式",
+      "node_type": "formula",
+      "definition": "感生电动势由磁场变化引起，其大小可表示为 E=n(ΔB/Δt)S，其中 S 为线圈在磁场中的有效面积。",
+      "scope": "适用于磁场随时间变化而线圈在磁场中的有效面积不变的情形，n 为线圈匝数。",
+      "aliases": [
+        "E=nΔB/Δt S"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:823db3a29e8a8247",
+      "canonical_name": "电磁感应现象的实质",
+      "node_type": "principle",
+      "definition": "电磁感应现象的实质是产生感应电动势，而不是必然产生感应电流。",
+      "scope": "感应电动势可以存在于不闭合回路中，而感应电流需要闭合回路。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:9841368f7c756657",
+      "canonical_name": "三定则一定律",
+      "node_type": "method",
+      "definition": "对安培定则、左手定则、右手定则和楞次定律适用情形的比较与总结方法。",
+      "scope": "用于判断磁场方向、安培力或洛伦兹力方向、导体切割磁感线产生的感应电流方向以及磁通量变化引起的感应电流方向。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch2:物理:a65a0989dfbcef97",
+      "canonical_name": "法拉第电磁感应定律公式",
+      "node_type": "formula",
+      "definition": "法拉第电磁感应定律表明感应电动势大小与磁通量变化率成正比，表达式为 E=nΔΦ/Δt。",
+      "scope": "用于计算平均感应电动势，n 为线圈匝数，方向由楞次定律判定；取绝对值时只表示电动势大小。",
+      "aliases": [
+        "法拉第电磁感应定律表达式",
+        "E=nΔΦ/Δt"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:ad5d748a0727234c",
+      "canonical_name": "电磁阻尼",
+      "node_type": "concept",
+      "definition": "导体在磁场中运动时，感应电流使导体受到安培力，安培力总是阻碍导体运动的现象。",
+      "scope": "属于电磁感应应用，与电磁驱动都涉及安培力阻碍相对运动，但效果分别表现为阻尼和驱动。",
+      "aliases": [
+        "电磁阻尼现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:b40d9b939bdab13f",
+      "canonical_name": "断电自感",
+      "node_type": "process",
+      "definition": "断开开关时，线圈产生自感电动势阻碍电流减小，可能与灯泡组成临时回路，使灯泡延迟熄灭或闪亮的过程。",
+      "scope": "针对线圈断电瞬间的自感现象，是否闪亮取决于稳态电流和电路连接。",
+      "aliases": [
+        "断电自感现象"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:c7ab1ece8165bc87",
+      "canonical_name": "自感中“闪亮”与“不闪亮”问题",
+      "node_type": "method",
+      "definition": "判断断电自感中灯泡是否闪亮的方法，需依据灯泡与线圈的连接方式以及断开前稳态电流的大小关系。",
+      "scope": "适用于自感实验电路分析，关注断开前后通过灯泡的电流大小和方向变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:c7d27ee4268d29c3",
+      "canonical_name": "涡流",
+      "node_type": "concept",
+      "definition": "当线圈中的电流随时间变化时，附近块状导体中产生的自成回路的感应电流。",
+      "scope": "本质为电磁感应产生的感应电流，遵循法拉第电磁感应定律，常用于电磁阻尼和感应加热等。",
+      "aliases": [
+        "涡电流"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:ccbeb9085e5d9868",
+      "canonical_name": "延时继电器",
+      "node_type": "application",
+      "definition": "延时继电器是利用互感原理实现延时控制的一种继电器应用。",
+      "scope": "属于互感现象的应用实例，核心原理是线圈间通过变化磁场传递能量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch2:物理:e100e04810bc3057",
+      "canonical_name": "电磁感应中电路问题求解方法",
+      "node_type": "method",
+      "definition": "分析电磁感应电路时，先画等效电路、确定电源和内阻，再用闭合电路欧姆定律求感应电流的方法。",
+      "scope": "适用于将切割磁感线或磁通量变化部分视为电源的闭合电路计算，需区分内电路和外电路。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:e91b3135e8e7ad0c",
+      "canonical_name": "动生电动势公式",
+      "node_type": "formula",
+      "definition": "导体切割磁感线产生的动生电动势大小可表示为 E=Blv，速度与磁场不垂直时为 E=Blv sinθ。",
+      "scope": "适用于导体棒在匀强磁场中平动切割磁感线，l 为有效切割长度，与感生电动势成因不同。",
+      "aliases": [
+        "E=Blv",
+        "动生电动势表达式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:ee78d1c0b78157cb",
+      "canonical_name": "自感现象",
+      "node_type": "concept",
+      "definition": "由于导体线圈本身的电流发生变化而引起的电磁感应现象。",
+      "scope": "产生自感电动势阻碍电流变化，与互感现象的区别在于磁场变化来源于线圈自身电流。",
+      "aliases": [
+        "自感"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:fc0c84706d6bbcea",
+      "canonical_name": "双杆模型",
+      "node_type": "model",
+      "definition": "双杆模型指导轨上两根导体杆在磁场中运动并相互作用的模型，可按有无外力、导轨是否等距等情形分析。",
+      "scope": "用于分析两杆速度差、感应电流、安培力、加速度、相对位移以及动量与能量关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.86
+    },
+    {
+      "id": "kfch2:物理:06263955d14ba78c",
+      "canonical_name": "原线圈回路含用电器问题",
+      "node_type": "method",
+      "definition": "理想变压器原线圈回路中接有用电器时，原线圈两端电压与负载两端电压之和等于电源电压的求解问题。",
+      "scope": "常先由副线圈电流关系求原线圈电流，再求负载电压和功率，适用于理想变压器。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:0a99249dec39717c",
+      "canonical_name": "远距离输电基本关系",
+      "node_type": "model",
+      "definition": "由升压变压器、输电线、降压变压器和用户构成的远距离输电模型，满足相应的电压、电流和功率关系。",
+      "scope": "用于计算输电线路电压损失、功率损失和用户端功率，理想变压器与线路电阻是基本条件。",
+      "aliases": [
+        "远距离输电模型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:1bc6583d69aa0ba9",
+      "canonical_name": "电压损失",
+      "node_type": "concept",
+      "definition": "输电线路始端电压与末端电压的差值，即 ΔU=U-U′。",
+      "scope": "主要由输电线电阻以及线路感抗、容抗造成，提高输电电压是减小电压损失的有效途径。",
+      "aliases": [
+        "线路电压损失"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:23c219dae34cfe5a",
+      "canonical_name": "正弦式交变电流瞬时值表达式",
+      "node_type": "formula",
+      "definition": "正弦式交变电流瞬时值随时间变化的表达式，例如从中性面计时 e=E_m sinωt、i=I_m sinωt。",
+      "scope": "仅从中性面开始计时为纯正弦形式；从线圈平面平行磁感线位置计时则为余弦形式。",
+      "aliases": [
+        "交变电流瞬时值表达式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:3295949d7a73bbef",
+      "canonical_name": "正弦式交变电流",
+      "node_type": "concept",
+      "definition": "按正弦或余弦规律变化的交变电流。",
+      "scope": "线圈在匀强磁场中绕垂直于磁场的轴匀速转动时产生，是交变电流的基本形式。",
+      "aliases": [
+        "正弦交流电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:363fc2f9e2ca8434",
+      "canonical_name": "高压输电",
+      "node_type": "method",
+      "definition": "在保证输送功率不减小前提下提高输电电压以减小输电电流，从而减少线路损耗的方法。",
+      "scope": "也可通过减小导线电阻降低损耗，实际应用受绝缘和安全等条件限制。",
+      "aliases": [
+        "高压送电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:38465ba9f6ae5148",
+      "canonical_name": "电压互感器",
+      "node_type": "application",
+      "definition": "原线圈并联在待测电路中，副线圈连接电压表，将高电压变为低电压的互感器。",
+      "scope": "利用 U1/U2=n1/n2，原线圈匝数多于副线圈，用于高压测量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:3e783576aa44e933",
+      "canonical_name": "功率损失",
+      "node_type": "concept",
+      "definition": "电流通过输电线电阻产生焦耳热造成的电能损失，可表示为 ΔP=I²R=(P/U)²R。",
+      "scope": "与输电电流和线路电阻有关，高压输电可减小电流从而降低功率损失。",
+      "aliases": [
+        "线路功率损失"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:40a67c53762aa5e6",
+      "canonical_name": "平均值",
+      "node_type": "concept",
+      "definition": "交变电流在一段时间内瞬时值的平均值，表现为波形与横轴所围面积与时间的比值。",
+      "scope": "常用于计算通过电路截面的电荷量，平均电动势为 E_bar=nΔΦ/Δt，不同于有效值。",
+      "aliases": [
+        "交变电流平均值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:4642b97b695e6403",
+      "canonical_name": "电流互感器",
+      "node_type": "application",
+      "definition": "原线圈串联在待测电路中，副线圈连接电流表，将大电流变为小电流的互感器。",
+      "scope": "利用 I1n1=I2n2，原线圈匝数少于副线圈，用于大电流测量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:49c39497f1e2f357",
+      "canonical_name": "调压变压器",
+      "node_type": "application",
+      "definition": "调压变压器属于自耦变压器，能够连续调节输出电压。",
+      "scope": "通过改变原、副线圈公共部分的匝数比实现调压，适用于需要连续调压的场合。",
+      "aliases": [
+        "自耦调压器",
+        "调压器"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:4aad497d2c5b5631",
+      "canonical_name": "交变电流四值比较",
+      "node_type": "method",
+      "definition": "对交变电流瞬时值、最大值、有效值和平均值的表达式及适用情形进行比较的方法。",
+      "scope": "用于避免混用：瞬时值求某时刻受力，最大值讨论电容器击穿电压，有效值计算电功电热和设备读数，平均值求电荷量。",
+      "aliases": [
+        "交变电流四值"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

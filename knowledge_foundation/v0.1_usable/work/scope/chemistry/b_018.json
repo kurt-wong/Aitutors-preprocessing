@@ -1,0 +1,436 @@
+{
+  "subject": "化学",
+  "batch": 18,
+  "request_ids": [
+    "kfch:化学:07516a9d7ac7df8b",
+    "kfch:化学:138c3096702cf9f1",
+    "kfch:化学:1a22c63db7f2ba64",
+    "kfch:化学:20841435176e156a",
+    "kfch:化学:304041678b2503a1",
+    "kfch:化学:32ea2d1a5ab441e3",
+    "kfch:化学:3db1504a9a8c3993",
+    "kfch:化学:49b25dbc4b996297",
+    "kfch:化学:574afd218f60376e",
+    "kfch:化学:5a557a76e360f8c3",
+    "kfch:化学:5ad1b09a392b75a0",
+    "kfch:化学:5ae2b3af3b324a8a",
+    "kfch:化学:72e3367dc1552d02",
+    "kfch:化学:7950e3dbc7edb093",
+    "kfch:化学:83b0e8165b9e4773",
+    "kfch:化学:87496ddd8e9665cb",
+    "kfch:化学:8ffc2dccd820be60",
+    "kfch:化学:948aba34e80daa58",
+    "kfch:化学:94b47e7ce2be52bc",
+    "kfch:化学:94d4f5f9f167a1c9",
+    "kfch:化学:a0909c0559b0e40f",
+    "kfch:化学:a1bf7854b54262e6",
+    "kfch:化学:aec04ad5a57cdeaf",
+    "kfch:化学:b18a3e8060d6e801",
+    "kfch:化学:b605b4623f718937",
+    "kfch:化学:c8ba8afcbe70ff71",
+    "kfch:化学:d113774f43d49b38",
+    "kfch:化学:e490bb83b5c215e4",
+    "kfch:化学:ebdab464cff3b92d",
+    "kfch:化学:f4c86d6a7d60b88a"
+  ],
+  "items": [
+    {
+      "id": "kfch:化学:07516a9d7ac7df8b",
+      "canonical_name": "同分异构现象",
+      "node_type": "concept",
+      "definition": "同分异构现象是指分子式相同而结构不同，因而性质可能不同的化合物共存的现象。",
+      "scope": "研究对象包括有机化合物及部分无机化合物；判断时分子式必须相同，结构差异可来自构造或空间排列。",
+      "aliases": [
+        "同分异构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:138c3096702cf9f1",
+      "canonical_name": "X射线衍射",
+      "node_type": "concept",
+      "definition": "X射线衍射是单一波长X射线通过晶体时与原子相互作用产生分立衍射斑点或明锐衍射峰，经计算获得键长、键角等结构信息的方法。",
+      "scope": "适用于晶体结构测定，尤其复杂有机分子和生物大分子；需要能形成合适晶体，不直接给出非晶体的完整结构。",
+      "aliases": [
+        "XRD",
+        "X射线衍射法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:1a22c63db7f2ba64",
+      "canonical_name": "质谱法",
+      "node_type": "concept",
+      "definition": "质谱法是用高能电子流等轰击样品使分子电离形成分子离子和碎片离子，按质荷比记录谱图以测定相对分子质量和结构信息的方法。",
+      "scope": "适用于有机物相对分子质量测定及碎片结构推断；质谱图中质荷比最大值通常表示样品分子相对分子质量，需注意分子离子峰识别。",
+      "aliases": [
+        "质谱",
+        "MS"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:20841435176e156a",
+      "canonical_name": "分离与提纯",
+      "node_type": "concept",
+      "definition": "分离与提纯是对有机混合物进行处理以获得各纯组分或除去杂质的实验操作总称；分离是逐一分开各组分，提纯是去除杂质保留目标物。",
+      "scope": "用于有机混合物预处理和纯化，常用蒸馏、萃取、重结晶、色谱法等；选择方法取决于组分沸点、溶解度、吸附性等差异。",
+      "aliases": [
+        "分离提纯"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:304041678b2503a1",
+      "canonical_name": "萃取",
+      "node_type": "concept",
+      "definition": "萃取是利用待分离组分在两种不互溶溶剂中溶解度不同，使其从一种溶剂转移到另一种溶剂的分离操作。",
+      "scope": "包括液液萃取和固液萃取；要求萃取剂与原溶剂不互溶、不反应，且待分离组分在萃取剂中溶解度更大。",
+      "aliases": [
+        "溶剂萃取"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:32ea2d1a5ab441e3",
+      "canonical_name": "蒸馏",
+      "node_type": "concept",
+      "definition": "蒸馏是利用液体混合物中各组分沸点不同，通过加热汽化再冷凝来分离或提纯互溶液体的操作。",
+      "scope": "适用于互溶且沸点相差较大的液体混合物，要求有机物热稳定性较高；操作需控制温度计位置、加碎瓷片和冷凝水方向。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:3db1504a9a8c3993",
+      "canonical_name": "同分异构体数目判断方法",
+      "node_type": "method",
+      "definition": "同分异构体数目判断方法是判断有机物可能结构种类数的系列方法，包括等效氢法、烃基取代法、定一移一法、换元法和组合法等。",
+      "scope": "用于单官能团或二元取代等特定类型有机物的同分异构体计数；需先明确分子式、官能团和结构限制，不能替代完整结构书写。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "本条为同分异构体计数方法的总称，具体方法包括等效氢法、烃基取代法、定一移一法、换元法和组合法等。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:49b25dbc4b996297",
+      "canonical_name": "烃基取代法",
+      "node_type": "method",
+      "definition": "烃基取代法是把有机物分子拆分为烃基和官能团两部分，依据常见烃基的同分异构体数目确定目标分子同分异构体数目的方法。",
+      "scope": "适用于可写成R-X形式且R为烷基等常见烃基的有机物计数；需先正确识别官能团和烃基碳数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:574afd218f60376e",
+      "canonical_name": "C、N原子杂化类型的判断",
+      "node_type": "method",
+      "definition": "C、N原子杂化类型的判断是将N上孤电子对视为共用电子对后，依据中心原子周围σ键电子对数和孤电子对数判断sp、sp2、sp3杂化的方法。",
+      "scope": "适用于有机分子中碳、氮中心原子杂化类型判断；需正确统计σ键数和孤电子对，不能简单按单双键外观判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:5a557a76e360f8c3",
+      "canonical_name": "重结晶",
+      "node_type": "concept",
+      "definition": "重结晶是利用被提纯物质与杂质在同一溶剂中溶解度随温度变化不同，通过溶解、趁热过滤和冷却结晶来提纯固态有机物的操作。",
+      "scope": "适用于目标物溶解度受温度影响较大、杂质溶解度很小或很大的固态有机物；需选择合适溶剂并控制冷却结晶条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:5ad1b09a392b75a0",
+      "canonical_name": "波谱分析",
+      "node_type": "concept",
+      "definition": "波谱分析是利用红外光谱、核磁共振氢谱、X射线衍射等物理方法测定分子结构的信息分析方法。",
+      "scope": "用于确定有机化合物官能团、氢原子化学环境和晶体结构等；不同波谱提供不同结构信息，常需综合解析。",
+      "aliases": [
+        "波谱法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:5ae2b3af3b324a8a",
+      "canonical_name": "有机物同分异构体的书写",
+      "node_type": "method",
+      "definition": "有机物同分异构体的书写是按价键数守恒，遵循有序性、等效性和四顺序，从碳架异构到位置异构再到官能团异构系统列出可能结构的方法。",
+      "scope": "适用于给定分子式或结构片段的有机物同分异构体枚举；书写时需先判断类别、定碳链、写位置并补氢。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:72e3367dc1552d02",
+      "canonical_name": "依据碳骨架分类",
+      "node_type": "concept",
+      "definition": "依据碳骨架分类是按有机化合物碳原子连接方式将其分为链状化合物和环状化合物等类别的方法。",
+      "scope": "用于有机化合物基础分类；链状化合物包括脂肪烃及其衍生物，环状化合物包括脂环化合物和芳香族化合物。",
+      "aliases": [
+        "按碳骨架分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:7950e3dbc7edb093",
+      "canonical_name": "核磁共振氢谱",
+      "node_type": "concept",
+      "definition": "核磁共振氢谱是测定分子中不同化学环境氢原子种类及相对数目的波谱方法，吸收峰数对应氢原子种类数，峰面积比对应氢原子个数比。",
+      "scope": "适用于有机物中氢原子化学环境分析；需注意等效氢、活泼氢和谱图条件，常与红外光谱等联用。",
+      "aliases": [
+        "氢谱",
+        "核磁共振氢谱法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:83b0e8165b9e4773",
+      "canonical_name": "位置异构",
+      "node_type": "concept",
+      "definition": "位置异构是官能团或取代基在碳骨架上的位置不同所造成的构造异构。",
+      "scope": "属于构造异构的一种，与碳架异构和官能团异构并列；判断时分子式和官能团种类相同，仅连接位置不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:87496ddd8e9665cb",
+      "canonical_name": "等效氢法",
+      "node_type": "method",
+      "definition": "等效氢法是通过判断分子中处于相同化学环境的氢原子，即等效氢的数目，来确定单官能团有机物同分异构体数目的方法。",
+      "scope": "适用于单官能团有机物或对称性较强的分子计数；同一碳原子上的氢及对称位置上的氢视为等效。",
+      "aliases": [
+        "等效氢原子法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:8ffc2dccd820be60",
+      "canonical_name": "组合法",
+      "node_type": "method",
+      "definition": "组合法是利用酯R1COOR2中R1和R2各自烃基结构数相乘来确定饱和一元酯同分异构体数目的方法。",
+      "scope": "适用于饱和一元酯等可拆成两个独立烃基部分的化合物计数；需分别正确计算R1和R2的结构种数。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:948aba34e80daa58",
+      "canonical_name": "不饱和度",
+      "node_type": "concept",
+      "definition": "不饱和度是表示有机物分子不饱和程度的量化指标，用Ω表示，每减少2个氢原子不饱和度增加1。",
+      "scope": "可由分子式计算并用于推断可能结构；计算时卤素视为氢、氧不考虑、氮在氢总数中扣除。",
+      "aliases": [
+        "缺氢指数",
+        "Ω"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:94b47e7ce2be52bc",
+      "canonical_name": "构造异构",
+      "node_type": "concept",
+      "definition": "构造异构是分子式相同但原子连接顺序不同所产生的异构现象，包括碳架异构、位置异构和官能团异构。",
+      "scope": "属于同分异构现象的一类，不包括空间异构；判断时分子式相同而构造式不同。",
+      "aliases": [
+        "结构异构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:94d4f5f9f167a1c9",
+      "canonical_name": "共价键的极性与有机反应",
+      "node_type": "concept",
+      "definition": "共价键的极性与有机反应是有机物中共价键极性越强越易断裂，且不同基团相互作用会改变键极性，从而影响反应活性的知识内容。",
+      "scope": "用于解释乙醇与钠、乙醇与HBr等有机反应中的断键位置；需结合基团电负性和反应条件分析。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:a0909c0559b0e40f",
+      "canonical_name": "碳架异构",
+      "node_type": "concept",
+      "definition": "碳架异构是分子中碳骨架不同所造成的构造异构。",
+      "scope": "属于构造异构的一种，与位置异构、官能团异构并列；判断时分子式和官能团相同，仅碳链或环状骨架不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:a1bf7854b54262e6",
+      "canonical_name": "元素分析",
+      "node_type": "concept",
+      "definition": "元素分析是定性测定有机物元素组成、定量确定实验式或最简式的分析方法，常用燃烧法测定碳、氢等元素。",
+      "scope": "用于有机物组成研究；通过完全燃烧生成CO2和H2O测定碳氢质量，结合其他数据可判断是否含氧等元素。",
+      "aliases": [
+        "元素组成分析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:aec04ad5a57cdeaf",
+      "canonical_name": "色谱法",
+      "node_type": "concept",
+      "definition": "色谱法是样品随流动相经过固定相时，利用不同组分在两相间分配或吸附等行为不同而实现分离的分析方法。",
+      "scope": "适用于混合物分离和纯度检验，常用固定相有硅胶、氧化铝等；包括纸色谱、薄层色谱、气相色谱和高效液相色谱等。",
+      "aliases": [
+        "层析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:b18a3e8060d6e801",
+      "canonical_name": "根、基、官能团的比较",
+      "node_type": "concept",
+      "definition": "根、基、官能团的比较是辨析根、基和官能团在定义、电性、存在形式及实例上区别与联系的知识内容。",
+      "scope": "用于有机化学基本概念辨析；根是带电原子或原子团，基是分子失去中性原子或原子团后剩余部分，官能团是决定化学特性的原子或原子团。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:b605b4623f718937",
+      "canonical_name": "依据官能团分类",
+      "node_type": "concept",
+      "definition": "依据官能团分类是按有机物分子中官能团种类将其归入醇、醛、羧酸等类别的分类方法。",
+      "scope": "用于有机化合物系统分类和性质预测；含相同官能团的有机物通常具有相似化学性质。",
+      "aliases": [
+        "按官能团分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:c8ba8afcbe70ff71",
+      "canonical_name": "官能团异构",
+      "node_type": "concept",
+      "definition": "官能团异构是分子式相同而官能团种类不同所造成的构造异构。",
+      "scope": "属于构造异构的一种，与碳架异构、位置异构并列；判断时分子式相同但官能团类别不同，如醇与醚。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:d113774f43d49b38",
+      "canonical_name": "键线式",
+      "node_type": "concept",
+      "definition": "键线式是省略碳、氢元素符号，只表示分子中键的连接情况和官能团，每个拐点或终点表示一个碳原子的结构简式。",
+      "scope": "用于表示有机分子骨架和官能团；需根据价键规则补足氢原子，不能直接显示所有氢原子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:e490bb83b5c215e4",
+      "canonical_name": "定一移一法",
+      "node_type": "method",
+      "definition": "定一移一法是判断二元取代物同分异构体数目时，先固定一个取代基位置，再依次移动另一个取代基的方法。",
+      "scope": "适用于二元取代物等同分异构体计数；移动时需避免重复并考虑分子对称性。",
+      "aliases": [
+        "定一移一"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:化学:ebdab464cff3b92d",
+      "canonical_name": "换元法",
+      "node_type": "method",
+      "definition": "换元法是利用取代基互换后同分异构体数目不变来判断同分异构体数目的方法，例如二氯苯与四氯苯结构数相同。",
+      "scope": "适用于卤代物中氢与卤素互换等情形；使用前提是互换后取代基数目和分子对称关系对应。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:化学:f4c86d6a7d60b88a",
+      "canonical_name": "有机物分子式的确定",
+      "node_type": "method",
+      "definition": "有机物分子式的确定是由元素质量分数求实验式，再结合相对分子质量或物质的量关系、通式法等确定分子式的方法。",
+      "scope": "用于已知组成或燃烧数据时推断有机物分子式；需先确定实验式，再利用相对分子质量等条件求出分子式。",
+      "aliases": [
+        "分子式确定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

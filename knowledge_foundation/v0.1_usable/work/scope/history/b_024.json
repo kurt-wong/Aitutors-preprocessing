@@ -1,0 +1,434 @@
+{
+  "subject": "历史",
+  "batch": 24,
+  "request_ids": [
+    "kfch:历史:af546d12dd47bcd5",
+    "kfch:历史:b6c8ba4ea4a0eead",
+    "kfch:历史:b8b03eb16c1e8d0d",
+    "kfch:历史:ba36513d524ed7c3",
+    "kfch:历史:be700cd1079f8286",
+    "kfch:历史:cb4471bd74af6e4b",
+    "kfch:历史:d10abc4692715efc",
+    "kfch:历史:d1c74ec2dd5d8820",
+    "kfch:历史:da2a54f06896cada",
+    "kfch:历史:e43f126ffde540b9",
+    "kfch:历史:e9ec8b6dea2335ff",
+    "kfch:历史:ec9e904619290047",
+    "kfch:历史:f25e003878daaacb",
+    "kfch:历史:f59beaf75e536457",
+    "kfch:历史:f7039e780f944f1e",
+    "kfch:历史:06ecefe959ea519d",
+    "kfch:历史:0aa4e2c5fa763f90",
+    "kfch:历史:0de85bc32e4e6398",
+    "kfch:历史:13a81873560b1ca1",
+    "kfch:历史:143786f0f9c8eff6",
+    "kfch:历史:1733d03f047d8bdf",
+    "kfch:历史:17febbbc183ec9bc",
+    "kfch:历史:191307f80e52b1e1",
+    "kfch:历史:1c07db4d98146d49",
+    "kfch:历史:1c3ed6ba7e0db770",
+    "kfch:历史:1c4ae6a34a4880f7",
+    "kfch:历史:1d8e873bfe792d5b",
+    "kfch:历史:1eefdd7de7df6375",
+    "kfch:历史:24f72d570bcdefd1",
+    "kfch:历史:2e1ac42d5eda3961"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:af546d12dd47bcd5",
+      "canonical_name": "新经济政策",
+      "node_type": "concept",
+      "definition": "1921年3月苏俄开始实行的经济政策，以粮食税代替余粮收集制，允许市场机制和一定私营企业发展，并以租让制引入外国资本，稳定和恢复国民经济。",
+      "scope": "适用于苏俄向社会主义过渡时期的经济政策分析；核心是调整国家与农民关系、利用市场和商品货币关系，区别于战时共产主义和高度集中的计划经济。",
+      "aliases": [
+        "NEP"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:b6c8ba4ea4a0eead",
+      "canonical_name": "桑地诺",
+      "node_type": "person",
+      "definition": "尼加拉瓜反美抗暴斗争领导人，领导游击战争反对美国占领，被誉为人民的良心和美洲自由的标志。",
+      "scope": "适用于20世纪二三十年代尼加拉瓜民族民主运动；与拉丁美洲其他反美斗争人物区分。",
+      "aliases": [
+        "奥古斯托·塞萨尔·桑地诺"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b8b03eb16c1e8d0d",
+      "canonical_name": "克里姆",
+      "node_type": "person",
+      "definition": "摩洛哥里夫地区酋长，领导里夫地区人民反抗西班牙和法国侵略军。",
+      "scope": "适用于20世纪20年代摩洛哥里夫地区反殖民斗争；与埃及华夫脱运动等北非民族运动区分。",
+      "aliases": [
+        "阿卜杜勒·克里姆",
+        "穆罕默德·阿卜杜勒·克里姆"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:历史:ba36513d524ed7c3",
+      "canonical_name": "非洲独立意识的觉醒",
+      "node_type": "concept",
+      "definition": "第一次世界大战后北非和东非一些国家民族独立意识觉醒，埃及、摩洛哥里夫地区、埃塞俄比亚等地开展反殖民斗争。",
+      "scope": "限定于一战后非洲民族民主运动中的意识觉醒与早期斗争；不等同于二战后非洲独立浪潮。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为集合性表述，涵盖埃及、摩洛哥里夫地区、埃塞俄比亚等多个具体斗争。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:be700cd1079f8286",
+      "canonical_name": "国大党",
+      "node_type": "organization",
+      "definition": "印度资产阶级政党印度国民大会党的简称，与甘地共同领导印度非暴力不合作运动。",
+      "scope": "适用于印度民族民主运动中的政党组织；与甘地个人思想及具体运动阶段区分。",
+      "aliases": [
+        "印度国民大会党",
+        "国民大会党"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:cb4471bd74af6e4b",
+      "canonical_name": "第二次世界大战",
+      "node_type": "event",
+      "definition": "20世纪30至40年代从局部战争发展为全球战争的世界性反法西斯战争，经历局部爆发、全面爆发、规模扩大、转折和结束等阶段。",
+      "scope": "适用于1931至1945年以反法西斯同盟与轴心国对抗为主线的全球战争；与第一次世界大战及战后冷战区分。",
+      "aliases": [
+        "二战"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:d10abc4692715efc",
+      "canonical_name": "世界反法西斯同盟",
+      "node_type": "organization",
+      "definition": "1942年1月以美英苏中为首的26国签署《联合国家宣言》建立的反法西斯国际同盟。",
+      "scope": "适用于二战期间反法西斯国家协同作战与战后安排；与凡尔赛华盛顿体系或联合国本身区分。",
+      "aliases": [
+        "反法西斯同盟",
+        "同盟国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:d1c74ec2dd5d8820",
+      "canonical_name": "埃及华夫脱运动",
+      "node_type": "concept",
+      "definition": "扎格鲁尔为首的华夫脱党领导埃及人民争取独立的民族运动，迫使英国承认埃及为独立主权国家但保留特权；1922年埃及成为独立君主立宪国家。",
+      "scope": "适用于1918年后埃及反英民族独立运动及护宪运动；与非洲其他地区反殖民斗争区分。",
+      "aliases": [
+        "华夫脱运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:da2a54f06896cada",
+      "canonical_name": "亚洲战争策源地",
+      "node_type": "concept",
+      "definition": "日本在经济大危机冲击下走上对外扩张道路，1931年发动九一八事变侵占中国东北，1936年建立军事法西斯专政，形成二战亚洲战争策源地。",
+      "scope": "适用于20世纪30年代日本法西斯化和侵华扩张；与欧洲战争策源地德国、意大利区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:e43f126ffde540b9",
+      "canonical_name": "欧洲战争策源地",
+      "node_type": "concept",
+      "definition": "德国纳粹党利用经济危机和对《凡尔赛条约》的不满建立法西斯独裁统治，积极扩军备战，1933年后形成二战欧洲战争策源地。",
+      "scope": "适用于20世纪30年代德国及意大利法西斯扩张；与亚洲战争策源地日本区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:e9ec8b6dea2335ff",
+      "canonical_name": "绥靖政策",
+      "node_type": "institution",
+      "definition": "英法等国为保住既得利益、避免战争，以牺牲其他国家利益满足法西斯侵略欲望，并试图把侵略矛头引向苏联的政策。",
+      "scope": "适用于20世纪30年代英法对德意日侵略扩张的外交政策；《慕尼黑协定》是其典型表现，与集体安全政策区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:ec9e904619290047",
+      "canonical_name": "亚非拉民族民主运动",
+      "node_type": "concept",
+      "definition": "第一次世界大战后亚非拉地区反帝反殖民、争取民族独立和民主改革的运动总称。",
+      "scope": "涵盖亚洲、非洲、拉丁美洲的民族民主运动；与二战后殖民体系瓦解和独立浪潮在时间与范围上区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为跨地区集合概念，涵盖亚洲、非洲、拉丁美洲多个具体运动，宜作为总括主题使用。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:f25e003878daaacb",
+      "canonical_name": "印度非暴力不合作运动",
+      "node_type": "movement",
+      "definition": "甘地和印度国大党领导的以非暴力不合作方式争取印度自治和独立的民族运动，主要阶段包括1920至1922年、1930至1934年、1940至1942年。",
+      "scope": "适用于印度反英民族民主运动；以非暴力不合作策略为边界，区别于暴力革命和印度共产党领导的斗争。",
+      "aliases": [
+        "非暴力不合作运动"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:f59beaf75e536457",
+      "canonical_name": "亚洲民族民主运动",
+      "node_type": "concept",
+      "definition": "第一次世界大战和十月革命后亚洲地区反帝反殖民、争取民族独立和民主改革的运动总称，包括东亚、东南亚、西亚、南亚等地斗争。",
+      "scope": "限定于亚洲；与非洲、拉丁美洲民族民主运动及二战后亚洲独立浪潮区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称为集合性表述，涵盖中国、印尼、越南、伊拉克、叙利亚、黎巴嫩、印度等多个具体运动。",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:f7039e780f944f1e",
+      "canonical_name": "第二次世界大战的影响",
+      "node_type": "concept",
+      "definition": "二战对国际格局、经济政治和科技等产生的深远后果，包括欧洲衰落、美苏成为超级大国、国际格局从欧洲中心走向美苏对峙两极格局等。",
+      "scope": "适用于评估二战后的世界变化；与二战进程、原因和性质等对象区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:06ecefe959ea519d",
+      "canonical_name": "亚洲新兴工业化国家",
+      "node_type": "concept",
+      "definition": "20世纪60至80年代新加坡、韩国等抓住发达国家产业结构调整机会，发展劳动密集型产业，实现经济高速增长，成为新兴工业化国家。",
+      "scope": "适用于亚洲部分国家和地区出口导向工业化经验；与海湾产油国石油繁荣、拉美进口替代工业化区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:0aa4e2c5fa763f90",
+      "canonical_name": "中苏模式比较",
+      "node_type": "concept",
+      "definition": "从所有制、工业化道路、经济体制和农业体制等方面比较中国模式与苏联模式异同的知识主题。",
+      "scope": "适用于中国特色社会主义与苏联模式的对比分析；不是单一国家模式，也不等同于中苏关系史。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含中国模式与苏联模式两个比较项，宜作为比较主题处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:0de85bc32e4e6398",
+      "canonical_name": "科学技术的新发展",
+      "node_type": "concept",
+      "definition": "20世纪科学理论取得重大突破并推动原子能、电子计算机与互联网、空间海洋技术、新材料和生物工程等发展的科技革命进程，使社会进入信息时代并极大提高生产力。",
+      "scope": "适用于二战后现代科技革命及其社会影响；与近代科学革命和工业革命区分。",
+      "aliases": [
+        "第三次科技革命",
+        "新科技革命"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:13a81873560b1ca1",
+      "canonical_name": "赫鲁晓夫改革",
+      "node_type": "event",
+      "definition": "1953至1964年苏联以农业为重点的改革，政治上平反冤假错案、强调集体领导、改革干部制度，经济上加大农业投入、实行农产品收购制、改革工业管理体制。",
+      "scope": "适用于苏联战后改革初期；冲击苏联模式但未突破计划经济体制，与勃列日涅夫改革、戈尔巴乔夫改革区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:历史:143786f0f9c8eff6",
+      "canonical_name": "凯恩斯主义",
+      "node_type": "concept",
+      "definition": "主张国家通过财政和货币政策干预经济以弥补有效需求不足的经济理论，是二战后英国等国加强国家干预、实施国有化等政策的理论背景之一。",
+      "scope": "适用于资本主义国家宏观调控和福利国家建设；与自由放任政策、货币主义等新自由主义理论区分。",
+      "aliases": [
+        "凯恩斯经济学"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1733d03f047d8bdf",
+      "canonical_name": "第二次柏林危机",
+      "node_type": "event",
+      "definition": "1958年围绕西柏林地位问题激化的冷战对抗事件，延续至1961年柏林墙修建，是冷战发展时期既有缓和又有激烈对抗的表现之一。",
+      "scope": "适用于1958至1961年美苏围绕柏林问题的对抗；与第一次柏林危机和古巴导弹危机区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:17febbbc183ec9bc",
+      "canonical_name": "海湾产油国石油繁荣",
+      "node_type": "concept",
+      "definition": "沙特阿拉伯等海湾产油国依靠石油出口收入实现经济快速增长和起飞的经济发展现象。",
+      "scope": "适用于20世纪下半叶海湾产油国；与亚洲新兴工业化国家的劳动密集型出口导向工业化区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:191307f80e52b1e1",
+      "canonical_name": "欧洲走向联合",
+      "node_type": "concept",
+      "definition": "二战后欧洲国家从经济合作起步逐步走向一体化，原因包括地域文化认同、经济恢复、安全与国际地位需要及法德和解等。",
+      "scope": "适用于20世纪50年代以来的欧洲一体化进程；呈现领域扩展、成员增加、经济合作扩大到政治合作、政府间合作到公众参与等特点。",
+      "aliases": [
+        "欧洲一体化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1c07db4d98146d49",
+      "canonical_name": "二战后资本主义国家新变化的原因",
+      "node_type": "concept",
+      "definition": "二战后资本主义国家出现国家干预增强、福利国家发展等新变化的多方面原因，包括垄断资本主义发展、二战促进国家垄断资本主义、1929至1933年大危机教训、第三次科技革命和相对稳定环境等。",
+      "scope": "适用于分析二战后资本主义经济体制调整；与具体表现和影响区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:1c3ed6ba7e0db770",
+      "canonical_name": "经济互助委员会",
+      "node_type": "organization",
+      "definition": "苏联与东欧各国成立的经济合作组织，形成以苏联计划经济模式为主导的经济体系。",
+      "scope": "适用于冷战时期社会主义阵营经济一体化；与马歇尔计划、欧洲经济共同体区分。",
+      "aliases": [
+        "经互会"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1c4ae6a34a4880f7",
+      "canonical_name": "万隆会议",
+      "node_type": "event",
+      "definition": "1955年召开的第一次没有西方殖民国家参加的亚非国家会议，诞生了体现和平共处原则的万隆精神。",
+      "scope": "适用于亚非发展中国家团结合作与不结盟运动兴起背景；与联合国会议、不结盟运动正式兴起区分。",
+      "aliases": [
+        "亚非会议",
+        "第一次亚非会议"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1d8e873bfe792d5b",
+      "canonical_name": "不结盟运动",
+      "node_type": "movement",
+      "definition": "1961年兴起的由亚非拉发展中国家参与、奉行独立自主和非集团原则的国际政治运动。",
+      "scope": "适用于冷战时期第三世界联合自强；中国于1992年成为观察员国，与万隆会议和不结盟运动正式机制区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:历史:1eefdd7de7df6375",
+      "canonical_name": "自由放任政策",
+      "node_type": "concept",
+      "definition": "19世纪资本主义世界普遍奉行的强调自由竞争、反对政府干预经济的政策；1929至1933年大危机后不再适应垄断资本主义下的社会化大生产。",
+      "scope": "适用于自由资本主义时期经济政策；与凯恩斯主义国家干预政策区分。",
+      "aliases": [
+        "自由放任主义",
+        "laissez-faire"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:历史:24f72d570bcdefd1",
+      "canonical_name": "非洲经济发展曲折",
+      "node_type": "concept",
+      "definition": "非洲国家独立后经济一度发展较快，但受殖民遗留、单一经济结构、国际经济旧秩序等影响而曲折艰难。",
+      "scope": "适用于二战后非洲国家独立后的经济发展评估；与非洲民族独立运动区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:历史:2e1ac42d5eda3961",
+      "canonical_name": "苏联解体",
+      "node_type": "event",
+      "definition": "1991年苏联解体，标志两极格局瓦解和冷战结束，世界多极化趋势不可逆转。",
+      "scope": "适用于20世纪80年代末90年代初苏联剧变与冷战终结；原因包括改革背离社会主义方向、放弃共产党领导、西方和平演变等，与东欧剧变区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

@@ -1,0 +1,432 @@
+{
+  "subject": "化学",
+  "batch": 0,
+  "request_ids": [
+    "kfch2:化学:04a2d65efcf65bf3",
+    "kfch2:化学:1016980a2e8106f8",
+    "kfch2:化学:102384cf4da4c61d",
+    "kfch2:化学:1198294428274e2a",
+    "kfch2:化学:133576e142e1e718",
+    "kfch2:化学:1b762a93368fc81a",
+    "kfch2:化学:1e8048ea96c4b072",
+    "kfch2:化学:21a203be6ff6630b",
+    "kfch2:化学:25b5d9faf900ff23",
+    "kfch2:化学:2eaf97b9e241ba50",
+    "kfch2:化学:377c2389287e698e",
+    "kfch2:化学:3932ed72a0d53ff3",
+    "kfch2:化学:3a74542918c0b4d8",
+    "kfch2:化学:3b1fb38e87b2e015",
+    "kfch2:化学:3e617f46f5936880",
+    "kfch2:化学:3e61cfa24ba32a6d",
+    "kfch2:化学:41267a5f7df2cb9f",
+    "kfch2:化学:4955a7366fc3185f",
+    "kfch2:化学:4f5adf9b31f0562f",
+    "kfch2:化学:523084d9caf58bd9",
+    "kfch2:化学:5a9c954307623d6d",
+    "kfch2:化学:5d886039e9da1e7b",
+    "kfch2:化学:5fea2626d88e2de2",
+    "kfch2:化学:6346adcc246472b9",
+    "kfch2:化学:660585e631c04da8",
+    "kfch2:化学:66621befc06fddff",
+    "kfch2:化学:6740ba855a6a19c9",
+    "kfch2:化学:6c3821c1b4ded74f",
+    "kfch2:化学:7441ef5d0b1f7556",
+    "kfch2:化学:898ceb8408e6011a"
+  ],
+  "items": [
+    {
+      "id": "kfch2:化学:04a2d65efcf65bf3",
+      "canonical_name": "胶体的聚沉",
+      "node_type": "concept",
+      "definition": "胶体的聚沉是胶体分散质微粒聚集形成较大颗粒，并从分散系中沉淀析出的现象。",
+      "scope": "适用于胶体分散系；加入电解质、加热或搅拌等可破坏其介稳性而引发聚沉，应与溶液结晶和浊液沉降相区分。",
+      "aliases": [
+        "聚沉"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:1016980a2e8106f8",
+      "canonical_name": "非电解质",
+      "node_type": "concept",
+      "definition": "在水溶液里和熔融状态下都不能导电的化合物。",
+      "scope": "研究对象是化合物；单质和混合物既不是电解质也不是非电解质，判断时须同时考虑水溶液和熔融状态。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:102384cf4da4c61d",
+      "canonical_name": "交叉分类法",
+      "node_type": "method",
+      "definition": "从不同角度、依据不同分类标准对同一事物进行分类的方法。",
+      "scope": "用于同一对象可同时归入多个类别的情形，标准不同则类别不同；应与单一标准分类法相区分。",
+      "aliases": [
+        "交叉分类"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:1198294428274e2a",
+      "canonical_name": "酸的主要化学性质",
+      "node_type": "property",
+      "definition": "酸类物质共同的化学性质，包括使酸碱指示剂变色、与活泼金属反应、与碱性氧化物反应、与碱发生中和反应以及与某些盐反应。",
+      "scope": "概括酸的通性，常以稀硫酸等为例；具体反应能否发生还受酸和对应物质的种类及条件限制。",
+      "aliases": [
+        "酸的化学性质",
+        "酸的通性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:133576e142e1e718",
+      "canonical_name": "不成盐氧化物",
+      "node_type": "concept",
+      "definition": "既不能与酸反应生成盐和水，又不能与碱反应生成盐和水的氧化物。",
+      "scope": "属于氧化物分类中的一类，如CO、NO；应与酸性氧化物、碱性氧化物和两性氧化物相区分。",
+      "aliases": [
+        "非成盐氧化物"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:1b762a93368fc81a",
+      "canonical_name": "新情境氧化还原反应离子方程式书写",
+      "node_type": "method",
+      "definition": "从文字或流程信息中确定氧化剂、还原剂及产物，并依据得失电子守恒、电荷守恒和原子守恒书写陌生氧化还原反应离子方程式的方法。",
+      "scope": "适用于题目给出新信息、未直接给出完整方程式的氧化还原反应；书写时需判断介质并补充H⁺、OH⁻或H₂O。",
+      "aliases": [
+        "陌生氧化还原反应离子方程式书写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:化学:1e8048ea96c4b072",
+      "canonical_name": "还原反应",
+      "node_type": "concept",
+      "definition": "物质中的元素得到电子或电子对偏向、化合价降低的反应。",
+      "scope": "是氧化还原反应中从得电子角度划分的半反应，与氧化反应相对，二者常同时发生。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:21a203be6ff6630b",
+      "canonical_name": "分散剂",
+      "node_type": "concept",
+      "definition": "分散系中起容纳分散质作用的物质。",
+      "scope": "与分散质共同构成分散系；分散剂可为气体、液体或固体，并影响分散系的分类命名。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:25b5d9faf900ff23",
+      "canonical_name": "电离方程式",
+      "node_type": "formula",
+      "definition": "用化学式和离子符号表示电解质电离过程的式子。",
+      "scope": "用于表示电解质在水溶液或熔融状态下的电离，书写时需遵循质量守恒和电荷守恒；强、弱电解质的书写方式不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:2eaf97b9e241ba50",
+      "canonical_name": "盐的主要化学性质",
+      "node_type": "property",
+      "definition": "盐类物质共同的化学性质，包括与某些金属、碱、酸和其他盐反应。",
+      "scope": "概括盐的通性，常以典型可溶盐或难溶盐实例说明；具体反应能否发生需满足置换反应或复分解反应的条件。",
+      "aliases": [
+        "盐的化学性质",
+        "盐的通性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:377c2389287e698e",
+      "canonical_name": "胶体",
+      "node_type": "concept",
+      "definition": "分散质粒子直径在1～100 nm之间的分散系。",
+      "scope": "按分散剂状态可分为气溶胶、液溶胶和固溶胶；与溶液、浊液的边界主要在于分散质粒子直径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:3932ed72a0d53ff3",
+      "canonical_name": "氧化还原反应方程式配平",
+      "node_type": "method",
+      "definition": "依据得失电子守恒、原子守恒和电荷守恒，使氧化还原反应方程式两边各元素原子数及电荷数相等的配平方法。",
+      "scope": "用于氧化还原反应方程式及离子方程式的配平；一般按标变价、列得失、求总数、配系数、查守恒等步骤进行。",
+      "aliases": [
+        "氧化还原方程式配平"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:3a74542918c0b4d8",
+      "canonical_name": "氧化还原反应",
+      "node_type": "concept",
+      "definition": "有电子转移且反应前后元素化合价发生变化的化学反应。",
+      "scope": "其特征是反应前后元素化合价变化，本质是电子转移；应与酸碱反应、复分解反应等非氧化还原反应相区分。",
+      "aliases": [
+        "氧化还原"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:3b1fb38e87b2e015",
+      "canonical_name": "电解质",
+      "node_type": "concept",
+      "definition": "在水溶液里或熔融状态下能够导电的化合物。",
+      "scope": "研究对象是化合物；单质和混合物既不是电解质也不是非电解质，难溶物也可能在熔融状态下导电。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:3e617f46f5936880",
+      "canonical_name": "酸性氧化物",
+      "node_type": "concept",
+      "definition": "能与碱反应只生成盐和水的氧化物。",
+      "scope": "如CO₂、SO₃；酸性氧化物不一定是非金属氧化物，应与碱性氧化物、两性氧化物和不成盐氧化物相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:3e61cfa24ba32a6d",
+      "canonical_name": "单线桥法",
+      "node_type": "method",
+      "definition": "用箭头表示反应物中失电子元素原子指向得电子元素原子，并在桥上标注电子转移数目的方法。",
+      "scope": "用于表示反应物内部元素原子间的电子转移方向和数目；桥上不标“得到”或“失去”，应与双线桥法相区分。",
+      "aliases": [
+        "单线桥"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:化学:41267a5f7df2cb9f",
+      "canonical_name": "胶体的介稳性",
+      "node_type": "property",
+      "definition": "胶体在一定条件下能稳定存在，其稳定性介于溶液和浊液之间的性质。",
+      "scope": "属于胶体分散系的稳定性特征；介稳不等于热力学稳定，遇加热、加电解质等可发生聚沉。",
+      "aliases": [
+        "介稳性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:4955a7366fc3185f",
+      "canonical_name": "物质的组成",
+      "node_type": "concept",
+      "definition": "物质由元素组成，元素可以单质或化合物等形式构成物质。",
+      "scope": "用于从元素组成角度认识物质分类和转化；应与物质结构、物质性质等概念相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:化学:4f5adf9b31f0562f",
+      "canonical_name": "物质转化关系",
+      "node_type": "model",
+      "definition": "表示不同类别物质之间相互转化路径和反应关系的模型，如金属单质→碱性氧化物→碱→盐、非金属单质→酸性氧化物→酸→盐。",
+      "scope": "用于推断和设计制取某类物质的可能方法；具体转化能否实现还需结合反应条件和物质性质判断。",
+      "aliases": [
+        "物质间的转化关系"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:523084d9caf58bd9",
+      "canonical_name": "渗析",
+      "node_type": "method",
+      "definition": "利用半透膜分离胶体中的杂质分子或离子，从而提纯、精制胶体的方法。",
+      "scope": "依据胶体粒子不能透过半透膜而小分子和离子可透过；应与过滤分离浊液相区分。",
+      "aliases": [
+        "透析"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:5a9c954307623d6d",
+      "canonical_name": "氧化性还原性强弱比较",
+      "node_type": "method",
+      "definition": "依据氧化还原反应方程式、活动性顺序、反应条件及被氧化或被还原程度等比较物质氧化性或还原性强弱的方法。",
+      "scope": "用于判断氧化剂、还原剂及其产物的氧化还原能力；同一反应中氧化剂的氧化性强于氧化产物，还原剂的还原性强于还原产物。",
+      "aliases": [
+        "氧化还原性强弱比较"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:化学:5d886039e9da1e7b",
+      "canonical_name": "电离",
+      "node_type": "process",
+      "definition": "电解质溶于水或受热熔化时形成自由移动离子的过程。",
+      "scope": "研究对象为电解质，需在水分子作用或熔融条件下发生；应与电解、导电等过程相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:5fea2626d88e2de2",
+      "canonical_name": "弱电解质",
+      "node_type": "concept",
+      "definition": "在水溶液中部分电离的电解质。",
+      "scope": "包括弱酸、弱碱和水等；与强电解质按电离程度区分，不能简单按溶解度或溶液导电性强弱判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:6346adcc246472b9",
+      "canonical_name": "歧化反应规律",
+      "node_type": "law",
+      "definition": "同种元素在反应中一部分化合价升高、另一部分降低，生成不同价态产物的氧化还原反应规律。",
+      "scope": "常见于具有多种价态的元素（如Cl、S、N、P）与碱或水等反应；应与价态归中规律相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:化学:660585e631c04da8",
+      "canonical_name": "强电解质",
+      "node_type": "concept",
+      "definition": "在水溶液中能完全电离的电解质。",
+      "scope": "包括强酸、强碱和大部分盐；与弱电解质按电离程度区分，与其溶液导电能力无必然对应关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:66621befc06fddff",
+      "canonical_name": "氧化产物",
+      "node_type": "concept",
+      "definition": "还原剂失去电子或电子对偏离被氧化后生成的产物。",
+      "scope": "在氧化还原反应中与还原产物对应；其中相应元素的化合价高于反应前还原剂中该元素的化合价。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:化学:6740ba855a6a19c9",
+      "canonical_name": "碱的主要化学性质",
+      "node_type": "property",
+      "definition": "碱类物质共同的化学性质，包括使酸碱指示剂变色、与酸性氧化物反应、与酸发生中和反应以及与某些盐反应。",
+      "scope": "概括碱的通性，常以氢氧化钠等可溶碱为例；具体反应能否发生受溶解性和复分解反应条件限制。",
+      "aliases": [
+        "碱的化学性质",
+        "碱的通性"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:化学:6c3821c1b4ded74f",
+      "canonical_name": "还原剂",
+      "node_type": "concept",
+      "definition": "所含元素化合价升高、失去电子或电子对偏离的物质。",
+      "scope": "在氧化还原反应中本身被氧化，对应产物为氧化产物；应与氧化剂相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:化学:7441ef5d0b1f7556",
+      "canonical_name": "价态归中规律",
+      "node_type": "law",
+      "definition": "同种元素不同价态物质发生氧化还原反应时，高价态和低价态转化为中间价态，价态变化不交叉的规律。",
+      "scope": "用于判断同种元素间氧化还原反应的产物价态；应与歧化反应中同一价态分向高低价态的情形相区分。",
+      "aliases": [
+        "归中规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:化学:898ceb8408e6011a",
+      "canonical_name": "两性氧化物",
+      "node_type": "concept",
+      "definition": "既能与酸反应只生成盐和水，又能与碱反应只生成盐和水的氧化物。",
+      "scope": "如Al₂O₃；判断依据是这两类反应均只生成盐和水，应与酸性氧化物、碱性氧化物相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null
+}

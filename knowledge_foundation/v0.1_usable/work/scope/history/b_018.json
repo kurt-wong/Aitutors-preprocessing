@@ -1,0 +1,438 @@
+{
+  "subject": "历史",
+  "batch": 18,
+  "request_ids": [
+    "kfch:历史:5822dfd41f6d4731",
+    "kfch:历史:5870d9dd85b4dfa2",
+    "kfch:历史:5b78ab5a14e36683",
+    "kfch:历史:6069b6b1b65970be",
+    "kfch:历史:6a6241467b636881",
+    "kfch:历史:7435b811073ef88c",
+    "kfch:历史:7b58d0c95573c509",
+    "kfch:历史:7b83d475912a7c90",
+    "kfch:历史:83a98d0e90f09835",
+    "kfch:历史:87618a14d48ae478",
+    "kfch:历史:903fd1d7f9f40d80",
+    "kfch:历史:911bf29793856d5f",
+    "kfch:历史:9b3f34040548f35e",
+    "kfch:历史:a3a4731d88d41001",
+    "kfch:历史:b2745cd61cb1a0db",
+    "kfch:历史:b50e69f231f0c2ce",
+    "kfch:历史:b811eb6bc50a00d2",
+    "kfch:历史:baa5ba3e8d077533",
+    "kfch:历史:bec35a1b45fbe58f",
+    "kfch:历史:c3ec8d8a4dcbaedf",
+    "kfch:历史:c673366c0ac88272",
+    "kfch:历史:ce691bc36fb82cb7",
+    "kfch:历史:dac991759060e5ee",
+    "kfch:历史:dbf50b92fb198548",
+    "kfch:历史:e0106cb8c91de67b",
+    "kfch:历史:e08ac95a4178552f",
+    "kfch:历史:e575a79d84e703e7",
+    "kfch:历史:edccb8766a9ac748",
+    "kfch:历史:f90cc9cdea382c82",
+    "kfch:历史:fa7c6ede6cf8cc59"
+  ],
+  "items": [
+    {
+      "id": "kfch:历史:5822dfd41f6d4731",
+      "canonical_name": "西非文明",
+      "node_type": "concept",
+      "definition": "8至15世纪西非兴起的以加纳、马里和桑海等国家为代表的文明，因黄金资源丰富而具有重要地位。",
+      "scope": "涵盖西非国家兴起及其贸易联系，不等同于整个非洲文明或北非伊斯兰帝国。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5870d9dd85b4dfa2",
+      "canonical_name": "马里",
+      "node_type": "concept",
+      "definition": "西非古国，征服加纳后进一步扩张，将塞内加尔河和尼日尔河流域纳入版图，成为西非最强大的国家。",
+      "scope": "指马里王国或马里帝国，不等同于整个西非文明；与加纳、桑海并列。",
+      "aliases": [
+        "马里王国",
+        "马里帝国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:5b78ab5a14e36683",
+      "canonical_name": "印加文明",
+      "node_type": "concept",
+      "definition": "12世纪以库斯科为都城建国的南美洲安第斯文明，15世纪末16世纪初达到鼎盛，国王世袭掌权，全国划分为四大政区。",
+      "scope": "特指南美印加国家及其文化，与玛雅文明、阿兹特克文明并列；不包含其他安第斯文明。",
+      "aliases": [
+        "印加帝国",
+        "印加国家"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6069b6b1b65970be",
+      "canonical_name": "奥斯曼帝国",
+      "node_type": "concept",
+      "definition": "13世纪兴起于小亚细亚的伊斯兰帝国，1453年灭亡拜占庭帝国并定都伊斯坦布尔，16世纪后期成为地跨亚非欧三洲的大帝国。",
+      "scope": "指奥斯曼人建立的国家，不等同于阿拉伯帝国或拜占庭帝国。",
+      "aliases": [
+        "奥斯曼土耳其帝国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:6a6241467b636881",
+      "canonical_name": "特诺奇蒂特兰",
+      "node_type": "concept",
+      "definition": "阿兹特克都城，位于特斯科科湖中的岛上，全城水渠和道路纵横交错，承担城市交通运输。",
+      "scope": "指阿兹特克都城这一城市，不指阿兹特克整个国家或浮动园地农业技术。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7435b811073ef88c",
+      "canonical_name": "影响古代非洲国家兴衰的因素",
+      "node_type": "concept",
+      "definition": "指古代非洲农业不够发达、居民主要依靠对外贸易发展经济，撒哈拉商路和红海沿岸贸易是否繁盛成为影响国家兴衰的重要因素。",
+      "scope": "用于分析加纳、马里、桑海等西非及东非国家兴衰的外部贸易条件，不是单一国家名称。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:7b58d0c95573c509",
+      "canonical_name": "哈里发",
+      "node_type": "concept",
+      "definition": "阿拉伯帝国的最高统治者，掌握政治、军事和宗教大权，下设各部大臣。",
+      "scope": "特指阿拉伯帝国政教合一的最高职位，不等同于一般伊斯兰宗教领袖或苏丹。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:7b83d475912a7c90",
+      "canonical_name": "基督教会",
+      "node_type": "institution",
+      "definition": "中古西欧占有举足轻重地位的宗教组织，拥有大量庄园和土地，向信徒征收什一税，并在经济、政治和思想上具有重要影响。",
+      "scope": "主要指向中古西欧天主教会及其组织，不涵盖所有基督教派别或近现代教会。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:83a98d0e90f09835",
+      "canonical_name": "伊斯兰教",
+      "node_type": "concept",
+      "definition": "7世纪初由穆罕默德创立的宗教，与阿拉伯半岛统一和阿拉伯帝国建立密切相关。",
+      "scope": "指宗教本身及其创立传播，不等同于阿拉伯帝国或哈里发制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:87618a14d48ae478",
+      "canonical_name": "罗马法",
+      "node_type": "concept",
+      "definition": "罗马国家形成和发展起来的法律体系，查士丁尼时期经编纂成为系统完整的体系，对罗马帝国政治和后世家法律产生重要影响。",
+      "scope": "涵盖罗马共和国至帝国时期的法律及后世影响，不等同于《罗马民法大全》这一编纂成果。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:903fd1d7f9f40d80",
+      "canonical_name": "《罗马民法大全》",
+      "node_type": "concept",
+      "definition": "《查士丁尼法典》与《法学汇纂》《法理概要》《新法典》的合称，使罗马法成为系统完整的法律体系。",
+      "scope": "指查士丁尼时期法律汇编的整体，不单指其中《查士丁尼法典》或一般罗马法。",
+      "aliases": [
+        "罗马民法大全"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:911bf29793856d5f",
+      "canonical_name": "孔雀帝国",
+      "node_type": "concept",
+      "definition": "公元前4世纪崛起于印度北部、一度统一南亚大部分地区的古印度帝国，衰落后印度再度分裂。",
+      "scope": "指孔雀王朝统治时期，不等同于之后的德里苏丹国或莫卧儿帝国。",
+      "aliases": [
+        "孔雀王朝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:9b3f34040548f35e",
+      "canonical_name": "阿拉伯帝国",
+      "node_type": "concept",
+      "definition": "7世纪中期起阿拉伯人不断扩张，8世纪中期形成地跨亚非欧三洲的大帝国，最高统治者哈里发掌握政治、军事和宗教大权。",
+      "scope": "指阿拉伯人建立的帝国，不等同于伊斯兰教或奥斯曼帝国。",
+      "aliases": [
+        "阿拉伯哈里发帝国"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:a3a4731d88d41001",
+      "canonical_name": "库斯科",
+      "node_type": "concept",
+      "definition": "印加国家的都城。",
+      "scope": "特指印加国家的政治中心，不指整个印加文明。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b2745cd61cb1a0db",
+      "canonical_name": "高丽王朝",
+      "node_type": "concept",
+      "definition": "10世纪初由新罗人王建建立的朝鲜半岛王朝，仿效中国唐朝制度，儒家经典和辞章之学广为传播。",
+      "scope": "指高丽王朝，不等同于14世纪末建立的朝鲜王朝。",
+      "aliases": [
+        "高丽"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b50e69f231f0c2ce",
+      "canonical_name": "浮动园地",
+      "node_type": "concept",
+      "definition": "阿兹特克人通过在水中打桩和在木筏上铺湖泥以扩大耕地面积的农业方式，使阿兹特克的人口和财富剧增。",
+      "scope": "特指阿兹特克在湖区的农业技术，不是一般农田或特诺奇蒂特兰城市本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:b811eb6bc50a00d2",
+      "canonical_name": "中国隋唐制度",
+      "node_type": "concept",
+      "definition": "教材用于与日本大化改新比较的中国隋唐政治经济制度，涉及均田制、租庸调制、三省六部制、郡县制等内容。",
+      "scope": "作为比较对象，涵盖隋唐制度内容，不等同于大化改新本身。",
+      "aliases": [
+        "隋唐制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:历史:baa5ba3e8d077533",
+      "canonical_name": "朝鲜政权",
+      "node_type": "concept",
+      "definition": "14世纪末高丽大将李成桂自立为王、迁都汉城并改国号为朝鲜后建立的政权。",
+      "scope": "指李氏朝鲜政权，不等同于此前的高丽王朝。",
+      "aliases": [
+        "朝鲜王朝",
+        "李氏朝鲜"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:bec35a1b45fbe58f",
+      "canonical_name": "西欧封建社会",
+      "node_type": "event",
+      "definition": "5世纪后期西罗马帝国灭亡后欧洲进入的封建社会，在罗马帝国废墟和日耳曼人迁徙后建立的一系列王国基础上产生。",
+      "scope": "指西欧中世纪社会形态，不涵盖拜占庭、阿拉伯或东亚封建社会。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:c3ec8d8a4dcbaedf",
+      "canonical_name": "西非与北非贸易",
+      "node_type": "concept",
+      "definition": "西非以黄金等商品与北非食盐等商品交换的跨撒哈拉贸易，8世纪以来使西非经济富裕并受到北非文化影响。",
+      "scope": "指西非与北非之间的贸易联系，不等同于西非文明整体或单个西非国家。",
+      "aliases": [
+        "跨撒哈拉贸易"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:c673366c0ac88272",
+      "canonical_name": "农奴",
+      "node_type": "concept",
+      "definition": "法律上属于非自由人、被固着于土地上的农民，需要自备工具为领主服一定时间的劳役并向领主缴纳租税。",
+      "scope": "指西欧封建社会中依附于领主的农民，不等同于奴隶社会的奴隶。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:ce691bc36fb82cb7",
+      "canonical_name": "伊凡四世改革",
+      "node_type": "concept",
+      "definition": "1547年伊凡四世加冕为沙皇后颁布新法典、改组中央机关、镇压大贵族，以巩固和强化中央集权的改革。",
+      "scope": "指伊凡四世在俄罗斯推行的集权措施，不等同于俄罗斯帝国整体形成过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:dac991759060e5ee",
+      "canonical_name": "中古西欧多元面貌",
+      "node_type": "concept",
+      "definition": "中古西欧在政治上天主教会、封建领主与自治城市鼎立，经济上多种经济并存，文化上多种文化共处的多元社会结构。",
+      "scope": "用于概括中古西欧社会整体特征，不等同于封君封臣制度等单项制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:历史:dbf50b92fb198548",
+      "canonical_name": "封君封臣制度",
+      "node_type": "institution",
+      "definition": "西欧封建社会以土地封赐为纽带的基本政治制度，封君授土、封臣效忠并服兵役，造成层层分封和分裂割据。",
+      "scope": "指西欧封君封臣关系及制度，不等同于整个西欧封建社会或王权加强过程。",
+      "aliases": [
+        "封君封臣制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e0106cb8c91de67b",
+      "canonical_name": "王权加强",
+      "node_type": "process",
+      "definition": "中古中后期西欧社会环境逐渐稳定和经济增长背景下，英格兰、法兰西等国国王权力不同程度强化的过程。",
+      "scope": "指西欧王权强化进程，不等同于封君封臣制度本身。",
+      "aliases": [
+        "王权强化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e08ac95a4178552f",
+      "canonical_name": "玛雅文明",
+      "node_type": "concept",
+      "definition": "中美洲尤卡坦半岛以种植玉米为主的农业文明，建立众多城市国家，有贵族祭司统治、金字塔庙宇、独特文字和复杂历法，15世纪中期衰落。",
+      "scope": "指玛雅文明及其城市国家，与印加文明、阿兹特克文明并列。",
+      "aliases": [
+        "玛雅"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:e575a79d84e703e7",
+      "canonical_name": "大化改新",
+      "node_type": "concept",
+      "definition": "646年孝德天皇颁布改新诏书开始的日本改革，经过约半个世纪使日本模仿中国建立中央集权国家。",
+      "scope": "指日本大化年间的改革，不等同于中国隋唐制度。",
+      "aliases": [
+        "大化革新"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:edccb8766a9ac748",
+      "canonical_name": "德里苏丹国",
+      "node_type": "concept",
+      "definition": "13世纪初建立的印度伊斯兰国家，以伊斯兰教为国教，最高统治者称苏丹，掌握最高行政、立法、司法和军事权力，地方设行省。",
+      "scope": "指德里苏丹国统治时期，不等同于孔雀帝国或莫卧儿帝国。",
+      "aliases": [
+        "德里苏丹王朝"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:f90cc9cdea382c82",
+      "canonical_name": "俄罗斯帝国",
+      "node_type": "concept",
+      "definition": "由基辅罗斯、莫斯科公国发展而来，16世纪初形成统一国家，17世纪末成为地跨欧亚两洲的庞大帝国。",
+      "scope": "指俄罗斯帝国及其形成过程，不等同于伊凡四世改革或苏联。",
+      "aliases": [
+        "沙皇俄国",
+        "沙俄"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:历史:fa7c6ede6cf8cc59",
+      "canonical_name": "德川幕府锁国",
+      "node_type": "concept",
+      "definition": "17世纪德川幕府面对世界变局，以锁国加强统治、抵御外来影响的政策，规定除特许船以外严禁其他船只驶往外国。",
+      "scope": "指日本德川幕府的对外封闭政策，不等同于整个德川幕府统治。",
+      "aliases": [
+        "锁国政策"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

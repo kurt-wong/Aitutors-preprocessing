@@ -1,0 +1,446 @@
+{
+  "subject": "生物",
+  "batch": 15,
+  "request_ids": [
+    "kfch:生物:3bb3d51e8f8a00a2",
+    "kfch:生物:3f3468e7a1108574",
+    "kfch:生物:3f64cc1e07c976d0",
+    "kfch:生物:3fa14ba808aaeb82",
+    "kfch:生物:4903aface5388c42",
+    "kfch:生物:62adfa242e616da7",
+    "kfch:生物:6bca90bbe9cbb5cf",
+    "kfch:生物:6fac3d9c1b3083f9",
+    "kfch:生物:82cc1f0deec476fa",
+    "kfch:生物:892c81cb15376769",
+    "kfch:生物:8a93b44cd8ac32ca",
+    "kfch:生物:8aef38d865709209",
+    "kfch:生物:8ba90e51bf4b6403",
+    "kfch:生物:98491e58e9844d41",
+    "kfch:生物:9a68fd36378c5dbc",
+    "kfch:生物:9e3cab75829cb5e8",
+    "kfch:生物:a07c3a717337fa99",
+    "kfch:生物:a6863ba95e082038",
+    "kfch:生物:a8d37e03571b3750",
+    "kfch:生物:b3f861c049d41186",
+    "kfch:生物:b4f03c3e591dcfac",
+    "kfch:生物:b5b666b2c2d1488b",
+    "kfch:生物:b8e2224a974163a4",
+    "kfch:生物:ba65752758f8b188",
+    "kfch:生物:bd0f8d82c249b79e",
+    "kfch:生物:c65e4cabccfb41b0",
+    "kfch:生物:cecb100e6f34b10d",
+    "kfch:生物:e6381bc2937c1621",
+    "kfch:生物:e734e1553b6838f4",
+    "kfch:生物:e8f42e592b3913d6"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:3bb3d51e8f8a00a2",
+      "canonical_name": "胚芽鞘",
+      "node_type": "concept",
+      "definition": "单子叶植物胚芽外的锥形套状结构，包裹并保护胚芽。种子萌发时它常先钻出地面，出土后可进行光合作用。",
+      "scope": "多见于禾本科等单子叶植物；与胚芽、胚根等胚结构相区别，不等同于一般叶器官。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3f3468e7a1108574",
+      "canonical_name": "免疫监视",
+      "node_type": "concept",
+      "definition": "免疫系统识别并清除突变细胞、防止肿瘤发生的功能，属于免疫系统三大功能之一。",
+      "scope": "针对体内异常突变细胞和肿瘤细胞，区别于针对外来病原体的免疫防御。",
+      "aliases": [
+        "免疫监视功能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:3f64cc1e07c976d0",
+      "canonical_name": "特异性免疫",
+      "node_type": "concept",
+      "definition": "机体在个体发育中接触病原体后获得的针对特定抗原的后天性免疫，主要由淋巴细胞参与，属于第三道防线。",
+      "scope": "只对特定病原体或抗原起作用，区别于非特异性免疫；包括体液免疫和细胞免疫。",
+      "aliases": [
+        "获得性免疫",
+        "适应性免疫",
+        "后天性免疫"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3fa14ba808aaeb82",
+      "canonical_name": "辅助性T细胞",
+      "node_type": "concept",
+      "definition": "一类能特异性识别抗原并分泌细胞因子、辅助B细胞和细胞毒性T细胞活化的T淋巴细胞。它可分裂分化，在体液免疫和细胞免疫中起关键调节作用。",
+      "scope": "主要讨论其对抗原的识别及对B细胞、细胞毒性T细胞的辅助作用，不等同于直接裂解靶细胞的细胞毒性T细胞。",
+      "aliases": [
+        "Th细胞",
+        "辅助T细胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:4903aface5388c42",
+      "canonical_name": "B细胞",
+      "node_type": "concept",
+      "definition": "在骨髓中发育成熟的淋巴细胞，受抗原刺激和辅助性T细胞辅助后可活化、增殖分化为浆细胞和记忆B细胞。通常一个B细胞只针对一种特异抗原并产生一种特异性抗体。",
+      "scope": "聚焦其活化条件、分化和抗体产生，区别于执行抗体分泌的浆细胞和负责细胞裂解的T细胞。",
+      "aliases": [
+        "B淋巴细胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:62adfa242e616da7",
+      "canonical_name": "植物激素",
+      "node_type": "concept",
+      "definition": "植物体内产生、能从产生部位运输到作用部位并对生长发育有显著影响的微量有机物。它作为信息分子参与调节植物多种生命活动。",
+      "scope": "指植物内源微量有机物，不包括动物激素；人工合成的植物生长调节剂不属于植物激素。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:6bca90bbe9cbb5cf",
+      "canonical_name": "溶菌酶",
+      "node_type": "concept",
+      "definition": "由唾液腺细胞、泪腺细胞等分泌的蛋白质类免疫活性物质，能溶解细菌细胞壁中的肽聚糖而使细菌溶解。",
+      "scope": "属于非特异性免疫中的化学防御物质，区别于特异性抗体和细胞因子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:6fac3d9c1b3083f9",
+      "canonical_name": "植物生长素",
+      "node_type": "concept",
+      "definition": "植物体内产生的一类调节生长发育的微量有机物，包括吲哚乙酸、苯乙酸、吲哚丁酸等。它主要在胚芽鞘尖端产生，作用于尖端下面一段等部位。",
+      "scope": "特指植物内源生长素类物质，不等同于全部植物激素；人工合成的类似物属于植物生长调节剂。",
+      "aliases": [
+        "生长素"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:82cc1f0deec476fa",
+      "canonical_name": "浆细胞",
+      "node_type": "concept",
+      "definition": "由B细胞或记忆B细胞增殖分化形成的效应细胞，能产生并分泌抗体。它不识别抗原。",
+      "scope": "聚焦抗体分泌功能，区别于能识别抗原并分化为浆细胞的B细胞。",
+      "aliases": [
+        "效应B细胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:892c81cb15376769",
+      "canonical_name": "免疫器官",
+      "node_type": "concept",
+      "definition": "免疫细胞生成、成熟或集中分布的场所，包括骨髓、胸腺、脾、淋巴结和扁桃体等。骨髓和胸腺是免疫细胞产生并发育成熟的地方。",
+      "scope": "按结构和功能划分免疫系统的器官组成，区别于免疫细胞和免疫活性物质。",
+      "aliases": [
+        "淋巴器官"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:8a93b44cd8ac32ca",
+      "canonical_name": "免疫缺陷病",
+      "node_type": "concept",
+      "definition": "由机体免疫功能不足或缺乏而引起的疾病，分为先天性免疫缺陷病和获得性免疫缺陷病。",
+      "scope": "以免疫功能低下为核心特征，区别于免疫过强或异常引起的过敏反应和自身免疫病。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:8aef38d865709209",
+      "canonical_name": "神经系统-内分泌系统-免疫系统的关系",
+      "node_type": "concept",
+      "definition": "神经系统、内分泌系统和免疫系统通过神经递质、激素、细胞因子等信号分子相互联系和调节，共同维持内环境稳态。三者构成复杂的调节网络。",
+      "scope": "描述三个系统之间的信息联系和整体调节，不等同于其中任一系统的单独调节过程。",
+      "aliases": [
+        "神经-体液-免疫调节网络",
+        "神经-内分泌-免疫网络"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:生物:8ba90e51bf4b6403",
+      "canonical_name": "抗原",
+      "node_type": "concept",
+      "definition": "能引发机体免疫反应的物质，化学本质大多为蛋白质，也可为多糖、脂类等。它是免疫细胞识别和免疫应答针对的对象。",
+      "scope": "包括病原体及其产物、异体细胞等抗原性异物，区别于抗体和抗原决定簇。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:98491e58e9844d41",
+      "canonical_name": "免疫防御",
+      "node_type": "concept",
+      "definition": "机体排除外来抗原性异物的一种免疫防护作用，是免疫系统最基本的功能。",
+      "scope": "主要针对外来病原体等抗原性异物，区别于清除突变细胞的免疫监视。",
+      "aliases": [
+        "免疫防御功能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9a68fd36378c5dbc",
+      "canonical_name": "二次免疫",
+      "node_type": "process",
+      "definition": "机体再次接触相同抗原时，记忆B细胞迅速增殖分化为浆细胞和新的记忆B细胞，快速产生大量抗体的过程。其反应比初次免疫更快、更强。",
+      "scope": "发生在已有特异性免疫记忆之后，针对相同抗原；不等同于初次免疫应答。",
+      "aliases": [
+        "再次免疫应答",
+        "二次应答"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:9e3cab75829cb5e8",
+      "canonical_name": "记忆细胞",
+      "node_type": "concept",
+      "definition": "免疫应答后形成的寿命较长、特异性强的淋巴细胞，包括记忆B细胞和记忆T细胞，能记住入侵过的抗原。",
+      "scope": "主要说明再次接触相同抗原时迅速增殖分化的基础，区别于直接分泌抗体的浆细胞。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a07c3a717337fa99",
+      "canonical_name": "生长素发现过程",
+      "node_type": "concept",
+      "definition": "科学家通过实验发现植物生长素并确认吲哚乙酸等为生长素的历史过程。相关实验揭示了产生部位、作用部位、感光部位和弯曲部位。",
+      "scope": "描述发现史和实验结论，不等同于生长素这一物质或向光性现象。",
+      "aliases": [
+        "生长素的发现",
+        "生长素发现史"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:a6863ba95e082038",
+      "canonical_name": "免疫细胞",
+      "node_type": "concept",
+      "definition": "由骨髓造血干细胞分化而来、发挥免疫作用的细胞，包括各种类型的白细胞。",
+      "scope": "包括参与非特异性免疫和特异性免疫的细胞，区别于免疫器官和免疫活性物质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a8d37e03571b3750",
+      "canonical_name": "抗原决定簇",
+      "node_type": "concept",
+      "definition": "抗原分子上具有特定化学基团、能被免疫细胞识别的结构部位。它是免疫细胞识别抗原的重要依据。",
+      "scope": "属于抗原分子的一部分或特征，不等同于完整抗原；一个抗原可含多个抗原决定簇。",
+      "aliases": [
+        "表位",
+        "抗原决定基"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b3f861c049d41186",
+      "canonical_name": "生长素的生理作用",
+      "node_type": "concept",
+      "definition": "生长素在细胞水平可促进细胞伸长生长、诱导细胞分化，在器官水平可影响器官生长发育。它作为信息分子调节细胞生命活动，不组成细胞结构、不提供能量、不催化代谢。",
+      "scope": "说明生长素的作用表现和特点，不涵盖其他植物激素或人工生长调节剂的作用。",
+      "aliases": [
+        "生长素作用"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b4f03c3e591dcfac",
+      "canonical_name": "细胞毒性T细胞",
+      "node_type": "concept",
+      "definition": "活化后能分裂分化的T淋巴细胞，新形成的细胞毒性T细胞可识别、接触并裂解被同样病原体感染的靶细胞。部分子代形成记忆T细胞。",
+      "scope": "聚焦对靶细胞的裂解作用，区别于主要分泌细胞因子辅助免疫的辅助性T细胞。",
+      "aliases": [
+        "细胞毒性T淋巴细胞",
+        "Tc细胞",
+        "CTL"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:b5b666b2c2d1488b",
+      "canonical_name": "向光性",
+      "node_type": "concept",
+      "definition": "单侧光照射下植物朝向光源方向生长的现象。其原因是单侧光引起生长素分布不均，使两侧生长不均匀。",
+      "scope": "以单侧光为刺激、器官不对称生长为表现，区别于其他向性运动和一般光形态建成。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:b8e2224a974163a4",
+      "canonical_name": "器官移植",
+      "node_type": "method",
+      "definition": "用正常器官置换丧失功能的器官以重建其生理功能的技术。移植后可能发生针对供者HLA的免疫排斥反应。",
+      "scope": "讨论器官替代治疗及其免疫排斥问题，不等同于组织相容性抗原本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ba65752758f8b188",
+      "canonical_name": "癌症免疫疗法",
+      "node_type": "method",
+      "definition": "通过调节机体免疫系统识别和攻击肿瘤细胞的治疗方法，例如使用PD-1或PD-L1抗体阻断相关信号通路。过度阻断可能引起过强免疫反应。",
+      "scope": "属于肿瘤免疫治疗策略，不等同于肿瘤细胞免疫逃逸现象。",
+      "aliases": [
+        "肿瘤免疫治疗"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:bd0f8d82c249b79e",
+      "canonical_name": "过敏反应",
+      "node_type": "concept",
+      "definition": "已免疫的机体再次接触相同抗原时，有时发生引发组织损伤或功能紊乱的免疫反应。",
+      "scope": "属于免疫功能异常增强的反应，区别于免疫缺陷病和正常免疫防御。",
+      "aliases": [
+        "变态反应"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:c65e4cabccfb41b0",
+      "canonical_name": "免疫逃逸",
+      "node_type": "concept",
+      "definition": "肿瘤细胞通过过量表达PD-L1等方式逃避机体免疫系统攻击的现象。",
+      "scope": "描述肿瘤细胞逃避免疫监视的机制，不等同于癌症免疫疗法。",
+      "aliases": [
+        "肿瘤免疫逃逸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:cecb100e6f34b10d",
+      "canonical_name": "疫苗",
+      "node_type": "application",
+      "definition": "通常用灭活的或减毒的病原体制成的生物制品，接种后可使机体产生相应抗体和免疫记忆。它对特定传染病具有抵抗力。",
+      "scope": "用于预防特定传染病，具有特异性和记忆性；不等同于治疗性抗体或一般免疫增强剂。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e6381bc2937c1621",
+      "canonical_name": "组织相容性抗原",
+      "node_type": "concept",
+      "definition": "每个人细胞表面带有的与别人不同的蛋白质，也称人类白细胞抗原。它是器官移植中免疫排斥的重要识别分子。",
+      "scope": "特指人类白细胞抗原HLA等组织相容性分子，不等同于所有抗原。",
+      "aliases": [
+        "人类白细胞抗原",
+        "HLA"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e734e1553b6838f4",
+      "canonical_name": "免疫活性物质",
+      "node_type": "concept",
+      "definition": "由免疫细胞或其他细胞产生、发挥免疫作用的物质，包括抗体、细胞因子和溶菌酶等。",
+      "scope": "按物质类别概括免疫分子，区别于免疫器官和免疫细胞；溶菌酶只是其中一例。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e8f42e592b3913d6",
+      "canonical_name": "顶端优势",
+      "node_type": "concept",
+      "definition": "植物顶芽优先生长而侧芽生长受抑制的现象。顶芽产生的生长素向下运输，使侧芽附近生长素浓度较高，从而抑制侧芽生长。",
+      "scope": "以顶芽与侧芽的生长差异为判断依据，不等同于生长素生理作用或向光性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

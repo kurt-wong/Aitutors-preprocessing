@@ -1,0 +1,439 @@
+{
+  "subject": "生物",
+  "batch": 11,
+  "request_ids": [
+    "kfch:生物:3dbd465e387581b9",
+    "kfch:生物:3f4245f77eeb0a22",
+    "kfch:生物:44c22e8389aa6bd9",
+    "kfch:生物:630769748124896f",
+    "kfch:生物:661c8f4453aa8858",
+    "kfch:生物:6776d06524b6cdca",
+    "kfch:生物:67fca4f1a700ebcf",
+    "kfch:生物:696362cf7ed25012",
+    "kfch:生物:768de425aa0d46b7",
+    "kfch:生物:7e9e2b7a32c36e48",
+    "kfch:生物:7ed3fdd1ef2457c5",
+    "kfch:生物:7f707b6a890e0b0d",
+    "kfch:生物:8d2279f82bf055e2",
+    "kfch:生物:8db2cdca320d66b1",
+    "kfch:生物:8dd1531796e766a9",
+    "kfch:生物:8ff8809c1e0b1da0",
+    "kfch:生物:993421e248cf2a47",
+    "kfch:生物:c0b4c5bb301b53d1",
+    "kfch:生物:c42cce2b2b189802",
+    "kfch:生物:d11aa38f832fc8e1",
+    "kfch:生物:d28d5443ebb0f21a",
+    "kfch:生物:d3786882385702c9",
+    "kfch:生物:d57ccc29e7ecec2d",
+    "kfch:生物:e910e31293b12187",
+    "kfch:生物:f36c60fc5f58e32c",
+    "kfch:生物:fdbdce38320a2d76",
+    "kfch:生物:03f0cbf60ff6d217",
+    "kfch:生物:0711c7534dfaa4c9",
+    "kfch:生物:0db1f452c4bca9ae",
+    "kfch:生物:1fe00612b196c8bf"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:3dbd465e387581b9",
+      "canonical_name": "种群基因库",
+      "node_type": "concept",
+      "definition": "一个种群中全部个体所含有的全部基因。",
+      "scope": "以同一物种在一定区域内的整个种群为对象，不是单个个体或群落。",
+      "aliases": [
+        "基因库"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:3f4245f77eeb0a22",
+      "canonical_name": "生殖隔离",
+      "node_type": "concept",
+      "definition": "不同物种之间一般不能相互交配，即使交配成功也不能产生可育后代的现象。",
+      "scope": "发生在不同物种之间，是判断两个群体是否属于同一物种的重要标志；同种个体间通常不存在。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:44c22e8389aa6bd9",
+      "canonical_name": "协同进化",
+      "node_type": "concept",
+      "definition": "不同物种之间、生物与无机环境之间在相互影响中不断进化和发展。",
+      "scope": "强调物种间及生物与环境间的相互选择；不同于单个物种的独立进化。",
+      "aliases": [
+        "协同演化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:630769748124896f",
+      "canonical_name": "抗生素对细菌的选择作用实验",
+      "node_type": "experiment",
+      "definition": "通过含抗生素纸片培养细菌并连续传代，观察抑菌圈变化，以检验抗生素对细菌的选择作用。",
+      "scope": "适用于说明抗生素对细菌种群的定向选择；不能等同于细菌为适应抗生素而主动产生抗性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:661c8f4453aa8858",
+      "canonical_name": "分子生物学证据",
+      "node_type": "concept",
+      "definition": "从DNA、基因和蛋白质等分子水平比较不同生物，相似性越高通常亲缘关系越近。",
+      "scope": "用于推断亲缘关系和进化关系；比较对象需选可同源比较的分子序列或结构。",
+      "aliases": [
+        "分子水平证据"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:6776d06524b6cdca",
+      "canonical_name": "遗传平衡定律",
+      "node_type": "principle",
+      "definition": "在理想种群条件下，种群基因频率和基因型频率代代保持不变。",
+      "scope": "适用条件包括种群足够大、自由交配、无迁入迁出、无自然选择、无突变；现实种群只能近似适用。",
+      "aliases": [
+        "哈代—温伯格定律",
+        "哈迪—温伯格定律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:67fca4f1a700ebcf",
+      "canonical_name": "地理隔离",
+      "node_type": "concept",
+      "definition": "同种生物由于地理障碍分成不同种群，使种群间不能发生基因交流的现象。",
+      "scope": "地理隔离可阻止同种个体间基因交流，但不必然导致生殖隔离；是物种形成的常见途径之一。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:696362cf7ed25012",
+      "canonical_name": "DNA分子杂交技术",
+      "node_type": "method",
+      "definition": "利用DNA分子杂交比较不同生物DNA序列的相似性，进而判断亲缘关系的方法。",
+      "scope": "适用于有可比较DNA序列的生物；杂交程度越高通常说明序列相似性越高。",
+      "aliases": [
+        "DNA杂交技术",
+        "DNA分子杂交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:768de425aa0d46b7",
+      "canonical_name": "痕迹器官",
+      "node_type": "concept",
+      "definition": "失去功能、在发育中退化、只留残迹的器官。",
+      "scope": "作为比较解剖学证据用于推断共同祖先；常见例子包括人的尾椎骨、阑尾。",
+      "aliases": [
+        "遗迹器官"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:7e9e2b7a32c36e48",
+      "canonical_name": "隔离",
+      "node_type": "concept",
+      "definition": "不同群体间的个体在自然条件下基因不能自由交流的现象。",
+      "scope": "包括地理隔离和生殖隔离等；隔离是物种形成的必要条件，但并非所有隔离都立即形成新物种。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:7ed3fdd1ef2457c5",
+      "canonical_name": "自然选择学说",
+      "node_type": "concept",
+      "definition": "以过度繁殖、生存斗争、遗传和变异、适者生存为主要内容，解释生物进化机制和适应形成的学说。",
+      "scope": "强调环境对变异的选择作用；不能解释为生物为适应环境而定向产生变异。",
+      "aliases": [
+        "自然选择理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:7f707b6a890e0b0d",
+      "canonical_name": "化石证据",
+      "node_type": "concept",
+      "definition": "化石是保存在地层中的古代生物遗体、遗物或生活痕迹，是研究生物进化最直接、最重要的证据。",
+      "scope": "用于揭示生物由简单到复杂、由低等到高等、由水生到陆生的进化顺序；证据解释需结合地层年代。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:8d2279f82bf055e2",
+      "canonical_name": "比较解剖学证据",
+      "node_type": "concept",
+      "definition": "通过比较脊椎动物器官、系统的形态和结构，为共同祖先提供证据。",
+      "scope": "同源器官是典型证据；需区分同源器官与功能相似但起源不同的同功器官。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8db2cdca320d66b1",
+      "canonical_name": "细胞生物学证据",
+      "node_type": "concept",
+      "definition": "原核生物和真核生物的细胞具有相似的基本结构，说明现存生物可能有共同原始祖先。",
+      "scope": "从细胞结构层面提供进化证据；不能单独确定具体亲缘关系远近。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:8dd1531796e766a9",
+      "canonical_name": "同源器官",
+      "node_type": "concept",
+      "definition": "起源相同、结构和部位相似，而形态和功能不同的器官。",
+      "scope": "是比较解剖学中推断共同祖先的证据；与同功器官的判别标准是起源是否相同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:8ff8809c1e0b1da0",
+      "canonical_name": "拉马克进化学说",
+      "node_type": "concept",
+      "definition": "以用进废退和获得性遗传为主要内容的进化学说。",
+      "scope": "否定物种不变论，但对适应形成的解释较肤浅；获得性遗传不被现代遗传学普遍支持。",
+      "aliases": [
+        "拉马克主义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:993421e248cf2a47",
+      "canonical_name": "连锁不平衡现象",
+      "node_type": "concept",
+      "definition": "多对等位基因随机交配计算中，若亲本基因型不是由不同等位基因随机组合而来，配子不平衡，不能分别套用遗传平衡定律后相乘。",
+      "scope": "出现在多位点遗传分析中；当位点间存在连锁不平衡时，不能把每对等位基因独立处理。",
+      "aliases": [
+        "连锁不平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:生物:c0b4c5bb301b53d1",
+      "canonical_name": "基因频率",
+      "node_type": "concept",
+      "definition": "在一个种群基因库中，某个基因占全部等位基因数的比值。",
+      "scope": "用于描述种群遗传组成及其变化；计算对象是种群，不是个体基因型。",
+      "aliases": [
+        "等位基因频率"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:c42cce2b2b189802",
+      "canonical_name": "抗原—抗体杂交技术",
+      "node_type": "method",
+      "definition": "利用抗原与相应抗体反应产生沉淀，比较不同动物与人的亲缘关系的方法。",
+      "scope": "沉淀越多通常表示血清学反应越强、亲缘关系越近；适用于可制备抗血清的比较。",
+      "aliases": [
+        "抗原抗体杂交"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:d11aa38f832fc8e1",
+      "canonical_name": "共同由来学说",
+      "node_type": "concept",
+      "definition": "地球上所有生物都由原始共同祖先进化而来。",
+      "scope": "是进化论的核心观点之一，需与具体证据区分；证据包括化石、比较解剖学、胚胎学和分子生物学等。",
+      "aliases": [
+        "共同祖先学说"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d28d5443ebb0f21a",
+      "canonical_name": "间断平衡学说",
+      "node_type": "concept",
+      "definition": "物种形成并不都是渐变过程，而是物种长期稳定与迅速形成新种交替出现。",
+      "scope": "用于解释化石记录中物种长期稳定与突然出现并存的现象；与渐变论相对但不否定进化。",
+      "aliases": [
+        "间断平衡论",
+        "间断平衡"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:d3786882385702c9",
+      "canonical_name": "现代生物进化理论",
+      "node_type": "concept",
+      "definition": "以自然选择学说为核心，认为种群是进化基本单位，突变和基因重组提供原材料，自然选择使基因频率定向改变，隔离促成新物种形成。",
+      "scope": "还强调适应是自然选择结果、协同进化和生物多样性；与拉马克学说、单纯自然选择学说在内容范围上有别。",
+      "aliases": [
+        "现代进化理论",
+        "现代综合进化理论"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:d57ccc29e7ecec2d",
+      "canonical_name": "适应",
+      "node_type": "concept",
+      "definition": "生物的形态结构及其功能适合于该生物在一定环境中生存和繁殖。",
+      "scope": "适应具有普遍性和相对性；环境改变时原有适应可能失去作用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:e910e31293b12187",
+      "canonical_name": "胚胎学证据",
+      "node_type": "concept",
+      "definition": "通过研究动植物胚胎形成和发育过程，为共同祖先提供证据。",
+      "scope": "人和鱼胚胎早期出现鳃裂和尾等相似结构支持共同祖先；胚胎相似不能直接等同于成体亲缘关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:f36c60fc5f58e32c",
+      "canonical_name": "种群",
+      "node_type": "concept",
+      "definition": "生活在一定区域的同种生物全部个体的集合。",
+      "scope": "是生物进化和繁殖的基本单位；不同于群落和生态系统，强调同一物种。",
+      "aliases": [
+        "群体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:fdbdce38320a2d76",
+      "canonical_name": "生物多样性",
+      "node_type": "concept",
+      "definition": "包括遗传（基因）多样性、物种多样性和生态系统多样性的总称。",
+      "scope": "是协同进化的结果；三个层次分别关注基因、物种和生态系统。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:生物:03f0cbf60ff6d217",
+      "canonical_name": "组织液",
+      "node_type": "concept",
+      "definition": "存在于组织细胞间隙的细胞外液，是内环境的组成成分之一，体内绝大多数细胞生活其中。",
+      "scope": "与血浆、淋巴液共同构成细胞外液；组织液增多可导致组织水肿。",
+      "aliases": [
+        "细胞间隙液",
+        "组织间隙液"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:0711c7534dfaa4c9",
+      "canonical_name": "细胞通过内环境与外界环境进行物质交换",
+      "node_type": "process",
+      "definition": "细胞通过内环境与外界环境进行物质交换，需要消化、呼吸、泌尿、循环等系统参与。",
+      "scope": "描述内环境与外界环境物质交换的系统协调；循环系统承担运输，其他系统负责摄入或排出。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:0db1f452c4bca9ae",
+      "canonical_name": "物质运输穿膜层数",
+      "node_type": "method",
+      "definition": "按起始点、经过结构、运输方式和细胞膜层数计算物质运输穿膜层数的方法。",
+      "scope": "常用于计算O2、葡萄糖等从某部位到组织细胞被利用时穿过的生物膜层数；1层细胞通常按2层细胞膜计。",
+      "aliases": [
+        "穿膜层数计算"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:1fe00612b196c8bf",
+      "canonical_name": "胶体渗透压",
+      "node_type": "concept",
+      "definition": "由蛋白质等大分子物质形成的渗透压。",
+      "scope": "与由无机盐等小分子形成的晶体渗透压相区别；血浆胶体渗透压下降易引起组织水肿。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

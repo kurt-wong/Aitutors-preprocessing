@@ -1,0 +1,418 @@
+{
+  "subject": "思想政治",
+  "batch": 9,
+  "request_ids": [
+    "kfch:思想政治:47ca0d6d531f5b16",
+    "kfch:思想政治:48606fb320165a74",
+    "kfch:思想政治:4d74e42a39892be9",
+    "kfch:思想政治:52a50f12213fef9b",
+    "kfch:思想政治:5ee55c2471fcc057",
+    "kfch:思想政治:6d72a8aaf3163507",
+    "kfch:思想政治:6fc5140926c38abe",
+    "kfch:思想政治:760be6196734e62c",
+    "kfch:思想政治:77fbdc120f2129c5",
+    "kfch:思想政治:7801f695fbef7703",
+    "kfch:思想政治:7a3121027af8426e",
+    "kfch:思想政治:7c2c876f7d754d03",
+    "kfch:思想政治:7dbfb8e4bc888ecc",
+    "kfch:思想政治:7e53cf20e55a2f93",
+    "kfch:思想政治:81a6ca6974847b20",
+    "kfch:思想政治:81b70ade8d442bbe",
+    "kfch:思想政治:8398ebe091fdf6e1",
+    "kfch:思想政治:85ef35da35affa1d",
+    "kfch:思想政治:8a95279354d48012",
+    "kfch:思想政治:8b24ba5d43e1323f",
+    "kfch:思想政治:8d7e6130f547f06c",
+    "kfch:思想政治:8db2043ef05e7ffc",
+    "kfch:思想政治:900c95381005bb3d",
+    "kfch:思想政治:9767dee40de2748e",
+    "kfch:思想政治:97a6e92b4ef09560",
+    "kfch:思想政治:97ed63bf85a52dea",
+    "kfch:思想政治:99df6e7fcb22f8bc",
+    "kfch:思想政治:9bd58412da34278a",
+    "kfch:思想政治:9c53aa619c98f8ca",
+    "kfch:思想政治:a2917a352e0582fc"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:47ca0d6d531f5b16",
+      "canonical_name": "权力清单制度",
+      "node_type": "institution",
+      "definition": "权力清单制度是政府及其部门全面梳理公共权力、依法界定部门与岗位职责权限，并以清单图解方式公开职权目录、实施主体、法律依据和办理流程、接受监督的制度。",
+      "scope": "适用于行政权力运行与政府信息公开监督领域，强调职权法定、公开透明；核心是权力边界和职责权限的清单化，不同于一般政务公开。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:48606fb320165a74",
+      "canonical_name": "备案审查",
+      "node_type": "institution",
+      "definition": "备案审查是法定机关对行政法规、地方性法规、司法解释等规范性文件进行备案并审查其合宪性合法性的制度；全国人大常委会的备案审查权由宪法和法律赋予。",
+      "scope": "对象为法规、司法解释等规范性文件，属于立法监督和宪法法律监督制度；不同于行政复议或司法审查。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4d74e42a39892be9",
+      "canonical_name": "法治的决定因素",
+      "node_type": "principle",
+      "definition": "法治的决定因素指一国的法治由该国国情和社会制度决定，并与国情和社会制度相适应。",
+      "scope": "用来说明法治模式不能脱离本国国情和社会制度，比较不同国家法治道路时适用；不等同于法治的具体内容或法治建设措施。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:52a50f12213fef9b",
+      "canonical_name": "坚持中国共产党的领导",
+      "node_type": "concept",
+      "definition": "坚持中国共产党的领导是全面依法治国必须坚持的原则，指党的领导是中国特色社会主义最本质的特征和社会主义法治最根本保证，党领导立法、保证执法、支持司法、带头守法。",
+      "scope": "适用于全面依法治国的政治保证和根本要求，处理党与法治关系；要求依法执政、依宪执政，不等于党组织代替国家机关行使职权。",
+      "aliases": [
+        "党的领导"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:5ee55c2471fcc057",
+      "canonical_name": "宪法解释",
+      "node_type": "institution",
+      "definition": "宪法解释是宪法制定者或宪法规定的有权国家机关对已生效宪法规范的内容、含义和界限作出说明的活动；我国宪法解释权属于全国人大常委会。",
+      "scope": "对象是宪法规范，功能是明确宪法含义、保障宪法实施；不同于宪法修改和普通法律解释。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:6d72a8aaf3163507",
+      "canonical_name": "司法结果公正",
+      "node_type": "concept",
+      "definition": "司法结果公正指司法机关适用正确法律，在查明事实基础上对当事人实体权利义务作出准确认定和公正裁决，表现为事实清楚、法律适用准确、裁判合法合理。",
+      "scope": "与司法程序公正相对，关注裁判结论和实体处理；不同于程序公正对诉讼过程的要求。",
+      "aliases": [
+        "结果公正"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:6fc5140926c38abe",
+      "canonical_name": "法治中国建设",
+      "node_type": "concept",
+      "definition": "法治中国建设是全面依法治国的实践主题，围绕法治国家、法治政府、法治社会一体建设展开。",
+      "scope": "统筹国家、政府、社会三个层面，属于宏观建设领域；不替代具体制度如权力清单、备案审查等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:760be6196734e62c",
+      "canonical_name": "法治",
+      "node_type": "concept",
+      "definition": "法治是法律统治的简称，是一种治国原则和方法，相对于人治而言，是对法制的完善和改造；只有民主制国家才存在法治。",
+      "scope": "讨论治国方式时使用，强调依法治理和良法善治；与法制概念有区别，法制侧重法律制度存在，法治侧重治国原则和方式。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:77fbdc120f2129c5",
+      "canonical_name": "我国法律发展历程",
+      "node_type": "process",
+      "definition": "我国法律发展历程指中国从春秋战国制定成文法，经西汉礼法结合、唐朝形成完备封建法典，到近代移植西方法治模式失败等历史演进。",
+      "scope": "研究对象是中国法律制度与法律传统的历史变迁；不等同于中华法系概念，后者是其中传统法律文明概括。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:7801f695fbef7703",
+      "canonical_name": "民主立法",
+      "node_type": "principle",
+      "definition": "民主立法是立法为了人民、依靠人民，广开言路、集思广益，通过立法协商和公众参与等途径突出立法人民属性的原则。",
+      "scope": "适用于立法过程，与科学立法、依法立法并列；核心是立法的人民性与公众参与，不等同于立法程序本身。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7a3121027af8426e",
+      "canonical_name": "国家权力机关",
+      "node_type": "concept",
+      "definition": "国家权力机关在我国指各级人民代表大会，依法行使国家权力。",
+      "scope": "人民代表大会制度中的机关定位，区别于行政机关、监察机关、审判机关和检察机关；全国人大是最高国家权力机关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:7c2c876f7d754d03",
+      "canonical_name": "法治国家",
+      "node_type": "concept",
+      "definition": "法治国家是实行依法治国、依宪治国、依法执政、依宪执政的国家，其原则包括宪法法律至上、良法之治、尊重保障公民权利和规范国家权力运行。",
+      "scope": "法治中国建设的一个层面，与法治政府、法治社会并列；侧重国家治理和宪法法律权威。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:7dbfb8e4bc888ecc",
+      "canonical_name": "习近平法治思想",
+      "node_type": "concept",
+      "definition": "习近平法治思想是马克思主义法治理论中国化时代化最新成果，是习近平新时代中国特色社会主义思想重要组成部分，是全面依法治国的根本遵循和行动指南。",
+      "scope": "属于全面依法治国的指导思想层面；用于指导法治中国建设，不等同于具体法治制度或部门法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch:思想政治:7e53cf20e55a2f93",
+      "canonical_name": "公序良俗",
+      "node_type": "concept",
+      "definition": "公序良俗指民事主体行为应遵守公共秩序、符合善良风俗，不得违反国家公共秩序和社会一般道德。",
+      "scope": "民法基本原则和民事活动界限，用于判断民事法律行为效力；不同于一般道德规范，具有法律约束力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:81a6ca6974847b20",
+      "canonical_name": "马克思主义法治理论",
+      "node_type": "concept",
+      "definition": "马克思主义法治理论是关于法的产生、本质、决定因素、历史类型、特征和职能等问题的理论体系。",
+      "scope": "为认识法和法治提供理论基础，指导社会主义法治实践；与习近平法治思想是继承发展关系，不等同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:81b70ade8d442bbe",
+      "canonical_name": "严格执法",
+      "node_type": "principle",
+      "definition": "严格执法指执法机关在执法过程中严格依法办事；在法律实施体系中行政机关是最重要的执法主体。",
+      "scope": "属于全面推进依法治国基本要求之一，主要约束行政执法；与公正司法、全民守法相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8398ebe091fdf6e1",
+      "canonical_name": "法治宣传教育",
+      "node_type": "concept",
+      "definition": "法治宣传教育是弘扬社会主义法治精神、传承中华优秀传统法律文化、建设社会主义法治文化、增强全社会法治观念和推动树立法治意识的活动。",
+      "scope": "面向全社会法治文化建设，属于全民守法的基础工作；不等同于学校教育中的法治课程或具体执法活动。",
+      "aliases": [
+        "普法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:85ef35da35affa1d",
+      "canonical_name": "中华法系",
+      "node_type": "concept",
+      "definition": "中华法系是以儒家思想为理论基础、在中国古代法律基础上发展起来并强调法律与伦理道德统一的法律文明。",
+      "scope": "用于概括中国古代法律传统及其影响；理论基础是儒家思想而非法家思想。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:8a95279354d48012",
+      "canonical_name": "法治政府",
+      "node_type": "concept",
+      "definition": "法治政府是职能科学、权责法定、执法严明、公开公正、智能高效、廉洁诚信、人民满意的政府。",
+      "scope": "法治中国建设的一个层面，与法治国家、法治社会并列；侧重行政权的法治化运行。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:8b24ba5d43e1323f",
+      "canonical_name": "司法程序公正",
+      "node_type": "concept",
+      "definition": "司法程序公正指诉讼活动过程对有关人员公正，表现为当事人诉讼地位平等、司法过程严格依据诉讼法进行。",
+      "scope": "与司法结果公正相对，关注诉讼过程和程序权利保障；不等同于实体裁判结果正确。",
+      "aliases": [
+        "程序公正"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8d7e6130f547f06c",
+      "canonical_name": "行政处罚自由裁量权",
+      "node_type": "concept",
+      "definition": "行政处罚自由裁量权是国家行政机关在法律法规规定的原则和范围内选择处置方式的权力；行使应公正、善意、合乎情理并符合法定目的。",
+      "scope": "适用于行政处罚领域，强调裁量边界和合理行政；不等于任意处罚或无限制裁量。",
+      "aliases": [
+        "行政处罚裁量权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8db2043ef05e7ffc",
+      "canonical_name": "法的特征",
+      "node_type": "concept",
+      "definition": "法的特征是法作为社会规范所具有的基本属性，包括调整社会关系、以权利义务规范行为、由国家制定或认可、由国家强制力保证实施并具有普遍约束力。",
+      "scope": "用于识别法与道德、习惯等其他社会规范的区别；是法的属性概括，不等同于法的职能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:900c95381005bb3d",
+      "canonical_name": "法的职能",
+      "node_type": "concept",
+      "definition": "法的职能是法的作用体现，包括维护一定阶级统治的政治职能和管理社会公共事务的社会职能；政治职能决定社会职能，社会职能是政治职能的基础和体现，二者统一。",
+      "scope": "分析法在社会生活中的作用时使用，贯穿经济、政治、文化、社会和生态文明各领域；不同于法的特征。",
+      "aliases": [
+        "法的功能"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:9767dee40de2748e",
+      "canonical_name": "中国特色社会主义法律体系",
+      "node_type": "concept",
+      "definition": "中国特色社会主义法律体系是以宪法为核心、法律体系日趋完备、国家各方面建设实现有法可依的法律规范体系。",
+      "scope": "描述我国立法成果和规范体系总体格局；不等同于中国特色社会主义法治体系，后者还包括法治实施、监督、保障等体系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:97a6e92b4ef09560",
+      "canonical_name": "全面推进依法治国的基本要求",
+      "node_type": "concept",
+      "definition": "全面推进依法治国的基本要求是科学立法、严格执法、公正司法、全民守法，四者密切联系、相辅相成、缺一不可。",
+      "scope": "从行为主体和环节提出全面依法治国基本任务；不等同于总目标，总目标是建设中国特色社会主义法治体系、建设社会主义法治国家。",
+      "aliases": [
+        "全面依法治国基本要求"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:97ed63bf85a52dea",
+      "canonical_name": "法律援助",
+      "node_type": "institution",
+      "definition": "法律援助是国家建立的为经济困难公民和符合法定条件的其他当事人无偿提供法律咨询、代理、刑事辩护等法律服务的制度。",
+      "scope": "属于公共法律服务和司法保障制度，体现法律面前人人平等；不同于社会慈善或普通律师服务。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:99df6e7fcb22f8bc",
+      "canonical_name": "法治政府建设措施",
+      "node_type": "concept",
+      "definition": "法治政府建设措施指把政府工作全面纳入法治轨道，用法治思维和法治方式履行职责，确保行政权在法治框架内运行，并健全职能、决策、执法、监督等体系。",
+      "scope": "属于法治政府建设的路径和具体要求，不等同于法治政府的概念或特征；适用于政府治理和行政执法领域。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:9bd58412da34278a",
+      "canonical_name": "全面推进依法治国总目标",
+      "node_type": "concept",
+      "definition": "全面推进依法治国总目标是建设中国特色社会主义法治体系、建设社会主义法治国家。",
+      "scope": "是全面依法治国的总方向和目标定位；不等同于国家治理体系和治理能力现代化，后者是改革总目标的一部分。",
+      "aliases": [
+        "全面依法治国总目标"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:9c53aa619c98f8ca",
+      "canonical_name": "坚持法律面前人人平等",
+      "node_type": "concept",
+      "definition": "坚持法律面前人人平等是社会主义法律基本属性要求，指任何组织和个人都必须在宪法法律范围内活动，不得有超越宪法法律的特权，维护法制统一、尊严、权威。",
+      "scope": "适用于法律实施和守法领域，强调平等适用法律和反对特权；不等于绝对平均主义或立法上完全相同。",
+      "aliases": [
+        "法律面前人人平等"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:a2917a352e0582fc",
+      "canonical_name": "依法行政和公正司法",
+      "node_type": "concept",
+      "definition": "依法行政和公正司法指行政机关简政放权、优化服务、严格规范文明执法，推进法治政府建设，以及审判机关、检察机关依法独立行使审判权、检察权，维护司法公正和权威。",
+      "scope": "概括行政与司法两个领域的法治实践；不是单一知识实体，可拆分为依法行政与公正司法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含依法行政和公正司法两个并列知识对象，建议分别拆分。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

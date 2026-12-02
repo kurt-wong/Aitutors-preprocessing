@@ -1,0 +1,424 @@
+{
+  "subject": "生物",
+  "batch": 12,
+  "request_ids": [
+    "kfch:生物:22d0843445954f9b",
+    "kfch:生物:413406e99a938ef3",
+    "kfch:生物:553c7ae64c56dd02",
+    "kfch:生物:560c0e756a81ca5f",
+    "kfch:生物:5dfd2afcaf4a65c1",
+    "kfch:生物:68f145958c5c93d5",
+    "kfch:生物:6bd02250e7657b45",
+    "kfch:生物:7125ede178f921b0",
+    "kfch:生物:8179c3a77c04ed0b",
+    "kfch:生物:85be9f151e545099",
+    "kfch:生物:93821bab33313e6a",
+    "kfch:生物:997d29d4326b87a0",
+    "kfch:生物:a16ef51b1f4214bc",
+    "kfch:生物:a29922b968ead05d",
+    "kfch:生物:b13cf928178468b9",
+    "kfch:生物:babf65cf97ecc000",
+    "kfch:生物:bd48c662be1801e0",
+    "kfch:生物:be16418776457a2e",
+    "kfch:生物:c01b5b6ef15e4a59",
+    "kfch:生物:e2eb805671b34cc9",
+    "kfch:生物:1a1678a29dff06b9",
+    "kfch:生物:206e9f7b9c2f99fc",
+    "kfch:生物:26819e3281d9acc3",
+    "kfch:生物:2c919524f31170cd",
+    "kfch:生物:37d4cb6a6c1c2514",
+    "kfch:生物:3b4e79a5bf82cea1",
+    "kfch:生物:3e768262ae0ff31e",
+    "kfch:生物:544b9cf1736e832b",
+    "kfch:生物:5b3dd222f2616e87",
+    "kfch:生物:7eb0d26eaecd1356"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:22d0843445954f9b",
+      "canonical_name": "神经-体液-免疫调节网络",
+      "node_type": "concept",
+      "definition": "神经-体液-免疫调节网络是机体维持内环境稳态的主要调节机制，由神经调节、体液调节和免疫调节相互联系、共同作用形成。",
+      "scope": "适用于解释机体在内、外环境变化时维持稳态的整体调节；不替代各调节方式的具体过程。",
+      "aliases": [
+        "神经—体液—免疫调节网络"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:413406e99a938ef3",
+      "canonical_name": "模拟生物体维持pH的稳定",
+      "node_type": "experiment",
+      "definition": "通过比较自来水、pH为7的磷酸盐缓冲液和肝匀浆加入酸或碱后pH的变化，推测生物体维持pH稳定的机制。",
+      "scope": "属于实验探究，关注不同材料对酸碱的缓冲能力差异；不能直接证明人体所有pH调节途径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:553c7ae64c56dd02",
+      "canonical_name": "体液种类判断方法",
+      "node_type": "method",
+      "definition": "体液种类判断方法是一种根据示意图中箭头方向和物质交换关系区分血浆、组织液、淋巴液及细胞内液、细胞外液的方法。",
+      "scope": "用于体液组成关系图的分析；判断需同时依据单向或双向箭头及细胞内外液边界。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:560c0e756a81ca5f",
+      "canonical_name": "细胞外液",
+      "node_type": "concept",
+      "definition": "细胞外液是存在于细胞外的液体，包括血浆、组织液、淋巴液等，是内环境的组成基础并构成细胞生活的直接液体环境。",
+      "scope": "与细胞内液相对，不包括细胞内的液体；其理化性质影响细胞活动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:5dfd2afcaf4a65c1",
+      "canonical_name": "组织水肿",
+      "node_type": "concept",
+      "definition": "组织水肿是组织间隙中组织液积聚过多导致局部或全身肿胀的状态，实质是血浆渗透压低于正常或组织液渗透压高于正常。",
+      "scope": "用于分析水肿发生机制，如血浆蛋白减少；不等同于所有水肿的病因诊断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:68f145958c5c93d5",
+      "canonical_name": "缓冲物质",
+      "node_type": "concept",
+      "definition": "缓冲物质是能与进入溶液的酸或碱发生反应、使溶液pH变化减弱的物质，常以缓冲对形式存在，如HCO3-/H2CO3、HPO4^2-/H2PO4^-。",
+      "scope": "在生物体维持pH稳定中起作用；其缓冲能力有限，不能维持任意范围的pH。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:6bd02250e7657b45",
+      "canonical_name": "细胞内液",
+      "node_type": "concept",
+      "definition": "细胞内液是存在于细胞内部的液体，与细胞外液相对，不属于内环境的组成成分。",
+      "scope": "是体液的一部分，参与细胞内代谢环境；判断内环境成分时应排除。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:7125ede178f921b0",
+      "canonical_name": "内环境理化性质",
+      "node_type": "concept",
+      "definition": "内环境理化性质指内环境的温度、渗透压和酸碱度等物理化学特性，通常保持相对稳定。",
+      "scope": "用于描述稳态的实质和评价内环境状态；不包括内环境中的具体化学成分种类。",
+      "aliases": [
+        "内环境的理化性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8179c3a77c04ed0b",
+      "canonical_name": "体液",
+      "node_type": "concept",
+      "definition": "体液是人体内以水为基础的液体的总称，包括细胞内液和细胞外液。",
+      "scope": "涵盖细胞内外所有液体；不是所有体液都属于内环境。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:85be9f151e545099",
+      "canonical_name": "内环境稳态意义",
+      "node_type": "concept",
+      "definition": "内环境稳态是机体进行正常生命活动的必要条件。",
+      "scope": "说明稳态对细胞代谢和器官系统协调的意义；不描述稳态的具体调节机制。",
+      "aliases": [
+        "内环境稳态的意义"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:93821bab33313e6a",
+      "canonical_name": "酸碱度",
+      "node_type": "concept",
+      "definition": "酸碱度是表示溶液酸碱程度的理化指标，常用pH表示；正常人血浆pH为7.35~7.45，近中性。",
+      "scope": "属于内环境理化性质之一；血浆pH的稳定依赖缓冲物质及肺、肾等的调节。",
+      "aliases": [
+        "pH"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:997d29d4326b87a0",
+      "canonical_name": "内环境稳态失调",
+      "node_type": "concept",
+      "definition": "内环境稳态失调是指内环境稳态被破坏、理化性质或化学成分偏离正常范围的状态，可引起尿毒症、中暑、高原反应等。",
+      "scope": "用于解释稳态破坏相关疾病；具体疾病诊断需结合病因和临床指标。",
+      "aliases": [
+        "稳态失调"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a16ef51b1f4214bc",
+      "canonical_name": "内环境成分判断方法",
+      "node_type": "method",
+      "definition": "内环境成分判断方法是一种依据物质所在具体场所判断其是否属于内环境成分的方法：组织液、血浆和淋巴液中的物质属于内环境成分。",
+      "scope": "用于分析血液、细胞内外物质归属；细胞内、细胞膜及外界环境中的物质不属于内环境成分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:a29922b968ead05d",
+      "canonical_name": "血浆",
+      "node_type": "concept",
+      "definition": "血浆是细胞外液的一种，存在于血管和心脏中，是血细胞的直接液体环境，也是内环境的组成成分。",
+      "scope": "区别于血细胞和血清；血浆中含有血浆蛋白、无机盐、营养物质和代谢废物等。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:b13cf928178468b9",
+      "canonical_name": "内环境",
+      "node_type": "concept",
+      "definition": "内环境是由细胞外液构成的液体环境，主要包括血浆、组织液和淋巴液，是细胞直接生活的环境。",
+      "scope": "不包括细胞内液和外界环境；其稳态是机体正常生命活动的必要条件。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:babf65cf97ecc000",
+      "canonical_name": "温度",
+      "node_type": "concept",
+      "definition": "温度是内环境理化性质之一，人体细胞外液的温度一般维持在37℃左右。",
+      "scope": "指机体细胞外液的温度状态；不同于环境温度，受神经和体液调节维持相对稳定。",
+      "aliases": [
+        "体温"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:bd48c662be1801e0",
+      "canonical_name": "淋巴液",
+      "node_type": "concept",
+      "definition": "淋巴液是细胞外液的一种，存在于淋巴管和淋巴结中，由组织液进入毛细淋巴管形成，是内环境的组成成分。",
+      "scope": "与血浆和组织液之间通过单向淋巴循环联系；不属于细胞内液。",
+      "aliases": [
+        "淋巴"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:be16418776457a2e",
+      "canonical_name": "血浆蛋白",
+      "node_type": "concept",
+      "definition": "血浆蛋白是血浆中蛋白质的总称，主要包括清蛋白、球蛋白和纤维蛋白原，具有维持胶体渗透压、运输、催化、凝血和免疫等功能。",
+      "scope": "存在于血浆中，属于内环境成分；不包括血细胞内的蛋白质。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:c01b5b6ef15e4a59",
+      "canonical_name": "内环境稳态",
+      "node_type": "concept",
+      "definition": "内环境稳态是正常机体通过调节作用，使各器官、系统协调活动，共同维持内环境相对稳定的状态，其实质是化学成分和理化性质处于动态平衡。",
+      "scope": "强调相对稳定和动态平衡，不是固定不变；包括神经、体液和免疫调节共同参与。",
+      "aliases": [
+        "稳态"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:e2eb805671b34cc9",
+      "canonical_name": "红细胞在维持血浆pH稳定中的作用",
+      "node_type": "process",
+      "definition": "红细胞参与维持血浆pH稳定的过程：CO2扩散入红细胞后经碳酸酐酶催化生成H2CO3并解离为HCO3-和H+，HCO3-进入血浆，Cl-进入红细胞，H+与血红蛋白结合而被缓冲。",
+      "scope": "描述红细胞内碳酸酐酶和血红蛋白对血浆pH的缓冲作用；不是血浆pH调节的唯一途径。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:1a1678a29dff06b9",
+      "canonical_name": "神经元",
+      "node_type": "concept",
+      "definition": "神经元是神经系统结构与功能的基本单位，由胞体、树突和轴突等构成，能产生、接收并传导兴奋。",
+      "scope": "与神经胶质细胞共同构成神经系统；神经胶质细胞主要起支持、保护、营养和修复作用。",
+      "aliases": [
+        "神经细胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:206e9f7b9c2f99fc",
+      "canonical_name": "神经系统对躯体运动的分级调节",
+      "node_type": "process",
+      "definition": "神经系统对躯体运动的分级调节是指躯体运动受大脑皮层以及脑干、脊髓等共同调控，高级中枢对低级中枢不断调整的调节方式。",
+      "scope": "说明不同层级中枢在运动控制中的分工与联系；不涉及具体某块肌肉的运动过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:26819e3281d9acc3",
+      "canonical_name": "兴奋在神经纤维上的传导",
+      "node_type": "process",
+      "definition": "兴奋在神经纤维上的传导是指兴奋以电信号形式沿神经纤维传播的过程，离体条件下可双向传导，体内正常生理条件下通常单向传导。",
+      "scope": "研究对象是神经纤维上的电信号传导；与突触处兴奋传递相区分。",
+      "aliases": [
+        "神经纤维上的兴奋传导"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:2c919524f31170cd",
+      "canonical_name": "神经胶质细胞",
+      "node_type": "concept",
+      "definition": "神经胶质细胞是广泛分布于神经元之间、对神经元起辅助作用的细胞，具有支持、保护、营养和修复等功能，并在外周神经系统参与构成髓鞘。",
+      "scope": "数量常多于神经元；不直接承担神经元产生和传导兴奋的主要功能。",
+      "aliases": [
+        "胶质细胞"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:37d4cb6a6c1c2514",
+      "canonical_name": "情绪与抑郁症",
+      "node_type": "concept",
+      "definition": "情绪是人对环境所作出的反应，是大脑的高级功能之一；抑郁症是情绪异常相关疾病，与突触间隙5-羟色胺等神经递质含量减少有关。",
+      "scope": "用于说明情绪调节和抑郁症发病机制；不等同于所有精神障碍。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含情绪和抑郁症两个相关但可区分的主题。",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:3b4e79a5bf82cea1",
+      "canonical_name": "神经中枢",
+      "node_type": "concept",
+      "definition": "神经中枢是中枢神经系统内由大量神经细胞聚集形成、负责调控特定生理功能的结构。",
+      "scope": "位于中枢神经系统内；同一生理功能可由不同神经中枢相互联系、共同调控。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:3e768262ae0ff31e",
+      "canonical_name": "言语区",
+      "node_type": "concept",
+      "definition": "言语区是大脑皮层中与语言活动相关的特定区域，包括W区、S区、V区和H区。",
+      "scope": "各言语区损伤可导致相应失语症；言语区是语言中枢，不等同于一般听觉或视觉中枢。",
+      "aliases": [
+        "语言区"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:544b9cf1736e832b",
+      "canonical_name": "学习与记忆",
+      "node_type": "concept",
+      "definition": "学习是神经系统不断接受刺激、获得新行为、习惯和积累经验的过程；记忆是将获得信息储存和再现的过程，由多个脑区和神经通路参与。",
+      "scope": "短时记忆与海马区等有关，长时记忆可能与突触形态功能改变及新突触建立有关；属于大脑高级功能。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含学习和记忆两个相互联系但可区分的过程。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:5b3dd222f2616e87",
+      "canonical_name": "兴奋",
+      "node_type": "concept",
+      "definition": "兴奋是动物体或人体内某些细胞或组织感受外界刺激后，由相对静止状态变为显著活跃状态的过程。",
+      "scope": "在神经调节中常指神经冲动的产生和传导；不是所有细胞受刺激后都产生兴奋。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7eb0d26eaecd1356",
+      "canonical_name": "交感神经",
+      "node_type": "concept",
+      "definition": "交感神经是自主神经系统的组成部分，主要参与应激状态下的调节，与副交感神经对同一器官的作用通常相反。",
+      "scope": "并非所有器官都受交感和副交感神经双重支配，如血管通常只受交感神经支配。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

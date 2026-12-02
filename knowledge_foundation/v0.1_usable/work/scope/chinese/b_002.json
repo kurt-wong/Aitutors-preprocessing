@@ -1,0 +1,446 @@
+{
+  "subject": "语文",
+  "batch": 2,
+  "request_ids": [
+    "kfch:语文:75d969f929212eeb",
+    "kfch:语文:b5f877a281b80f44",
+    "kfch:语文:c044b28573a78402",
+    "kfch:语文:c4407022a8328b5c",
+    "kfch:语文:c609c275a3634a9c",
+    "kfch:语文:fbf801234346793e",
+    "kfch:语文:0202c92709603e0d",
+    "kfch:语文:0c76834a48b6f7ee",
+    "kfch:语文:215fdb61366c9e50",
+    "kfch:语文:2760b6186418ad99",
+    "kfch:语文:2bdef065792c49a7",
+    "kfch:语文:2f27b8e153c9e552",
+    "kfch:语文:32d1f74e80c78ffc",
+    "kfch:语文:57c18443c27eae9d",
+    "kfch:语文:5c0d287516247a02",
+    "kfch:语文:6013ae7a0c92d683",
+    "kfch:语文:77676f0bd681c352",
+    "kfch:语文:8115306ca3fda8c1",
+    "kfch:语文:885657e58578970d",
+    "kfch:语文:8f9ccddc8599a6b0",
+    "kfch:语文:a64076a81841ee61",
+    "kfch:语文:ab07fcec79569fe2",
+    "kfch:语文:b527a38902aaae70",
+    "kfch:语文:bb5e185ab40a8021",
+    "kfch:语文:f41df0f095824c84",
+    "kfch:语文:22e4e1e102323e08",
+    "kfch:语文:2ff276599f64eaf0",
+    "kfch:语文:35253ed1b9ac533e",
+    "kfch:语文:3ba813ed3d56e245",
+    "kfch:语文:45f5411422d459bb"
+  ],
+  "items": [
+    {
+      "id": "kfch:语文:75d969f929212eeb",
+      "canonical_name": "辨析并修改病句的技巧",
+      "node_type": "concept",
+      "definition": "指从常见语言现象入手识别并修改病句的一组方法，包括关注数量短语、关联词、较长宾语、的字短语以及使让令把被等致误点。",
+      "scope": "适用于病句专题的总体辨析与修改，具体致误情形可分别作为独立知识点展开。",
+      "aliases": [
+        "病句辨析与修改技巧"
+      ],
+      "duplicate_of": null,
+      "split_note": "该名称是病句技巧的集合，正文列出的数量短语、关联词、较长宾语、的字短语、使让令把被等五类可分别作为独立知识点。",
+      "object_kind": "knowledge",
+      "confidence": 0.78
+    },
+    {
+      "id": "kfch:语文:b5f877a281b80f44",
+      "canonical_name": "关联词致误",
+      "node_type": "concept",
+      "definition": "指因关联词使用不当、残缺或位置失当而导致搭配不当、成分残缺、语序不当等问题的病句类型。",
+      "scope": "主要用于检查复句中连词、副词的选择、位置和逻辑关系；它是致误类型，不等同于抓关联词这一检查方法。",
+      "aliases": [
+        "关联词使用致误"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:c044b28573a78402",
+      "canonical_name": "抓介词",
+      "node_type": "concept",
+      "definition": "指辨析病句时关注介词，以发现滥用介词造成主语缺失等问题的检查方法。",
+      "scope": "尤其适用于通过、在……中、从……中、由于、关于、对于等介词结构后面的分句。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:c4407022a8328b5c",
+      "canonical_name": "主干枝叶梳理法",
+      "node_type": "method",
+      "definition": "指先去掉附加成分提取句子主干，检查主干是否有成分残缺、搭配不当等语病，再检查枝叶即附加成分的方法。",
+      "scope": "用于综合梳理句子结构，重点查主干与修饰语之间的搭配及修饰语内部语序；常与抓介词、抓关联词等局部检查法配合。",
+      "aliases": [
+        "主干枝叶分析法"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:c609c275a3634a9c",
+      "canonical_name": "抓关联词",
+      "node_type": "concept",
+      "definition": "指辨析病句时检查关联词之间是否搭配得当、位置是否恰当、逻辑关系是否合理的检查方法。",
+      "scope": "适用于含关联词的复句；其关注对象与关联词致误这一病句类型相邻但不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:fbf801234346793e",
+      "canonical_name": "抓数量词",
+      "node_type": "concept",
+      "definition": "指辨析病句时关注数量词使用限制的检查方法，如表示下降不能用倍数、概数与确数不能同时使用、概数前不能加至少最多等词、数量词不能修饰集合概念。",
+      "scope": "适用于含数量、倍数、概数或集合概念的句子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:0202c92709603e0d",
+      "canonical_name": "记叙类概括压缩",
+      "node_type": "concept",
+      "definition": "指对以叙述一件事或一个人为主的语段，依据记叙要素和主要情节进行概括表达的压缩题型。",
+      "scope": "属于概括语段内容要点中的记叙类，需抓住谁发生了什么事并整合关键信息；与描写类、议论类、说明类并列。",
+      "aliases": [
+        "记叙类语段压缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:0c76834a48b6f7ee",
+      "canonical_name": "联词成句型",
+      "node_type": "concept",
+      "definition": "指扩展语句中要求运用题目提供的几个词语，通过合理想象创设情境，写成情景交融或阐发哲理的语段的题型。",
+      "scope": "作答需关注词语之间的联系、题干对修辞手法的要求以及情境的合理性；与句意丰富型、话题扩展型、诗意素描型并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:215fdb61366c9e50",
+      "canonical_name": "提取关键词",
+      "node_type": "concept",
+      "definition": "指从一篇文章或一段文字中找出最关键的、最重要的词语的压缩方法。",
+      "scope": "解题需先明确陈述对象或中心观点，再划分层次归类信息，最后在主要信息中筛选关键词；属于压缩语段常考题型。",
+      "aliases": [
+        "关键词提取"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:2760b6186418ad99",
+      "canonical_name": "压缩语段",
+      "node_type": "concept",
+      "definition": "指根据要求对较长语段进行提炼、概括、浓缩，保留主要信息的语言运用题型。",
+      "scope": "本章范围包括下定义、提取关键词、概括语段内容要点和新闻类压缩；与扩展语句相对。",
+      "aliases": [
+        "语段压缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:2bdef065792c49a7",
+      "canonical_name": "新闻类压缩",
+      "node_type": "concept",
+      "definition": "指依据新闻要素对新闻材料进行筛选和概括的压缩语段题型。",
+      "scope": "常用5W+1H筛选信息，并下分为拟写新闻标题、拟写导语、拟写一句话新闻、压缩新闻保留关键信息等具体题型。",
+      "aliases": [
+        "新闻压缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:2f27b8e153c9e552",
+      "canonical_name": "句意丰富型",
+      "node_type": "concept",
+      "definition": "指扩展语句中要求对结构简单的句子添加修饰成分或进行形象描绘，使内容具体生动、充实丰富的题型。",
+      "scope": "常用添枝加叶法和形象描绘法；与联词成句型、话题扩展型、诗意素描型并列。",
+      "aliases": [
+        "句意丰富扩展型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:32d1f74e80c78ffc",
+      "canonical_name": "拟写新闻标题",
+      "node_type": "concept",
+      "definition": "指为新闻拟写标题的压缩方法，标题一般以主谓句概括事件主体和核心事件。",
+      "scope": "要求题文一致、一语破的、旗帜鲜明并注意字数限制；与拟写导语、拟写一句话新闻的信息量不同。",
+      "aliases": [
+        "新闻标题拟写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:57c18443c27eae9d",
+      "canonical_name": "话题扩展型",
+      "node_type": "concept",
+      "definition": "指扩展语句中给出一个话题作为中心，围绕该话题扩展成明确饱满、语意完整的语句或语段的题型。",
+      "scope": "作答需确定扩展方向、厘清语段层次并选择表达手法；与句意丰富型、联词成句型、诗意素描型并列。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:5c0d287516247a02",
+      "canonical_name": "诗意素描型",
+      "node_type": "concept",
+      "definition": "指扩展语句中要求把诗文名句等改写成一段文字，且不改变原句主旨和意境的题型。",
+      "scope": "作答需有合理丰富的联想想象，并注意对细节和环境氛围进行重点描写；与一般句意丰富型不同。",
+      "aliases": [
+        "诗意素描扩展型"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:6013ae7a0c92d683",
+      "canonical_name": "拟写导语",
+      "node_type": "concept",
+      "definition": "指为新闻拟写开头概述的压缩方法，导语一般简明扼要地交代时间、地点、主体事件、起因或影响。",
+      "scope": "属于新闻类压缩，信息量多于标题而少于保留关键信息；拟写一般采用叙述方式。",
+      "aliases": [
+        "新闻导语拟写"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:77676f0bd681c352",
+      "canonical_name": "压缩新闻，保留关键信息",
+      "node_type": "concept",
+      "definition": "指对新闻材料进行压缩并保留时间、对象、事件等关键信息的题型。",
+      "scope": "比拟写一句话新闻和拟写导语保留的信息更多，字数限制较宽泛，仍属新闻类压缩。",
+      "aliases": [
+        "保留关键信息压缩新闻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:8115306ca3fda8c1",
+      "canonical_name": "扩展语句",
+      "node_type": "concept",
+      "definition": "指根据要求把简单语句或给定话题扩展为内容具体、语意丰富的语句或语段的语言运用题型。",
+      "scope": "本章范围包括联词成句型、诗意素描型、话题扩展型和句意丰富型；与压缩语段相对。",
+      "aliases": [
+        "语句扩展"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:885657e58578970d",
+      "canonical_name": "下定义",
+      "node_type": "concept",
+      "definition": "指用简洁明确的语言对事物本质特征进行概括的说明方法，常按被定义概念等于种差加邻近属概念的公式表述。",
+      "scope": "属于压缩语段常考题型，需准确提取被定义概念的本质特点和上一级概念；与一般解释说明有区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:语文:8f9ccddc8599a6b0",
+      "canonical_name": "三步上篮法",
+      "node_type": "method",
+      "definition": "指解答指定句式类压缩语段题的三步方法：第一步明大意定话题，第二步分层次抓核心，第三步理逻辑套句式。",
+      "scope": "专门用于指定句式类压缩语段题，不宜泛化为所有压缩题方法。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.88
+    },
+    {
+      "id": "kfch:语文:a64076a81841ee61",
+      "canonical_name": "拟写一句话新闻",
+      "node_type": "concept",
+      "definition": "指用一句话概括新闻核心内容的压缩题型，比标题具体丰富，比导语精练。",
+      "scope": "形式上以单句为主，内容上必要信息为对象与事件，其他新闻要素可视字数取舍。",
+      "aliases": [
+        "一句话新闻"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:ab07fcec79569fe2",
+      "canonical_name": "概括语段内容要点",
+      "node_type": "concept",
+      "definition": "指用提炼、概括、归纳等方法把内容丰富的长语段浓缩成较短语段、一句话或几个词的压缩题型。",
+      "scope": "按语段表达方式分为记叙类、描写类、议论类和说明类概括压缩。",
+      "aliases": [
+        "语段内容概括"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:b527a38902aaae70",
+      "canonical_name": "议论类概括压缩",
+      "node_type": "concept",
+      "definition": "指对以议论为主的语段概括中心论点和论据的压缩方法。",
+      "scope": "压缩重在概括观点和具体道理，常用关键语句突破法；与记叙类、描写类、说明类概括压缩并列。",
+      "aliases": [
+        "议论类语段压缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:bb5e185ab40a8021",
+      "canonical_name": "说明类概括压缩",
+      "node_type": "concept",
+      "definition": "指对说明性语段归纳说明对象特征或其他关键信息的压缩方法。",
+      "scope": "需先弄清说明对象和说明思路，再按层次简要概括，答案表述应严密、清晰、连贯；与其他表达方式类压缩并列。",
+      "aliases": [
+        "说明类语段压缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:f41df0f095824c84",
+      "canonical_name": "描写类概括压缩",
+      "node_type": "concept",
+      "definition": "指对描写性语段保留描写对象及其特征、删去修饰限制成分的压缩方法。",
+      "scope": "答案常采用描写对象加特征的形式；写景语段中表示时间、地点、方位等的状语和描绘性定语多应舍弃。",
+      "aliases": [
+        "描写类语段压缩"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:语文:22e4e1e102323e08",
+      "canonical_name": "长句与短句的转换",
+      "node_type": "method",
+      "definition": "指根据表达需要在修饰成分多、结构复杂的长句与结构简单的短句之间进行变换的句式转换方法。",
+      "scope": "包括长句变短句和短句变长句，变换时需保持原意并调整修饰成分、语序和标点。",
+      "aliases": [
+        "长短句转换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:语文:2ff276599f64eaf0",
+      "canonical_name": "复句中常见的倒置情况",
+      "node_type": "method",
+      "definition": "指复句中分句次序倒置的现象，常见因果倒置、转折倒置和条件倒置。",
+      "scope": "属于常式句与变式句转换中的复句倒置，变换时需处理关联词的保留或补出。",
+      "aliases": [
+        "复句倒置"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:语文:35253ed1b9ac533e",
+      "canonical_name": "整句与散句的转换",
+      "node_type": "method",
+      "definition": "指在结构相同或相似、形式整齐的整句与句式灵活多变的散句之间进行变换的方法。",
+      "scope": "整句变散句需取消对偶排比等修辞、删减重复字词并调整结构和语序，使句式多变；与长短句转换不同。",
+      "aliases": [
+        "整散句转换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:语文:3ba813ed3d56e245",
+      "canonical_name": "变换句式",
+      "node_type": "concept",
+      "definition": "指根据语言表达需要，将句子由一种句式变换成另一种句式的语言运用考点。",
+      "scope": "包括长句与短句、主动句与被动句、肯定句与否定句、常式句与变式句、整句与散句等转换；与选用、仿用句式并列。",
+      "aliases": [
+        "句式变换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:语文:45f5411422d459bb",
+      "canonical_name": "常式句与变式句的转换",
+      "node_type": "method",
+      "definition": "指通过语序变化在常式句与变式句之间进行变换的方法，可形成主谓倒置、定语状语后置和复句倒置。",
+      "scope": "由常式句变为定语或状语后置的变式句时，将后置成分移到句子后面并加逗号，仍用原句句末标点；复句倒置另见相关条目。",
+      "aliases": [
+        "常式变式句转换"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

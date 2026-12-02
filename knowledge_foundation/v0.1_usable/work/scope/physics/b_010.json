@@ -1,0 +1,426 @@
+{
+  "subject": "物理",
+  "batch": 10,
+  "request_ids": [
+    "kfch2:物理:6a3aafe912e5db92",
+    "kfch2:物理:7bdb9a4f00c59436",
+    "kfch2:物理:8bd2d187a99fc161",
+    "kfch2:物理:8ef7fa78c020f959",
+    "kfch2:物理:95b28a8484a913ed",
+    "kfch2:物理:a6a3e44dc5475930",
+    "kfch2:物理:ad83b3e79851e3e2",
+    "kfch2:物理:af23911ac5261f50",
+    "kfch2:物理:afa6bc74c7d3d5b0",
+    "kfch2:物理:b6368bef0ca62896",
+    "kfch2:物理:bb227ae255a605aa",
+    "kfch2:物理:bbd02e3521e35393",
+    "kfch2:物理:c31f35f0248c4969",
+    "kfch2:物理:ca4445404202eb8e",
+    "kfch2:物理:d9f0bef6c1b6d133",
+    "kfch2:物理:dda31a9b346f00c8",
+    "kfch2:物理:e0b4537b30eaf412",
+    "kfch2:物理:f4f8aee7bb82ee38",
+    "kfch2:物理:fae089136316568b",
+    "kfch2:物理:fe1ecfb0e4f41397",
+    "kfch2:物理:20c5f371dd853e0c",
+    "kfch2:物理:22c905b7fc2f4078",
+    "kfch2:物理:239896998587993a",
+    "kfch2:物理:39180394667ca0bc",
+    "kfch2:物理:3bc20b95030822ec",
+    "kfch2:物理:3e24f2c604adba98",
+    "kfch2:物理:655cab10fd422e5f",
+    "kfch2:物理:6f4d0107700f169d",
+    "kfch2:物理:771144f986947a9b",
+    "kfch2:物理:90e246bb773f94c6"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:6a3aafe912e5db92",
+      "canonical_name": "典型电场线分布",
+      "node_type": "model",
+      "definition": "常见场源周围电场线的典型空间分布模型，包括正负点电荷、等量同种或异种点电荷、带电平行金属板、点电荷与接地平板等情形。",
+      "scope": "用于定性判断场强方向、大小变化和电势高低；不适用于非典型或任意连续带电体的精确场强计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:7bdb9a4f00c59436",
+      "canonical_name": "匀强电场",
+      "node_type": "concept",
+      "definition": "电场中各点电场强度大小相等、方向相同的电场。",
+      "scope": "其电场线是间距相等的平行线；常见于边缘效应可忽略的平行金属板间电场。",
+      "aliases": [
+        "均匀电场"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:8bd2d187a99fc161",
+      "canonical_name": "库仑扭秤实验",
+      "node_type": "experiment",
+      "definition": "库仑利用扭秤和接触分配电荷的方法，研究真空中点电荷间作用力与电荷量、距离关系的实验。",
+      "scope": "适用于探究点电荷在真空或空气中的静电力规律；实验中通过相同金属球接触按比例改变电荷量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:8ef7fa78c020f959",
+      "canonical_name": "三个自由点电荷平衡模型",
+      "node_type": "model",
+      "definition": "三个自由点电荷仅在彼此库仑力作用下均处于平衡的模型，每个电荷所受另外两个库仑力的合力为零。",
+      "scope": "平衡配置满足三点共线、两同夹异、两大夹小、近小远大；不适用于有外力或非自由电荷情形。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:95b28a8484a913ed",
+      "canonical_name": "三种起电方式",
+      "node_type": "concept",
+      "definition": "使物体带电的摩擦起电、感应起电和接触起电三种方式的统称，其实质都是电子的转移。",
+      "scope": "用于比较不同起电过程的产生条件、现象和原因；不涉及电荷量量子化等更基本规律。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:a6a3e44dc5475930",
+      "canonical_name": "非点电荷电场强度计算",
+      "node_type": "method",
+      "definition": "对形状特殊或连续带电体，通过补偿、微元、拆分与对称及场强叠加求某点电场强度的方法体系。",
+      "scope": "适用于不能直接按点电荷公式处理的场源；需已知可等效的完整模型或利用对称性简化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:ad83b3e79851e3e2",
+      "canonical_name": "电荷量",
+      "node_type": "concept",
+      "definition": "电荷量表示物体所带电荷的多少，国际单位是库仑，符号C。",
+      "scope": "用于描述带电体电荷的多少；电荷量是量子化的，其最小绝对值单元为元电荷。",
+      "aliases": [
+        "电量"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:af23911ac5261f50",
+      "canonical_name": "感应起电",
+      "node_type": "process",
+      "definition": "利用静电感应使金属导体带电的过程。",
+      "scope": "导体在靠近带电体时两端出现等量异种电荷，电性近异远同；需导体可移动电荷或接地分离。",
+      "aliases": [
+        "静电感应起电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:afa6bc74c7d3d5b0",
+      "canonical_name": "均匀带电球体内外场强",
+      "node_type": "formula",
+      "definition": "均匀带电球体在球内离球心r处场强为kQr/R^3，在球外离球心r处场强为kQ/r^2，方向沿半径。",
+      "scope": "适用于电荷均匀分布、球心为原点的球体；球外电场等效于电荷集中于球心的点电荷。",
+      "aliases": [
+        "均匀带电球体的电场强度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:b6368bef0ca62896",
+      "canonical_name": "微元法",
+      "node_type": "method",
+      "definition": "将连续带电体分割为关于某点对称的微小电荷元，把微元视为点电荷并利用场强叠加和对称性求场强的方法。",
+      "scope": "适用于形状特殊、不能直接整体求解的连续带电体，且分割后微元便于对称抵消或叠加。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:bb227ae255a605aa",
+      "canonical_name": "库仑力作用下平衡模型",
+      "node_type": "model",
+      "definition": "带电体在静电力和其他力共同作用下处于平衡的力学模型，通过受力分析列平衡方程求解。",
+      "scope": "适用于二力、三力或四力平衡问题，可求库仑力、电荷量或距离关系；需正确判断静电力方向和其他力。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:bbd02e3521e35393",
+      "canonical_name": "静电力叠加原理",
+      "node_type": "principle",
+      "definition": "两个或以上点电荷对某一点电荷的作用力，等于各点电荷单独对该电荷作用力的矢量和。",
+      "scope": "适用于点电荷系统静电力的合成；各分力按矢量合成，不能简单代数相加。",
+      "aliases": [
+        "库仑力叠加原理"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:c31f35f0248c4969",
+      "canonical_name": "补偿法",
+      "node_type": "method",
+      "definition": "把待求带电体补成易于求解的完整模型，再用完整模型的场强减去补偿部分场强的方法。",
+      "scope": "适用于可补成规则形状或已知场强模型的特殊带电体；要求补偿部分场强可求。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch2:物理:ca4445404202eb8e",
+      "canonical_name": "摩擦起电",
+      "node_type": "process",
+      "definition": "两个不同绝缘体相互摩擦后，一个带正电、另一个带等量负电的起电过程。",
+      "scope": "通常发生在不同绝缘体之间，实质是电子从一个物体转移到另一个物体；不涉及导体接地分离。",
+      "aliases": [
+        "摩擦带电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:d9f0bef6c1b6d133",
+      "canonical_name": "静电除尘",
+      "node_type": "application",
+      "definition": "使空气中的尘埃带电，并在静电力作用下使其到达电极而被收集的静电应用。",
+      "scope": "用于气体除尘净化；需使尘粒带电并存在电场。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:dda31a9b346f00c8",
+      "canonical_name": "电荷分配规律",
+      "node_type": "law",
+      "definition": "接触导体间先中和等量异种电荷，再分配剩余电荷；两个完全相同金属球接触后平分总电荷量。",
+      "scope": "适用于可导电且接触后达到静电平衡的导体；相同金属球平分电荷是特例。",
+      "aliases": [
+        "接触电荷分配规律"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:e0b4537b30eaf412",
+      "canonical_name": "元电荷",
+      "node_type": "concept",
+      "definition": "电子和质子所带电荷量的绝对值，e=1.60×10^-19 C，是电荷量的最小单元。",
+      "scope": "所有带电体的电荷量都是元电荷的整数倍；元电荷本身不是电子或质子。",
+      "aliases": [
+        "基本电荷"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:f4f8aee7bb82ee38",
+      "canonical_name": "比荷",
+      "node_type": "concept",
+      "definition": "带电体的电荷量与其质量之比，常用符号e/m表示，是描述带电微观粒子的基本参量。",
+      "scope": "用于电场中粒子加速、偏转等问题；不同粒子比荷不同，电子比荷约为1.76×10^11 C/kg。",
+      "aliases": [
+        "荷质比"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:fae089136316568b",
+      "canonical_name": "验电器与静电计",
+      "node_type": "application",
+      "definition": "验电器用于检验物体是否带电并粗略判断带电多少；静电计用于测量电势差，其指针张角随电势差变化，二者均利用同种电荷相斥。",
+      "scope": "验电器只能定性检验带电，静电计可比较电势差大小；不适用于精确测量电荷量。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称合并了验电器和静电计两个装置，宜分别作为独立对象处理。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:fe1ecfb0e4f41397",
+      "canonical_name": "静电喷漆",
+      "node_type": "application",
+      "definition": "使油漆微粒带电，并在静电力作用下沉积到带相反电荷工件表面的静电应用。",
+      "scope": "用于均匀涂装和提高油漆利用率；需油漆微粒带电且工件为相反极性电极。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:20c5f371dd853e0c",
+      "canonical_name": "电场力做功的公式",
+      "node_type": "formula",
+      "definition": "匀强电场中电场力做功W=qEd，d为沿电场方向的距离；任意电场中WAB=qUAB。",
+      "scope": "适用于计算电场力做功；WAB=qUAB中UAB为A、B两点电势差，W与路径无关。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:22c905b7fc2f4078",
+      "canonical_name": "平行板电容器",
+      "node_type": "concept",
+      "definition": "由两块平行金属板及板间电介质构成的电容器，其电容由相对介电常数、正对面积和板间距离决定。",
+      "scope": "适用于板间电场可视为匀强电场、边缘效应可忽略的情形；电容与所带电荷量和电压无直接决定关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:239896998587993a",
+      "canonical_name": "带电粒子在电场中运动时重力的处理",
+      "node_type": "method",
+      "definition": "处理带电粒子在电场中运动时判断是否忽略重力的方法：电子、质子、α粒子、离子等微观粒子一般不计重力，液滴、油滴、尘埃等宏观带电微粒一般不能忽略重力。",
+      "scope": "用于建立电场中粒子运动的力学方程；是否忽略重力应结合题目条件和粒子质量尺度判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:39180394667ca0bc",
+      "canonical_name": "偏转的两个重要推论",
+      "node_type": "law",
+      "definition": "带电粒子垂直进入匀强电场偏转时，速度反向延长线过水平位移中点；不同带电粒子经同一电场加速再进入同一偏转电场，运动轨迹重合。",
+      "scope": "适用于初速度垂直于匀强电场、偏转电压相同且忽略重力的情形；推论依赖加速和偏转电场参数关系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "该名称包含速度反向延长线过水平位移中点、不同粒子经同一加速和偏转电场后轨迹重合两个推论，宜分别表述。",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:3bc20b95030822ec",
+      "canonical_name": "任意形状带电体电场的等势面",
+      "node_type": "property",
+      "definition": "任意形状带电体周围电场的等势面分布特征：越靠近带电体，等势面形状越接近其外表面；越远离带电体，等势面越接近球面。",
+      "scope": "用于定性描述带电体外部电场；不给出具体电势数值，需结合电场线与等势面正交判断。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch2:物理:3e24f2c604adba98",
+      "canonical_name": "电势能与电势的关系",
+      "node_type": "law",
+      "definition": "电荷在电场中某点的电势能Ep=qφ，其中q为电荷量、φ为该点电势。",
+      "scope": "正电荷在高电势处电势能大，负电荷在低电势处电势能大；电势能数值与零势能面选取有关。",
+      "aliases": [
+        "电势能公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:655cab10fd422e5f",
+      "canonical_name": "可变电容器",
+      "node_type": "concept",
+      "definition": "由定片和可转动动片组成，通过转动动片改变正对面积从而改变电容的电容器。",
+      "scope": "用于需要调节电容的电路；电容变化取决于两组铝片正对面积的变化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:6f4d0107700f169d",
+      "canonical_name": "零势能面",
+      "node_type": "concept",
+      "definition": "规定电势能为零的参考位置，电势能的具体数值随零势能面的选取而改变。",
+      "scope": "通常取无限远处或大地表面为零势能面；只影响电势能数值，不改变两点间电势能差。",
+      "aliases": [
+        "零电势能面"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:771144f986947a9b",
+      "canonical_name": "电容器的充放电",
+      "node_type": "process",
+      "definition": "电容器通过电路充电储存电荷、放电释放电荷的过程。",
+      "scope": "放电过程中I-t图线与横轴所围面积表示释放的电荷量；充电时电容器极板电荷量增加。",
+      "aliases": [
+        "电容器充电和放电"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:90e246bb773f94c6",
+      "canonical_name": "电场强度的单位",
+      "node_type": "property",
+      "definition": "电场强度的国际单位是伏每米，符号V/m，且1 V/m=1 N/C。",
+      "scope": "用于表示电场强度大小；由E=F/q和E=U/d得到两种等价单位。",
+      "aliases": [
+        "V/m"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

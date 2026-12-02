@@ -1,0 +1,341 @@
+{
+  "subjects": {
+    "化学": {
+      "nodes": 714,
+      "contents": 1423,
+      "relations": 550,
+      "scope": 714,
+      "scope_missing": 0,
+      "aliases": 424,
+      "tiers": {
+        "fact": 1159,
+        "explanation": 264
+      },
+      "content_levels": {
+        "faithful_paraphrase_with_quote": 1005,
+        "page_confirmed_explanation": 218,
+        "verbatim_source": 154,
+        "semantic_consolidation": 46
+      },
+      "relation_levels": {
+        "source_evidence": 530,
+        "semantic_derived": 20
+      },
+      "relation_types": {
+        "related_to": 159,
+        "applies_to": 138,
+        "derives_from": 21,
+        "prerequisite": 10,
+        "has_part": 30,
+        "is_a": 50,
+        "part_of": 104,
+        "contrasts_with": 21,
+        "depends_on": 11,
+        "explains": 6
+      },
+      "cross_chapter": 80,
+      "quarantined": 105,
+      "errors": []
+    },
+    "历史": {
+      "nodes": 1378,
+      "contents": 2716,
+      "relations": 1148,
+      "scope": 1378,
+      "scope_missing": 0,
+      "aliases": 905,
+      "tiers": {
+        "fact": 2460,
+        "explanation": 256
+      },
+      "content_levels": {
+        "faithful_paraphrase_with_quote": 2085,
+        "page_confirmed_explanation": 230,
+        "verbatim_source": 375,
+        "semantic_consolidation": 26
+      },
+      "relation_levels": {
+        "source_evidence": 1135,
+        "semantic_derived": 13
+      },
+      "relation_types": {
+        "part_of": 464,
+        "related_to": 389,
+        "derives_from": 83,
+        "contrasts_with": 37,
+        "applies_to": 41,
+        "prerequisite": 26,
+        "has_part": 83,
+        "is_a": 19,
+        "explains": 6
+      },
+      "cross_chapter": 120,
+      "quarantined": 88,
+      "errors": []
+    },
+    "地理": {
+      "nodes": 723,
+      "contents": 1233,
+      "relations": 541,
+      "scope": 723,
+      "scope_missing": 0,
+      "aliases": 462,
+      "tiers": {
+        "fact": 1002,
+        "explanation": 231
+      },
+      "content_levels": {
+        "faithful_paraphrase_with_quote": 872,
+        "verbatim_source": 130,
+        "page_confirmed_explanation": 182,
+        "semantic_consolidation": 49
+      },
+      "relation_levels": {
+        "source_evidence": 518,
+        "semantic_derived": 23
+      },
+      "relation_types": {
+        "related_to": 185,
+        "part_of": 145,
+        "applies_to": 70,
+        "prerequisite": 5,
+        "derives_from": 10,
+        "contrasts_with": 12,
+        "has_part": 50,
+        "is_a": 48,
+        "explains": 14,
+        "depends_on": 2
+      },
+      "cross_chapter": 46,
+      "quarantined": 84,
+      "errors": []
+    },
+    "思想政治": {
+      "nodes": 1030,
+      "contents": 2395,
+      "relations": 1017,
+      "scope": 1030,
+      "scope_missing": 0,
+      "aliases": 584,
+      "tiers": {
+        "fact": 2019,
+        "explanation": 376
+      },
+      "content_levels": {
+        "faithful_paraphrase_with_quote": 1576,
+        "verbatim_source": 443,
+        "page_confirmed_explanation": 346,
+        "semantic_consolidation": 30
+      },
+      "relation_levels": {
+        "source_evidence": 996,
+        "semantic_derived": 21
+      },
+      "relation_types": {
+        "part_of": 279,
+        "derives_from": 30,
+        "related_to": 356,
+        "is_a": 92,
+        "prerequisite": 22,
+        "applies_to": 66,
+        "contrasts_with": 75,
+        "has_part": 81,
+        "explains": 15,
+        "depends_on": 1
+      },
+      "cross_chapter": 108,
+      "quarantined": 138,
+      "errors": []
+    },
+    "数学": {
+      "nodes": 678,
+      "contents": 750,
+      "relations": 341,
+      "scope": 678,
+      "scope_missing": 0,
+      "aliases": 523,
+      "tiers": {
+        "fact": 446,
+        "explanation": 304
+      },
+      "content_levels": {
+        "verbatim_source": 227,
+        "page_confirmed_explanation": 142,
+        "faithful_paraphrase_with_quote": 219,
+        "semantic_consolidation": 162
+      },
+      "relation_levels": {
+        "source_evidence": 236,
+        "semantic_derived": 105
+      },
+      "relation_types": {
+        "contrasts_with": 7,
+        "related_to": 113,
+        "prerequisite": 6,
+        "is_a": 15,
+        "derives_from": 30,
+        "applies_to": 117,
+        "part_of": 39,
+        "depends_on": 11,
+        "has_part": 2,
+        "explains": 1
+      },
+      "cross_chapter": 26,
+      "quarantined": 1116,
+      "errors": []
+    },
+    "物理": {
+      "nodes": 841,
+      "contents": 1178,
+      "relations": 411,
+      "scope": 841,
+      "scope_missing": 0,
+      "aliases": 603,
+      "tiers": {
+        "fact": 845,
+        "explanation": 333
+      },
+      "content_levels": {
+        "verbatim_source": 522,
+        "faithful_paraphrase_with_quote": 323,
+        "page_confirmed_explanation": 249,
+        "semantic_consolidation": 84
+      },
+      "relation_levels": {
+        "source_evidence": 354,
+        "semantic_derived": 57
+      },
+      "relation_types": {
+        "derives_from": 33,
+        "contrasts_with": 16,
+        "is_a": 15,
+        "applies_to": 116,
+        "related_to": 139,
+        "part_of": 61,
+        "prerequisite": 6,
+        "has_part": 13,
+        "depends_on": 10,
+        "explains": 2
+      },
+      "cross_chapter": 29,
+      "quarantined": 1070,
+      "errors": []
+    },
+    "生物": {
+      "nodes": 754,
+      "contents": 1433,
+      "relations": 603,
+      "scope": 754,
+      "scope_missing": 0,
+      "aliases": 394,
+      "tiers": {
+        "fact": 1199,
+        "explanation": 234
+      },
+      "content_levels": {
+        "faithful_paraphrase_with_quote": 975,
+        "verbatim_source": 224,
+        "page_confirmed_explanation": 205,
+        "semantic_consolidation": 29
+      },
+      "relation_levels": {
+        "source_evidence": 583,
+        "semantic_derived": 20
+      },
+      "relation_types": {
+        "related_to": 228,
+        "part_of": 125,
+        "contrasts_with": 29,
+        "has_part": 47,
+        "applies_to": 80,
+        "derives_from": 14,
+        "is_a": 49,
+        "prerequisite": 15,
+        "explains": 10,
+        "depends_on": 6
+      },
+      "cross_chapter": 27,
+      "quarantined": 85,
+      "errors": []
+    },
+    "英语": {
+      "nodes": 456,
+      "contents": 773,
+      "relations": 192,
+      "scope": 456,
+      "scope_missing": 0,
+      "aliases": 326,
+      "tiers": {
+        "fact": 657,
+        "explanation": 116
+      },
+      "content_levels": {
+        "faithful_paraphrase_with_quote": 567,
+        "page_confirmed_explanation": 96,
+        "verbatim_source": 90,
+        "semantic_consolidation": 20
+      },
+      "relation_levels": {
+        "source_evidence": 171,
+        "semantic_derived": 21
+      },
+      "relation_types": {
+        "part_of": 100,
+        "contrasts_with": 10,
+        "applies_to": 33,
+        "related_to": 23,
+        "derives_from": 1,
+        "is_a": 16,
+        "has_part": 2,
+        "depends_on": 7
+      },
+      "cross_chapter": 2,
+      "quarantined": 478,
+      "errors": []
+    },
+    "语文": {
+      "nodes": 656,
+      "contents": 843,
+      "relations": 253,
+      "scope": 656,
+      "scope_missing": 0,
+      "aliases": 441,
+      "tiers": {
+        "fact": 693,
+        "explanation": 150
+      },
+      "content_levels": {
+        "verbatim_source": 127,
+        "faithful_paraphrase_with_quote": 566,
+        "page_confirmed_explanation": 66,
+        "semantic_consolidation": 84
+      },
+      "relation_levels": {
+        "source_evidence": 235,
+        "semantic_derived": 18
+      },
+      "relation_types": {
+        "part_of": 142,
+        "related_to": 37,
+        "applies_to": 30,
+        "contrasts_with": 10,
+        "has_part": 14,
+        "is_a": 9,
+        "depends_on": 10,
+        "explains": 1
+      },
+      "cross_chapter": 7,
+      "quarantined": 46,
+      "errors": []
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "totals": {
+    "nodes": 7230,
+    "contents": 12744,
+    "relations": 5056,
+    "quarantined": 3210,
+    "cross_chapter": 445
+  }
+}

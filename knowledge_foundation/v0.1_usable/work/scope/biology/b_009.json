@@ -1,0 +1,416 @@
+{
+  "subject": "生物",
+  "batch": 9,
+  "request_ids": [
+    "kfch:生物:2deeaf831e7de536",
+    "kfch:生物:31630ef0e5f408be",
+    "kfch:生物:437439e5e3448972",
+    "kfch:生物:491ca9b7f28edec4",
+    "kfch:生物:4ba0bbfdb4208f77",
+    "kfch:生物:7094e54f927d824d",
+    "kfch:生物:791bd40c9c0ac10b",
+    "kfch:生物:7f8aaf4df575390c",
+    "kfch:生物:8f6191343dae1290",
+    "kfch:生物:99783e75f0e772a1",
+    "kfch:生物:a42bd8a91ad190f8",
+    "kfch:生物:bc6048ab9f36998e",
+    "kfch:生物:c6d885911b2e70a0",
+    "kfch:生物:c956675bfb098b3b",
+    "kfch:生物:d127f88ef3699ba6",
+    "kfch:生物:e2f0e0759fb51efa",
+    "kfch:生物:e9c7430d917246de",
+    "kfch:生物:ee54f8dd574d0824",
+    "kfch:生物:f9fdaa8413d53ab6",
+    "kfch:生物:fd5850cc9c80fd35",
+    "kfch:生物:0aaedcfb48e6ccaf",
+    "kfch:生物:0ffc7fe390d8eebe",
+    "kfch:生物:12507786bbaf595d",
+    "kfch:生物:16540af45f425866",
+    "kfch:生物:1b0a9d82be33b6d4",
+    "kfch:生物:23406cd7c014f853",
+    "kfch:生物:2b1ff4e024548641",
+    "kfch:生物:351b9d490617fdfd",
+    "kfch:生物:3e36bb4007644714",
+    "kfch:生物:408f2711ce16b70c"
+  ],
+  "items": [
+    {
+      "id": "kfch:生物:2deeaf831e7de536",
+      "canonical_name": "DNA甲基化",
+      "node_type": "concept",
+      "definition": "DNA甲基化是在DNA碱基上添加甲基基团的化学修饰，真核生物中多发生于胞嘧啶第5位碳原子，形成5-甲基胞嘧啶。",
+      "scope": "研究对象是DNA碱基的化学修饰及其对基因表达调控的影响；不等同于DNA序列突变。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:31630ef0e5f408be",
+      "canonical_name": "奢侈基因",
+      "node_type": "concept",
+      "definition": "奢侈基因是只在某类细胞中特异性表达的基因，例如卵清蛋白基因和胰岛素基因。",
+      "scope": "与维持细胞基本生命活动普遍表达的管家基因相区分；其表达具有细胞类型特异性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:437439e5e3448972",
+      "canonical_name": "遗传密码的破译实验",
+      "node_type": "experiment",
+      "definition": "遗传密码的破译实验是尼伦伯格和马太利用人工合成的RNA多聚尿嘧啶核苷酸进行体外翻译，确定氨基酸与密码子对应关系的实验。",
+      "scope": "属于遗传信息翻译研究中的经典实验；通过分别加入一种氨基酸并观察多肽合成来推断密码子编码的氨基酸。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:491ca9b7f28edec4",
+      "canonical_name": "遗传信息的转录",
+      "node_type": "process",
+      "definition": "遗传信息的转录是在细胞核内以DNA的一条链为模板，由RNA聚合酶催化合成RNA的过程。",
+      "scope": "转录产物包括mRNA、tRNA、rRNA等；在真核细胞主要发生于细胞核，线粒体和叶绿体中也可发生。",
+      "aliases": [
+        "转录"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:4ba0bbfdb4208f77",
+      "canonical_name": "RNA聚合酶",
+      "node_type": "concept",
+      "definition": "RNA聚合酶是转录过程中催化核糖核苷酸聚合形成RNA，并兼具解旋功能的酶。",
+      "scope": "它以DNA一条链为模板，因此转录过程不需要另加解旋酶；与DNA聚合酶在模板和产物上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:7094e54f927d824d",
+      "canonical_name": "基因、环境因素与性状的关系",
+      "node_type": "concept",
+      "definition": "该知识点说明基因与性状通常不是简单一一对应，一个性状可受多个基因影响，一个基因也可影响多个性状，环境因素同样影响性状表现。",
+      "scope": "用于解释基因、基因表达产物与环境之间相互作用形成的调控网络；区别于单基因决定性状的简化模型。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:791bd40c9c0ac10b",
+      "canonical_name": "基因表达中的数量关系",
+      "node_type": "concept",
+      "definition": "基因表达中的数量关系指理论上蛋白质氨基酸数、mRNA碱基数与基因碱基数之间存在1/3和1/6的比例关系。",
+      "scope": "实际表达因基因含不编码序列、终止密码子不编码氨基酸以及肽链加工剪切等因素，常偏离6比3比1。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:7f8aaf4df575390c",
+      "canonical_name": "mRNA",
+      "node_type": "concept",
+      "definition": "mRNA是信使RNA，携带从DNA转录来的遗传信息，在翻译时作为合成蛋白质的模板。",
+      "scope": "常与核糖体结合；其碱基序列中的密码子决定多肽链的氨基酸顺序。",
+      "aliases": [
+        "信使RNA"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:8f6191343dae1290",
+      "canonical_name": "基因控制性状的间接方式",
+      "node_type": "concept",
+      "definition": "基因控制性状的间接方式是指基因通过控制酶的合成来控制代谢过程，进而控制生物体性状。",
+      "scope": "例如皱粒豌豆中淀粉分支酶基因异常导致淀粉合成受阻；与直接控制蛋白质结构的方式相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:99783e75f0e772a1",
+      "canonical_name": "RNA",
+      "node_type": "concept",
+      "definition": "RNA是由四种核糖核苷酸聚合形成的核酸，元素组成为C、H、O、N、P。",
+      "scope": "RNA通常为单链且比DNA短，包括mRNA、tRNA、rRNA等；在遗传信息传递中可作信使、转运工具或核糖体组成成分。",
+      "aliases": [
+        "核糖核酸"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:a42bd8a91ad190f8",
+      "canonical_name": "密码子",
+      "node_type": "concept",
+      "definition": "密码子是mRNA上决定一个氨基酸的三个相邻碱基。",
+      "scope": "密码子共有64种，具有专一性、简并性和通用性；起始密码子和终止密码子分别参与翻译起始与终止。",
+      "aliases": [
+        "三联体密码"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:bc6048ab9f36998e",
+      "canonical_name": "遗传信息的翻译",
+      "node_type": "process",
+      "definition": "遗传信息的翻译是游离在细胞质中的氨基酸以mRNA为模板，在核糖体上合成具有一定氨基酸顺序的蛋白质的过程。",
+      "scope": "翻译的场所是核糖体；需要tRNA转运氨基酸，并由密码子与反密码子互补配对保证顺序。",
+      "aliases": [
+        "翻译"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:c6d885911b2e70a0",
+      "canonical_name": "原核细胞的转录和翻译偶联",
+      "node_type": "process",
+      "definition": "原核细胞的转录和翻译偶联是指转录尚未结束时，核糖体即可结合到正在合成的mRNA上进行翻译。",
+      "scope": "原核细胞无核膜分隔，因而转录和翻译可在同一时空进行；真核细胞核基因的转录和翻译通常有核膜间隔。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:c956675bfb098b3b",
+      "canonical_name": "中心法则",
+      "node_type": "concept",
+      "definition": "中心法则是克里克提出的概括遗传信息流动过程的法则，包括DNA复制、转录、翻译、RNA复制和逆转录等途径。",
+      "scope": "不同生物或细胞类型的信息传递途径不同，如含逆转录酶的RNA病毒可进行逆转录；它是遗传信息传递规律的总括而非单一过程。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:d127f88ef3699ba6",
+      "canonical_name": "反密码子",
+      "node_type": "concept",
+      "definition": "反密码子是tRNA上与mRNA上对应密码子互补配对的三个碱基。",
+      "scope": "反密码子通过碱基互补配对识别密码子，参与翻译过程中氨基酸的正确排列；与mRNA上的密码子相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:e2f0e0759fb51efa",
+      "canonical_name": "启动子与终止子",
+      "node_type": "concept",
+      "definition": "启动子和终止子是位于DNA上、分别决定转录起始和终止的调控序列，由脱氧核苷酸组成。",
+      "scope": "它们属于DNA层面的转录调控序列，不等同于mRNA上的起始密码子和终止密码子。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含启动子和终止子两个独立的转录调控序列。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:e9c7430d917246de",
+      "canonical_name": "RNA干扰",
+      "node_type": "concept",
+      "definition": "RNA干扰是与靶基因序列同源的双链RNA诱导的序列特异性转录后基因沉默现象，主要干扰mRNA。",
+      "scope": "起作用的包括miRNA、siRNA和piRNA等小分子RNA，可通过结合靶标mRNA阻止翻译或降低其稳定性；不同于DNA序列突变。",
+      "aliases": [
+        "RNAi"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:ee54f8dd574d0824",
+      "canonical_name": "基因控制性状的直接方式",
+      "node_type": "concept",
+      "definition": "基因控制性状的直接方式是指基因通过控制蛋白质的结构直接控制生物体的性状。",
+      "scope": "例如囊性纤维化中CFTR基因突变导致CFTR蛋白结构和功能异常；与通过酶影响代谢的间接方式相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:f9fdaa8413d53ab6",
+      "canonical_name": "组蛋白修饰",
+      "node_type": "concept",
+      "definition": "组蛋白修饰是包括组蛋白甲基化和乙酰化等在内的化学修饰，可影响染色质状态和基因转录。",
+      "scope": "甲基化效应取决于修饰位点、程度和酶的性质，乙酰化一般与转录激活相关；属于表观遗传调控层面。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:fd5850cc9c80fd35",
+      "canonical_name": "rRNA",
+      "node_type": "concept",
+      "definition": "rRNA是核糖体RNA，由DNA转录而来，是核糖体的组成物质。",
+      "scope": "rRNA与蛋白质结合形成核糖体，核糖体是蛋白质合成的场所；与mRNA和tRNA功能不同。",
+      "aliases": [
+        "核糖体RNA"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:生物:0aaedcfb48e6ccaf",
+      "canonical_name": "低温诱导植物细胞染色体数目变化",
+      "node_type": "experiment",
+      "definition": "该实验利用低温抑制纺锤体形成，观察植物细胞染色体数目变化。",
+      "scope": "实验现象为视野中既有正常二倍体细胞，也有染色体数目发生改变的细胞；属于染色体数目变异相关实验。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:0ffc7fe390d8eebe",
+      "canonical_name": "多倍体育种",
+      "node_type": "method",
+      "definition": "多倍体育种是以染色体数目变异为原理，通过低温或秋水仙素处理萌发的种子或幼苗，使染色体数目加倍而培育多倍体的方法。",
+      "scope": "秋水仙素可抑制纺锤体形成，使染色体不能移向细胞两极；与单倍体育种在操作和倍性变化上不同。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:12507786bbaf595d",
+      "canonical_name": "单倍体、二倍体和多倍体",
+      "node_type": "concept",
+      "definition": "单倍体、二倍体和多倍体是按发育起点和染色体组数划分的个体类型：单倍体由配子发育而来，二倍体由受精卵发育且含两个染色体组，多倍体含三个或三个以上染色体组。",
+      "scope": "单倍体不一定只含一个染色体组，关键在发育起点为配子；二倍体和多倍体的发育起点为受精卵。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称包含单倍体、二倍体和多倍体三个并列概念。",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:生物:16540af45f425866",
+      "canonical_name": "染色体变异",
+      "node_type": "concept",
+      "definition": "染色体变异是包括染色体数目变异和染色体结构变异的细胞水平遗传变异。",
+      "scope": "可在光学显微镜下观察到染色体形态或数目改变；与基因突变和基因重组相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:1b0a9d82be33b6d4",
+      "canonical_name": "猫叫综合征",
+      "node_type": "concept",
+      "definition": "猫叫综合征是由人的5号染色体部分缺失引起的染色体结构异常遗传病。",
+      "scope": "属于染色体结构变异导致的遗传病；患者临床表现与染色体缺失有关。",
+      "aliases": [
+        "5p缺失综合征"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:生物:23406cd7c014f853",
+      "canonical_name": "生物变异类型",
+      "node_type": "concept",
+      "definition": "生物变异类型是对生物变异进行分类的知识概念，通常区分不可遗传变异与可遗传变异，并辨析基因突变、基因重组和染色体变异。",
+      "scope": "该对象为变异类型的总括性认识，不展开各变异的具体机制；与具体变异类型辨析方法相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.85
+    },
+    {
+      "id": "kfch:生物:2b1ff4e024548641",
+      "canonical_name": "染色体组数目判定方法",
+      "node_type": "method",
+      "definition": "染色体组数目判定方法是通过染色体形态、基因型或染色体条数与形态数的比值判断细胞内染色体组数的方法。",
+      "scope": "依据细胞内同形态染色体的条数或控制同一性状的基因出现次数进行判定；适用于染色体组数分析而非具体基因突变检测。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:生物:351b9d490617fdfd",
+      "canonical_name": "生物变异类型辨析",
+      "node_type": "method",
+      "definition": "生物变异类型辨析是比较基因突变、基因重组和染色体变异在适用范围、类型、发生时期、结果、光学显微镜下是否可见和意义等方面区别的方法。",
+      "scope": "用于区分三类可遗传变异；与仅罗列变异类型的概念性知识不同，侧重比较与判定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.92
+    },
+    {
+      "id": "kfch:生物:3e36bb4007644714",
+      "canonical_name": "基因突变",
+      "node_type": "concept",
+      "definition": "基因突变是DNA分子中发生碱基的增添、缺失或替换，引起基因碱基序列改变的现象。",
+      "scope": "基因突变可产生新基因，是生物变异的根本来源；可发生在生长发育各时期，主要发生在细胞分裂前的间期。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:生物:408f2711ce16b70c",
+      "canonical_name": "染色体数目变异",
+      "node_type": "concept",
+      "definition": "染色体数目变异是细胞内个别染色体增加或减少，或以一套完整的非同源染色体为基数成倍增加或成套减少的变异。",
+      "scope": "包括非整倍体和整倍体变化，如三倍体无子西瓜；与染色体结构变异相区分。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

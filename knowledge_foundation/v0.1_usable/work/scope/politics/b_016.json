@@ -1,0 +1,430 @@
+{
+  "subject": "思想政治",
+  "batch": 16,
+  "request_ids": [
+    "kfch:思想政治:30c8703de12de10c",
+    "kfch:思想政治:429dc34f83ebf612",
+    "kfch:思想政治:4f93590ab5d27ab5",
+    "kfch:思想政治:5063f5f8bb645abc",
+    "kfch:思想政治:579a1e59c782b309",
+    "kfch:思想政治:59b4e6dcc6618539",
+    "kfch:思想政治:7611e7c6511c2489",
+    "kfch:思想政治:7a0df78979296558",
+    "kfch:思想政治:8546fd80480c2c1d",
+    "kfch:思想政治:8879b364b9aa5819",
+    "kfch:思想政治:915d52b7ba7519ef",
+    "kfch:思想政治:98a340aa17e8f065",
+    "kfch:思想政治:a4a128b280f164cb",
+    "kfch:思想政治:b2d02a3ccb28ade9",
+    "kfch:思想政治:b68370c173e36132",
+    "kfch:思想政治:bb2a9c062a69db13",
+    "kfch:思想政治:bb4bb9111d5a5236",
+    "kfch:思想政治:c0602ed62c2029cf",
+    "kfch:思想政治:c296cf2c9d5e4264",
+    "kfch:思想政治:cf2528c5ac0472c6",
+    "kfch:思想政治:e50c4a1859841ba9",
+    "kfch:思想政治:e8f07efe99df63af",
+    "kfch:思想政治:ef73bd2c27e6213f",
+    "kfch:思想政治:01d6e09a37f8a3b0",
+    "kfch:思想政治:051dbbf4a5da9896",
+    "kfch:思想政治:081523f4678c1e48",
+    "kfch:思想政治:0ba460d20be1af2c",
+    "kfch:思想政治:128740eaebc56a08",
+    "kfch:思想政治:1658639aff74c693",
+    "kfch:思想政治:1909ed3ebab5cb49"
+  ],
+  "items": [
+    {
+      "id": "kfch:思想政治:30c8703de12de10c",
+      "canonical_name": "政党",
+      "node_type": "concept",
+      "definition": "政党是在阶级基础上产生的、阶级斗争发展到一定阶段的政治组织，通常以执政或参与国家政权为目标，阶级性是政党的本质属性。",
+      "scope": "适用于分析政党与国家政权、阶级利益的关系；与一般社会团体相比，政党以夺取、参与或影响国家政权为核心活动。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:429dc34f83ebf612",
+      "canonical_name": "马克思主义国家理论",
+      "node_type": "principle",
+      "definition": "马克思主义国家理论是透过国家现象揭示国家本质的理论，认为国家是阶级矛盾不可调和的产物，是阶级统治的工具。",
+      "scope": "用于说明国家的起源、本质和职能；与一般政治学国家理论相比，它强调国家的阶级性和历史性。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:4f93590ab5d27ab5",
+      "canonical_name": "政党制度",
+      "node_type": "concept",
+      "definition": "政党制度是一个国家关于政党参与国家政权、掌握或影响国家政权的制度安排，包括一党制、两党制、多党制等类型。",
+      "scope": "用于区分不同国家政党执政和参政方式；中国实行中国共产党领导的多党合作和政治协商制度，属于新型政党制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:5063f5f8bb645abc",
+      "canonical_name": "国家安全",
+      "node_type": "concept",
+      "definition": "国家安全是国家政权、主权、统一和领土完整、人民福祉、经济社会可持续发展等重大利益处于没有危险和不受内外威胁的状态，以及保障持续安全状态的能力。",
+      "scope": "用于说明国家生存和发展的基本前提；国家主权是国家安全的核心，国家安全利益是国家最高利益。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:579a1e59c782b309",
+      "canonical_name": "利益集团",
+      "node_type": "concept",
+      "definition": "利益集团是具有共同利益，向政府或社会提出诉求或以合法手段施加压力，借以影响公共政策，以争取其团体及成员利益的社会团体。",
+      "scope": "主要适用于分析现代政治体系中团体影响公共决策的活动；其目标是在既有政治体制内进行合法活动，不同于政党以执政为主要目标。",
+      "aliases": [
+        "压力集团"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:59b4e6dcc6618539",
+      "canonical_name": "国家本质",
+      "node_type": "concept",
+      "definition": "国家本质是指国家是一定阶级对其他阶级的专政，体现统治阶级的意志和利益。",
+      "scope": "用于判断国家性质即国体；与一般国家现象、国家形式相区别，强调国家的阶级属性。",
+      "aliases": [
+        "国家性质"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:7611e7c6511c2489",
+      "canonical_name": "国家职能",
+      "node_type": "concept",
+      "definition": "国家职能是国家在实现阶级统治和社会管理中所承担的职责和功能，包括政治统治职能和社会管理职能。",
+      "scope": "由国家性质决定并体现国家性质；政治统治职能主要依靠军队、警察、法庭、监狱等，社会管理职能涉及公共事务管理。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:7a0df78979296558",
+      "canonical_name": "行政区划",
+      "node_type": "concept",
+      "definition": "行政区划是国家为管理便利和有效而对全国领土进行的区域划分和分层，形成中央与地方及各级地方之间的关系。",
+      "scope": "其界线和分层需考虑民族、宗教、历史、地理、文化、经济、军事等因素；不同于国家结构形式对中央与地方职权的根本安排。",
+      "aliases": [
+        "行政区域划分"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:8546fd80480c2c1d",
+      "canonical_name": "国家统一",
+      "node_type": "concept",
+      "definition": "国家统一是指国家主权和领土完整不受分割，全体人民共同维护祖国和平统一和民族团结的状态与目标。",
+      "scope": "用于说明中国坚持一个中国原则、反对台湾独立和分裂国家行为；与民族团结、反对外来侵占和独立自主外交相联系。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:8879b364b9aa5819",
+      "canonical_name": "邦联制",
+      "node_type": "concept",
+      "definition": "邦联制是主权国家为某种共同利益而组成的国家联盟，成员国保持对内对外主权，没有统一宪法和强制约束力。",
+      "scope": "邦联不是真正意义上的国家，不具有完整国际法主体资格；与联邦制不同，联邦制组成单位是享有相对主权的完整政治实体。",
+      "aliases": [
+        "邦联"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:915d52b7ba7519ef",
+      "canonical_name": "国家结构形式",
+      "node_type": "concept",
+      "definition": "国家结构形式是国家纵向划分中央与地方职权、处理整体与组成部分关系的制度形式，如单一制和联邦制。",
+      "scope": "主要指向中央与地方职权划分，是纵向划分职权；与政权组织形式即横向划分国家机关职权不同。",
+      "aliases": [
+        "国家结构"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:98a340aa17e8f065",
+      "canonical_name": "半总统制",
+      "node_type": "institution",
+      "definition": "半总统制是兼有总统制和议会制特征的政体，总统由选举产生并拥有一定行政权力，但政府首脑由内阁总理担任并向议会负责。",
+      "scope": "用于区分总统制与议会制；总统不是政府首脑，政府首脑向议会而非向总统负责。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:a4a128b280f164cb",
+      "canonical_name": "主权",
+      "node_type": "concept",
+      "definition": "主权是国家统一而不可分割的最高权力，是一个国家的生命和灵魂。",
+      "scope": "对内表现为至高无上性，对外表现为独立自主性；与主权国家的具体权利不同，主权是这些权利的基础。",
+      "aliases": [
+        "国家主权"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:b2d02a3ccb28ade9",
+      "canonical_name": "主权国家义务",
+      "node_type": "concept",
+      "definition": "主权国家义务是主权国家在享有基本权利的同时必须承担的国际法义务，包括不侵犯别国、不干涉他国内政、以和平方式解决国际争端等。",
+      "scope": "适用于分析主权国家在国际关系中的行为边界；与主权国家的基本权利相对应，二者共同构成主权国家在国际法上的地位。",
+      "aliases": [
+        "主权国家的义务"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:b68370c173e36132",
+      "canonical_name": "国家制度",
+      "node_type": "concept",
+      "definition": "国家制度是国体与政体的统一，即国家内容和国家形式的统一。",
+      "scope": "用于整体说明国家性质及其政权组织形式；国体决定政体，政体体现国体，二者共同构成国家制度。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:bb2a9c062a69db13",
+      "canonical_name": "联邦制",
+      "node_type": "concept",
+      "definition": "联邦制是联合的国家，其组成单位是享有相对主权的完整政治实体，整体与组成部分的权限由联邦宪法规定。",
+      "scope": "联邦与组成部分在各自权限范围内享有最高权力并直接行使于人民，相互间不得任意干涉；与邦联制不同，联邦是真正意义上的国家。",
+      "aliases": [
+        "联邦"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:bb4bb9111d5a5236",
+      "canonical_name": "资本主义民主",
+      "node_type": "concept",
+      "definition": "资本主义民主是建立在资本主义私有制基础上、体现资产阶级专政的民主制度，本质是资产阶级当家作主。",
+      "scope": "享有民主的主体主要是资产阶级，具有虚伪性和欺骗性；与社会主义民主在国家性质、民主本质和享有主体上不同。",
+      "aliases": [
+        "资产阶级民主"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:c0602ed62c2029cf",
+      "canonical_name": "主权国家的基本权利",
+      "node_type": "concept",
+      "definition": "主权国家的基本权利是主权国家在国际法上享有的独立权、管辖权、平等权和自卫权等权利。",
+      "scope": "用于说明主权国家在国际关系中的资格和能力；与主权国家义务相对应，权利行使不得侵犯他国合法权利。",
+      "aliases": [
+        "主权国家基本权利"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch:思想政治:c296cf2c9d5e4264",
+      "canonical_name": "总体国家安全观",
+      "node_type": "principle",
+      "definition": "总体国家安全观是以人民安全为宗旨、以政治安全为根本、以经济安全为基础、以军事科技文化社会安全为保障、以促进国际安全为依托的国家安全理念。",
+      "scope": "要求统筹外部安全和内部安全、国土安全和国民安全、传统安全和非传统安全、自身安全和共同安全；用于指导维护和塑造国家安全。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:cf2528c5ac0472c6",
+      "canonical_name": "影响国家结构形式的因素",
+      "node_type": "concept",
+      "definition": "影响国家结构形式的因素是指阶级、民族、历史、文化等综合作用于国家选择中央与地方关系形式的条件。",
+      "scope": "人口、领土、政权和主权是国家存在和发展的基本条件，也是选择国家结构形式时必须面对的基本问题；与具体国家结构形式相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch:思想政治:e50c4a1859841ba9",
+      "canonical_name": "代议制",
+      "node_type": "institution",
+      "definition": "代议制是由选举产生的、代表民意的机关来行使国家权力的制度，实质上是一种间接民主。",
+      "scope": "是现代民主政体的共同特征和公民与国家之间的政治纽带；与直接民主相区别。",
+      "aliases": [
+        "代议民主制"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:e8f07efe99df63af",
+      "canonical_name": "一国两制",
+      "node_type": "institution",
+      "definition": "一国两制是在祖国统一前提下，国家主体坚持社会主义制度，台湾、香港、澳门保持原有资本主义制度和生活方式长期不变，并享有高度自治权的制度安排。",
+      "scope": "适用于处理国家统一与特别行政区高度自治的关系；高度自治权不是固有的，唯一来源是中央授权，不是完全自治。",
+      "aliases": [
+        "一个国家，两种制度"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:ef73bd2c27e6213f",
+      "canonical_name": "民主共和制",
+      "node_type": "institution",
+      "definition": "民主共和制是遵循民主基本原则建立起来、国家权力机关和国家元首一般经由选举产生的政体。",
+      "scope": "在资本主义国家，其实质是金钱民主和资本统治；与君主立宪制等政体相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:01d6e09a37f8a3b0",
+      "canonical_name": "中国智慧的生动实践",
+      "node_type": "concept",
+      "definition": "中国智慧的生动实践是指中国以共建一带一路为重点扩大开放、支持多边贸易体制、开展公共外交等推动构建人类命运共同体的实践。",
+      "scope": "用于说明中国在国际合作和全球治理中的具体行动；与构建人类命运共同体的理念目标相联系但侧重点在实践举措。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.9
+    },
+    {
+      "id": "kfch:思想政治:051dbbf4a5da9896",
+      "canonical_name": "构建人类命运共同体",
+      "node_type": "principle",
+      "definition": "构建人类命运共同体是习近平外交思想的核心理念，主张从政治、安全、经济、文化、生态五方面建设五个世界，是中国外交追求的崇高目标。",
+      "scope": "其必要性在于全球治理体系变革加速、各国相互依存加深，世界不稳定性不确定性突出；用于分析中国外交理念和全球治理主张。",
+      "aliases": [
+        "人类命运共同体"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:081523f4678c1e48",
+      "canonical_name": "单极格局",
+      "node_type": "concept",
+      "definition": "单极格局是某一主要大国或国家集团在国际政治中占主导地位、缺乏抗衡力量并推行自身意志的国际格局。",
+      "scope": "该霸权国或国家集团实力远超其他国家，能在一段时期内强行推行其意志；与世界多极化趋势相对。",
+      "aliases": [
+        "单极世界"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch:思想政治:0ba460d20be1af2c",
+      "canonical_name": "国家利益",
+      "node_type": "concept",
+      "definition": "国家利益不是抽象的，归根结底是该国统治阶级意志和利益的体现，是主权国家对外活动的出发点和落脚点。",
+      "scope": "国家间的共同利益是国家合作的基础，利益对立是引起国家冲突的根源；用于分析国际关系的实质和动因。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:128740eaebc56a08",
+      "canonical_name": "全人类共同价值",
+      "node_type": "concept",
+      "definition": "全人类共同价值是指和平、发展、公平、正义、民主、自由等为各国人民普遍认同的价值。",
+      "scope": "用于分析全球治理和国际交往中的价值共识；与所谓普世价值不同，强调尊重文明多样性和各国自主选择。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch:思想政治:1658639aff74c693",
+      "canonical_name": "共建“一带一路”",
+      "node_type": "concept",
+      "definition": "共建一带一路是以共商共建共享为原则，以政策沟通、设施联通、贸易畅通、资金融通、民心相通为主要内容的国际合作倡议。",
+      "scope": "核心是与沿线国家发展战略对接、实现共同发展，秉持和平合作、开放包容、互学互鉴、互利共赢的丝路精神；用于分析中国对外开放和国际合作实践。",
+      "aliases": [
+        "一带一路"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch:思想政治:1909ed3ebab5cb49",
+      "canonical_name": "促进和平与发展的因素",
+      "node_type": "principle",
+      "definition": "促进和平与发展的因素是指经济全球化加深各国相互依赖、不同力量中心相互制衡、谈判与对话成为解决冲突主要手段等有利于世界和平与发展的条件。",
+      "scope": "用于分析当今世界和平与发展面临的有利条件；与和平与发展的主要障碍相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}

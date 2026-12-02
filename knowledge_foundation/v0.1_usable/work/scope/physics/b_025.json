@@ -1,0 +1,436 @@
+{
+  "subject": "物理",
+  "batch": 25,
+  "request_ids": [
+    "kfch2:物理:ae34ff15c137b0bf",
+    "kfch2:物理:b710a4ccdb7a78e0",
+    "kfch2:物理:ba4b49d2e128eb1a",
+    "kfch2:物理:bd5ccd94981935ec",
+    "kfch2:物理:d8f055c440ec4ff1",
+    "kfch2:物理:e64b35ff6608ea93",
+    "kfch2:物理:ea2b1be6223361e8",
+    "kfch2:物理:ebc86b0ae9d52585",
+    "kfch2:物理:edf028db93ab73f0",
+    "kfch2:物理:efec174444c0696e",
+    "kfch2:物理:f0ace695e40eaa1c",
+    "kfch2:物理:fd49126181c5739b",
+    "kfch2:物理:02f1f0962ad8a697",
+    "kfch2:物理:057a169d3ee98b35",
+    "kfch2:物理:15e5b0fd335c2089",
+    "kfch2:物理:163b95764f947208",
+    "kfch2:物理:1cb5f81f1f173124",
+    "kfch2:物理:20bbbafe512f1db2",
+    "kfch2:物理:21cb77cdf8356b80",
+    "kfch2:物理:301c977367d2c551",
+    "kfch2:物理:31f97b1c5c016102",
+    "kfch2:物理:32dc2d331023d341",
+    "kfch2:物理:39c58a9aa9a5bb36",
+    "kfch2:物理:3c68645829fc3eb1",
+    "kfch2:物理:4681448e9c082c92",
+    "kfch2:物理:4732792160cae421",
+    "kfch2:物理:58f53d775b10853c",
+    "kfch2:物理:635637ad20c968a1",
+    "kfch2:物理:65026d666d7f68bf",
+    "kfch2:物理:68052909eb1669e7"
+  ],
+  "items": [
+    {
+      "id": "kfch2:物理:ae34ff15c137b0bf",
+      "canonical_name": "功W的正负分析",
+      "node_type": "method",
+      "definition": "在热力学第一定律的符号约定下分析气体做功的正负：体积增大时系统对外做功，W取负值；体积减小时外界对系统做功，W取正值；向真空自由膨胀时W=0。",
+      "scope": "适用于以ΔU=Q+W为表达式的热力学过程，用于判断体积变化对应功的正负；不涉及非体积功。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:b710a4ccdb7a78e0",
+      "canonical_name": "热力学第二定律克劳修斯表述",
+      "node_type": "law",
+      "definition": "热力学第二定律的克劳修斯表述指出，热量不能自发地从低温物体传到高温物体；实现相反方向的传递必须伴随外界做功或其他变化。",
+      "scope": "用于判断传热过程的方向性，是热力学第二定律的一种表述；并不否定在外界做功条件下实现制冷。",
+      "aliases": [
+        "克劳修斯表述"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:ba4b49d2e128eb1a",
+      "canonical_name": "热力学第一定律表达式",
+      "node_type": "formula",
+      "definition": "热力学第一定律的定量表达式为ΔU=Q+W，表示系统内能变化等于系统吸收的热量与外界对系统做功之和。",
+      "scope": "适用于热力学系统，其中W和Q需按统一符号约定取值；对绝热、等容等具体过程可作相应简化。",
+      "aliases": [
+        "ΔU=Q+W",
+        "热力学第一定律公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:bd5ccd94981935ec",
+      "canonical_name": "制冷机与热机工作过程",
+      "node_type": "application",
+      "definition": "热机从高温热库吸热，一部分转化为功，另一部分向低温热库放热；制冷机需外界做功才能把热量从低温热库送往高温热库。",
+      "scope": "用于分析热机与制冷机的能量流向和过程方向性，体现热力学第二定律；不能据此认为热量可自发逆向传递。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "名称涵盖热机和制冷机两种装置的工作过程，宜分别理解其能量流向。",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:d8f055c440ec4ff1",
+      "canonical_name": "第二类永动机",
+      "node_type": "concept",
+      "definition": "第二类永动机是一种设想中的热机，能从单一热源吸收热量并全部用来做功，而不引起其他变化。",
+      "scope": "用于说明热力学第二定律的另一种表述；它不违背能量守恒，但违背热力学第二定律，因而不能制成。",
+      "aliases": [
+        "单热源热机"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:e64b35ff6608ea93",
+      "canonical_name": "改变内能的两种方式",
+      "node_type": "concept",
+      "definition": "改变系统内能有做功和传热两种方式；两者在改变内能的效果上等效，但能量转化或转移的机制不同。",
+      "scope": "适用于热力学系统内能变化的定性分析；做功对应其他形式能与内能的转化，传热对应内能之间的转移。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:ea2b1be6223361e8",
+      "canonical_name": "能量守恒定律的意义",
+      "node_type": "property",
+      "definition": "能量守恒定律的意义在于揭示各种自然现象可用能量这一公共量度联系起来，表明不同物质运动形式可以相互转化，且能量总量保持不变。",
+      "scope": "用于理解该定律在物理学乃至自然科学中的统一作用；具体过程中仍需结合能量转化关系进行计算。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.93
+    },
+    {
+      "id": "kfch2:物理:ebc86b0ae9d52585",
+      "canonical_name": "能源与环境",
+      "node_type": "application",
+      "definition": "能源与环境关注化石能源使用带来的资源有限性和环境破坏，如温室效应、酸雨和浮尘污染，以及太阳能等清洁新能源的开发前景。",
+      "scope": "用于分析能源利用的可持续性与环境影响；讨论对象包括化石能源和太阳能、风能、水能、生物质能等新能源。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.94
+    },
+    {
+      "id": "kfch2:物理:edf028db93ab73f0",
+      "canonical_name": "热力学第一定律符号法则",
+      "node_type": "method",
+      "definition": "热力学第一定律符号法则规定：W取正表示外界对系统做功，取负表示系统对外界做功；Q取正表示吸热，取负表示放热；ΔU取正表示内能增加，取负表示内能减少。",
+      "scope": "适用于使用ΔU=Q+W形式的计算；判断功的正负时，体积减小对应外界对系统做正功，体积增大对应系统对外界做正功。",
+      "aliases": [
+        "符号规定"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:efec174444c0696e",
+      "canonical_name": "绝热过程",
+      "node_type": "process",
+      "definition": "绝热过程是系统与外界之间没有热量交换的热力学过程，即Q=0。",
+      "scope": "适用于过程进行得很快或系统被良好绝热材料包围、可近似忽略热交换的情形；过程中内能变化由做功决定。",
+      "aliases": [
+        "绝热变化"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:f0ace695e40eaa1c",
+      "canonical_name": "气体状态变化图像分析",
+      "node_type": "method",
+      "definition": "气体状态变化图像分析是利用p-V、V-T、p-T等图像判断气体做功、吸放热和内能变化的方法，需结合等温、等容、等压过程的特征。",
+      "scope": "适用于理想气体状态变化过程的定性或半定量分析；图像面积或趋势用于判断功和热量，不能脱离过程性质直接套用。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:fd49126181c5739b",
+      "canonical_name": "第一类永动机不可能制成",
+      "node_type": "principle",
+      "definition": "第一类永动机是不可能制成的机器，它不需要外界能量供给却能持续对外做功，违背能量守恒定律。",
+      "scope": "用于说明能量守恒定律的普遍性；任何对外做功都必须以系统内能减少或其他能量输入为代价。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:02f1f0962ad8a697",
+      "canonical_name": "线状谱",
+      "node_type": "concept",
+      "definition": "线状谱是发射光谱中表现为一条条分立亮线的光谱，由原子发光形成。",
+      "scope": "常用于光谱分析，反映原子的特征能级；与连续谱和吸收光谱相区别。",
+      "aliases": [
+        "明线光谱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:057a169d3ee98b35",
+      "canonical_name": "物质波",
+      "node_type": "concept",
+      "definition": "物质波是与运动的实物粒子相联系的波，也称德布罗意波，体现实物粒子的波动性。",
+      "scope": "适用于一切运动的实物粒子；其波长和频率由粒子的动量与能量通过德布罗意关系确定。",
+      "aliases": [
+        "德布罗意波"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:15e5b0fd335c2089",
+      "canonical_name": "阴极射线",
+      "node_type": "concept",
+      "definition": "阴极射线是稀薄气体放电时从阴极发出的一种射线，能使荧光物质发光。",
+      "scope": "是研究电子性质的历史对象；其本质后来被认定为带负电的电子流。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:163b95764f947208",
+      "canonical_name": "连续谱",
+      "node_type": "concept",
+      "definition": "连续谱是发射光谱中表现为连在一起的光带、没有明显分立亮线的光谱。",
+      "scope": "由炽热固体、液体或高压气体等发出；与线状谱和吸收光谱相区别。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:1cb5f81f1f173124",
+      "canonical_name": "遏止电压",
+      "node_type": "concept",
+      "definition": "遏止电压是使光电流减小到零所需施加的反向电压，通常记作Uc。",
+      "scope": "用于光电效应实验，满足eUc=Ekmax；其大小与入射光频率有关，与光强无关。",
+      "aliases": [
+        "Uc"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:20bbbafe512f1db2",
+      "canonical_name": "黑体辐射",
+      "node_type": "concept",
+      "definition": "黑体辐射是黑体向外辐射电磁波的现象；黑体不反射电磁波，但其辐射强度按波长的分布只与黑体温度有关。",
+      "scope": "用于研究热辐射规律和量子论起源；经典理论解释紫外区失败，需引入能量量子化。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:21cb77cdf8356b80",
+      "canonical_name": "里德伯常量",
+      "node_type": "constant",
+      "definition": "里德伯常量是巴耳末公式等氢原子光谱公式中的常量，常用R∞表示，原文给出其值约为1.10×10^7 m^-1。",
+      "scope": "适用于氢原子光谱波长关系的计算；与具体谱线系公式配合使用。",
+      "aliases": [
+        "R∞",
+        "里德伯常数"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:301c977367d2c551",
+      "canonical_name": "密立根油滴实验",
+      "node_type": "experiment",
+      "definition": "密立根油滴实验是密立根在1909至1913年间通过测量油滴所带电荷精确测定电子电荷量的实验。",
+      "scope": "用于测定基本电荷量，证明电荷量具有量子化特征；实验结论支持电子电荷量e的精确值。",
+      "aliases": [
+        "油滴实验"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:31f97b1c5c016102",
+      "canonical_name": "频率条件",
+      "node_type": "formula",
+      "definition": "频率条件指出原子在两个能级间跃迁时吸收或放出光子的频率由能级差决定，满足hν=En-Em。",
+      "scope": "适用于原子能级跃迁；发射时从高能级到低能级，吸收时从低能级到高能级。",
+      "aliases": [
+        "跃迁频率条件"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:32dc2d331023d341",
+      "canonical_name": "电子发现",
+      "node_type": "event",
+      "definition": "电子发现是指汤姆孙通过阴极射线实验证实电子存在，因而被公认为电子的发现者这一历史事件。",
+      "scope": "属于原子结构建立过程中的重要实验事实；它说明原子内部有带负电的电子，但不等同于电子概念本身。",
+      "aliases": [
+        "汤姆孙发现电子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.95
+    },
+    {
+      "id": "kfch2:物理:39c58a9aa9a5bb36",
+      "canonical_name": "德布罗意关系",
+      "node_type": "formula",
+      "definition": "德布罗意关系给出实物粒子的波动性与粒子性的联系，即频率ν=ε/h，波长λ=h/p。",
+      "scope": "适用于所有运动的实物粒子；用于计算物质波的波长和频率，与光子的能量动量关系形式相近但对象不同。",
+      "aliases": [
+        "德布罗意公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:3c68645829fc3eb1",
+      "canonical_name": "逸出功",
+      "node_type": "concept",
+      "definition": "逸出功是使电子脱离某种金属所需外界做功的最小值，通常用W0表示。",
+      "scope": "用于光电效应方程hν=Ekmax+W0；不同金属的逸出功不同，是金属材料的属性。",
+      "aliases": [
+        "W0"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:4681448e9c082c92",
+      "canonical_name": "基态与激发态",
+      "node_type": "concept",
+      "definition": "原子中能量最低的状态叫基态，其他能量较高的状态叫激发态。",
+      "scope": "用于描述原子能级和跃迁；原子从基态吸收能量可跃迁到激发态，从激发态向低能级跃迁可发光。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    },
+    {
+      "id": "kfch2:物理:4732792160cae421",
+      "canonical_name": "吸收光谱",
+      "node_type": "concept",
+      "definition": "吸收光谱是连续谱中某些波长的光被物质吸收后形成的光谱，表现为连续背景上的暗线。",
+      "scope": "用于分析物质对特定波长光的吸收特征；与发射光谱中的线状谱相对应。",
+      "aliases": [
+        "暗线光谱"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:58f53d775b10853c",
+      "canonical_name": "氢原子跃迁谱线数",
+      "node_type": "formula",
+      "definition": "氢原子跃迁谱线数描述大量氢原子从量子数n的激发态向低能级跃迁时可能辐射的谱线频率种数，N=Cn2=n(n-1)/2；单个氢原子最多有n-1种。",
+      "scope": "适用于氢原子能级跃迁的计数问题；大量原子与单个原子的计数结果不同，需看清前提。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.96
+    },
+    {
+      "id": "kfch2:物理:635637ad20c968a1",
+      "canonical_name": "电子",
+      "node_type": "concept",
+      "definition": "电子是组成阴极射线的带负电基本粒子，其电荷量约为e=1.602176634×10^-19 C。",
+      "scope": "是原子的组成部分；在光电效应、阴极射线和原子跃迁等过程中作为研究对象出现。",
+      "aliases": [
+        "负电子"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:65026d666d7f68bf",
+      "canonical_name": "光电子",
+      "node_type": "concept",
+      "definition": "光电子是光电效应中从金属表面逸出的电子。",
+      "scope": "专指由光照射金属后逸出的电子；其最大初动能由入射光频率和金属逸出功决定。",
+      "aliases": [],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.98
+    },
+    {
+      "id": "kfch2:物理:68052909eb1669e7",
+      "canonical_name": "巴耳末公式",
+      "node_type": "formula",
+      "definition": "巴耳末公式描述氢原子可见光区谱线波长与能级量子数的关系，形式为1/λ=R∞(1/2^2-1/n^2)，n=3,4,5…。",
+      "scope": "适用于氢原子巴耳末系谱线；计算时取n为大于2的整数。",
+      "aliases": [
+        "巴耳末系公式"
+      ],
+      "duplicate_of": null,
+      "split_note": "",
+      "object_kind": "knowledge",
+      "confidence": 0.97
+    }
+  ],
+  "error": null,
+  "coverage": "30/30"
+}
