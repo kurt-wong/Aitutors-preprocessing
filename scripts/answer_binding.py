@@ -327,9 +327,15 @@ def _sha16(s: str) -> str:
 
 
 def _slice_block(lines: list, el):
-    if not el or el[0] is None:
+    if not isinstance(el, (list, tuple)) or len(el) < 2 or el[0] is None:
         return None, ()
-    a, b = int(el[0]), int(el[1]) if len(el) > 1 and el[1] is not None else int(el[0])
+    if isinstance(el[0], (list, tuple)) or isinstance(el[1], (list, tuple)):
+        return None, ()
+    try:
+        a = int(el[0])
+        b = int(el[1]) if el[1] is not None else a
+    except (TypeError, ValueError):
+        return None, ()
     if a < 1 or b > len(lines) or b < a:
         return None, (a, b)
     return "\n".join(lines[a - 1:b]), (a, b)

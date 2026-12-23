@@ -61,7 +61,7 @@ LOG_FILE = os.path.join(BASE, "logs", "ocr_batch_log.txt")
 MANIFEST_FILE = os.path.join(BASE, "data", "ocr_output_manifest.jsonl")
 
 session = requests.Session()
-session.verify = False
+session.verify = os.environ.get("OCR_CA_BUNDLE", True)
 session.proxies = {
     "http": "http://127.0.0.1:58182",
     "https": "http://127.0.0.1:58182",
@@ -127,9 +127,11 @@ def extract_grade_subject(filename):
     return grade, subject
 
 def _magic_ok(head):
-    """JPEG / PNG / GIF / WEBP 魔数。"""
+    """JPEG / PNG / GIF / WEBP / TIFF / BMP 魔数（输入格式与 OCR API 无关）。"""
     return (head.startswith(b"\xff\xd8") or head.startswith(b"\x89PNG")
-            or head.startswith(b"GIF8") or head.startswith(b"RIFF"))
+            or head.startswith(b"GIF8") or head.startswith(b"RIFF")
+            or head.startswith(b"II*\x00") or head.startswith(b"MM\x00*")
+            or head.startswith(b"BM"))
 
 
 _TRUE_ENV = {"1", "true", "yes"}
@@ -213,7 +215,7 @@ IMG_SRC_RE = re.compile(r'<img[^>]*src="([^"]*)"')
 
 # 图片下载独立会话:直连,不随 OCR 会话的 mitm/系统代理(批量与直调行为一致)
 _dl_session = requests.Session()
-_dl_session.verify = False
+_dl_session.verify = os.environ.get("OCR_CA_BUNDLE", True)
 _dl_session.proxies = {}
 _dl_session.trust_env = False
 
@@ -711,4 +713,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

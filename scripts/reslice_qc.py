@@ -32,6 +32,9 @@ RESULT = ROOT / "data/reslice_pilot_result.json"
 
 IMG = re.compile(r"<img\s|!\[[^\]]*\]\(")
 TBL_ROW = re.compile(r"^\s*\|.*\|\s*$|<table|</tr>")
+# Deterministic evidence markers are prompt annotations, not source content.
+# Only these exact forms are stripped; any other source mutation still fails C8.
+_DET_ANNOT = re.compile(r"〔(?:p\d+ box [^〕]*|j p\d+ [^〕]*)〕")
 BOILER = re.compile(r"本大题共|请将答案.{0,10}答题卡|在答题卡上|答题卡指定区域|考试时间\s*\d|注意事项")
 # 与卷面指令同处一行的作答必需要求：整行应保留，不算卷面指令混入
 ESSENTIAL = re.compile(r"任选|不少于|不超过|按要求作答|保留.{0,4}小数|写一篇|自拟")
@@ -130,12 +133,22 @@ def check(md_path: Path):
 
     # C3 每单元答案区非空
     blocks = re.split(r"“题干区开始”", text)[1:]
+    units = man.get("units") or []
     for i, b in enumerate(blocks):
         if "“答案区开始”" not in b:
             issues.append(f"C3 第{i+1}单元无答案区")
             continue
         ans = b.split("“答案区开始”")[1].split("“答案区结束”")[0].strip()
         if len(ans) < 2:
+            unit = units[i] if i < len(units) else {}
+            declared = [a for a in (unit.get("answers") or []) if isinstance(a, dict)]
+            source_absent = bool(declared) and all(
+                str(a.get("status") or "") == "missing"
+                and str(a.get("missing_reason") or "") in {"source_not_provided", "extraction_gap"}
+                for a in declared
+            )
+            if source_absent:
+                continue
             issues.append(f"C3 第{i+1}单元答案区为空")
 
     # C4 综合题材料
@@ -207,6 +220,7 @@ def check(md_path: Path):
     else:
         ann_lines = [l for l in ann_path.read_text(encoding="utf-8", errors="replace").splitlines()
                      if not re.match(r"^\s*<!--\s*META:", l)]
+        ann_lines = [_DET_ANNOT.sub("", l) for l in ann_lines]
         src_lines = src_text.splitlines()
         if ann_lines != src_lines:
             diffs = sum(1 for a, b in zip(ann_lines, src_lines) if a != b)

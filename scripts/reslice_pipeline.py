@@ -612,6 +612,22 @@ def _answer_completeness_from_evidence(u: dict, lines: list) -> str:
     """
     ae = u.get("answer_evidence") if isinstance(u.get("answer_evidence"), dict) else {}
     val = (ae.get("value") or "").strip() if isinstance(ae, dict) else ""
+
+    # PP-ANS-3（Owner 2026-11-22 裁决）：答案可以是图片/表格/结构式。
+    # - 有 asset_ref 的槽位由 AssetSlot 表达，允许 full（资产完整即可）；
+    # - 只写了“图片答案”之类占位语、且没有任何 asset_ref 的槽位，不得算 full。
+    declared = [a for a in (u.get("answers") or []) if isinstance(a, dict)]
+    if declared:
+        text_only_placeholders = [
+            a
+            for a in declared
+            if not a.get("asset_ref")
+            and _ANSWER_PLACEHOLDER_RE.search((a.get("value_text") or "").strip())
+            and len((a.get("value_text") or "").strip()) <= 20
+        ]
+        has_asset_answer = any(a.get("asset_ref") for a in declared)
+        if text_only_placeholders and not has_asset_answer:
+            return "partial"
     # T81：占位语不得声明 full。pure=无答案内容→unknown；partial=覆盖不完整→partial。
     # 仍以源文值本身为准，不改写答案字符串、不触碰 Gate。
     ph = _answer_value_placeholder_class(val)
@@ -638,6 +654,18 @@ def _answer_completeness_from_evidence(u: dict, lines: list) -> str:
             return "partial"
         if re.search(r"\\frac\{[^}]*$", block.strip()):
             return "partial"
+
+    # ---- PP-ANS-2：逐槽落地证据规则（2026-11-21） ----------------------
+    # 旧规则只认 answer_evidence.value 单值；多小问/散文答案因此长期落成
+    # unknown，即使每个答案槽都已 resolved 且值能在源文答案区/解析区逐字定位。
+    # 新规则不改写任何值，只做「声明槽位是否全部有源可查」的判定：
+    #   full    = 全部槽 resolved + 值非空非占位 + 每个值都能在源文定位
+    #             + 槽位数覆盖小问数
+    #   partial = 同上但槽位数不足（确有未覆盖小问）
+    #   unknown = 存在 missing 槽且无任何可定位值（证据不足）
+    grounded = _grounded_answer_verdict(u, lines)
+    if grounded is not None:
+        return grounded
 
     multipart = _looks_incomplete_multipart(block) if block else False
 
@@ -667,6 +695,79 @@ def _answer_completeness_from_evidence(u: dict, lines: list) -> str:
         return "unknown"
 
     return "unknown"
+
+
+def _answer_anchor_norm(s: str) -> str:
+    """答案落地比对的归一化：去空白与 LaTeX 包裹符，保留字符内容。"""
+    s = re.sub(r"\s+", "", s or "")
+    for ch in "$\\{}^_~":
+        s = s.replace(ch, "")
+    return s
+
+
+_ANSWER_PLACEHOLDER_RE = re.compile(r"(图片答案|结构简式图片答案|答案图片|见解析|无答案|略)")
+
+
+def _grounded_answer_verdict(u: dict, lines: list):
+    """PP-ANS-2：按「每个声明答案槽是否在源文可定位」判定完整性。
+
+    纯证据判定，不生成、不改写、不猜测：
+      - 只用 manifest 已声明的 answers[].value_text 与源文行内容比对；
+      - 图片答案（asset_ref）不参与文本定位，但计入槽位；
+      - 值无法定位 → 不下结论（返回 None，落回旧规则），不当作 full。
+    """
+    answers = [a for a in (u.get("answers") or []) if isinstance(a, dict)]
+    if not answers:
+        return None
+    norm_lines = [_answer_anchor_norm(x) for x in lines]
+    hay_parts = []
+    for key in ("answer_lines", "explanation_lines"):
+        rng = u.get(key)
+        if isinstance(rng, (list, tuple)) and len(rng) == 2:
+            try:
+                a0, a1 = int(rng[0]), int(rng[1])
+            except (TypeError, ValueError):
+                continue
+            if 1 <= a0 <= a1 <= len(norm_lines):
+                hay_parts.append("\n".join(norm_lines[a0 - 1 : a1]))
+    # 无区间声明时退化为全文检索（仍要求逐字命中）
+    hay = "\n".join(hay_parts) if hay_parts else "\n".join(norm_lines)
+
+    resolved, missing, ungrounded, placeholder = 0, 0, [], []
+    for a in answers:
+        status = str(a.get("status") or "")
+        if status == "missing":
+            missing += 1
+            continue
+        if status != "resolved":
+            return None
+        resolved += 1
+        val = (a.get("value_text") or "").strip()
+        if a.get("asset_ref"):
+            # 图片答案：源图已在 asset 层登记，此处不做文本定位
+            continue
+        if not val:
+            ungrounded.append({"slot": a.get("slot_id"), "reason": "empty_value"})
+            continue
+        if _ANSWER_PLACEHOLDER_RE.search(val) and len(val) <= 20:
+            placeholder.append({"slot": a.get("slot_id"), "value": val})
+            continue
+        if _answer_anchor_norm(val) not in hay:
+            ungrounded.append({"slot": a.get("slot_id"), "value": val[:60]})
+    if missing:
+        return "unknown" if resolved == 0 else "partial"
+    if placeholder:
+        # 图片/结构式答案被写成文本占位语（“图片答案”…）时不得声明 full：
+        # 契约尚不能表达图片答案，按 CONTRACT_EXPRESSION_GAP 走 pending。
+        return "partial"
+    if ungrounded:
+        return None
+    if resolved == 0:
+        return None
+    n_sub = len([s for s in (u.get("sub_questions") or []) if isinstance(s, dict)])
+    if n_sub and resolved < n_sub:
+        return "partial"
+    return "full"
 
 
 def _snapshot_llm_semantic_completeness(man):
@@ -2156,6 +2257,12 @@ def write_outputs(out_dir, stem, lines, man, issues, summary, src_name, src_path
     _il = (man.get("annotation_meta") or {}).get("image_layout")
     if _il is not None:
         manifest["annotation_meta"]["image_layout"] = _il
+    # Learning-record admission metadata is a consumer profile attached to the
+    # same formal manifest; preserve it across the output rebuild.
+    for _key in ("learning_record", "llm_reply_reuse"):
+        _val = (man.get("annotation_meta") or {}).get(_key)
+        if _val is not None:
+            manifest["annotation_meta"][_key] = _val
     # Identity v2: source_content_sha256 = SHA256(source md raw bytes).
     # Contract: PREPROCESSING-V3-CONTRACT-v0.2-DRAFT §0.1 ① — path is locator only.
     if src_path is not None and Path(src_path).is_file():
@@ -2354,6 +2461,108 @@ def annotate_img_boxes(text: str) -> str:
     return "\n".join(out)
 
 
+def _cached_llm_reply(stem: str, prompt: str):
+    """Return (reply, usage, path) from an earlier run with the same prompt.
+
+    Only used when ``RESLICE_REUSE_REPLIES=1`` for isolated re-processing.
+    The prompt SHA is checked so a changed prompt can never silently reuse a
+    stale answer.
+    """
+    roots = [x for x in (os.environ.get("RESLICE_REPLY_DIRS") or "").split(os.pathsep) if x.strip()]
+    if not roots:
+        return None
+    wanted = hashlib.sha256(prompt.encode("utf-8")).hexdigest()
+    candidates = []
+    for raw in roots:
+        root = Path(raw)
+        raw_dirs = [root / "_llm_raw"] if (root / "_llm_raw").is_dir() else [root]
+        for raw_dir in raw_dirs:
+            for meta_path in raw_dir.glob(f"{stem}.*.meta.json"):
+                try:
+                    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                except Exception:
+                    continue
+                if (meta.get("prompt_sha256") == wanted
+                        and meta.get("json_extract_ok") is True):
+                    reply_rel = meta.get("reply_path")
+                    reply_path = raw_dir / str(reply_rel) if reply_rel else None
+                    if reply_path and reply_path.is_file():
+                        candidates.append((reply_path.stat().st_mtime, reply_path, meta))
+    if not candidates:
+        return None
+    _mtime, reply_path, meta = sorted(candidates, key=lambda x: x[0], reverse=True)[0]
+    return (
+        reply_path.read_text(encoding="utf-8", errors="replace"),
+        dict(meta.get("usage") or {}),
+        reply_path,
+    )
+
+
+def _annotate_learning_record(man: dict, gate: dict, issues: list) -> None:
+    """Preserve QCore gate result while exposing per-unit learning-record status.
+
+    DT learning records are not admitted by QCore's strict gate. The extraction
+    profile records real structural failures and QCore-advisory flags separately
+    so the learning-record importer can keep reliable units and mark the rest
+    for review, without pretending the formal gate passed.
+    """
+    advisory_ids = {"G8_volume_reliability", "C2_sub_question_gap"}
+    checks = gate.get("checks") or []
+    blocking = [
+        c for c in checks
+        if c.get("status") == "fail" and c.get("id") not in advisory_ids
+    ]
+    unit_flags = {}
+    for uid, flag in (gate.get("unit_flags") or {}).items():
+        if isinstance(flag, dict):
+            unit_flags[uid] = {
+                "reliable": flag.get("reliable", False),
+                "reasons": list(flag.get("reasons") or []),
+            }
+    # G9 issues name a specific unit prefix (e.g. ``U14/S2: ...``); they are
+    # not always repeated in unit_flags. Attach them so the importer can block
+    # only those units rather than the whole paper.
+    g9_issues = []
+    g9 = gate.get("g9_struct")
+    if isinstance(g9, dict):
+        g9_issues.extend(str(x) for x in (g9.get("issues") or []))
+        g9_issues.extend(str(x) for x in (g9.get("soft") or []))
+    for issue in g9_issues:
+        match = re.match(r"([A-Za-z0-9_]+)(?:/|:)", issue)
+        if not match:
+            continue
+        uid = match.group(1)
+        slot = unit_flags.setdefault(uid, {"reliable": False, "reasons": []})
+        slot["reliable"] = False
+        slot["reasons"].append(issue)
+    for unit in man.get("units") or []:
+        uid = unit.get("unit_id")
+        reasons = list((unit_flags.get(uid) or {}).get("reasons") or [])
+        status = "ok"
+        if reasons:
+            severe = re.compile(
+                r"malformed|结构缺陷|unit_type=unknown|答案区|intersect|contain|"
+                r"不合法|G9|outside|越界|重叠",
+                re.I,
+            )
+            status = "blocked" if any(severe.search(r) for r in reasons) else "needs_review"
+        unit["learning_record"] = {"status": status, "reasons": reasons}
+    man.setdefault("annotation_meta", {})["learning_record"] = {
+        "consumer": "learning_record",
+        "extraction_verdict": "needs_review" if blocking else "pass",
+        "formal_admission": gate.get("verdict") == "PASS",
+        "formal_verdict": gate.get("verdict"),
+        "blocking_checks": [
+            {"id": c.get("id"), "detail": c.get("detail")} for c in blocking
+        ],
+        "advisory_checks": [
+            {"id": c.get("id"), "status": c.get("status"), "detail": c.get("detail")}
+            for c in checks if c.get("id") in advisory_ids
+        ],
+        "unit_flags": unit_flags,
+    }
+
+
 def process_file(src_path: Path, log):
     text = src_path.read_text(encoding="utf-8", errors="replace")
     # 去掉 v6 META 标记（如果源是 v6 的话）；正源无标记
@@ -2370,23 +2579,39 @@ def process_file(src_path: Path, log):
     # block_label/block_order/markdown.images，记录图-文行内关系与显式风险。
     # 只读证据；不移动 Markdown 行、不重画图、不改源。
     layout_ev = ocr_layout.build_layout_evidence(text, jsonl_path)
-    text = annotate_img_boxes(text)
     # 证据列只进 prompt（LLM 结构判断依据），不进输出产物——C8"批注不动源
     # 内容"原则：annotated.md/切片/manifest 文本与源逐行一致；两版行号同源。
-    prompt_text = json_evidence_map.annotate_json_evidence(text, ev_map)
+    # 图片坐标也必须只进入 prompt；把 〔p..box..〕 写进 lines 会让输出版源文
+    # 与原始 OCR markdown 不一致（C8）。
+    source_text = text
+    prompt_text = annotate_img_boxes(source_text)
+    prompt_text = json_evidence_map.annotate_json_evidence(prompt_text, ev_map)
     prompt_text = ocr_layout.annotate_layout_evidence(prompt_text, layout_ev)
-    lines, _n = number_lines(text)
+    lines, _n = number_lines(source_text)
     _, numbered = number_lines(prompt_text)
     doc_meta = ""
     prompt = build_prompt(doc_meta, numbered)
     log(f"[{src_path.name}] {len(lines)} 行, prompt {len(prompt)} 字")
 
     t0 = time.time()
+    consumer = (os.environ.get("RESLICE_CONSUMER") or "qcore_formal").strip().lower()
+    if consumer not in {"qcore_formal", "learning_record"}:
+        raise ValueError(f"unknown RESLICE_CONSUMER: {consumer!r}")
     # JSON 解析失败 → 重调 LLM（共 3 次尝试）；网络类重试已在 call_llm 内
     man, usage = None, {}
     last_exc = None
+    reply_source = ""
     for attempt in range(3):
-        reply, u2 = call_llm(prompt)
+        reply = None
+        u2: dict = {}
+        if os.environ.get("RESLICE_REUSE_REPLIES", "").strip() in {"1", "true", "yes"}:
+            cached = _cached_llm_reply(src_path.stem, prompt)
+            if cached is not None:
+                reply, u2, cache_path = cached
+                reply_source = str(cache_path)
+                log(f"[{src_path.name}] reuse cached LLM reply: {cache_path.name}")
+        if reply is None:
+            reply, u2 = call_llm(prompt)
         # R4 复审：重试时 token 累加计账（覆盖会漏掉失败那次的成本）
         usage["prompt_tokens"] = (usage.get("prompt_tokens") or 0) + (u2.get("prompt_tokens") or 0)
         usage["completion_tokens"] = (usage.get("completion_tokens") or 0) + (u2.get("completion_tokens") or 0)
@@ -2397,7 +2622,7 @@ def process_file(src_path: Path, log):
         except Exception as e:
             last_exc = e
             _save_llm_trace(src_path, attempt + 1, prompt, reply, u2, ok=False, err=str(e))
-            dbg = ROOT / "logs/reslice_debug"
+            dbg = Path(os.environ.get("RESLICE_DEBUG_DIR", str(ROOT / "logs/reslice_debug")))
             dbg.mkdir(parents=True, exist_ok=True)
             (dbg / f"{src_path.stem}.reply.attempt{attempt+1}.txt").write_text(reply, encoding="utf-8")
             log(f"[{src_path.name}] JSON 提取失败(尝试{attempt+1}): {e}")
@@ -2441,6 +2666,11 @@ def process_file(src_path: Path, log):
     # R-02（QCORE-PREPROCESSING-LLM-FIDELITY-01）：答案值源文绑定——
     # canonical=按封闭规则从 evidence_lines 抽取的源文；模型声明降级 model_value_text。
     fix_notes.extend(answer_binding.bind_answers(man, lines))
+    # Identity v2 must carry sections + unit.section_ref; V3 resolver/QC uses
+    # them to anchor a unit to its source section. Do not leave a v2 manifest
+    # that only declares the version number.
+    import question_identity as _question_identity  # noqa: PLC0415
+    _question_identity.assign_identity(man, lines)
 
     issues, summary = validate_manifest(man, len(lines), lines)
     issues.extend(_validate_answer_items(man, len(lines)))
@@ -2488,7 +2718,7 @@ def process_file(src_path: Path, log):
         man=man, ev_map=ev_map, md_text=text, jsonl_path=jsonl_path,
         recorded=man["annotation_meta"]["json_evidence"],
         prompt_text=numbered, mode="generation")
-    if _gate["verdict"] == "FAIL":
+    if _gate["verdict"] == "FAIL" and consumer != "learning_record":
         _out_dir = OUT_ROOT / rel_out(src_path, SRC_ROOT).parent
         _diag = _record_gate_failure(_out_dir, src_path, _gate)
         _quarantine_stale_manifest(_out_dir, src_path.stem)
@@ -2496,6 +2726,10 @@ def process_file(src_path: Path, log):
             f"{src_path.name}: JSON 双源门禁 FAIL，正式 Manifest 已阻断（不得进 G2-B）；"
             f"诊断 {_diag.name}")
     man["annotation_meta"]["json_struct_verification"] = _gate
+    if reply_source:
+        man["annotation_meta"]["llm_reply_reuse"] = {"source": reply_source}
+    if consumer == "learning_record":
+        _annotate_learning_record(man, _gate, issues)
     summary["json_struct_gate"] = _gate["verdict"]
     log(f"[{src_path.name}] units={summary['units']} 覆盖题号={summary['covered_questions']} "
         f"校验问题={len(issues)} 警告={len(summary.get('warnings', []))}")
@@ -2523,8 +2757,12 @@ def derive_run_paths(out=None, batch=False):
     """
     if out:
         tag = Path(out).name
-        return (ROOT / f"logs/reslice_{tag}_log.txt",
-                ROOT / f"data/reslice_{tag}_result.json")
+        log_dir = Path(os.environ.get("RESLICE_LOG_DIR", str(ROOT / "logs")))
+        data_dir = Path(os.environ.get("RESLICE_DATA_DIR", str(ROOT / "data")))
+        log_dir.mkdir(parents=True, exist_ok=True)
+        data_dir.mkdir(parents=True, exist_ok=True)
+        return (log_dir / f"reslice_{tag}_log.txt",
+                data_dir / f"reslice_{tag}_result.json")
     if batch:
         return (ROOT / "logs/reslice_batch_c_log.txt",
                 ROOT / "data/reslice_batch_c_result.json")
@@ -2689,7 +2927,9 @@ def main():
     # 规则：lock 文件记录 PID；PID 仍在运行 → 拒绝；PID 已死 → 清理旧锁后继续。
     import json as _json_for_lock
     _tag_for_lock = Path(args.out).name if args.out else (args.batch and "batch-C" or "pilot")
-    _lock_path = ROOT / "data" / f"reslice_{_tag_for_lock}.lock"
+    _lock_dir = Path(os.environ.get("RESLICE_LOCK_DIR", str(ROOT / "data")))
+    _lock_dir.mkdir(parents=True, exist_ok=True)
+    _lock_path = _lock_dir / f"reslice_{_tag_for_lock}.lock"
     _lock_path.parent.mkdir(parents=True, exist_ok=True)
     if _lock_path.exists():
         try:
