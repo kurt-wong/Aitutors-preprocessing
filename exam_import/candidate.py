@@ -165,6 +165,41 @@ def gate_reasons(q: dict, lines: list[Any]) -> list[str]:
     return sorted(set(reasons))
 
 
+def gate_composite_reasons(unit: dict, lines: list[Any]) -> list[str]:
+    """Deterministic gate for one complete composite unit.
+
+    A composite is one Question: all sub-questions must be observed with
+    answers and must not require unmodeled image/table assets.  The unit is
+    never split into fake standalone questions, and a missing answer produces
+    a review/pending state rather than expanding the block to the whole batch.
+    """
+    reasons: list[str] = []
+    subs = unit.get("sub_questions") or []
+    if not subs:
+        reasons.append("composite_without_subquestions")
+    if any((a.get("status") != "resolved" or not (a.get("value_text") or "").strip())
+           for a in (unit.get("answers") or [])):
+        reasons.append("composite_answer_missing")
+    if len(unit.get("answers") or []) != len(subs):
+        reasons.append("composite_answer_count_mismatch")
+    ranges: list[tuple[int, int]] = []
+    if unit.get("questions_lines"):
+        ranges.append(tuple(unit["questions_lines"]))  # type: ignore[arg-type]
+    for m in unit.get("materials") or []:
+        if m.get("line_start") and m.get("line_end"):
+            ranges.append((int(m["line_start"]), int(m["line_end"])))
+    for start, end in ranges:
+        if start < 1 or end < start or end > len(lines):
+            reasons.append("line_out_of_range")
+            continue
+        for i in range(start, end + 1):
+            ln = lines[i - 1]
+            if getattr(ln, "kind", "text") != "text" or getattr(ln, "images", None):
+                reasons.append("non_text_source_line")
+                break
+    return sorted(set(reasons))
+
+
 def _text_block(ln: Any, i: int) -> TextBlock:
     return TextBlock(text=ln.text, line_start=i, line_end=i)
 
@@ -489,6 +524,92 @@ def build_unit(
     return unit, mapping, ctx
 
 
+def build_composite_unit(
+    unit: dict,
+    lines: list[Any],
+    source: ExamSource,
+    run_id: str,
+    manifest_sha: str,
+    md_sha: str,
+) -> tuple[dict, UnitMapping, MappingContext]:
+    """Map one complete composite Manifest unit through the formal mapper.
+
+    The mapper owns deterministic structural mapping and content audit; this
+    function only supplies the reviewed source context.  No sub-question is
+    split into an independent Candidate/Question.
+    """
+    from strict_adapter.mapper import map_unit
+
+    ctx = MappingContext(
+        lines=[ln.text for ln in lines],
+        manifest={"units": [unit], "grade": source.grade, "subject": source.subject},
+        manifest_path=f"{source.exam_id}.manifest.json",
+        manifest_name=f"{source.exam_id}.manifest.json",
+        source_md_path=f"{source.exam_id}.md",
+        source_md_name=f"{source.exam_id}.md",
+        source_pdf_name=Path(source.source_path).name,
+        annotated_md_name="",
+        manifest_sha=manifest_sha,
+        source_md_sha=md_sha,
+        source_pdf_sha=source.pdf_sha256 or "",
+        annotated_md_sha="",
+        manifest_bytes=0,
+        source_md_bytes=0,
+        source_pdf_bytes=0,
+        annotated_md_bytes=0,
+        paper_id=source.exam_id,
+        paper_segment_id=source.exam_id,
+        subject=source.subject,
+        run_id=run_id,
+        source_pdf_path=source.pdf_path or source.source_path,
+    )
+    mapping = map_unit(unit, ctx)
+    unit["status"] = "READY_FOR_ADMISSION" if not gate_composite_reasons(unit, lines) else "NEEDS_REVIEW"
+    return unit, mapping, ctx
+
+
+def build_manifest_unit(
+    unit: dict,
+    lines: list[Any],
+    source: ExamSource,
+    run_id: str,
+    manifest_sha: str,
+    md_sha: str,
+) -> tuple[dict, UnitMapping, MappingContext]:
+    """Map a standalone or composite Manifest unit through the formal mapper.
+
+    Used by the LLM Question Understanding path; the mapper still owns
+    deterministic structural mapping and the content audit.
+    """
+    from strict_adapter.mapper import map_unit
+
+    ctx = MappingContext(
+        lines=[ln.text for ln in lines],
+        manifest={"units": [unit], "grade": source.grade, "subject": source.subject},
+        manifest_path=f"{source.exam_id}.manifest.json",
+        manifest_name=f"{source.exam_id}.manifest.json",
+        source_md_path=f"{source.exam_id}.md",
+        source_md_name=f"{source.exam_id}.md",
+        source_pdf_name=Path(source.source_path).name,
+        annotated_md_name="",
+        manifest_sha=manifest_sha,
+        source_md_sha=md_sha,
+        source_pdf_sha=source.pdf_sha256 or "",
+        annotated_md_sha="",
+        manifest_bytes=0,
+        source_md_bytes=0,
+        source_pdf_bytes=0,
+        annotated_md_bytes=0,
+        paper_id=source.exam_id,
+        paper_segment_id=source.exam_id,
+        subject=source.subject,
+        run_id=run_id,
+        source_pdf_path=source.pdf_path or source.source_path,
+    )
+    mapping = map_unit(unit, ctx)
+    return unit, mapping, ctx
+
+
 def admit_unit(repo, mapping: UnitMapping, ctx: MappingContext) -> dict:
     """Run the existing admission gate + persistence for one unit."""
     result = admit(mapping, ctx)
@@ -536,4 +657,3 @@ def publish_question(repo, question_id, acted_by: str = "exam-import") -> dict:
     repo.append_state_snapshot(qid, published)
     return {"published": True, "question_id": str(qid),
             "revision_id": str(published.revision_id)}
-

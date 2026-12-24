@@ -13,17 +13,14 @@ import time
 from pathlib import Path
 
 ROOT = Path(r"D:\Project\AITutors")
+PREPROC_ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "Preprocessing" / "original" / "高一"
 OUT = ROOT / "Question Core" / "runs" / "grade10_exam_import_01" / "ocr_pdf_only"
 LOG = ROOT / "Question Core" / "runs" / "grade10_exam_import_01" / "pdf_only_ocr.log"
-sys.path.insert(0, str(ROOT / "Preprocessing" / "ocr_service"))
-os.environ["OCR_API_TOKEN"] = (
-    os.environ.get("OCR_API_TOKEN")
-    or __import__("subprocess").check_output(
-        ["powershell", "-NoProfile", "-Command",
-         "[Environment]::GetEnvironmentVariable('OCR_API_TOKEN','User')"],
-        text=True).strip()
-)
+sys.path.insert(0, str(PREPROC_ROOT / "ocr_service"))
+from token_config import load_ocr_token  # noqa: E402
+
+os.environ["OCR_API_TOKEN"] = load_ocr_token(allow_windows_user_env=True) or ""
 
 import batch_convert_pdf as B  # noqa: E402
 B.session.proxies = {}

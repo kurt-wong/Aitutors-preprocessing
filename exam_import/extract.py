@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """Source extraction for grade-10 teacher-version exam documents.
 
 Two readers produce a *line-addressable* canonical text plane:
@@ -13,6 +13,7 @@ No source file is ever modified.
 from __future__ import annotations
 
 import json
+import os
 import re
 import zipfile
 from dataclasses import dataclass, field
@@ -31,6 +32,7 @@ except Exception:  # pragma: no cover
 
 _A_BLIP = "{http://schemas.openxmlformats.org/drawingml/2006/main}blip"
 _R_EMBED = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed"
+IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".tif", ".tiff", ".bmp"}
 
 
 @dataclass
@@ -224,6 +226,81 @@ def pdf_lines(path: str | Path) -> dict[str, Any]:
         "pages": doc.page_count,
         "kind": kind,
         "warnings": [],
+        "source_format": "pdf",
+        "source_image": None,
+    }
+
+
+def _image_ocr_text(path: Path, ocr_text: str | None = None,
+                    ocr_markdown: str | Path | None = None) -> tuple[str, str]:
+    """Resolve OCR text for a native image page without inventing content.
+
+    The image remains the source truth.  OCR Markdown is accepted only from an
+    explicit caller argument, an explicit ``PREPROCESSING_IMAGE_OCR_DIR``
+    mirror, or a same-name ``.ocr.md`` / ``.ocr.txt`` sidecar.  No paid OCR
+    call is made implicitly here.
+    """
+    if ocr_text is not None:
+        return ocr_text, "explicit"
+    if ocr_markdown is not None:
+        p = Path(ocr_markdown)
+        return p.read_text(encoding="utf-8"), str(p)
+    candidates: list[Path] = []
+    for suffix in (".ocr.md", ".ocr.txt", ".md", ".txt"):
+        candidates.append(path.with_name(path.name + suffix))
+    env_dir = os.environ.get("PREPROCESSING_IMAGE_OCR_DIR", "").strip()
+    if env_dir:
+        candidates.append(Path(env_dir) / path.with_suffix(".md").name)
+        candidates.append(Path(env_dir) / f"{path.stem}.md")
+    for candidate in candidates:
+        if candidate.is_file() and candidate.stat().st_size > 0:
+            return candidate.read_text(encoding="utf-8"), str(candidate)
+    raise ValueError(
+        f"image source requires OCR Markdown evidence ({path.name}); "
+        "provide ocr_text/ocr_markdown or a .ocr.md sidecar"
+    )
+
+
+def image_lines(path: str | Path, *, ocr_text: str | None = None,
+                ocr_markdown: str | Path | None = None) -> dict[str, Any]:
+    """Load a native image page through its OCR text evidence.
+
+    The source image itself is never replaced or converted to PDF.  Its path,
+    format and (when available) dimensions are retained in the returned
+    evidence; line numbers refer to the OCR text plane, not invented layout.
+    """
+    from PIL import Image
+
+    path = Path(path)
+    if path.suffix.lower() not in IMAGE_SUFFIXES:
+        raise ValueError(f"unsupported image format: {path.suffix}")
+    text, evidence_path = _image_ocr_text(path, ocr_text, ocr_markdown)
+    lines: list[Line] = []
+    for raw in text.splitlines():
+        clean = re.sub(r"[\t\n\r\u3000\u2028\u2029\u000b\u000c]+", " ", raw).strip()
+        if clean:
+            lines.append(Line(no=len(lines) + 1, text=clean, page=1,
+                              source="image", raw=raw))
+    dims = None
+    try:
+        with Image.open(path) as im:
+            dims = [int(im.width), int(im.height)]
+    except Exception:
+        dims = None
+    return {
+        "lines": lines,
+        "pages": 1,
+        "kind": "image",
+        "warnings": [] if lines else ["empty_ocr_text"],
+        "source_format": path.suffix.lower().lstrip("."),
+        "source_image": str(path),
+        "source_image_dimensions": dims,
+        "ocr_evidence_path": evidence_path,
+        "stats": {
+            "paragraphs": len(lines), "tables": 0, "table_rows": 0,
+            "max_cols": 0, "dup_ratio": 0.0, "avg_len": 0.0,
+            "images": 1, "omml": 0, "total_chars": sum(len(x.text) for x in lines),
+        },
     }
 
 
@@ -243,14 +320,26 @@ def write_source_text(lines: list[Line], path: str | Path) -> str:
     return str(path)
 
 
-def load(path: str | Path) -> dict[str, Any]:
-    """Load a DOCX or PDF into the canonical line plane."""
+def load(path: str | Path, *, ocr_text: str | None = None,
+         ocr_markdown: str | Path | None = None) -> dict[str, Any]:
+    """Load PDF, DOCX or a native image source into the canonical line plane.
+
+    DOCX/PDF have native readers.  Images require explicit OCR text evidence
+    (see :func:`image_lines`); no silent conversion to PDF is performed.
+    Legacy DOC remains supported through the existing converted-DOCX artifact
+    path in ``batch.py`` and is not silently parsed as another format.
+    """
     path = Path(path)
     ext = path.suffix.lower()
     if ext == ".docx":
-        return docx_lines(path)
+        data = docx_lines(path)
+        data.setdefault("source_format", "docx")
+        data.setdefault("source_image", None)
+        return data
     if ext == ".pdf":
         return pdf_lines(path)
+    if ext in IMAGE_SUFFIXES:
+        return image_lines(path, ocr_text=ocr_text, ocr_markdown=ocr_markdown)
     raise ValueError(f"unsupported source format: {ext}")
 
 

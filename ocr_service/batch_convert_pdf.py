@@ -22,6 +22,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from output_manifest import (ManifestError, append_entry, decide_skip,  # noqa: E402
                              load_manifest, make_entry, normalize_rel)
+from token_config import load_ocr_token  # noqa: E402
 
 JOB_URL = "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
 # QCORE-E2E-01 阻断修复(同 H-01 模式):旧绝对路径 D:\Project\Papers 已迁移,
@@ -29,21 +30,17 @@ JOB_URL = "https://paddleocr.aistudio-app.com/api/v2/ocr/jobs"
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def _load_token():
-    """OCR API token: 环境变量 OCR_API_TOKEN 优先, 其次用户主目录 ~/.aitutors/ocr_token (仓库外私有配置)。"""
-    t = os.environ.get("OCR_API_TOKEN")
-    if t:
-        return t.strip()
-    cfgp = os.path.join(os.path.expanduser("~"), ".aitutors", "ocr_token")
-    if os.path.isfile(cfgp):
-        with open(cfgp, encoding="utf-8-sig") as f:
-            t = f.read().strip()
-        if t:
-            return t
-    return None
+    """OCR API token: only the explicit process environment variable.
+
+    B-06 removes the legacy home-directory token-file fallback.  The token is
+    never read from a repository/archive file or silently inherited from an
+    unrelated location.
+    """
+    return load_ocr_token(require=False)
 
 TOKEN = _load_token()
 if not TOKEN:
-    sys.exit("缺少 OCR API token: 请设置环境变量 OCR_API_TOKEN 或在 ~/.aitutors/ocr_token 写入 token")
+    sys.exit("缺少 OCR API token: 请设置环境变量 OCR_API_TOKEN（不允许文件 fallback）")
 MODEL = "PaddleOCR-VL-1.6"
 
 DAILY_PAGE_LIMIT = 20000

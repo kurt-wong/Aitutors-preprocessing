@@ -31,6 +31,7 @@ import requests
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "ocr_service"))
 SELECTION = ROOT / "data" / "pac_selection.json"
 OCR_OUT = ROOT / "Ocr-markdown" / "reslice-pac" / "ocr"
 TRACK = ROOT / "data" / "pac_track_ocr.json"
@@ -49,11 +50,12 @@ OPTIONAL_PAYLOAD = {
 
 
 def load_token() -> str:
-    import os
-    t = os.environ.get("OCR_API_TOKEN")
-    if t:
-        return t.strip()
-    sys.exit("缺少 OCR API token: 请设置环境变量 OCR_API_TOKEN")
+    from token_config import OCRTokenMissing, load_ocr_token
+
+    try:
+        return load_ocr_token(require=True)
+    except OCRTokenMissing as exc:
+        sys.exit(str(exc))
 
 
 TOKEN = load_token()

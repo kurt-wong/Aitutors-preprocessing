@@ -14,12 +14,15 @@ import re
 from dataclasses import dataclass, field
 from typing import Any
 
+import composite as composite_mod
+
 CN_NUM = "一二三四五六七八九十"
 SECTION_RE = re.compile(rf"^\s*([{CN_NUM}]+)\s*[、.．]\s*(.*)$")
 PART_RE = re.compile(r"^\s*第\s*[一二三四五六七八九十ⅠⅡⅢIV]+\s*(?:部分|卷|节)")
 INSTRUCTION_RE = re.compile(
     r"^(答题前|本次练习|请|考生|考试|本试卷|答卷|注意事项|提示|说明|班级|姓名|考号)"
 )
+INSTRUCTION_HEAD_RE = re.compile(r"^\s*(?:注意|注意事项|要求|答题要求|说明|考生须知)\s*[:：]?\s*$")
 QNUM_RE = re.compile(r"^\s*(\d{1,3})\s*[.．、]\s*(?=\D|$)")
 SUBNUM_RE = re.compile(r"^\s*(?:[（(]\s*(\d{1,2})\s*[)）]|([①-⑳]))\s*")
 OPT_RE = re.compile(r"(?:(?<=^)|(?<=[\s\t]))([A-H])\s*[.．、]\s*")
@@ -111,9 +114,21 @@ class Segmenter:
                 first_section = i
                 break
         cands: list[tuple[int, int]] = []
+        in_instruction_block = False
         for i in range(first_section, end):
+            if INSTRUCTION_HEAD_RE.match(self.text[i]):
+                in_instruction_block = True
+                continue
+            if PART_RE.match(self.text[i]) or (
+                SECTION_RE.match(self.text[i]) and len(self.text[i]) < 200
+            ):
+                in_instruction_block = False
             m = QNUM_RE.match(self.text[i])
             if not m:
+                continue
+            if in_instruction_block:
+                # ``注意：1.词数... 2.开头...`` are writing instructions, not
+                # two standalone questions (nor a shared-material composite).
                 continue
             num = int(m.group(1))
             if num > 80:
@@ -351,7 +366,8 @@ class Segmenter:
         starts = self._question_starts(q_end)
         if not starts:
             return {
-                "questions": [], "answer_section": None,
+                "questions": [], "units": [], "composite_units": [],
+                "answer_section": None,
                 "flags": ["no_question_numbering"],
                 "stats": {"lines": self.n, "questions": 0, "with_answer": 0,
                           "with_options": 0, "ready": 0},
@@ -507,11 +523,15 @@ class Segmenter:
         if not any(q.answer for q in questions):
             self.flags.append("no_answers")
 
+        qdicts = [
+            {**q.__dict__, "options": [o.__dict__ for o in q.options]}
+            for q in questions
+        ]
+        units = composite_mod.build_units(qdicts, self.text)
         return {
-            "questions": [
-                {**q.__dict__, "options": [o.__dict__ for o in q.options]}
-                for q in questions
-            ],
+            "questions": qdicts,
+            "units": units,
+            "composite_units": [u for u in units if u.get("unit_type") == "composite_question"],
             "answer_section": {"start": ans_start + 1, "format": answer_format,
                                "count": len(end_answers)} if ans_start is not None else None,
             "flags": self.flags,

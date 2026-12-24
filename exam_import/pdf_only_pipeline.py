@@ -23,6 +23,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(r"D:\Project\AITutors")
+PREPROC_ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "Preprocessing" / "original" / "高一"
 RUN = ROOT / "Question Core" / "runs" / "grade10_exam_import_01"
 ART = RUN / "artifacts" / "exams"
@@ -33,11 +34,12 @@ STATE = RUN / "pdf_only_pipeline_status.jsonl"
 HEARTBEAT = RUN / "pdf_only_pipeline_heartbeat.json"
 LOG = RUN / "pdf_only_pipeline.log"
 PY = sys.executable
-sys.path.insert(0, str(ROOT / "Preprocessing" / "ocr_service"))
+sys.path.insert(0, str(PREPROC_ROOT / "ocr_service"))
 sys.path.insert(0, str(ROOT / "Preprocessing" / "exam_import"))
 sys.path.insert(0, str(ROOT / "Preprocessing" / "scripts"))
 
 import batch_convert_pdf as OCR  # noqa: E402
+from token_config import load_ocr_token  # noqa: E402
 
 
 def log(msg: str) -> None:
@@ -111,14 +113,8 @@ def ensure_ocr(paper: dict) -> Path | None:
     outdir.mkdir(parents=True, exist_ok=True)
     OCR.session.proxies = {}
     OCR.session.verify = False
-    OCR.TOKEN = (
-        os.environ.get("OCR_API_TOKEN")
-        or subprocess.check_output(
-            ["powershell", "-NoProfile", "-Command",
-             "[Environment]::GetEnvironmentVariable('OCR_API_TOKEN','User')"],
-            text=True,
-        ).strip()
-    )
+    OCR.TOKEN = load_ocr_token(allow_windows_user_env=True)
+    os.environ["OCR_API_TOKEN"] = OCR.TOKEN
     OCR.LOG_FILE = str(RUN / "ocr_batch_internal.log")
     for attempt in range(1, 4):
         try:
