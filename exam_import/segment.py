@@ -23,6 +23,18 @@ INSTRUCTION_RE = re.compile(
     r"^(答题前|本次练习|请|考生|考试|本试卷|答卷|注意事项|提示|说明|班级|姓名|考号)"
 )
 INSTRUCTION_HEAD_RE = re.compile(r"^\s*(?:注意|注意事项|要求|答题要求|说明|考生须知)\s*[:：]?\s*$")
+MATERIAL_ADMIN_RE = re.compile(
+    r"注意事项|答题卡|2B铅笔|黑色签字笔|准考证|考试时间|本试卷"
+)
+MATERIAL_ADMIN_ANCHOR_RE = re.compile(
+    r"注意事项|本试卷|准考证|2B铅笔|黑色签字笔"
+)
+MATERIAL_ADMIN_GENERIC_RE = re.compile(r"填写|学号|姓名|班级|考号")
+MATERIAL_ADMIN_INSTRUCTION_RE = re.compile(
+    r"^\s*(?:从每题|从下列|"
+    r"阅读(?:以下|下列|下面)(?:的)?(?:材料|短文|文字|内容)|"
+    r"根据(?:短文|材料|下列)|选出)"
+)
 QNUM_RE = re.compile(r"^\s*(\d{1,3})\s*[.．、]\s*(?=\D|$)")
 SUBNUM_RE = re.compile(r"^\s*(?:[（(]\s*(\d{1,2})\s*[)）]|([①-⑳]))\s*")
 OPT_RE = re.compile(r"(?:(?<=^)|(?<=[\s\t]))([A-H])\s*[.．、]\s*")
@@ -76,6 +88,51 @@ def _clean(s: str) -> str:
 
 def _short(line: str, n: int = 40) -> str:
     return line[:n]
+
+
+def _is_admin_anchor_line(text: str) -> bool:
+    """Return whether a line provides explicit exam-administration context."""
+    t = (text or "").strip()
+    if not t:
+        return False
+    return bool(
+        len(t) <= 100 and (
+            MATERIAL_ADMIN_ANCHOR_RE.search(t) or INSTRUCTION_HEAD_RE.match(t)
+        )
+    )
+
+
+def _is_admin_prefix_line(text: str) -> bool:
+    """Classify a line only while consuming a leading admin/title block.
+
+    This is deliberately not a global passage filter.  Passage lines that
+    merely mention a class, a person or a dialogue are kept once the leading
+    prefix ends.
+    """
+    t = (text or "").strip()
+    if not t:
+        return False
+    if MATERIAL_ADMIN_RE.search(t) and len(t) <= 120:
+        return True
+    if INSTRUCTION_HEAD_RE.match(t) or PART_RE.match(t):
+        return True
+    if SECTION_RE.match(t) and len(t) < 100:
+        return True
+    if MATERIAL_ADMIN_INSTRUCTION_RE.match(t) and len(t) < 160:
+        return True
+    if MATERIAL_ADMIN_GENERIC_RE.search(t) and len(t) <= 100:
+        if re.match(r"^(?:请|认真|用|在|把|将|姓名|学号|班级|考号)", t):
+            return True
+    numbered = QNUM_RE.match(t)
+    if numbered:
+        rest = t[numbered.end():].strip()
+        if (
+            MATERIAL_ADMIN_GENERIC_RE.search(rest)
+            and re.match(r"^(?:请|认真|用|在|把|将|姓名|学号|班级|考号)", rest)
+            and len(t) <= 100
+        ):
+            return True
+    return False
 
 
 class Segmenter:
@@ -416,14 +473,39 @@ class Segmenter:
             # prelude material: non-question lines between prev question end and this start
             pre = [j for j in range(prev_end, si) if self.text[j].strip()]
             if len(pre) >= 2:
-                joined = "\n".join(self.text[j] for j in pre)
+                # Exam-administration prelude must not become shared material,
+                # but a real passage following that prelude must remain material.
+                # Drop the leading title/admin block and stop at the first
+                # genuine passage line; never drop the whole passage merely
+                # because an admin marker appeared earlier.
+                material_pre = pre
+                admin_positions = [
+                    k for k, j in enumerate(pre)
+                    if _is_admin_anchor_line(self.text[j])
+                ]
+                if admin_positions:
+                    start = admin_positions[0]
+                    material_pre = []
+                    k = start
+                    while k < len(pre):
+                        if _is_admin_prefix_line(self.text[pre[k]]):
+                            k += 1
+                            continue
+                        material_pre = pre[k:]
+                        break
+                joined = "\n".join(self.text[j] for j in material_pre)
                 text_only = all(
                     getattr(self.lines[j], "kind", "text") == "text"
                     and not getattr(self.lines[j], "images", None)
-                    for j in pre
+                    for j in material_pre
                 )
-                if len(joined) >= 120 and text_only and not ANSWER_SECTION_RE.match(self.text[pre[0]]):
-                    current_material = (pre[0] + 1, pre[-1] + 1)
+                if (
+                    material_pre
+                    and len(joined) >= 120
+                    and text_only
+                    and not ANSWER_SECTION_RE.match(self.text[material_pre[0]])
+                ):
+                    current_material = (material_pre[0] + 1, material_pre[-1] + 1)
                     current_material_text = joined
                 else:
                     current_material = None
