@@ -29,6 +29,7 @@ MATERIAL_ADMIN_RE = re.compile(
 MATERIAL_ADMIN_ANCHOR_RE = re.compile(
     r"注意事项|本试卷|准考证|2B铅笔|黑色签字笔"
 )
+MATERIAL_ADMIN_WEAK_RE = re.compile(r"答题卡|考试时间")
 MATERIAL_ADMIN_GENERIC_RE = re.compile(r"填写|学号|姓名|班级|考号")
 MATERIAL_ADMIN_INSTRUCTION_RE = re.compile(
     r"^\s*(?:从每题|从下列|"
@@ -95,11 +96,7 @@ def _is_admin_anchor_line(text: str) -> bool:
     t = (text or "").strip()
     if not t:
         return False
-    return bool(
-        len(t) <= 100 and (
-            MATERIAL_ADMIN_ANCHOR_RE.search(t) or INSTRUCTION_HEAD_RE.match(t)
-        )
-    )
+    return bool(len(t) <= 100 and MATERIAL_ADMIN_ANCHOR_RE.search(t))
 
 
 def _is_admin_prefix_line(text: str) -> bool:
@@ -112,8 +109,18 @@ def _is_admin_prefix_line(text: str) -> bool:
     t = (text or "").strip()
     if not t:
         return False
-    if MATERIAL_ADMIN_RE.search(t) and len(t) <= 120:
+    if MATERIAL_ADMIN_ANCHOR_RE.search(t) and len(t) <= 120:
         return True
+    # Weak admin terms are admin only in an explicit instruction shape; a
+    # passage may legitimately say "考试时间安排表..." or mention 答题卡.
+    if MATERIAL_ADMIN_WEAK_RE.search(t) and len(t) <= 120:
+        if "考试时间" in t and re.search(r"\d+\s*分钟", t):
+            return True
+        if "答题卡" in t and re.match(
+            r"^(?:\d+\s*[.．、]\s*)?(?:请|用|把|将|在|答题卡|考生|注意)",
+            t,
+        ):
+            return True
     if INSTRUCTION_HEAD_RE.match(t) or PART_RE.match(t):
         return True
     if SECTION_RE.match(t) and len(t) < 100:
@@ -479,12 +486,29 @@ class Segmenter:
                 # genuine passage line; never drop the whole passage merely
                 # because an admin marker appeared earlier.
                 material_pre = pre
-                admin_positions = [
-                    k for k, j in enumerate(pre)
-                    if _is_admin_anchor_line(self.text[j])
-                ]
-                if admin_positions:
-                    start = admin_positions[0]
+                # Only a leading admin block may be stripped. An anchor word
+                # later inside a genuine passage must not start a global cut.
+                admin_start = None
+                for k, j in enumerate(pre):
+                    text = self.text[j].strip()
+                    if _is_admin_anchor_line(text):
+                        prior = [self.text[pre[m]].strip() for m in range(k)]
+                        if all(
+                            len(x) <= 60
+                            and not x.endswith(("。", "！", "？"))
+                            and "，" not in x
+                            for x in prior
+                        ):
+                            admin_start = k
+                        break
+                    if (
+                        len(text) > 100
+                        or text.endswith(("。", "！", "？"))
+                        or "，" in text
+                    ):
+                        break
+                if admin_start is not None:
+                    start = admin_start
                     material_pre = []
                     k = start
                     while k < len(pre):
