@@ -3,7 +3,7 @@
 
 Two phases (resumable and independently runnable):
 
-  hash   : SHA-256 + size + real-format sniff for every DOC/DOCX/PDF
+  hash   : SHA-256 + size + real-format sniff for DOC/DOCX/PDF/JPG/JPEG/PNG
   probe  : PDF page/text classification and DOCX structure statistics
 
 Outputs in ``--out``: ``inventory.sqlite3`` and ``inventory.jsonl``.
@@ -23,7 +23,10 @@ import zipfile
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
-EXT_KIND = {".doc": "doc", ".docx": "docx", ".pdf": "pdf"}
+EXT_KIND = {
+    ".doc": "doc", ".docx": "docx", ".pdf": "pdf",
+    ".jpg": "image", ".jpeg": "image", ".png": "image",
+}
 
 logging.disable(logging.WARNING)
 
@@ -44,6 +47,10 @@ def sniff_format(path: str) -> str:
         return "unreadable"
     if head.startswith(b"%PDF"):
         return "pdf"
+    if head.startswith(b"\xff\xd8\xff"):
+        return "jpeg"
+    if head.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "png"
     if head.startswith(b"PK\x03\x04"):
         return "zip"
     if head.startswith(b"\xd0\xcf\x11\xe0"):
@@ -65,6 +72,8 @@ def hash_one(args: tuple[str, str]) -> dict:
         rec["ext_mismatch"] = not (
             (ext in (".doc", ".docx") and rec["real_format"] in ("zip", "ole"))
             or (ext == ".pdf" and rec["real_format"] == "pdf")
+            or (ext in (".jpg", ".jpeg") and rec["real_format"] == "jpeg")
+            or (ext == ".png" and rec["real_format"] == "png")
         )
     except Exception as exc:  # noqa: BLE001
         rec["error"] = f"{type(exc).__name__}: {exc}"
