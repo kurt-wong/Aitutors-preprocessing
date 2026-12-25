@@ -96,7 +96,41 @@ def _is_admin_anchor_line(text: str) -> bool:
     t = (text or "").strip()
     if not t:
         return False
-    return bool(len(t) <= 100 and MATERIAL_ADMIN_ANCHOR_RE.search(t))
+    if len(t) > 100 or not MATERIAL_ADMIN_ANCHOR_RE.search(t):
+        return False
+    # A leading anchor must read like a heading/instruction, not like a
+    # sentence that merely mentions the same word.
+    if t.endswith(("。", "！", "？")) or "，" in t or "," in t:
+        return False
+    return True
+
+
+def _is_admin_leading_line(text: str) -> bool:
+    """True for an admin startup line, including weak-only preludes."""
+    t = (text or "").strip()
+    if not t:
+        return False
+    if _is_admin_anchor_line(t):
+        return True
+    if "考试时间" in t and re.search(r"\d+\s*分钟", t):
+        return True
+    if "答题卡" in t and re.match(
+        r"^(?:\d+\s*[.．、]\s*)?(?:请|用|把|将|在|答题卡|考生|注意)", t
+    ):
+        return True
+    if MATERIAL_ADMIN_INSTRUCTION_RE.match(t) and len(t) < 160:
+        return True
+    if MATERIAL_ADMIN_GENERIC_RE.search(t) and len(t) <= 100:
+        if re.match(r"^(?:请|认真|用|在|把|将|姓名|学号|班级|考号)", t):
+            return True
+    return False
+
+
+def _looks_like_passage(text: str) -> bool:
+    t = (text or "").strip()
+    return bool(
+        len(t) > 100 or t.endswith(("。", "！", "？")) or "，" in t or "," in t
+    )
 
 
 def _is_admin_prefix_line(text: str) -> bool:
@@ -110,7 +144,15 @@ def _is_admin_prefix_line(text: str) -> bool:
     if not t:
         return False
     if MATERIAL_ADMIN_ANCHOR_RE.search(t) and len(t) <= 120:
-        return True
+        # A passage line that starts with or mentions 准考证/注意事项 is not
+        # consumed merely because the admin block was already open.
+        if (
+            ("准考证" in t or "注意事项" in t)
+            and (t.endswith(("。", "！", "？")) or "，" in t or "," in t)
+        ):
+            pass
+        else:
+            return True
     # Weak admin terms are admin only in an explicit instruction shape; a
     # passage may legitimately say "考试时间安排表..." or mention 答题卡.
     if MATERIAL_ADMIN_WEAK_RE.search(t) and len(t) <= 120:
@@ -491,21 +533,16 @@ class Segmenter:
                 admin_start = None
                 for k, j in enumerate(pre):
                     text = self.text[j].strip()
-                    if _is_admin_anchor_line(text):
+                    if _is_admin_leading_line(text):
                         prior = [self.text[pre[m]].strip() for m in range(k)]
                         if all(
                             len(x) <= 60
-                            and not x.endswith(("。", "！", "？"))
-                            and "，" not in x
+                            and not _looks_like_passage(x)
                             for x in prior
                         ):
                             admin_start = k
                         break
-                    if (
-                        len(text) > 100
-                        or text.endswith(("。", "！", "？"))
-                        or "，" in text
-                    ):
+                    if _looks_like_passage(text):
                         break
                 if admin_start is not None:
                     start = admin_start
