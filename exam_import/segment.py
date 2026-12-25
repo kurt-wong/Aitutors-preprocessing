@@ -112,6 +112,12 @@ def _is_admin_leading_line(text: str) -> bool:
         return False
     if _is_admin_anchor_line(t):
         return True
+    # A real exam preamble often starts with a full sentence such as
+    # "本试卷分为..." or "考生须..." without a separate heading.
+    if len(t) <= 200 and re.match(
+        r"^(?:本试卷|考生须|考生应|注意事项|准考证号)", t
+    ):
+        return True
     if "考试时间" in t and re.search(r"\d+\s*分钟", t):
         return True
     if "答题卡" in t and re.match(

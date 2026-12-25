@@ -105,3 +105,24 @@ def test_weak_admin_prelude_without_strong_anchor_is_not_material():
     out = segment.segment(lines, "英语")
     assert out["composite_units"] == []
     assert all(not q.get("material_text") for q in out["questions"])
+
+
+def test_full_sentence_admin_prelude_is_not_material():
+    lines = _lines([
+        "2023北京某中学高一（上）期中英语",
+        "英 语",
+        "本试卷分为第I卷和第II卷两部分，满分100分。",
+        "考生须将自己的姓名、班级填写在答题卡上，并按要求作答。",
+        "第一部分 知识运用（共两节，31分）",
+        "第一节 语音知识（共6小题；每小题1分，共6分）",
+        "从每题所给的A、B、C、D四个选项中，选出每句中划线部分发音与其他三个不同的单词。",
+        "1. 下列单词划线部分发音与其他三个不同的是",
+        "A. cake B. name C. map D. late",
+        "2. 下列单词划线部分发音与其他三个不同的是",
+        "A. see B. tree C. bed D. meet",
+        "3. 下列单词划线部分发音与其他三个不同的是",
+        "A. go B. no C. home D. dog",
+    ])
+    out = segment.segment(lines, "英语")
+    assert out["composite_units"] == []
+    assert all(not q.get("material_text") for q in out["questions"])
